@@ -1,0 +1,161 @@
+GA4 549802233 | 2026-11-01 → 2026-11-30 | исключено: страны —, города —
+
+== 1. Состав сеансов по стране и городу (БЕЗ исключений) — тестовый трафик виден здесь
+страна | город | сеансы | вовлечённые
+Spain | Santa Coloma de Gramenet | 103 | 11
+(not set) | (not set) | 79 | 54
+United States | Los Angeles | 42 | 18
+Spain | Barcelona | 19 | 9
+United Arab Emirates | Dubai | 12 | 0
+Albania | Tirana | 10 | 0
+Armenia | Yerevan | 9 | 0
+Ukraine | Poltava | 7 | 6
+United States | Beverly Hills | 6 | 6
+Afghanistan | Kabul | 5 | 1
+India | Delhi | 5 | 3
+United States | (not set) | 5 | 2
+United States | New York | 5 | 1
+United States | San Jose | 5 | 2
+United States | Victorville | 4 | 1
+India | Hyderabad | 3 | 3
+United States | Chicago | 3 | 0
+India | Secunderabad | 2 | 2
+Ukraine | Drohobych | 2 | 2
+United States | Colusa | 2 | 0
+United States | Deming | 2 | 0
+United States | Los Altos | 2 | 2
+United States | Oakland | 2 | 0
+United States | Redwood Valley | 2 | 0
+United States | Rialto | 2 | 1
+
+== 2. Источник/канал и устройство (после исключений)
+источник / канал | устройство | сеансы | вовлечённые | ср. время вовлечения, с
+google / cpc | desktop | 111 | 56 | 6624
+(direct) / (none) | desktop | 85 | 35 | 663
+google / cpc | mobile | 60 | 14 | 79
+chatgpt.com / cpc | mobile | 57 | 10 | 263
+chatgpt.com / cpc | desktop | 34 | 4 | 1106
+(direct) / (none) | mobile | 32 | 10 | 397
+claude_form_test / test | desktop | 6 | 5 | 619
+app.ppcreveal.ai / referral | desktop | 5 | 3 | 201
+chatgpt.com / ai-assistant | desktop | 4 | 1 | 64
+claude_form_test / cpc | desktop | 3 | 2 | 15
+google / organic | desktop | 2 | 2 | 3
+(data not available) | desktop | 1 | 1 | 16
+claude_check / test | desktop | 1 | 1 | 197
+google / cpc | tablet | 1 | 0 | 4
+unblock.tilda.link / referral | desktop | 1 | 1 | 313
+
+== 3. События (после исключений): число событий и сеансов с событием
+событие | событий | пользователей
+block_time | 2082 | 81
+block_view | 1280 | 287
+page_view | 541 | 348
+scroll_depth | 433 | 116
+session_start | 400 | 349
+first_visit | 339 | 339
+stay_10s | 154 | 46
+scroll | 93 | 64
+engaged_30s | 77 | 27
+form_start | 41 | 6
+cta_click | 39 | 8
+user_engagement | 36 | 9
+lead_form_start | 35 | 6
+form_submit | 23 | 5
+engaged_90s | 18 | 12
+faq_open | 17 | 3
+click | 12 | 12
+quiz_step | 8 | 2
+click_tel | 7 | 3
+quiz_start | 2 | 2
+form_popup_open | 1 | 1
+quiz_complete | 1 | 1
+
+== 4. Блоки: показ блока (block_view) и секунды (block_time)
+блок | block_view событий | block_view пользователей
+hero | 299 | 174
+insurers | 97 | 38
+team | 78 | 42
+fee | 73 | 42
+form_a | 71 | 29
+attorney | 67 | 37
+final | 66 | 36
+reviews | 58 | 32
+situations | 58 | 35
+faq | 57 | 32
+how | 50 | 19
+abogado_de_accidentes_de_auto | 47 | 38
+cuntenos_qu_pas_le_llamamos | 45 | 38
+footer | 26 | 18
+ai_hero | 23 | 23
+case_process | 13 | 13
+california_brain_injury_lawyer_free | 12 | 12
+california_uber_and_lyft_accident | 11 | 11
+quiz | 10 | 8
+crash_scenarios | 6 | 6
+lo_que_dicen_los_clientes | 6 | 4
+lo_que_las_aseguradoras_suelen | 6 | 3
+california_bicycle_accident_lawyer_free | 5 | 5
+early_offer | 5 | 5
+por_qu_la_primera_consulta | 5 | 3
+prefer_we_call_you_leave | 5 | 5
+qu_sucede_cuando_llama_a | 5 | 3
+situaciones_comunes_de_accidentes_que | 5 | 4
+su_abogada_de_accidentes_en | 5 | 4
+un_equipo_dedicado_a_su | 5 | 4
+
+== 4b. Секунды по блокам (block_time)
+блок | событий | секунд всего
+tell_us_what_happened_well | 266 | 2065
+hero | 163 | 739
+california_pedestrian__bicycle_accident | 149 | 498
+california_motorcycle_accident_lawyer_free | 123 | 591
+a_dedicated_team_behind_your | 117 | 1127
+insurers | 58 | 128
+header | 56 | 351
+team | 55 | 125
+cuntenos_qu_pas_le_llamamos | 54 | 308
+what_happens_when_you_call | 49 | 147
+form_a | 47 | 163
+how | 47 | 69
+abogado_de_accidentes_de_auto | 46 | 199
+fee | 43 | 102
+were_you_hurt_in_the | 42 | 196
+what_insurance_companies_often_tell | 38 | 103
+why_is_the_first_review | 38 | 63
+faq | 34 | 68
+reviews | 34 | 48
+what_people_say_after_working | 34 | 57
+situations | 31 | 38
+get_your_free_motorcycle_accident | 29 | 78
+attorney | 28 | 54
+recent_settlements_and_verdicts | 28 | 46
+final | 25 | 49
+quiz | 25 | 117
+your_california_motorcycle_accident_attorney | 25 | 58
+prefer_we_call_you_leave | 24 | 89
+questions_about_motorcycle_accidents_and | 20 | 27
+un_equipo_dedicado_a_su | 20 | 71
+
+== 5. Клики по телефону по местам
+место | кликов | пользователей
+es_final_call | 2 | 1
+es_hero_call | 2 | 1
+final_call | 1 | 1
+hero_call | 1 | 1
+other | 1 | 1
+
+== 5b. Вопросы FAQ, которые открывали
+вопрос | раз | пользователей
+How much does a pedestrian or bicycle accident lawyer cost? | 2 | 1
+How much is my pedestrian or bicycle accident case worth? | 2 | 1
+I wasn't driving. Whose insurance pays for my care? | 2 | 1
+The driver left the scene. What can I do? | 2 | 1
+The other driver's insurance company called me. What should I do? | 2 | 1
+How long do I have to bring a pedestrian or bicycle injury claim in California? | 1 | 1
+How much does it cost to hire Landver Law? | 1 | 1
+How much is my car accident settlement worth? | 1 | 1
+I already received a settlement offer. Can I still have the case reviewed? | 1 | 1
+The insurer says I was riding in the wrong place. Can I still have a claim? | 1 | 1
+What if I may have been partly responsible for the accident? | 1 | 1
+What is the average car accident settlement in California? | 1 | 1

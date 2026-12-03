@@ -23,3 +23,6 @@ updated: 2026-11-13
 
 ### Использовано / повтор 2026-11-23 (EkspertAgro)
 Chrome залогинен в аккаунт Ringostat без проектов EA и ProfiMet (в списке 5 проектов: landverpersonalinjury.tilda.ws, desertinjurylaw.com, darza-siltumnica.lv, eldalita-garden.lt, jewelryfastsale.com; `traffic_channels?project_id=93983` редиректит на список). Агент остановился, в Ringostat ничего не создано. Нужно: войти в нужный аккаунт Ringostat в Chrome. Файл: Клиенты/EkspertAgro/Работы/2026-11-23_холодный_тест_DG_YT/50_ringostat.md.
+
+### Использовано / повтор 2026-12-03 (ProfiMet)
+Снова чужой аккаунт Ringostat в Chrome, пулы проекта 93983 не прочитаны. См. [[П-070_нет-подмены-номера-mocnaszklarnia-yt-cold]] (разбор 03.12).

@@ -1,0 +1,946 @@
+{
+ "script": "gads_strip_roistat",
+ "kind": "plan",
+ "created": "2026-11-30T12:28:14",
+ "customer_id": "7552781705",
+ "client_folder": "ProfiMet",
+ "since": "2026-09-01",
+ "items": [
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639567482853",
+   "id": 639567482853,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/produkty/tproduct/2942837403-623307028614-szklarnia-profimet-mocna-3h6m-profil-40x"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639567482856",
+   "id": 639567482856,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/produkty/tproduct/2942837403-107785508324-szklarnia-profimet-mocna-3h4m-profil-40x"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639567482859",
+   "id": 639567482859,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639567482862",
+   "id": 639567482862,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639567482865",
+   "id": 639567482865,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639597105508",
+   "id": 639597105508,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639597105511",
+   "id": 639597105511,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639597105514",
+   "id": 639597105514,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639597105517",
+   "id": 639597105517,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639627641233",
+   "id": 639627641233,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639627641236",
+   "id": 639627641236,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639716328458",
+   "id": 639716328458,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639716328461",
+   "id": 639716328461,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639716328464",
+   "id": 639716328464,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639716328467",
+   "id": 639716328467,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/639716328470",
+   "id": 639716328470,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/684450556290",
+   "id": 684450556290,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/684450556293",
+   "id": 684450556293,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/produkty/tproduct/2942837403-822020925664-szklarnia-profimet-mocna-maxi-4x8m-profi"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/684450556296",
+   "id": 684450556296,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/775931269597",
+   "id": 775931269597,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/776375491669",
+   "id": 776375491669,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/779963319280",
+   "id": 779963319280,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/779963319283",
+   "id": 779963319283,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/779963319286",
+   "id": 779963319286,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/779963319289",
+   "id": 779963319289,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/779964376444",
+   "id": 779964376444,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/779964376447",
+   "id": 779964376447,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/779964376450",
+   "id": 779964376450,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/779964376453",
+   "id": 779964376453,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Brand | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/781425578309",
+   "id": 781425578309,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/793014691425",
+   "id": 793014691425,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/produkty/tproduct/2942837403-623307028614-szklarnia-profimet-mocna-3h6m-profil-40x"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/793014691428",
+   "id": 793014691428,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/793014691431",
+   "id": 793014691431,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/793014691434",
+   "id": 793014691434,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/793014691437",
+   "id": 793014691437,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/793014691563",
+   "id": 793014691563,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/produkty/tproduct/2942837403-107785508324-szklarnia-profimet-mocna-3h4m-profil-40x"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  }
+ ]
+}

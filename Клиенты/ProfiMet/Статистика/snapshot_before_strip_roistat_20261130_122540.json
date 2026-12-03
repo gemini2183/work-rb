@@ -1,0 +1,36 @@
+{
+ "script": "gads_strip_roistat",
+ "kind": "before_execute",
+ "created": "2026-11-30T12:25:40",
+ "customer_id": "7552781705",
+ "client_folder": "ProfiMet",
+ "since": "2026-09-01",
+ "items": [
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/793014691560",
+   "id": 793014691560,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "Search | Poliweglan | Pl",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": "прошла"
+  }
+ ]
+}

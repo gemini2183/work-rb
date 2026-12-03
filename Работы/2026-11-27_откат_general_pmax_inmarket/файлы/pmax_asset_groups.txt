@@ -1,0 +1,11 @@
+
+=== general_pmax / in_market ===
+Asset Group (1): сохранено в D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\gads_pmax_asset_groups_list_general_pmax - in_market.csv
+ Asset_group_id                 Asset_group  Status
+     6774334868 Заинтересованные покупатели ENABLED
+
+Метрики по дням: сохранено в D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\gads_pmax_asset_groups_daily_general_pmax - in_market_2026-11-17_to_2026-11-27.csv (9 строк)
+
+Итого за период по группе:
+                Asset_group  Clicks    Cost  Conversions      CPA    CVR_%
+Заинтересованные покупатели    1814 1781.33       30.979 57.50121 1.707773

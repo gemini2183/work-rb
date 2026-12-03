@@ -1,0 +1,35 @@
+2026-11-17 09:59:18 CAMPAIGN infobox.anton@gmail.com 24479597485 | name: general_pmax_in-market => general_pmax / in-market
+2026-11-19 10:43:06 CAMPAIGN infobox.anton@gmail.com 24479597485 | final_url_suffix:  => utm_source=google&utm_medium=cpc&utm_campaign=general_pmax&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword} ;; tracking_url_template: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_pmax&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword} => 
+2026-11-19 10:43:17 CAMPAIGN_BUDGET infobox.anton@gmail.com 16033354721 | amount_micros: 120000000 => 200000000
+2026-11-19 10:43:35 CAMPAIGN infobox.anton@gmail.com 24479597485 | maximize_conversions.target_cpa_micros: 47540000 => 70000000
+2026-11-19 14:58:53 CAMPAIGN adwhitemcc@gmail.com 24479597485 | status: 2 => 3
+2026-11-19 15:00:49 CAMPAIGN infobox.anton@gmail.com 24479597485 | maximize_conversions.target_cpa_micros: 70000000 => 40000000
+2026-11-20 09:56:41 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 3 => 2
+2026-11-20 12:51:35 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 2 => 3
+2026-11-23 08:57:02 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 3 => 2
+2026-11-23 15:56:13 CAMPAIGN infobox.anton@gmail.com 24479597485 | maximize_conversions.target_cpa_micros: 40000000 => 72560000
+2026-11-23 15:56:13 CAMPAIGN_BUDGET infobox.anton@gmail.com 16033354721 | amount_micros: 200000000 => 546530000
+2026-11-24 09:47:22 CAMPAIGN infobox.anton@gmail.com 24479597485 | final_url_suffix: utm_source=google&utm_medium=cpc&utm_campaign=general_pmax&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword} => utm_source=google&utm_medium=cpc&utm_campaign=general_pmax_in_market&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}
+2026-11-24 09:52:05 CAMPAIGN infobox.anton@gmail.com 24479597485 | name: general_pmax / in-market => general_pmax / in_market
+2026-11-24 10:18:06 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 2 => 3
+2026-11-25 08:50:43 CAMPAIGN_BUDGET infobox.anton@gmail.com 16033354721 | amount_micros: 546530000 => 400000000
+2026-11-25 08:50:54 CAMPAIGN infobox.anton@gmail.com 24479597485 | maximize_conversions.target_cpa_micros: 72560000 => 65000000
+2026-11-25 08:51:00 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 3 => 2
+2026-11-25 14:13:37 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 2 => 3
+2026-11-26 09:08:29 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 3 => 2
+2026-11-26 13:06:46 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 2 => 3
+2026-11-26 13:06:55 CAMPAIGN_BUDGET infobox.anton@gmail.com 16033354721 | amount_micros: 400000000 => 200000000
+2026-11-26 13:12:36 CAMPAIGN_CRITERION infobox.anton@gmail.com 24479597485~30001 | OLD{} NEW{}
+2026-11-26 13:12:36 CAMPAIGN_CRITERION infobox.anton@gmail.com 24479597485~30002 | OLD{} NEW{}
+2026-11-26 13:12:36 CAMPAIGN_CRITERION infobox.anton@gmail.com 24479597485~30004 | OLD{} NEW{}
+2026-11-26 13:12:45 CAMPAIGN infobox.anton@gmail.com 24479597485 | maximize_conversions.target_cpa_micros: 65000000 => 1000000
+2026-11-26 13:12:54 CAMPAIGN_BUDGET infobox.anton@gmail.com 16033354721 | amount_micros: 200000000 => 25000000
+2026-11-26 22:42:01 CAMPAIGN_BUDGET infobox.anton@gmail.com 16033354721 | amount_micros: 25000000 => 150000000
+2026-11-26 22:42:04 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 3 => 2
+2026-11-26 22:42:27 CAMPAIGN infobox.anton@gmail.com 24479597485 | maximize_conversions.target_cpa_micros: 1000000 => 70000000
+2026-11-26 22:44:13 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 2 => 3
+2026-11-26 22:44:29 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 3 => 2
+2026-11-26 22:44:50 CAMPAIGN_CRITERION infobox.anton@gmail.com 24479597485~30001 | OLD{} NEW{}
+2026-11-26 22:44:50 CAMPAIGN_CRITERION infobox.anton@gmail.com 24479597485~30002 | OLD{} NEW{}
+2026-11-26 22:44:50 CAMPAIGN_CRITERION infobox.anton@gmail.com 24479597485~30004 | OLD{} NEW{}
+2026-11-27 09:19:06 CAMPAIGN infobox.anton@gmail.com 24479597485 | status: 2 => 3

@@ -1,0 +1,28 @@
+{
+  "accountId": "6003760261",
+  "containerId": "44158621",
+  "tagId": "280",
+  "name": "Визит - rngst и клик в Supabase",
+  "type": "html",
+  "notes": "Пара «clientId из cookie rngst (Ringostat) + gclid/gbraid/wbraid» в profimet_visits, чтобы сопоставить звонок статического пула с кликом Google. Без условия согласия (решение пользователя 2026-11-05); consent пишется в колонку. Ничего не сохраняет на устройстве. Скрипт gtm_visit_tag.py.",
+  "parameter": [
+    {
+      "type": "template",
+      "key": "html",
+      "value": "<script>\n(function() {\n  // Визит с кликом Google -> Supabase (profimet_visits). Ничего не сохраняет на устройстве. Согласие не требуется; его состояние пишется в consent.\n  if (window.__rbVisitTag) { return; }\n  window.__rbVisitTag = true;\n  var SB_URL = 'https://btyphvfawtvdilptwdow.supabase.co';\n  var SB_KEY = '<ключ скрыт>';\n\n  function adGranted() {\n    try {\n      var e = window.google_tag_data.ics.entries.ad_storage;\n      var v = (e.update !== undefined) ? e.update : e.default;\n      return v === true || v === 'granted';\n    } catch (x) { return false; }\n  }\n\n  var q = new URLSearchParams(window.location.search);\n  var src = 'url';\n  var m = {\n    gclid: q.get('gclid') || '', gbraid: q.get('gbraid') || '', wbraid: q.get('wbraid') || '',\n    utm_source: q.get('utm_source') || '', utm_medium: q.get('utm_medium') || '',\n    utm_campaign: q.get('utm_campaign') || '', utm_content: q.get('utm_content') || ''\n  };\n  if (!m.gclid && !m.gbraid && !m.wbraid) {\n    try {\n      var raw = localStorage.getItem('rb_utm');\n      var o = raw ? JSON.parse(raw) : null;\n      if (o && o._ts && (Date.now() - o._ts) < 30 * 24 * 3600 * 1000) {\n        m.gclid = o.gclid || ''; m.gbraid = o.gbraid || ''; m.wbraid = o.wbraid || '';\n        m.utm_source = o.utm_source || ''; m.utm_medium = o.utm_medium || '';\n        m.utm_campaign = o.utm_campaign || ''; m.utm_content = o.utm_content || '';\n        src = 'rb_utm';\n      }\n    } catch (e) {}\n  }\n  var click = m.gclid || m.gbraid || m.wbraid;\n  if (!click) { return; }\n\n  function readClientId() {\n    try {\n      var c = document.cookie.match(/(?:^|; )rngst=([^;]*)/);\n      if (!c) { return ''; }\n      var o = JSON.parse(decodeURIComponent(c[1]));\n      return (o && o.clientId) ? String(o.clientId) : '';\n    } catch (e) { return ''; }\n  }\n\n  function send(cid) {\n    var body = JSON.stringify({\n      rngst_client_id: cid,\n      click_key: click,\n      gclid: m.gclid, gbraid: m.gbraid, wbraid: m.wbraid,\n      utm_source: m.utm_source, utm_medium: m.utm_medium, utm_campaign: m.utm_campaign, utm_content: m.utm_content,\n      page_url: String(window.location.href || '').substring(0, 300),\n      consent: adGranted() ? 'granted' : 'denied',\n      mark_source: src\n    });\n    try {\n      fetch(SB_URL + '/rest/v1/profimet_visits', {\n        method: 'POST', keepalive: true,\n        headers: { 'Content-Type': 'application/json', 'apikey': SB_KEY, 'Authorization': 'Bearer ' + SB_KEY, 'Prefer': 'return=minimal' },\n        body: body\n      }).catch(function() {});\n    } catch (e) {}\n  }\n\n  var tries = 0;\n  (function wait() {\n    var cid = readClientId();\n    if (cid) { send(cid); return; }\n    if (++tries < 10) { setTimeout(wait, 500); }\n  })();\n})();\n</script>\n"
+    },
+    {
+      "type": "boolean",
+      "key": "supportDocumentWrite",
+      "value": "false"
+    }
+  ],
+  "fingerprint": "1793893478161",
+  "firingTriggerId": [
+    "2147479553"
+  ],
+  "tagFiringOption": "oncePerEvent",
+  "consentSettings": {
+    "consentStatus": "notSet"
+  }
+}

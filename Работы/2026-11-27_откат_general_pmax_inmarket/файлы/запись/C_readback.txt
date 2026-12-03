@@ -1,0 +1,22 @@
+read at 2026-11-27T10:54:43
+-- SELECT campaign.id,campaign.status,asset_group_asset.field_type,asset_group_asset.status,asset_group_asset.source,asset_group_asset.policy_summary.approval_status,asset.id,asset.text_asset.text FROM asset_group_asset WHERE campaign.id=24479597485 AND asset_group_asset.status!='REMOVED' AND asset_group_asset.field_type IN ('HEADLINE','LONG_HEADLINE','DESCRIPTION') ORDER BY asset_group_asset.field_type, asset.id
+HEADLINE 315699496979 ENABLED ADVERTISER APPROVED camp=PAUSED | Szklarnie TIG z poliwęglanu
+HEADLINE 315699496982 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Szklarnie od producenta
+HEADLINE 315699496985 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Szklarnie TIG — od 2008 roku
+HEADLINE 315699496988 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Wytrzymałe szklarnie TIG
+HEADLINE 315699496991 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Szklarnie dla Twojej działki
+HEADLINE 315699496994 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Rabat od 100 zł za 2 szt
+HEADLINE 315699497000 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Płatność przy odbiorze
+HEADLINE 315699497006 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Plony w każdą pogodę
+HEADLINE 315965185549 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Szklarnie ogrodowe poliwęglan
+HEADLINE 442100129255 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Sprzedaż w 7 krajach Europy
+HEADLINE 442100131721 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Darmowa dostawa w 3–7 dni
+LONG_HEADLINE 315965185552 ENABLED ADVERTISER APPROVED camp=PAUSED | Szklarnie TIG. Własna produkcja. Sprawdzona jakość. Ceny od producenta. Darmowa dostawa!
+LONG_HEADLINE 442100131886 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Szklarnie TIG. 4 prezenty gratis przy zamówieniu szklarni. Darmowa dostawa w 3–7 dni!
+DESCRIPTION 315699497009 ENABLED ADVERTISER APPROVED camp=PAUSED | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń!
+DESCRIPTION 334869311645 ENABLED ADVERTISER APPROVED camp=PAUSED | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa.
+DESCRIPTION 442100447471 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Sprzedaż w 7 krajach Europy. Dzwoń!
+DESCRIPTION 442204525735 ENABLED ADVERTISER UNKNOWN camp=PAUSED | Darmowa dostawa w 3–7 dni po Polsce. 4 prezenty gratis przy zamówieniu szklarni. Dzwoń!
+C: 442204525735 дословно = True; id с этим текстом: ['442204525735']
+B: из снятых остались привязаны: []
+счётчики: {'HEADLINE': 11, 'LONG_HEADLINE': 2, 'DESCRIPTION': 4}

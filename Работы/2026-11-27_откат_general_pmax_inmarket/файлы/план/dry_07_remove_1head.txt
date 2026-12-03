@@ -1,0 +1,7 @@
+# 2026-11-27 10:44:24
+$ python gads_remove_asset_group_assets.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24479597485 --asset-ids 317429892222
+найдено привязок: 1
+  Заинтересованные покупатели | HEADLINE | 317429892222
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_remove_assets_24479597485_20261127_1044.csv
+Проверка пройдена. НИЧЕГО не изменено (validate_only).
+exit=0

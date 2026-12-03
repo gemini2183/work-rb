@@ -1,0 +1,160 @@
+﻿c,ad_group.name,clicks,impressions,asset.type_,asset.id,asset.policy_summary.approval_status,asset.sitelink_asset.link_text,ad_group_asset.field_type,ad_group_asset.status,ad_group_asset.primary_status,asset.name
+main,Car Accident,0,5,SITELINK,433557208780,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+main,Car Accident,0,4,SITELINK,433557212995,APPROVED_LIMITED,Meet Your Attorney,SITELINK,ENABLED,LIMITED,
+main,Car Accident,0,2,SITELINK,433557229471,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Car Accident,0,1,SITELINK,433639342692,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Car Accident,0,2,SITELINK,433639355625,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+main,Car Accident,1,6,SITELINK,433639357008,APPROVED_LIMITED,Before the Insurer Calls,SITELINK,ENABLED,LIMITED,
+main,Pedestrian - Exact,0,3,SITELINK,434471397670,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,REMOVED,REMOVED,
+main,Pedestrian - Exact,0,1,SITELINK,434471397673,APPROVED_LIMITED,Common Questions,SITELINK,REMOVED,REMOVED,
+main,Pedestrian - Exact,0,1,SITELINK,434471400667,APPROVED_LIMITED,Free Case Review,SITELINK,REMOVED,REMOVED,
+main,Pedestrian - Exact,0,2,SITELINK,434471400676,APPROVED_LIMITED,Common Situations,SITELINK,REMOVED,REMOVED,
+main,Pedestrian - Exact,0,3,SITELINK,434551092603,APPROVED_LIMITED,Client Reviews,SITELINK,REMOVED,REMOVED,
+main,Pedestrian - Exact,0,1,SITELINK,438274016747,APPROVED_LIMITED,Meet Your Attorney,SITELINK,ENABLED,LIMITED,
+main,Pedestrian - Exact,1,55,SITELINK,438380203246,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+main,Pedestrian - Exact,0,46,SITELINK,438380205046,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+main,Pedestrian - Exact,2,94,SITELINK,438380205052,APPROVED_LIMITED,Common Situations,SITELINK,ENABLED,LIMITED,
+main,Pedestrian - Exact,0,4,SITELINK,438457440351,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Pedestrian - Exact,0,10,SITELINK,438457444806,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Wrongful Death - Exact,0,4,SITELINK,434109021257,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+main,Wrongful Death - Exact,0,1,SITELINK,434213834332,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Wrongful Death - Exact,0,4,SITELINK,434293632636,APPROVED,Who Can File a Claim,SITELINK,ENABLED,ELIGIBLE,
+main,Wrongful Death - Exact,0,1,SITELINK,434306182197,APPROVED_LIMITED,Deaths We Review,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Settlement,0,5,SITELINK,433451650778,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Settlement,4,63,SITELINK,433557202711,APPROVED_LIMITED,What Moves Case Value,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Settlement,1,7,SITELINK,433557208783,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Settlement,4,61,SITELINK,433557210307,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Settlement,0,2,SITELINK,433639357011,APPROVED_LIMITED,Before the Insurer Calls,SITELINK,ENABLED,LIMITED,
+main,Rideshare - Exact,0,1,SITELINK,434213715649,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Rideshare - Exact,0,13,SITELINK,434213834341,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+main,Rideshare - Exact,0,3,SITELINK,434213834350,APPROVED_LIMITED,Common Situations,SITELINK,ENABLED,LIMITED,
+main,Rideshare - Exact,0,2,SITELINK,434213837122,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Rideshare - Exact,0,1,SITELINK,434293632654,APPROVED,Common Questions,SITELINK,ENABLED,ELIGIBLE,
+labh,Car Accident - LA/BH Exact,1,45,SITELINK,433557208780,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+labh,Car Accident - LA/BH Exact,1,35,SITELINK,433557212995,APPROVED_LIMITED,Meet Your Attorney,SITELINK,ENABLED,LIMITED,
+labh,Car Accident - LA/BH Exact,4,86,SITELINK,433557229471,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+labh,Car Accident - LA/BH Exact,2,148,SITELINK,433639342692,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+labh,Car Accident - LA/BH Exact,12,505,SITELINK,433639355625,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+labh,Car Accident - LA/BH Exact,8,313,SITELINK,433639357008,APPROVED_LIMITED,Before the Insurer Calls,SITELINK,ENABLED,LIMITED,
+main,Bicycle - Exact,0,1,SITELINK,434365564805,APPROVED_LIMITED,Free Case Review,SITELINK,REMOVED,REMOVED,
+main,Bicycle - Exact,0,2,SITELINK,434365564808,APPROVED_LIMITED,Common Questions,SITELINK,REMOVED,REMOVED,
+main,Bicycle - Exact,0,4,SITELINK,434471397679,APPROVED_LIMITED,Common Situations,SITELINK,REMOVED,REMOVED,
+main,Bicycle - Exact,0,10,SITELINK,434471400679,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,REMOVED,REMOVED,
+main,Bicycle - Exact,0,3,SITELINK,438274016747,APPROVED_LIMITED,Meet Your Attorney,SITELINK,ENABLED,LIMITED,
+main,Bicycle - Exact,0,7,SITELINK,438380203246,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+main,Bicycle - Exact,0,40,SITELINK,438380205046,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+main,Bicycle - Exact,0,6,SITELINK,438380205052,APPROVED_LIMITED,Common Situations,SITELINK,ENABLED,LIMITED,
+main,Bicycle - Exact,0,1,SITELINK,438457440351,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Bicycle - Exact,0,1,SITELINK,438457444806,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Car Accident - LA/BH Exact,0,1,SITELINK,433557208780,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+main,Car Accident - LA/BH Exact,0,2,SITELINK,433557212995,APPROVED_LIMITED,Meet Your Attorney,SITELINK,ENABLED,LIMITED,
+main,Car Accident - LA/BH Exact,0,3,SITELINK,433557229471,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Car Accident - LA/BH Exact,0,3,SITELINK,433639342692,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Car Accident - LA/BH Exact,0,49,SITELINK,433639355625,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+main,Car Accident - LA/BH Exact,0,33,SITELINK,433639357008,APPROVED_LIMITED,Before the Insurer Calls,SITELINK,ENABLED,LIMITED,
+main,Motorcycle - Exact,0,5,SITELINK,434365556222,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Motorcycle - Exact,0,11,SITELINK,434365564793,APPROVED_LIMITED,Meet Your Attorney,SITELINK,ENABLED,LIMITED,
+main,Motorcycle - Exact,0,5,SITELINK,434471397661,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Motorcycle - Exact,2,80,SITELINK,434471400658,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+main,Motorcycle - Exact,0,16,SITELINK,434471400664,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+main,Motorcycle - Exact,4,69,SITELINK,434551092597,APPROVED_LIMITED,What Insurers Tell Riders,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Exact,0,17,SITELINK,433557208780,APPROVED_LIMITED,Common Questions,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Exact,0,21,SITELINK,433557212995,APPROVED_LIMITED,Meet Your Attorney,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Exact,0,26,SITELINK,433557229471,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Exact,0,21,SITELINK,433639342692,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Exact,2,158,SITELINK,433639355625,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+main,Car Accident - Exact,0,106,SITELINK,433639357008,APPROVED_LIMITED,Before the Insurer Calls,SITELINK,ENABLED,LIMITED,
+main,Brain Injury - Exact,0,3,SITELINK,434108937926,APPROVED_LIMITED,Common Situations,SITELINK,ENABLED,LIMITED,
+main,Brain Injury - Exact,0,2,SITELINK,434213796238,APPROVED_LIMITED,Free Case Review,SITELINK,ENABLED,LIMITED,
+main,Brain Injury - Exact,0,4,SITELINK,434213834338,APPROVED_LIMITED,No Fee Unless We Win,SITELINK,ENABLED,LIMITED,
+main,Brain Injury - Exact,0,4,SITELINK,434293598610,APPROVED_LIMITED,Client Reviews,SITELINK,ENABLED,LIMITED,
+main,Car Accident,0,1,IMAGE,434394631925,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_square_1200x1200
+main,Car Accident,0,1,IMAGE,434394643301,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_2_intersection_sq
+main,Car Accident,0,1,IMAGE,434394652397,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_sq
+main,Truck Accident,0,1,IMAGE,434580645723,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_truck_5_cab_sq
+main,Pedestrian - Exact,0,4,IMAGE,434386028987,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_1_crosswalk_sq
+main,Pedestrian - Exact,0,27,IMAGE,434386031006,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_2_signal_wide_landscape_1200x628
+main,Pedestrian - Exact,0,43,IMAGE,434394599171,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_5_windshield_sq
+main,Pedestrian - Exact,0,11,IMAGE,434492288482,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_1_crosswalk_wide_landscape_1200x628
+main,Pedestrian - Exact,0,15,IMAGE,434492288491,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_3_corner_sq
+main,Pedestrian - Exact,2,59,IMAGE,434500663090,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_4_dented_car_sq
+main,Pedestrian - Exact,0,26,IMAGE,434572145361,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_3_corner_wide_landscape_1200x628
+main,Pedestrian - Exact,0,35,IMAGE,434572146588,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_2_signal_sq
+main,Pedestrian - Exact,0,38,IMAGE,434580617550,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_4_dented_car_wide_landscape_1200x628
+main,Pedestrian - Exact,0,33,IMAGE,434580623088,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_pd_5_windshield_wide_landscape_1200x628
+main,Wrongful Death - Exact,0,3,IMAGE,434147710841,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_wd_1_scales_sq
+main,Wrongful Death - Exact,0,2,IMAGE,434332081356,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_wd_2_folder_sq
+main,Car Accident - Settlement,0,2,IMAGE,433442950841,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_landscape_1200x628_20261026_172015
+main,Car Accident - Settlement,0,1,IMAGE,433630815477,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_square_1200x1200_20261026_172015
+main,Car Accident - Settlement,0,6,IMAGE,434394631925,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_square_1200x1200
+main,Car Accident - Settlement,0,2,IMAGE,434394641063,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_wide_landscape_1200x628
+main,Car Accident - Settlement,0,2,IMAGE,434394643274,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_landscape_1200x628
+main,Car Accident - Settlement,0,4,IMAGE,434394643289,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_sq
+main,Car Accident - Settlement,0,1,IMAGE,434394643301,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_2_intersection_sq
+main,Car Accident - Settlement,0,2,IMAGE,434394652385,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_wide_landscape_1200x628
+main,Car Accident - Settlement,3,20,IMAGE,434394652397,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_sq
+main,Car Accident - Settlement,0,2,IMAGE,434580645711,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_2_intersection_wide_landscape_1200x628
+main,Rideshare - Exact,0,4,IMAGE,434147663210,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_rs_3_keys_sq
+main,Rideshare - Exact,0,5,IMAGE,434147710943,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_rs_1_phone_sq
+main,Rideshare - Exact,0,15,IMAGE,434147710949,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_rs_2_street_wide_landscape_1200x628
+main,Rideshare - Exact,0,8,IMAGE,434252416111,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_rs_1_phone_wide_landscape_1200x628
+main,Rideshare - Exact,0,1,IMAGE,434252416120,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_rs_2_street_sq
+main,Rideshare - Exact,0,21,IMAGE,434332081377,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_rs_3_keys_wide_landscape_1200x628
+labh,Car Accident - LA/BH Exact,0,36,IMAGE,433442950841,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_landscape_1200x628_20261026_172015
+labh,Car Accident - LA/BH Exact,0,4,IMAGE,433630815477,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_square_1200x1200_20261026_172015
+labh,Car Accident - LA/BH Exact,0,4,IMAGE,434394631925,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_square_1200x1200
+labh,Car Accident - LA/BH Exact,0,36,IMAGE,434394641063,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_wide_landscape_1200x628
+labh,Car Accident - LA/BH Exact,0,36,IMAGE,434394643274,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_landscape_1200x628
+labh,Car Accident - LA/BH Exact,0,5,IMAGE,434394643289,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_sq
+labh,Car Accident - LA/BH Exact,0,36,IMAGE,434394652385,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_wide_landscape_1200x628
+labh,Car Accident - LA/BH Exact,0,11,IMAGE,434394652397,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_sq
+labh,Car Accident - LA/BH Exact,0,2,IMAGE,434580645711,,,AD_IMAGE,REMOVED,REMOVED,ai_car_2_intersection_wide_landscape_1200x628
+main,Bicycle - Exact,0,49,IMAGE,434386028996,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_2_parked_wide_landscape_1200x628
+main,Bicycle - Exact,0,35,IMAGE,434386031009,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_1_lane_wide_landscape_1200x628
+main,Bicycle - Exact,0,55,IMAGE,434386031015,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_1_lane_sq
+main,Bicycle - Exact,0,15,IMAGE,434394599177,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_5_bent_wheel_sq
+main,Bicycle - Exact,0,17,IMAGE,434394601367,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_4_bent_bike_wide_landscape_1200x628
+main,Bicycle - Exact,0,15,IMAGE,434394601373,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_5_bent_wheel_wide_landscape_1200x628
+main,Bicycle - Exact,3,21,IMAGE,434492282224,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_2_parked_sq
+main,Bicycle - Exact,0,8,IMAGE,434492288497,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_3_handlebar_sq
+main,Bicycle - Exact,0,6,IMAGE,434500663099,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_4_bent_bike_sq
+main,Bicycle - Exact,0,22,IMAGE,434572145364,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bc_3_handlebar_wide_landscape_1200x628
+main,Car Accident - LA/BH Exact,0,11,IMAGE,433442950841,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_landscape_1200x628_20261026_172015
+main,Car Accident - LA/BH Exact,0,11,IMAGE,434394641063,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_wide_landscape_1200x628
+main,Car Accident - LA/BH Exact,0,11,IMAGE,434394643274,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_landscape_1200x628
+main,Car Accident - LA/BH Exact,0,5,IMAGE,434394643301,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_2_intersection_sq
+main,Car Accident - LA/BH Exact,0,11,IMAGE,434394652385,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_wide_landscape_1200x628
+main,Car Accident - LA/BH Exact,0,11,IMAGE,434580645711,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_2_intersection_wide_landscape_1200x628
+main,Motorcycle - Exact,0,22,IMAGE,434386030982,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_1_helmet_sq
+main,Motorcycle - Exact,0,15,IMAGE,434386030985,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_3_handlebar_wide_landscape_1200x628
+main,Motorcycle - Exact,0,46,IMAGE,434386032350,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_2_parked_wide_landscape_1200x628
+main,Motorcycle - Exact,0,13,IMAGE,434394599162,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_4_wreck_sq
+main,Motorcycle - Exact,0,12,IMAGE,434500663084,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_5_wreck_close_wide_landscape_1200x628
+main,Motorcycle - Exact,0,22,IMAGE,434571430566,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_3_handlebar_sq
+main,Motorcycle - Exact,1,69,IMAGE,434572145358,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_2_parked_sq
+main,Motorcycle - Exact,0,31,IMAGE,434572146585,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_1_helmet_wide_landscape_1200x628
+main,Motorcycle - Exact,0,42,IMAGE,434580617544,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_mc_4_wreck_wide_landscape_1200x628
+es,Abogado Accidentes Auto - Exact,0,22,IMAGE,433442950841,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_landscape_1200x628_20261026_172015
+es,Abogado Accidentes Auto - Exact,0,3,IMAGE,433630815477,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_square_1200x1200_20261026_172015
+es,Abogado Accidentes Auto - Exact,0,1,IMAGE,434394631925,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_square_1200x1200
+es,Abogado Accidentes Auto - Exact,0,22,IMAGE,434394641063,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_wide_landscape_1200x628
+es,Abogado Accidentes Auto - Exact,0,23,IMAGE,434394643274,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_landscape_1200x628
+es,Abogado Accidentes Auto - Exact,0,3,IMAGE,434394643289,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_sq
+es,Abogado Accidentes Auto - Exact,0,22,IMAGE,434394652385,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_wide_landscape_1200x628
+es,Abogado Accidentes Auto - Exact,0,2,IMAGE,434394652397,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_sq
+main,Car Accident - Exact,0,10,IMAGE,433442950841,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_landscape_1200x628_20261026_172015
+main,Car Accident - Exact,0,5,IMAGE,433630815477,,,AD_IMAGE,ENABLED,ELIGIBLE,dg_search_segment_V2_free_review_square_1200x1200_20261026_172015
+main,Car Accident - Exact,0,5,IMAGE,434394631925,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_square_1200x1200
+main,Car Accident - Exact,0,8,IMAGE,434394641063,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_wide_landscape_1200x628
+main,Car Accident - Exact,0,8,IMAGE,434394643274,,,AD_IMAGE,ENABLED,ELIGIBLE,stock_o2_overturned_landscape_1200x628
+main,Car Accident - Exact,0,11,IMAGE,434394643289,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_sq
+main,Car Accident - Exact,0,44,IMAGE,434394643301,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_2_intersection_sq
+main,Car Accident - Exact,0,8,IMAGE,434394652385,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_4_collision_wide_landscape_1200x628
+main,Car Accident - Exact,1,9,IMAGE,434394652397,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_5_rear_sq
+main,Car Accident - Exact,0,10,IMAGE,434580645711,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_car_2_intersection_wide_landscape_1200x628
+main,Truck Accident - Exact,0,7,IMAGE,434394643310,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_truck_4_jackknife_sq
+main,Brain Injury - Exact,0,3,IMAGE,434147703347,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bi_2_lamp_wide_landscape_1200x628
+main,Brain Injury - Exact,0,1,IMAGE,434147710892,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bi_2_lamp_sq
+main,Brain Injury - Exact,0,3,IMAGE,434147710907,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bi_3_window_wide_landscape_1200x628
+main,Brain Injury - Exact,0,3,IMAGE,434252416093,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bi_1_desk_wide_landscape_1200x628
+main,Brain Injury - Exact,0,2,IMAGE,434332076646,,,AD_IMAGE,ENABLED,ELIGIBLE,ai_bi_3_window_sq

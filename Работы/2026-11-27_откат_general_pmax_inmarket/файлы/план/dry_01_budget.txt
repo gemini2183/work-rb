@@ -1,0 +1,6 @@
+# 2026-11-27 10:43:28
+$ python gads_set_campaign_tcpa_budget.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24479597485 --budget 200
+general_pmax / in_market [PAUSED, MAXIMIZE_CONVERSIONS]: tCPA до = 70.0, бюджет до = 150.0
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_tcpa_budget_24479597485_20261127_1043.json
+Проверка пройдена. НИЧЕГО не изменено (validate_only). Было бы: tCPA 70.0 -> 70.0, бюджет 150.0 -> 200.0
+exit=0

@@ -1,0 +1,50 @@
+# 2026-12-03T10:00:24 | EXECUTE | gtm_tel_click_tag.py --account 6003760261 --container 44158621 --table profimet_tel_clicks --tag-name pm tel click визит --trigger-name pm клик tel --version-name Нажатия tel - profimet_tel_clicks 2026-12-03 --gclid-tag-name pm gclid память --supabase-config E:/PythonProjects/RedBird/monitoring scripts/monitoring/config/profimet.yaml --ref-table profimet_visits --out-dir D:/GitHub/work-rb/Клиенты/ProfiMet/Работы/2026-12-02_источники_заявок_и_продаж/файлы --log-file D:/GitHub/work-rb/Клиенты/ProfiMet/Работы/2026-12-03_gclid_в_клике/файлы/gtm_tel_click_tag_execute2.log --execute
+План: D:\GitHub\work-rb\Клиенты\ProfiMet\Работы\2026-12-02_источники_заявок_и_продаж\файлы\profimet_tel_clicks_gtm_plan.json
+SQL:  D:\GitHub\work-rb\Клиенты\ProfiMet\Работы\2026-12-02_источники_заявок_и_продаж\файлы\profimet_tel_clicks.sql (не выполнялся)
+План JSON: читается, 1 новый триггер, новых тегов 2, правок и удалений нет, ключей нет
+node --check тел тегов (2): синтаксис в порядке
+  сухой прогон JS: два нажатия = две строки: да
+  сухой прогон JS: поля тела = колонки таблицы: да
+  сухой прогон JS: клик из адреса, номер из %20 и дефисов, consent granted, mobile: да
+  сухой прогон JS: запас rb_utm, ;ext отрезан, consent denied, desktop: да
+  сухой прогон JS: время ISO UTC до секунды: да
+  сухой прогон JS: просроченный rb_utm и нет cookie: да
+  сухой прогон JS: битые cookie и rb_utm не роняют тег: да
+  сухой прогон JS: ссылка не tel: не пишется: да
+  сухой прогон JS: utm_source в адресе не перетирается сохранённой меткой: да
+  сухой прогон JS: заход с gclid -> вторая страница без параметров -> tel: (согласие есть): gclid и utm захода, mark_source rb_gclid: да
+  сухой прогон JS: то же без согласия (denied): да
+  сухой прогон JS: в хранилище появился только свой ключ: gclid, gbraid, wbraid, 4 utm, _ts: да
+  сухой прогон JS: своя запись важнее rb_utm, rb_utm не изменён: да
+  сухой прогон JS: gbraid и wbraid запоминаются: да
+  сухой прогон JS: запись возрастом 29 дн. берётся: да
+  сухой прогон JS: запись старше 30 дн. не берётся: да
+  сухой прогон JS: своя запись просрочена -> rb_utm: да
+  сухой прогон JS: своя запись битая или без клика -> rb_utm: да
+  сухой прогон JS: страница с utm_source другого источника: старый gclid не подставляется, запись не перезаписана: да
+  сухой прогон JS: следующая за ней страница без параметров отдаёт прежний gclid (запись заменяет только новый клик Google): да
+  сухой прогон JS: новый gclid в адресе: берётся он и заменяет запись: да
+  сухой прогон JS: хранилище недоступно (исключение или его нет): оба тега не падают, клик из адреса берётся: да
+  сухой прогон JS: значения из адреса в записи не длиннее 512 знаков: да
+Живая версия 97, последняя 97; тегов 60, триггеров 56
+Ключ localStorage «rb_gclid»: в тегах живой версии не упоминается (тегов проверено 60)
+  уже есть триггер с tel: id 98 «Клики по номеру» (linkClick), теги: 99, 114 - не меняется
+  уже есть триггер с tel: id 112 «Клики по номеру - pmax» (linkClick), теги: нет - не меняется
+  уже есть триггер с tel: id 113 «Клики по номеру - dspl» (linkClick), теги: нет - не меняется
+Встроенная переменная Click URL: включена
+Адрес и публичный ключ Supabase для тега: найдены (значения не печатаются)
+Образец profimet_visits: колонок 14: id bigint not null, created_at timestamp with time zone not null, rngst_client_id text not null, click_key text not null, gclid text, gbraid text, wbraid text, utm_source text, utm_medium text, utm_campaign text, utm_content text, page_url text, consent text, mark_source text
+Таблица profimet_tel_clicks: есть, колонок 20
+  колонки на месте; индексы и политики RLS через схему API не видны - не проверены
+Было -> станет: триггер «pm клик tel»: нет -> новый (linkClick, Click URL startsWith tel:); тег «pm tel click визит»: нет -> новый (Custom HTML, на этот триггер); тег «pm gclid память»: нет -> новый (Custom HTML, All Pages, пишет localStorage.rb_gclid); существующие объекты: без изменений
+Рабочая область: tel-click-profimet_tel_clicks-2026-12-03 101
+Триггер: 297 pm клик tel
+Новый тег: 298 pm tel click визит
+Новый тег: 299 pm gclid память
+Версия создана (НЕ опубликована): 98 
+  тег «pm tel click визит» в версии: да
+  тег «pm gclid память» в версии: да
+  tag: было 60 -> стало 62; новые id: ['298', '299']; изменены или пропали: нет
+  trigger: было 56 -> стало 57; новые id: ['297']; изменены или пропали: нет
+  variable: было 18 -> стало 18; новые id: []; изменены или пропали: нет
+Откат после публикации: gtm_publish_version.py --account 6003760261 --container 44158621 --version 97 --execute

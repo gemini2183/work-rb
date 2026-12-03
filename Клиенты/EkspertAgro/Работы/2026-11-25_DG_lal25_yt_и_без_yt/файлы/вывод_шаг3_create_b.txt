@@ -1,0 +1,49 @@
+### 2026-11-25 11:13:35 шаг 3
+=== План (аккаунт 8826134558): было - кампании нет -> станет ===
+кампания: general_demand_gen / lal25_b | Demand Gen | ПАУЗА | бюджет в день 150 (валюта аккаунта)
+стратегия: при создании Maximize conversions без цели, затем отдельным шагом TARGET_CPA 70 (П-038)
+гео: [2616] (режим PRESENCE_OR_INTEREST); исключить гео: []; языки: [1030, 1000]
+расписание: MONDAY 9:00-17:00; TUESDAY 9:00-17:00; WEDNESDAY 9:00-17:00; THURSDAY 9:00-17:00; FRIDAY 9:00-17:00
+посадочная: https://ekspertagro.pl/ | бизнес: Ekspert Agro | utm_campaign: general_demand_gen_lal25_b
+логотип: 315822292116
+группа «lal25_b_g1» (PAUSED): каналы ['discover', 'gmail', 'display']; опт.таргетинг выкл; кнопка Learn more
+   включить: списки [9509955865], custom_audience [], интересы []
+   исключить списки: [9475706784]
+   тексты: заголовков 5, описаний 5
+   картинки: landscape 3, square 3, portrait 3
+Maps вручную: в установленной google-ads у DemandGenSelectedChannels нет поля maps - канал Maps через API не задаётся; включить в интерфейсе после создания (в API-чтении не виден).
+
+=== Дальше отдельными шагами (скрипт их не выполняет; после создания подставить id кампании) ===
+цели:      python gads_set_campaign_goals.py --customer-id 8826134558 --campaign-id <ID> --on SUBMIT_LEAD_FORM:WEBSITE PHONE_CALL_LEAD:WEBSITE PHONE_CALL_LEAD:CALL_FROM_ADS --off PURCHASE:WEBSITE ADD_TO_CART:WEBSITE CONTACT:WEBSITE --snapshot-dir "D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика"
+стратегия: python gads_set_campaign_bidding.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id <ID> --strategy MAXIMIZE_CONVERSIONS --target-cpa 70
+Maps:      включить вручную в интерфейсе, если нужен (API не умеет).
+включение: отдельным согласованием (gads_set_campaign_status.py и включение групп); сторож и Ringostat - вне скрипта.
+
+Было: кампании «general_demand_gen / lal25_b» нет -> станет: создана на ПАУЗЕ (после --execute).
+контроль: IMAGE-ассетов в аккаунте до запроса: 67
+Создано (кампания на паузе):
+  campaign_budget_result customers/8826134558/campaignBudgets/16111637655
+  campaign_result customers/8826134558/campaigns/24547421708
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547421708~2616
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547421708~1030
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547421708~1000
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547421708~303668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547421708~313668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547421708~323668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547421708~333668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547421708~343668
+  ad_group_result customers/8826134558/adGroups/209168056064
+  audience_result customers/8826134558/audiences/366553231
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/209168056064~2514746607777
+  ad_group_ad_result customers/8826134558/adGroupAds/209168056064~832584020541
+
+=== Чтение из аккаунта ===
+кампания 24547421708 | general_demand_gen / lal25_b | PAUSED | DEMAND_GEN | MAXIMIZE_CONVERSIONS tCPA 0 | бюджет в день 150 | гео-режим PRESENCE_OR_INTEREST
+шаблон отслеживания: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_lal25_b&utm_content=img_rb_cid_{campaignid}|gid_{adgroupid}|aid_{cr
+гео: ['2616'] | языки: ['1000', '1030'] | строк расписания: 5
+группа 209168056064 | lal25_b_g1 | PAUSED | опт.таргетинг False
+   каналы группы 209168056064: discover True, gmail True, display True, yt_in_stream False, yt_in_feed False, yt_shorts False (Maps через API не читается)
+   Audience 366553231 группы 209168056064: general_demand_gen / lal25_b lal25_b_g1 20261125_111351 | включено списков ['9509955865'] [] | исключено ['9475706784']
+объявление 832584020541 (группа 209168056064) | lal25_b multi asset | ENABLED | UNKNOWN / REVIEW_IN_PROGRESS | кнопка «Learn more»
+объявлений: 1
+exit=0

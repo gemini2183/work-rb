@@ -1,0 +1,193 @@
+[
+ {
+  "metricName": "DeadClickCount",
+  "information": [
+   {
+    "sessionsCount": 6,
+    "sessionsWithMetricPercentage": 0,
+    "sessionsWithoutMetricPercentage": 100,
+    "pagesViews": 0,
+    "subTotal": 0
+   }
+  ]
+ },
+ {
+  "metricName": "ExcessiveScroll",
+  "information": [
+   {
+    "sessionsCount": 6,
+    "sessionsWithMetricPercentage": 0,
+    "sessionsWithoutMetricPercentage": 100,
+    "pagesViews": 0,
+    "subTotal": 0
+   }
+  ]
+ },
+ {
+  "metricName": "RageClickCount",
+  "information": [
+   {
+    "sessionsCount": 6,
+    "sessionsWithMetricPercentage": 0,
+    "sessionsWithoutMetricPercentage": 100,
+    "pagesViews": 0,
+    "subTotal": 0
+   }
+  ]
+ },
+ {
+  "metricName": "QuickbackClick",
+  "information": [
+   {
+    "sessionsCount": 6,
+    "sessionsWithMetricPercentage": 0,
+    "sessionsWithoutMetricPercentage": 100,
+    "pagesViews": 0,
+    "subTotal": 0
+   }
+  ]
+ },
+ {
+  "metricName": "ScriptErrorCount",
+  "information": [
+   {
+    "sessionsCount": 6,
+    "sessionsWithMetricPercentage": 0,
+    "sessionsWithoutMetricPercentage": 100,
+    "pagesViews": 0,
+    "subTotal": 0
+   }
+  ]
+ },
+ {
+  "metricName": "ErrorClickCount",
+  "information": [
+   {
+    "sessionsCount": 6,
+    "sessionsWithMetricPercentage": 0,
+    "sessionsWithoutMetricPercentage": 100,
+    "pagesViews": 0,
+    "subTotal": 0
+   }
+  ]
+ },
+ {
+  "metricName": "ScrollDepth",
+  "information": [
+   {
+    "averageScrollDepth": 38.23
+   }
+  ]
+ },
+ {
+  "metricName": "Traffic",
+  "information": [
+   {
+    "totalSessionCount": 6,
+    "totalBotSessionCount": 6,
+    "distinctUserCount": 5,
+    "pagesPerSessionPercentage": 2.1666666666666665
+   }
+  ]
+ },
+ {
+  "metricName": "EngagementTime",
+  "information": [
+   {
+    "totalTime": 322,
+    "activeTime": 120
+   }
+  ]
+ },
+ {
+  "metricName": "Browser",
+  "information": [
+   {
+    "name": "Chrome",
+    "sessionsCount": 6
+   }
+  ]
+ },
+ {
+  "metricName": "Device",
+  "information": [
+   {
+    "name": "PC",
+    "sessionsCount": 6
+   }
+  ]
+ },
+ {
+  "metricName": "OS",
+  "information": [
+   {
+    "name": "ChromeOS",
+    "sessionsCount": 4
+   },
+   {
+    "name": "MacOSX",
+    "sessionsCount": 1
+   },
+   {
+    "name": "Windows",
+    "sessionsCount": 1
+   }
+  ]
+ },
+ {
+  "metricName": "Country",
+  "information": [
+   {
+    "name": "India",
+    "sessionsCount": 4
+   },
+   {
+    "name": "United States",
+    "sessionsCount": 2
+   }
+  ]
+ },
+ {
+  "metricName": "PageTitle",
+  "information": [
+   {
+    "name": "California Motorcycle Accident Lawyer | Landver Law",
+    "sessionsCount": 3
+   },
+   {
+    "name": "California Pedestrian & Bicycle Accident Lawyer | Landver Law",
+    "sessionsCount": 3
+   },
+   {
+    "name": "California Car Accident Lawyer | Free Case Review | Landver Law",
+    "sessionsCount": 1
+   }
+  ]
+ },
+ {
+  "metricName": "ReferrerUrl",
+  "information": [
+   {
+    "name": "www.google.com",
+    "sessionsCount": 2
+   }
+  ]
+ },
+ {
+  "metricName": "PopularPages",
+  "information": [
+   {
+    "url": "https://landverpersonalinjury.tilda.ws/motorcycle-accident-lawyer-california",
+    "visitsCount": 3
+   },
+   {
+    "url": "https://landverpersonalinjury.tilda.ws/pedestrian-bicycle-accident-lawyer-california",
+    "visitsCount": 3
+   },
+   {
+    "url": "https://landverpersonalinjury.tilda.ws/california-car-accident-lawyer",
+    "visitsCount": 1
+   }
+  ]
+ }
+]

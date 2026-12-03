@@ -1,0 +1,23 @@
+url: "https://mocnaszklarnia.pl/"
+# Базовый прогон «до» (П-069, 30.11): пулы = то, что сохранено в кабинете 30.11. Расхождение = сайт работает не по сохранённым настройкам.
+ignore_numbers: ["5272935629", "0000858603", "386967527", "500048825"]
+channels:
+  - name: "Google CPC_dyn (поиск)"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: s_19153311519_search}
+    pool: &dyn ["48579774025","48579774026","48579774027","48579774038","48579773198","48579772685","48579772686","48579772687","48579772688","48579772689","48579774020","48579774021","48579773188","48579773197","48579774028","48699586365","48579773186","48579774037","48739103340","48739103479","48579773042","48579774289","48579774022","48579773190","48579773196","48579772684","48579773043","48579773054"]
+  - name: "Google CPC_dyn (pmax1)"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: pmax1_23775369828_}
+    pool: *dyn
+  - name: "YouTube yt_cold -> Google CPC_yt_dyn (1 номер)"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_content: lal_16x9, utm_campaign: yt_cold}
+    pool: ["48579773189"]
+  - name: "Facebook CPC (3 номера)"
+    utm_test: {utm_source: facebook, utm_medium: cpc, utm_campaign: "RB / camp / vid / lal_int"}
+    pool: ["48579773200","48579772682","48579772683"]
+  # Каналы с пустыми пулами: ожидаем номер сайта (подмены нет)
+  - name: "dspl_rtg_basket (пул rtg1 пуст, ждём номер сайта)"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: dspl_rtg_basket}
+    pool: ["48794771451"]
+  - name: "dspl_rtg_engage_mid (пул пуст, ждём номер сайта)"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: dspl_rtg_engage_mid}
+    pool: ["48794771451"]

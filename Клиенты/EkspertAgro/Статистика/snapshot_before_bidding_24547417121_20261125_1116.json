@@ -1,0 +1,7 @@
+{
+ "name": "general_demand_gen / lal25_a",
+ "status": "PAUSED",
+ "strategy": "MAXIMIZE_CONVERSIONS",
+ "target_cpa": 0.0,
+ "cpc_ceiling": 0.0
+}

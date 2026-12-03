@@ -1,0 +1,364 @@
+[
+ {
+  "customer_id": "8826134558",
+  "mutate_operations": [
+   {
+    "campaign_budget_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/campaignBudgets/-1",
+      "delivery_method": "STANDARD",
+      "name": "general_demand_gen / lal25_a budget 20261125_111008",
+      "amount_micros": "150000000",
+      "explicitly_shared": false
+     }
+    }
+   },
+   {
+    "campaign_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/campaigns/-2",
+      "status": "PAUSED",
+      "advertising_channel_type": "DEMAND_GEN",
+      "maximize_conversions": {},
+      "geo_target_type_setting": {
+       "positive_geo_target_type": "PRESENCE_OR_INTEREST",
+       "negative_geo_target_type": "PRESENCE"
+      },
+      "name": "general_demand_gen / lal25_a",
+      "campaign_budget": "customers/8826134558/campaignBudgets/-1",
+      "demand_gen_campaign_settings": {
+       "upgraded_targeting": false
+      },
+      "contains_eu_political_advertising": "DOES_NOT_CONTAIN_EU_POLITICAL_ADVERTISING"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "location": {
+       "geo_target_constant": "geoTargetConstants/2616"
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "language": {
+       "language_constant": "languageConstants/1030"
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "language": {
+       "language_constant": "languageConstants/1000"
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "MONDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "TUESDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "WEDNESDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "THURSDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "FRIDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "ad_group_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/adGroups/-3",
+      "status": "ENABLED",
+      "name": "lal25_a_g1",
+      "campaign": "customers/8826134558/campaigns/-2",
+      "demand_gen_ad_group_settings": {
+       "channel_controls": {
+        "selected_channels": {
+         "youtube_in_stream": true,
+         "youtube_in_feed": true,
+         "youtube_shorts": true
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "audience_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/audiences/-4",
+      "description": "EA general_demand_gen / lal25_a: look-alike 2.5% PL (9509955865), исключены купившие (9475706784)",
+      "dimensions": [
+       {
+        "audience_segments": {
+         "segments": [
+          {
+           "user_list": {
+            "user_list": "customers/8826134558/userLists/9509955865"
+           }
+          }
+         ]
+        }
+       }
+      ],
+      "exclusion_dimension": {
+       "exclusions": [
+        {
+         "user_list": {
+          "user_list": "customers/8826134558/userLists/9475706784"
+         }
+        }
+       ]
+      },
+      "name": "general_demand_gen / lal25_a аудитория 20261125_111008"
+     }
+    }
+   },
+   {
+    "ad_group_criterion_operation": {
+     "create": {
+      "ad_group": "customers/8826134558/adGroups/-3",
+      "audience": {
+       "audience": "customers/8826134558/audiences/-4"
+      }
+     }
+    }
+   },
+   {
+    "asset_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/assets/-5",
+      "name": "general_demand_gen / lal25_a_cta_20261125_111008",
+      "call_to_action_asset": {
+       "call_to_action": "LEARN_MORE"
+      }
+     }
+    }
+   },
+   {
+    "ad_group_ad_operation": {
+     "create": {
+      "status": "ENABLED",
+      "ad": {
+       "final_urls": [
+        "https://ekspertagro.pl/"
+       ],
+       "tracking_url_template": "{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_lal25_a&utm_content=vid3_16x9_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}",
+       "name": "lal25_a ad A 16x9",
+       "demand_gen_video_responsive_ad": {
+        "headlines": [
+         {
+          "text": "Płatność przy odbiorze"
+         },
+         {
+          "text": "Sprawdzasz, potem płacisz"
+         },
+         {
+          "text": "Producent szklarni od 2008"
+         },
+         {
+          "text": "Darmowa dostawa w 3–7 dni"
+         },
+         {
+          "text": "Prezenty o wartości 249 zł"
+         }
+        ],
+        "long_headlines": [
+         {
+          "text": "Szklarnia z poliwęglanu od producenta. Płacisz dopiero przy odbiorze, bez przedpłat"
+         },
+         {
+          "text": "Przy zamówieniu szklarni prezenty o wartości 249 zł. Darmowa dostawa w 3–7 dni"
+         }
+        ],
+        "descriptions": [
+         {
+          "text": "Płacisz przy odbiorze, bez przedpłat. Szklarnia od producenta, darmowa dostawa w 3–7 dni."
+         },
+         {
+          "text": "Poliwęglan 4 lub 6 mm z ochroną UV, ocynkowany profil stalowy. Żywotność ponad 15 lat."
+         },
+         {
+          "text": "Przy zamówieniu szklarni w prezencie okno boczne i akcesoria, razem o wartości 249 zł."
+         },
+         {
+          "text": "Własne warzywa od wiosny do jesieni. Wcześniejszy siew i ochrona przed wiatrem i deszczem."
+         },
+         {
+          "text": "Szklarnie od 1 199 zł. Producent od 2008 roku. Doradca oddzwoni i potwierdzi zamówienie."
+         }
+        ],
+        "videos": [
+         {
+          "asset": "customers/8826134558/assets/442369466909"
+         }
+        ],
+        "logo_images": [
+         {
+          "asset": "customers/8826134558/assets/315822292116"
+         }
+        ],
+        "business_name": {
+         "text": "Ekspert Agro"
+        },
+        "call_to_actions": [
+         {
+          "asset": "customers/8826134558/assets/-5"
+         }
+        ]
+       }
+      },
+      "ad_group": "customers/8826134558/adGroups/-3"
+     }
+    }
+   },
+   {
+    "ad_group_ad_operation": {
+     "create": {
+      "status": "ENABLED",
+      "ad": {
+       "final_urls": [
+        "https://ekspertagro.pl/"
+       ],
+       "tracking_url_template": "{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_lal25_a&utm_content=vid3_9x16_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}",
+       "name": "lal25_a ad B 9x16",
+       "demand_gen_video_responsive_ad": {
+        "headlines": [
+         {
+          "text": "Płatność przy odbiorze"
+         },
+         {
+          "text": "Sprawdzasz, potem płacisz"
+         },
+         {
+          "text": "Producent szklarni od 2008"
+         },
+         {
+          "text": "Darmowa dostawa w 3–7 dni"
+         },
+         {
+          "text": "Prezenty o wartości 249 zł"
+         }
+        ],
+        "long_headlines": [
+         {
+          "text": "Szklarnia z poliwęglanu od producenta. Płacisz dopiero przy odbiorze, bez przedpłat"
+         },
+         {
+          "text": "Przy zamówieniu szklarni prezenty o wartości 249 zł. Darmowa dostawa w 3–7 dni"
+         }
+        ],
+        "descriptions": [
+         {
+          "text": "Płacisz przy odbiorze, bez przedpłat. Szklarnia od producenta, darmowa dostawa w 3–7 dni."
+         },
+         {
+          "text": "Poliwęglan 4 lub 6 mm z ochroną UV, ocynkowany profil stalowy. Żywotność ponad 15 lat."
+         },
+         {
+          "text": "Przy zamówieniu szklarni w prezencie okno boczne i akcesoria, razem o wartości 249 zł."
+         },
+         {
+          "text": "Własne warzywa od wiosny do jesieni. Wcześniejszy siew i ochrona przed wiatrem i deszczem."
+         },
+         {
+          "text": "Szklarnie od 1 199 zł. Producent od 2008 roku. Doradca oddzwoni i potwierdzi zamówienie."
+         }
+        ],
+        "videos": [
+         {
+          "asset": "customers/8826134558/assets/442474862569"
+         }
+        ],
+        "logo_images": [
+         {
+          "asset": "customers/8826134558/assets/315822292116"
+         }
+        ],
+        "business_name": {
+         "text": "Ekspert Agro"
+        },
+        "call_to_actions": [
+         {
+          "asset": "customers/8826134558/assets/-5"
+         }
+        ]
+       }
+      },
+      "ad_group": "customers/8826134558/adGroups/-3"
+     }
+    }
+   }
+  ],
+  "validate_only": true
+ }
+]

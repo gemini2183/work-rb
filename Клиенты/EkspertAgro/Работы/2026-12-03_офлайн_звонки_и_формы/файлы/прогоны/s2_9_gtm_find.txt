@@ -1,0 +1,37 @@
+######## GADS - form_submit_web
+Версия 23 (Клик по номеру: rngst + клик → Supabase 2026-11-12): тегов 19, триггеров 5
+Найдено тегов по «GADS - form_submit_web»: 1
+
+ТЕГ 11 «GADS - form_submit_web» тип awct paused=None
+  параметры: {"enableNewCustomerReporting": "false", "enableConversionLinker": "true", "enableProductReporting": "false", "enableShippingData": "false", "conversionId": "17666942299", "conversionLabel": "hx09CNGX9csbENvKoOhB", "rdp": "false"}
+  режим срабатывания: oncePerEvent | согласие: {'consentStatus': 'notSet'}
+  запускающий триггер: {"id": "6", "name": "Форма - все - Тильда", "type": "customEvent", "filter": [{"type": "matchRegex", "parameter": [{"type": "template", "key": "arg0", "value": "{{_event}}"}, {"type": "template", "key": "arg1", "value": "submit_form*"}]}], "parameter": {}}
+######## GA4 - form_submit
+Версия 23 (Клик по номеру: rngst + клик → Supabase 2026-11-12): тегов 19, триггеров 5
+Найдено тегов по «GA4 - form_submit»: 1
+
+ТЕГ 9 «GA4 - form_submit» тип gaawe paused=None
+  параметры: {"sendEcommerceData": "false", "eventName": "form_submit", "measurementIdOverride": "G-V3YRHQY68C"}
+  режим срабатывания: oncePerEvent | согласие: {'consentStatus': 'notSet'}
+  запускающий триггер: {"id": "6", "name": "Форма - все - Тильда", "type": "customEvent", "filter": [{"type": "matchRegex", "parameter": [{"type": "template", "key": "arg0", "value": "{{_event}}"}, {"type": "template", "key": "arg1", "value": "submit_form*"}]}], "parameter": {}}
+######## Supabase - Leads
+Версия 23 (Клик по номеру: rngst + клик → Supabase 2026-11-12): тегов 19, триггеров 5
+Найдено тегов по «Supabase - Leads»: 1
+
+ТЕГ 24 «Supabase - Leads» тип html paused=None
+  параметры: {"html": "<script>\n(function() {\n  var supabaseUrl = 'https://btyphvfawtvdilptwdow.supabase.co';\n  var publishableKey = '<ключ>", "supportDocumentWrite": "false"}
+  режим срабатывания: oncePerEvent | согласие: {'consentStatus': 'notSet'}
+  запускающий триггер: {"id": "6", "name": "Форма - все - Тильда", "type": "customEvent", "filter": [{"type": "matchRegex", "parameter": [{"type": "template", "key": "arg0", "value": "{{_event}}"}, {"type": "template", "key": "arg1", "value": "submit_form*"}]}], "parameter": {}}
+######## Ringostat
+Версия 23 (Клик по номеру: rngst + клик → Supabase 2026-11-12): тегов 19, триггеров 5
+Найдено тегов по «Ringostat»: 2
+
+ТЕГ 5 «Ringostat Script» тип html paused=None
+  параметры: {"html": "<script type=\"text/javascript\">\n    (function (d,s,u,e,p) {\n      p=d.getElementsByTagName(s)[0],e=d.createElement(s),e.async=1,e.src=u,p.pa", "supportDocumentWrite": "false"}
+  режим срабатывания: oncePerEvent | согласие: {'consentStatus': 'notSet'}
+  запускающий триггер: {"id": "2147479553", "name": "?"}
+
+ТЕГ 35 «Ringostat Phone call» тип html paused=None
+  параметры: {"html": "<script>\nfbq('track', 'Contact',{type:'Ringostat Phone call'});\n</script>", "supportDocumentWrite": "false"}
+  режим срабатывания: oncePerEvent | согласие: {'consentStatus': 'notSet'}
+  запускающий триггер: {"id": "34", "name": "Ringostat Phone call", "type": "customEvent", "filter": [{"type": "equals", "parameter": [{"type": "template", "key": "arg0", "value": "{{_event}}"}, {"type": "template", "key": "arg1", "value": "Ringostat Phone call"}]}], "parameter": {}}

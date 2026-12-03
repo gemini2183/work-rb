@@ -1,0 +1,290 @@
+[
+ {
+  "customer_id": "8826134558",
+  "mutate_operations": [
+   {
+    "campaign_budget_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/campaignBudgets/-1",
+      "delivery_method": "STANDARD",
+      "name": "general_demand_gen / lal25_b budget 20261125_111023",
+      "amount_micros": "150000000",
+      "explicitly_shared": false
+     }
+    }
+   },
+   {
+    "campaign_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/campaigns/-2",
+      "status": "PAUSED",
+      "advertising_channel_type": "DEMAND_GEN",
+      "maximize_conversions": {},
+      "geo_target_type_setting": {
+       "positive_geo_target_type": "PRESENCE_OR_INTEREST",
+       "negative_geo_target_type": "PRESENCE"
+      },
+      "name": "general_demand_gen / lal25_b",
+      "tracking_url_template": "{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_lal25_b&utm_content=img_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}",
+      "campaign_budget": "customers/8826134558/campaignBudgets/-1",
+      "demand_gen_campaign_settings": {
+       "upgraded_targeting": false
+      },
+      "contains_eu_political_advertising": "DOES_NOT_CONTAIN_EU_POLITICAL_ADVERTISING"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "location": {
+       "geo_target_constant": "geoTargetConstants/2616"
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "language": {
+       "language_constant": "languageConstants/1030"
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "language": {
+       "language_constant": "languageConstants/1000"
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "MONDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "TUESDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "WEDNESDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "THURSDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "campaign_criterion_operation": {
+     "create": {
+      "ad_schedule": {
+       "start_minute": "ZERO",
+       "end_minute": "ZERO",
+       "day_of_week": "FRIDAY",
+       "start_hour": 9,
+       "end_hour": 17
+      },
+      "campaign": "customers/8826134558/campaigns/-2"
+     }
+    }
+   },
+   {
+    "ad_group_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/adGroups/-11",
+      "status": "PAUSED",
+      "name": "lal25_b_g1",
+      "campaign": "customers/8826134558/campaigns/-2",
+      "demand_gen_ad_group_settings": {
+       "channel_controls": {
+        "selected_channels": {
+         "discover": true,
+         "gmail": true,
+         "display": true
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "audience_operation": {
+     "create": {
+      "resource_name": "customers/8826134558/audiences/-12",
+      "description": "EA general_demand_gen / lal25_b: look-alike 2.5% PL (9509955865), исключены купившие (9475706784)",
+      "dimensions": [
+       {
+        "audience_segments": {
+         "segments": [
+          {
+           "user_list": {
+            "user_list": "customers/8826134558/userLists/9509955865"
+           }
+          }
+         ]
+        }
+       }
+      ],
+      "exclusion_dimension": {
+       "exclusions": [
+        {
+         "user_list": {
+          "user_list": "customers/8826134558/userLists/9475706784"
+         }
+        }
+       ]
+      },
+      "name": "general_demand_gen / lal25_b lal25_b_g1 20261125_111023"
+     }
+    }
+   },
+   {
+    "ad_group_criterion_operation": {
+     "create": {
+      "ad_group": "customers/8826134558/adGroups/-11",
+      "audience": {
+       "audience": "customers/8826134558/audiences/-12"
+      }
+     }
+    }
+   },
+   {
+    "ad_group_ad_operation": {
+     "create": {
+      "status": "ENABLED",
+      "ad": {
+       "final_urls": [
+        "https://ekspertagro.pl/"
+       ],
+       "name": "lal25_b multi asset",
+       "demand_gen_multi_asset_ad": {
+        "marketing_images": [
+         {
+          "asset": "customers/8826134558/assets/334976062794"
+         },
+         {
+          "asset": "customers/8826134558/assets/334935734749"
+         },
+         {
+          "asset": "customers/8826134558/assets/315887481866"
+         }
+        ],
+        "square_marketing_images": [
+         {
+          "asset": "customers/8826134558/assets/334846731137"
+         },
+         {
+          "asset": "customers/8826134558/assets/334975800582"
+         },
+         {
+          "asset": "customers/8826134558/assets/315887481836"
+         }
+        ],
+        "portrait_marketing_images": [
+         {
+          "asset": "customers/8826134558/assets/334846731131"
+         },
+         {
+          "asset": "customers/8826134558/assets/334846522025"
+         },
+         {
+          "asset": "customers/8826134558/assets/315887465024"
+         }
+        ],
+        "logo_images": [
+         {
+          "asset": "customers/8826134558/assets/315822292116"
+         }
+        ],
+        "headlines": [
+         {
+          "text": "Szklarnie z poliwęglanu"
+         },
+         {
+          "text": "Płatność przy odbiorze"
+         },
+         {
+          "text": "Producent szklarni od 2008"
+         },
+         {
+          "text": "Darmowa dostawa w 3–7 dni"
+         },
+         {
+          "text": "Prezenty o wartości 249 zł"
+         }
+        ],
+        "descriptions": [
+         {
+          "text": "Płacisz przy odbiorze, bez przedpłat. Szklarnie: darmowa dostawa w 3–7 dni."
+         },
+         {
+          "text": "Szklarnie: poliwęglan 4 lub 6 mm z UV i profil ocynkowany. Żywotność ponad 15 lat."
+         },
+         {
+          "text": "Przy zamówieniu szklarni w prezencie okno boczne i akcesoria, razem o wartości 249 zł."
+         },
+         {
+          "text": "Szklarnia na własne warzywa: wcześniejszy siew i ochrona przed wiatrem i deszczem."
+         },
+         {
+          "text": "Szklarnie od 1 199 zł. Producent od 2008 roku. Doradca oddzwoni i potwierdzi zamówienie."
+         }
+        ],
+        "business_name": "Ekspert Agro",
+        "call_to_action_text": "Learn more"
+       }
+      },
+      "ad_group": "customers/8826134558/adGroups/-11"
+     }
+    }
+   }
+  ],
+  "validate_only": true
+ }
+]

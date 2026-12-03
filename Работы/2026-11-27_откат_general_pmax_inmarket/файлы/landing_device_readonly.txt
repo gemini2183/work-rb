@@ -1,0 +1,46 @@
+== date x device: cost, impr
+2026-11-17 {'DESKTOP': (0, 1201), 'MOBILE': (53, 2648), 'TABLET': (10, 245), 'CONNECTED_TV': (0, 10)}
+2026-11-18 {'DESKTOP': (4, 370), 'MOBILE': (157, 5398), 'TABLET': (29, 652), 'CONNECTED_TV': (0, 5)}
+2026-11-19 {'DESKTOP': (3, 3118), 'MOBILE': (132, 6741), 'TABLET': (12, 317), 'CONNECTED_TV': (0, 21)}
+2026-11-20 {'DESKTOP': (0, 131), 'MOBILE': (125, 1860), 'TABLET': (16, 63), 'CONNECTED_TV': (0, 6)}
+2026-11-23 {'DESKTOP': (2, 1560), 'MOBILE': (100, 5539), 'TABLET': (13, 327), 'CONNECTED_TV': (0, 26)}
+2026-11-24 {'DESKTOP': (28, 12817), 'MOBILE': (202, 13221), 'TABLET': (11, 800), 'CONNECTED_TV': (0, 68)}
+2026-11-25 {'DESKTOP': (15, 11404), 'MOBILE': (338, 10749), 'TABLET': (32, 733), 'CONNECTED_TV': (0, 94)}
+2026-11-26 {'DESKTOP': (22, 11542), 'MOBILE': (328, 4986), 'TABLET': (45, 508), 'CONNECTED_TV': (0, 65)}
+2026-11-27 {'DESKTOP': (11, 8278), 'MOBILE': (60, 3231), 'TABLET': (35, 393), 'CONNECTED_TV': (0, 41)}
+== expanded landing pages: path (без параметров) по периодам: impr, clicks, cost
+('17-20', 'https://ekspertagro.pl/') 23588 777 510.8
+('17-20', 'https://ekspertagro.pl/warunki-zwrotu-towaru') 6 1 4.8
+('17-20', 'https://ekspertagro.pl/szklarni') 42 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-ekspert-tunel-20-20') 5 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-kompakt-ekspert-tunel') 6 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-went-ekspert-tunel/tproduct/2024410953-201636147772-szklarnia-went-ekspert-tunel-40x20-3x4m') 3 0 0.0
+('17-20', 'https://ekspertagro.pl/akcesoria-do-szklarni/tproduct/1578428051-867476940572-poliwglan-komorowy-6000x2100-bezbarwny-4') 2 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-went-ekspert-tunel/tproduct/2024410953-406930870872-szklarnia-went-ekspert-tunel-40x20-3x6m') 2 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-went-ekspert-tunel/tproduct/2024410953-484057452652-szklarnia-went-ekspert-tunel-40x20-3x4m') 1 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-ekspert-tunel-20-20/tproduct/2024415033-435953399652-szklarnia-ekspert-tunel-2020-3x4m-z-poli') 7 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-kompakt-ekspert-tunel/tproduct/2022989143-965142315132-szklarnia-kompakt-ekspert-tunel-40x20-25') 6 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-ekspert-tunel-tytan') 2 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-szeroka-ekspert-tunel') 4 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-ekspert-tunel-20-20/tproduct/2024415033-397927688942-szklarnia-ekspert-tunel-2020-3x6m-z-poli') 2 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20') 3 0 0.0
+('17-20', 'https://ekspertagro.pl/fundament-do-szklarni') 1 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-went-ekspert-tunel') 4 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-ekspert-tunel-20-20/tproduct/2024415033-747685212672-szklarnia-ekspert-tunel-2020-3x12m-z-pol') 2 0 0.0
+('17-20', 'https://ekspertagro.pl/szklarnia-kompakt-ekspert-tunel/tproduct/2022989143-844733089742-szklarnia-kompakt-ekspert-tunel-40x20-25') 4 0 0.0
+('23-27', 'https://ekspertagro.pl/') 86675 1005 1218.8
+('23-27', 'https://ekspertagro.pl/warunki-zwrotu-towaru') 10 2 5.9
+('23-27', 'https://ekspertagro.pl/akcesoria-do-szklarni/tproduct/1578428051-867476940572-poliwglan-komorowy-6000x2100-bezbarwny-4') 14 1 5.6
+('23-27', 'https://ekspertagro.pl/szklarni') 4 1 0.6
+('23-27', 'https://ekspertagro.pl/poliweglan') 7 0 0.0
+('23-27', 'https://ekspertagro.pl/akcesoria-do-szklarni') 3 0 0.0
+('23-27', 'https://ekspertagro.pl/fundament-do-szklarni') 2 0 0.0
+('23-27', 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-582168247622-szklarnia-ekspert-tunel-4020-3x6m-z-poli') 1 0 0.0
+('23-27', 'https://ekspertagro.pl/szklarnia-kompakt-ekspert-tunel') 1 0 0.0
+('23-27', 'https://ekspertagro.pl/szklarnia-ekspert-tunel-20-20') 1 0 0.0
+== creation / history of competitor and new campaigns
+general_pmax / competitors 2026-11-23 0.0
+general_pmax / competitors 2026-11-24 60.4
+general_pmax / competitors 2026-11-25 84.5
+general_pmax / competitors 2026-11-26 2.0
+general_pmax / competitors 2026-11-27 9.0

@@ -1,0 +1,38 @@
+### 2026-11-25 11:12:17 шаг 1
+=== План (аккаунт 8826134558), было: кампании не создано -> станет: ===
+кампания: general_demand_gen / lal25_a (Demand Gen, ПАУЗА, Maximize conversions без цели CPA), группа: lal25_a_g1
+бюджет в день: 150 (валюта аккаунта); посадочная: https://ekspertagro.pl/; бизнес: Ekspert Agro
+гео: [2616]; языки: [1030, 1000]
+расписание: MONDAY 9:ZERO-17:ZERO; TUESDAY 9:ZERO-17:ZERO; WEDNESDAY 9:ZERO-17:ZERO; THURSDAY 9:ZERO-17:ZERO; FRIDAY 9:ZERO-17:ZERO
+каналы: YouTube in-stream, in-feed, Shorts; Discover/Gmail/Display выключены; оптимизированный таргетинг выключен
+включить: списки [9509955865]; custom_audience []; user_interest []
+исключить списки: [9475706784]
+  видео: ассет 442369466909 | метка vid3_16x9 | объявление lal25_a ad A 16x9
+  видео: ассет 442474862569 | метка vid3_9x16 | объявление lal25_a ad B 9x16
+тексты: заголовков 5, длинных 2, описаний 5; кнопка LEARN_MORE
+Было: кампании «general_demand_gen / lal25_a» нет -> станет: создана на ПАУЗЕ (после --execute).
+Создано (кампания на паузе):
+  campaign_budget_result customers/8826134558/campaignBudgets/16116602551
+  campaign_result customers/8826134558/campaigns/24547417121
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547417121~2616
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547417121~1030
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547417121~1000
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547417121~303668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547417121~313668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547417121~323668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547417121~333668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24547417121~343668
+  ad_group_result customers/8826134558/adGroups/210815339508
+  audience_result customers/8826134558/audiences/365646642
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/210815339508~2509367122300
+  asset_result customers/8826134558/assets/442273101213
+  ad_group_ad_result customers/8826134558/adGroupAds/210815339508~832584000681
+  ad_group_ad_result customers/8826134558/adGroupAds/210815339508~832584000684
+
+=== Чтение обратно из аккаунта ===
+кампания 24547417121 | general_demand_gen / lal25_a | PAUSED | DEMAND_GEN | бюджет в день 150
+группа 210815339508 | lal25_a_g1 | ENABLED | опт.таргетинг False
+объявление 832584000681 | lal25_a ad A 16x9 | ENABLED
+объявление 832584000684 | lal25_a ad B 9x16 | ENABLED
+объявлений: 2
+exit=0

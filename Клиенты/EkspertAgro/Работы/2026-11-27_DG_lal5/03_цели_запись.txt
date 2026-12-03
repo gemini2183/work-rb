@@ -1,0 +1,20 @@
+Уровень целей до: CUSTOMER
+  до: PURCHASE:WEBSITE biddable=True
+  до: ADD_TO_CART:WEBSITE biddable=True
+  до: PHONE_CALL_LEAD:WEBSITE biddable=True
+  до: PHONE_CALL_LEAD:CALL_FROM_ADS biddable=True
+  до: SUBMIT_LEAD_FORM:WEBSITE biddable=True
+  до: CONTACT:WEBSITE biddable=True
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\gads_campaign_goals_before_24553564467_20261127_1523.csv
+Шаг 1: уровень целей → CAMPAIGN (записано)
+  изменить PURCHASE:WEBSITE: True → False
+  изменить ADD_TO_CART:WEBSITE: True → False
+  изменить CONTACT:WEBSITE: True → False
+Шаг 2: изменений целей: 3 (записано)
+Прочитано обратно. Уровень целей: CAMPAIGN
+  после: PURCHASE:WEBSITE biddable=False
+  после: ADD_TO_CART:WEBSITE biddable=False
+  после: PHONE_CALL_LEAD:WEBSITE biddable=True
+  после: PHONE_CALL_LEAD:CALL_FROM_ADS biddable=True
+  после: SUBMIT_LEAD_FORM:WEBSITE biddable=True
+  после: CONTACT:WEBSITE biddable=False

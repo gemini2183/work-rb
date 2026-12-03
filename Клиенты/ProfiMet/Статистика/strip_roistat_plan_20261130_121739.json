@@ -1,0 +1,530 @@
+{
+ "script": "gads_strip_roistat",
+ "kind": "plan",
+ "created": "2026-11-30T12:17:40",
+ "customer_id": "7552781705",
+ "client_folder": "ProfiMet",
+ "since": "2026-09-01",
+ "items": [
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794200301690",
+   "id": 794200301690,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794200301693",
+   "id": 794200301693,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794200301696",
+   "id": 794200301696,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794200301699",
+   "id": 794200301699,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/791891272495",
+   "id": 791891272495,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794082576924",
+   "id": 794082576924,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/791891272498",
+   "id": 791891272498,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794082576927",
+   "id": 794082576927,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/791891272501",
+   "id": 791891272501,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794082576930",
+   "id": 794082576930,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/791891272504",
+   "id": 791891272504,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794082576933",
+   "id": 794082576933,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/791891272507",
+   "id": 791891272507,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794082576936",
+   "id": 794082576936,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/791891272510",
+   "id": 791891272510,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794082576939",
+   "id": 794082576939,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/791891272513",
+   "id": 791891272513,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794082576942",
+   "id": 794082576942,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/791891272516",
+   "id": 791891272516,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  },
+  {
+   "level": "ad",
+   "resource": "customers/7552781705/ads/794082576945",
+   "id": 794082576945,
+   "name": "",
+   "type": "RESPONSIVE_SEARCH_AD",
+   "campaign": "search / szklarnia/tunel (excl. poliweglan)",
+   "fields": {
+    "final_url_suffix": {
+     "before": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+     "after": ""
+    }
+   },
+   "all_url_fields_before": {
+    "final_urls": [
+     "https://mocnaszklarnia.pl/"
+    ],
+    "final_mobile_urls": [],
+    "final_app_urls": [],
+    "tracking_url_template": "",
+    "final_url_suffix": "roistat=google4_{network}_{adgroupid}_{creative}_{keyword}&roistat_referrer={placement}&roistat_pos={adposition}",
+    "url_custom_parameters": [],
+    "url_collections": []
+   },
+   "result": null
+  }
+ ]
+}

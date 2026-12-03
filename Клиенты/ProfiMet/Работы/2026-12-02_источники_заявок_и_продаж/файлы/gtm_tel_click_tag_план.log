@@ -1,0 +1,47 @@
+# 2026-12-02T17:09:21 | ПЛАН (без записи) | gtm_tel_click_tag.py --account 6003760261 --container 44158621 --table profimet_tel_clicks --tag-name pm tel click визит --trigger-name pm клик tel: --supabase-config E:/PythonProjects/RedBird/monitoring scripts/monitoring/config/profimet.yaml --ref-table profimet_visits --out-dir D:/GitHub/work-rb/Клиенты/ProfiMet/Работы/2026-12-02_источники_заявок_и_продаж/файлы --log-file D:/GitHub/work-rb/Клиенты/ProfiMet/Работы/2026-12-02_источники_заявок_и_продаж/файлы/gtm_tel_click_tag_план.log
+План: D:\GitHub\work-rb\Клиенты\ProfiMet\Работы\2026-12-02_источники_заявок_и_продаж\файлы\profimet_tel_clicks_gtm_plan.json
+SQL:  D:\GitHub\work-rb\Клиенты\ProfiMet\Работы\2026-12-02_источники_заявок_и_продаж\файлы\profimet_tel_clicks.sql (не выполнялся)
+План JSON: читается, 1 новый триггер, 1 новый тег, правок и удалений нет, ключей нет
+node --check тела тега: синтаксис в порядке
+  сухой прогон JS: два нажатия = две строки: да
+  сухой прогон JS: поля тела = колонки таблицы: да
+  сухой прогон JS: клик из адреса, номер из %20 и дефисов, consent granted, mobile: да
+  сухой прогон JS: запас rb_utm, ;ext отрезан, consent denied, desktop: да
+  сухой прогон JS: время ISO UTC до секунды: да
+  сухой прогон JS: просроченный rb_utm и нет cookie: да
+  сухой прогон JS: битые cookie и rb_utm не роняют тег: да
+  сухой прогон JS: ссылка не tel: не пишется: да
+Живая версия 97, последняя 97; тегов 60, триггеров 56
+  уже есть триггер с tel: id 98 «Клики по номеру» (linkClick), теги: 99, 114 - не меняется
+  уже есть триггер с tel: id 112 «Клики по номеру - pmax» (linkClick), теги: нет - не меняется
+  уже есть триггер с tel: id 113 «Клики по номеру - dspl» (linkClick), теги: нет - не меняется
+Встроенная переменная Click URL: включена
+Адрес и публичный ключ Supabase для тега: найдены (значения не печатаются)
+Образец profimet_visits: колонок 14: id bigint not null, created_at timestamp with time zone not null, rngst_client_id text not null, click_key text not null, gclid text, gbraid text, wbraid text, utm_source text, utm_medium text, utm_campaign text, utm_content text, page_url text, consent text, mark_source text
+Таблица profimet_tel_clicks: НЕТ в схеме
+Было -> станет: триггер «pm клик tel:»: нет -> новый (linkClick, Click URL startsWith tel:); тег «pm tel click визит»: нет -> новый (Custom HTML, на этот триггер); существующие объекты: без изменений
+ОСТАНОВКА (запись невозможна): таблицы profimet_tel_clicks нет в Supabase (SQL в файле; выполняет человек)
+# 2026-12-02T17:36:04 | ПЛАН (без записи) | gtm_tel_click_tag.py --account 6003760261 --container 44158621 --table profimet_tel_clicks --tag-name pm tel click визит --trigger-name pm клик tel: --supabase-config E:/PythonProjects/RedBird/monitoring scripts/monitoring/config/profimet.yaml --ref-table profimet_visits --out-dir D:/GitHub/work-rb/Клиенты/ProfiMet/Работы/2026-12-02_источники_заявок_и_продаж/файлы --log-file D:/GitHub/work-rb/Клиенты/ProfiMet/Работы/2026-12-02_источники_заявок_и_продаж/файлы/gtm_tel_click_tag_план.log
+План: D:\GitHub\work-rb\Клиенты\ProfiMet\Работы\2026-12-02_источники_заявок_и_продаж\файлы\profimet_tel_clicks_gtm_plan.json
+SQL:  D:\GitHub\work-rb\Клиенты\ProfiMet\Работы\2026-12-02_источники_заявок_и_продаж\файлы\profimet_tel_clicks.sql (не выполнялся)
+План JSON: читается, 1 новый триггер, 1 новый тег, правок и удалений нет, ключей нет
+node --check тела тега: синтаксис в порядке
+  сухой прогон JS: два нажатия = две строки: да
+  сухой прогон JS: поля тела = колонки таблицы: да
+  сухой прогон JS: клик из адреса, номер из %20 и дефисов, consent granted, mobile: да
+  сухой прогон JS: запас rb_utm, ;ext отрезан, consent denied, desktop: да
+  сухой прогон JS: время ISO UTC до секунды: да
+  сухой прогон JS: просроченный rb_utm и нет cookie: да
+  сухой прогон JS: битые cookie и rb_utm не роняют тег: да
+  сухой прогон JS: ссылка не tel: не пишется: да
+  сухой прогон JS: utm_source в адресе не перетирается сохранённой меткой: да
+Живая версия 97, последняя 97; тегов 60, триггеров 56
+  уже есть триггер с tel: id 98 «Клики по номеру» (linkClick), теги: 99, 114 - не меняется
+  уже есть триггер с tel: id 112 «Клики по номеру - pmax» (linkClick), теги: нет - не меняется
+  уже есть триггер с tel: id 113 «Клики по номеру - dspl» (linkClick), теги: нет - не меняется
+Встроенная переменная Click URL: включена
+Адрес и публичный ключ Supabase для тега: найдены (значения не печатаются)
+Образец profimet_visits: колонок 14: id bigint not null, created_at timestamp with time zone not null, rngst_client_id text not null, click_key text not null, gclid text, gbraid text, wbraid text, utm_source text, utm_medium text, utm_campaign text, utm_content text, page_url text, consent text, mark_source text
+Таблица profimet_tel_clicks: НЕТ в схеме
+Было -> станет: триггер «pm клик tel:»: нет -> новый (linkClick, Click URL startsWith tel:); тег «pm tel click визит»: нет -> новый (Custom HTML, на этот триггер); существующие объекты: без изменений
+ОСТАНОВКА (запись невозможна): таблицы profimet_tel_clicks нет в Supabase (SQL в файле; выполняет человек)

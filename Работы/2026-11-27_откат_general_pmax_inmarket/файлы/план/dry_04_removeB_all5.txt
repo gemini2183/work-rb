@@ -1,0 +1,13 @@
+# 2026-11-27 10:43:59
+$ python gads_remove_asset_group_assets.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24479597485 --asset-ids 317382168565 317429892228 442841034619 443177221988 317429892222
+найдено привязок: 5
+  Заинтересованные покупатели | DESCRIPTION | 317382168565
+  Заинтересованные покупатели | HEADLINE | 317429892222
+  Заинтересованные покупатели | DESCRIPTION | 317429892228
+  Заинтересованные покупатели | HEADLINE | 442841034619
+  Заинтересованные покупатели | HEADLINE | 443177221988
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_remove_assets_24479597485_20261127_1044.csv
+ОШИБКА от Google Ads:
+  - Headline asset for a valid asset group is not enough.
+  - Headline asset for a valid asset group is not enough.
+exit=1

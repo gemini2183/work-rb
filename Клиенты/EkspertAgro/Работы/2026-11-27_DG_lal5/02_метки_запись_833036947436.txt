@@ -1,0 +1,12 @@
+Аккаунт 8826134558; объявлений: 1; параметры: ['utm_content']; режим: ЗАПИСЬ (--execute)
+
+объявление 833036947436 | 24553564467 general_demand_gen / lal5_a | lal5_a_g1 | ENABLED
+  было: '{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_lal5_a&utm_content=vid3_16x9_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}'
+  [raw] станет: '{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_lal5_a&utm_content=vid3_16x9_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}'
+
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_ad_tracking_20261127_1522.csv
+
+Чтение обратно:
+  833036947436: '{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_lal5_a&utm_content=vid3_16x9_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}' | OK
+
+Откат: восстановить значения из снимка: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_ad_tracking_20261127_1522.csv

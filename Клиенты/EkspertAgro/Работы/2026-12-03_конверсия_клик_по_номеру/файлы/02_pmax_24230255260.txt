@@ -1,0 +1,58 @@
+=== PMax 24230255260: 2026-11-12 — 2026-12-02 ===
+
+[1] Сеть × день:
+дата       сеть             показы  клики   расход  конв.  zł/конв.
+2026-11-12 CONTENT             210      0     0.00    0.0         —
+2026-11-12 SEARCH             1761     36    55.17    0.0         —
+2026-11-12 SEARCH_PARTNERS       81      1     0.39    0.0         —
+2026-11-12 YOUTUBE             356      6     1.39    0.0         —
+2026-11-13 CONTENT             251      3     0.80    0.0         —
+2026-11-13 SEARCH             1271     24    41.60    0.0         —
+2026-11-13 SEARCH_PARTNERS       53      0     0.00    0.0         —
+2026-11-13 YOUTUBE           10086    243    51.85    0.0         —
+  (сохранено: ..\Клиенты\EkspertAgro\Работы\2026-12-03_конверсия_клик_по_номеру\файлы\pmax_24230255260_network_by_day_2026-11-12_2026-12-02.csv)
+
+[2] Площадки (показы):
+  показов всего по дням: 2026-11-12: 403, 2026-11-13: 3819
+  # тип             показы   доля  площадка (по дням: 2026-11-12, 2026-11-13)
+  1 GOOGLE_PRODUCTS    3584  84.9%  Google Owned & Operated  [208, 3376]
+  2 WEBSITE            144   3.4%  wp.pl  [31, 113]
+  3 WEBSITE            105   2.5%  interia.pl  [61, 44]
+  4 WEBSITE            103   2.4%  onet.pl  [76, 27]
+  5 YOUTUBE_VIDEO       33   0.8%  dzntyCTgJMQ (RELACJA NA ŻYWO - OGLĄDAJ Telewizja Republika)  [0, 33]
+  6 YOUTUBE_VIDEO       29   0.7%  jl1TZqahbFc (ROZKAZ PREZYDENTA PORUSZYŁ ARMIĘ I TUSK JUŻ WIE JAKI BĘDZIE JEGO KONIEC I ANALIZA KARNOWSKIEGO)  [0, 29]
+  7 YOUTUBE_VIDEO       18   0.4%  fOUOtotyT88 (PREZYDENT DOSTAŁ PILNĄ WIADOMOŚĆ! NAWROCKI WZYWA LIDERÓW DO PAŁACU!)  [0, 18]
+  8 WEBSITE             15   0.4%  tvn24.pl  [10, 5]
+  9 YOUTUBE_VIDEO        8   0.2%  jEtlcKCqf1E (BÓJKA W SEJMIE! CZARNEK WYRWAŁ MIKROFON I ZAORAŁ KIERWIŃSKIEGO Z ŻURKIEM!)  [0, 8]
+ 10 WEBSITE              8   0.2%  o2.pl  [0, 8]
+ 11 WEBSITE              7   0.2%  fakt.pl  [0, 7]
+ 12 YOUTUBE_VIDEO        7   0.2%  cUb1-CFBgtg (Józef Orzeł: KAROL NAWROCKI jest blisko porozumienia prawicy. PAKT SENACKI to będzie początek)  [0, 7]
+ 13 WEBSITE              7   0.2%  wpolityce.pl  [7, 0]
+ 14 WEBSITE              7   0.2%  gazeta.pl  [7, 0]
+ 15 YOUTUBE_VIDEO        6   0.1%  9EAjBDXEM2o (Stan policjantów po ataku w Krakowie. Wojewoda przekazał nowe informacje)  [0, 6]
+ 16 YOUTUBE_VIDEO        6   0.1%  wk5-9BGyHnk (UZURPATORKA ZABLOKOWANA! TAK PREZYDENT CHCE ODBIĆ TRYBUNAŁ!)  [0, 6]
+ 17 YOUTUBE_VIDEO        6   0.1%  Ms3YmM7i7zQ (CZARNEK ZERWAŁ SIĘ Z MIEJSCA I RUSZYŁ NA TUSKA I KIERWIŃSKIEGO W SEJMIE!)  [0, 6]
+ 18 YOUTUBE_VIDEO        5   0.1%  TDNKHdfzLwM (Budowa szklarni Ogórek Premium Plus 3x6m  @PTFPolska   - cz. 3 stelaż gotowy)  [0, 5]
+ 19 WEBSITE              5   0.1%  abczdrowie.pl  [0, 5]
+ 20 YOUTUBE_VIDEO        5   0.1%  ypMRD41WU2E (Warzywniak | Kabaret na żywo. Młodzi i Moralni)  [0, 5]
+ 21 YOUTUBE_VIDEO        5   0.1%  M6q7hMAFbX4 (Przepowiednia ojca Pio o Polsce: co powiedział trzem zakonnikom przed śmiercią)  [0, 5]
+ 22 WEBSITE              5   0.1%  przelom.pl  [0, 5]
+ 23 YOUTUBE_VIDEO        4   0.1%  zTa8wlLxQwM (NA ŻYWO: Ukraińska cenzura na polskich uczelniach?)  [0, 4]
+ 24 YOUTUBE_VIDEO        4   0.1%  zCMj7MZGkc8 (Taniec godowy Kaczyńskiego w pełnej krasie. Bosak? Może Braun? Prezes gotów na wiele, by rządzić)  [0, 4]
+ 25 YOUTUBE_VIDEO        4   0.1%  qts4woUEzUY (Preludium blackoutu?...)  [0, 4]
+  (сохранено: ..\Клиенты\EkspertAgro\Работы\2026-12-03_конверсия_клик_по_номеру\файлы\pmax_24230255260_placements_2026-11-12_2026-12-02.csv)
+  всего площадок: 98; показано топ-25 из 4222 показов
+
+[3] Конверсии по действиям:
+  конверсий нет
+
+[4] Темп месяца по кампаниям аккаунта:
+  период 2026-12-01 — 2026-12-03 (конверсии Ads, цели аккаунта; план считается по заявкам Ringostat + Supabase + «Calls from ads»)
+  PAUSED   shop_tail                                расход   143.24  конв.    1.0  zł/конв. 143
+  PAUSED   shop_search                              расход   126.42  конв.    0.0  zł/конв. —
+  PAUSED   general_demand_gen / lal25_c             расход    94.35  конв.    0.0  zł/конв. —
+  ENABLED  general_pmax / in_market                 расход    87.32  конв.    0.0  zł/конв. —
+  PAUSED   general_pmax / competitors               расход    76.72  конв.    0.0  zł/конв. —
+  ENABLED  shop_pmax / garden_plants                расход    36.08  конв.    0.0  zł/конв. —
+  ENABLED  general_search / brand                   расход     6.73  конв.    0.0  zł/конв. —
+  ИТОГО расход 570.86, конв. 1.0

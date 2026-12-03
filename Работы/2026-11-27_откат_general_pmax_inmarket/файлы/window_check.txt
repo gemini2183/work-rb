@@ -1,0 +1,42 @@
+
+=== general_pmax / in_market (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE         10 ч         8 ч    62.43    4104     4.0  ПЕРЕХОДНЫЙ
+                                                               10:02 infobox.anton: CAMPAIGN_ASSET CREATE status
+2026-11-18  WED         10 ч        10 ч   189.47    6425     7.0  ЧИСТЫЙ
+2026-11-19  THU         10 ч         8 ч   146.48   10197     2.0  ПЕРЕХОДНЫЙ
+                                                               10:43 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               10:43 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               14:58 adwhitemcc: CAMPAIGN UPDATE status
+                                                               15:00 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+2026-11-20  FRI         10 ч         4 ч   140.92    2060     2.0  ПЕРЕХОДНЫЙ
+                                                               09:56 infobox.anton: CAMPAIGN UPDATE status
+                                                               12:51 infobox.anton: CAMPAIGN UPDATE status
+2026-11-21  SAT          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON         10 ч         9 ч   115.28    7452     3.0  ПЕРЕХОДНЫЙ
+                                                               08:57 infobox.anton: CAMPAIGN UPDATE status
+                                                               12:31 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               12:31 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               12:31 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               12:31 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               12:38 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               … и ещё 2 правок
+2026-11-24  TUE         10 ч         3 ч   241.15   26906     3.0  ПЕРЕХОДНЫЙ
+                                                               10:18 infobox.anton: CAMPAIGN UPDATE status
+2026-11-25  WED         10 ч         7 ч   385.09   22980     7.0  ПЕРЕХОДНЫЙ
+                                                               08:50 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               08:50 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               08:51 infobox.anton: CAMPAIGN UPDATE status
+                                                               14:13 infobox.anton: CAMPAIGN UPDATE status
+2026-11-26  THU         10 ч         5 ч   395.40   17101     3.0  ПЕРЕХОДНЫЙ
+                                                               09:08 infobox.anton: CAMPAIGN UPDATE status
+                                                               13:06 infobox.anton: CAMPAIGN UPDATE status
+                                                               13:06 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               13:12 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               13:12 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               22:42 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               … и ещё 4 правок
+2026-11-27  FRI         10 ч         2 ч   105.11   11947     0.0  НЕ ЗАКОНЧЕН
+
+Считать цену заявки и тренды — по ЧИСТЫМ дням (или одинаковым дням недели). ПЕРЕХОДНЫЕ, ЧАСТИЧНЫЕ, ВЫХОДНЫЕ называть вслух и не смешивать с чистыми.

@@ -1,0 +1,43 @@
+﻿group,keyword,match,status,impr,clicks,cost,conv
+Gold Buyer,We Buy Gold,PHRASE,ENABLED,246,13,207.79,6.0
+Gold,Sell Gold,PHRASE,ENABLED,501,25,286.19,5.0
+Gold Buyer,buy your gold,PHRASE,ENABLED,573,14,214.12,4.0
+Cash For Gold,Cash For Gold,PHRASE,ENABLED,396,19,276.97,3.5
+Gold Coins,Gold Coin Buyer,PHRASE,ENABLED,254,25,274.74,3.0
+gold_ / harvest 10-26,sell my gold,PHRASE,ENABLED,426,24,152.75,3.0
+Gold Buyer,Gold Buyer,PHRASE,ENABLED,382,14,143.45,3.0
+Gold Buyer,we buy your gold,PHRASE,ENABLED,284,17,163.6,2.0
+Gold Bars,Sell Gold Bars,PHRASE,ENABLED,54,5,63.11,2.0
+gold_ / harvest 10-26,best place to sell gold,PHRASE,ENABLED,93,3,44.72,2.0
+Gold Jewelry,Sell Gold Jewelry,PHRASE,ENABLED,323,14,67.56,1.5
+Gold Buyer,we buy gold,EXACT,ENABLED,314,11,104.67,1.0
+Gold Near Me,sell gold near me,EXACT,ENABLED,479,16,101.74,1.0
+gold_ / harvest 10-26,gold exchange near me,PHRASE,ENABLED,287,9,90.83,1.0
+Gold Buyer,we buy gold near me,PHRASE,ENABLED,259,8,67.74,1.0
+Gold Beverly Hills,We Buy Gold Beverly Hills,PHRASE,ENABLED,16,2,52.54,1.0
+Gold Coins,Sell Gold Coins For Cash,PHRASE,ENABLED,106,3,44.41,1.0
+Gold Beverly Hills,Sell Gold Beverly Hills,PHRASE,ENABLED,38,1,24.28,1.0
+gold_ / harvest 10-26,cash for gold near me,PHRASE,ENABLED,233,7,29.86,0.5
+gold_ / harvest 10-26,sell my gold near me,PHRASE,ENABLED,12,1,5.22,0.5
+Gold Near Me,gold buyers near me,EXACT,ENABLED,324,14,57.71,0.0
+Gold,sell gold,EXACT,ENABLED,174,8,44.37,0.0
+gold_ / harvest 10-26,who buys gold,PHRASE,ENABLED,59,3,30.61,0.0
+Gold Ring,Sell Gold Ring,PHRASE,ENABLED,40,3,25.2,0.0
+Gold Chain,Sell Gold Chain,PHRASE,ENABLED,68,2,21.34,0.0
+gold_ / harvest 10-26,who buys gold near me,PHRASE,ENABLED,65,4,15.27,0.0
+Cash For Gold,cash for gold,EXACT,ENABLED,201,3,14.89,0.0
+gold_ / harvest 10-26,sell scrap gold,PHRASE,ENABLED,6,1,6.94,0.0
+Gold Near Me,Sell Gold Nearby,PHRASE,ENABLED,52,1,6.41,0.0
+Gold Near Me,Gold Buyers Near Me,PHRASE,ENABLED,47,1,6.06,0.0
+gold_ / harvest 10-26,where can i sell my gold,PHRASE,ENABLED,47,2,5.56,0.0
+Gold Coins,Sell Gold Coins,PHRASE,ENABLED,33,1,1.55,0.0
+Gold Coins,Cash For Gold Coins,PHRASE,ENABLED,2,0,0.0,0.0
+Gold Beverly Hills,Gold Buyer in Beverly Hills,PHRASE,ENABLED,36,0,0.0,0.0
+Gold Near Me,Sell Gold Near Me,PHRASE,ENABLED,4,0,0.0,0.0
+gold_ / harvest 10-26,scrap gold buyers,PHRASE,ENABLED,2,0,0.0,0.0
+gold_ / harvest 10-26,where to sell gold jewelry,PHRASE,ENABLED,36,0,0.0,0.0
+gold_ / harvest 10-26,sell gold jewelry near me,PHRASE,ENABLED,14,0,0.0,0.0
+gold_ / harvest 10-26,scrap my gold,PHRASE,ENABLED,19,0,0.0,0.0
+gold_ / harvest 10-26,who pays the most for gold near me,PHRASE,ENABLED,4,0,0.0,0.0
+gold_ / harvest 10-26,gold cash near me,PHRASE,ENABLED,1,0,0.0,0.0
+gold_ / harvest 10-26,free gold appraisal near me,PHRASE,ENABLED,1,0,0.0,0.0

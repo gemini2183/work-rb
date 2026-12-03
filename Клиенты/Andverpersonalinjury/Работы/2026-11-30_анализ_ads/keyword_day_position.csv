@@ -1,0 +1,654 @@
+﻿campaign.id,metrics.clicks,metrics.top_impression_percentage,metrics.cost_micros,metrics.absolute_top_impression_percentage,metrics.impressions,ad_group_criterion.keyword.text,segments.date
+24331208797,0,0.0,0.0,0.0,1,car accident attorney,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,car wreck lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,car accident injury lawyer,2026-11-01
+24331208797,0,0.5,0.0,0.5,3,car accident injury attorney,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,car collision lawyer,2026-11-01
+24331208797,0,1.0,0.0,0.0,1,attorney for car accident,2026-11-01
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,5,car accident attorney,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,car wreck lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,car accident lawyers,2026-11-02
+24331208797,0,1.0,0.0,0.5,3,car accident injury attorney,2026-11-02
+24331208797,1,1.0,14.8,1.0,1,car accident attorney,2026-11-03
+24331208797,0,1.0,0.0,1.0,2,car accident lawyers,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,car accident injury attorney,2026-11-03
+24331208797,0,1.0,0.0,0.0,1,attorney for car accident,2026-11-03
+24331208797,0,1.0,0.0,0.0,2,car accident attorney,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,car wreck lawyer,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,car accident lawyers,2026-11-04
+24331208797,0,1.0,0.0,0.3333333333333333,5,car accident injury attorney,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,car accident attorney,2026-11-05
+24331208797,0,0.3333333333333333,0.0,0.0,3,car wreck lawyer,2026-11-05
+24331208797,0,0.5,0.0,0.0,2,car accident lawyers,2026-11-05
+24331208797,0,1.0,0.0,0.0,1,attorney for car accident,2026-11-05
+24331208797,0,0.5,0.0,0.0,3,truck accident lawyers,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,truck accident lawyer los angeles,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,truck accident injury lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,3,truck wreck attorney,2026-11-03
+24331208797,0,0.5,0.0,0.0,2,truck accident lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,truck wreck lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,truck accident lawyer los angeles,2026-11-05
+24331208797,0,0.0,0.0,0.0,2,truck accident injury lawyer,2026-11-05
+24331208797,0,1.0,0.0,1.0,2,pedestrian accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer los angeles,2026-11-01
+24331208797,0,1.0,0.0,0.0,1,beverly hills pedestrian accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,7,pedestrian accident lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident attorney,2026-11-02
+24331208797,0,1.0,0.0,0.0,2,pedestrian injury lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer los angeles,2026-11-02
+24331208797,0,0.0,0.0,0.0,2,pedestrian accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,5,pedestrian accident lawyer los angeles,2026-11-03
+24331208797,0,0.0,0.0,0.0,16,beverly hills pedestrian accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer los angeles,2026-11-04
+24331208797,0,0.6666666666666666,0.0,0.0,5,pedestrian accident lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident attorney,2026-11-05
+24331208797,0,0.0,0.0,0.0,2,pedestrian accident lawyer los angeles,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,beverly hills pedestrian accident lawyer,2026-11-05
+24331208797,0,0.25,0.0,0.25,4,pedestrian accident lawyer california,2026-11-05
+24331208797,0,1.0,0.0,0.5,2,pedestrian accident lawyer,2026-11-12
+24331208797,0,1.0,0.0,1.0,2,pedestrian accident lawyer los angeles,2026-11-12
+24331208797,0,0.25,0.0,0.25,8,pedestrian accident lawyer los angeles,2026-11-13
+24331208797,0,0.875,0.0,0.625,28,pedestrian accident,2026-11-14
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer los angeles,2026-11-14
+24331208797,0,1.0,0.0,0.0,2,pedestrian hit by cyclist claim,2026-11-14
+24331208797,1,1.0,73.86,0.8,9,compensation pedestrian hit by a car,2026-11-14
+24331208797,0,1.0,0.0,0.0,1,pedestrian accident lawyer california,2026-11-14
+24331208797,1,1.0,147.51,0.5,27,pedestrian accident,2026-11-15
+24331208797,0,1.0,0.0,1.0,2,pedestrian injury claim,2026-11-15
+24331208797,0,1.0,0.0,0.0,2,pedestrian hit by car lawyer,2026-11-15
+24331208797,0,1.0,0.0,1.0,2,pedestrian accident lawyer long beach,2026-11-15
+24331208797,1,1.0,143.49,1.0,4,compensation pedestrian hit by a car,2026-11-15
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer california,2026-11-15
+24331208797,0,0.0,0.0,0.0,22,pedestrian accident lawyer,2026-11-16
+24331208797,0,0.42857142857142855,0.0,0.0,8,pedestrian accident attorney,2026-11-16
+24331208797,0,1.0,0.0,0.64,44,pedestrian accident,2026-11-16
+24331208797,0,1.0,0.0,1.0,2,pedestrian injury claim,2026-11-16
+24331208797,0,1.0,0.0,1.0,5,pedestrian accident lawyer los angeles,2026-11-16
+24331208797,0,0.0,0.0,0.0,1,beverly hills pedestrian accident lawyer,2026-11-16
+24331208797,0,0.0,0.0,0.0,3,pedestrian accident lawyer long beach,2026-11-16
+24331208797,0,1.0,0.0,0.0,2,compensation pedestrian hit by a car,2026-11-16
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer,2026-11-17
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident attorney,2026-11-17
+24331208797,0,1.0,0.0,0.0,2,pedestrian accident,2026-11-17
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,10,la pedestrian accident lawyer,2026-11-17
+24331208797,0,1.0,0.0,0.0,2,pedestrian accident lawyer long beach,2026-11-17
+24331208797,0,1.0,0.0,1.0,5,pedestrian accident lawyer,2026-11-18
+24331208797,0,0.6666666666666666,0.0,0.0,15,pedestrian accident attorney,2026-11-18
+24331208797,0,0.0,0.0,0.0,1,best pedestrian accident attorney,2026-11-18
+24331208797,0,1.0,0.0,1.0,3,beverly hills pedestrian accident lawyer,2026-11-18
+24331208797,0,0.0,0.0,0.0,12,pedestrian accident lawyer long beach,2026-11-18
+24331208797,0,1.0,0.0,0.5,4,pedestrian accident lawyer,2026-11-19
+24331208797,0,0.3333333333333333,0.0,0.3333333333333333,4,pedestrian accident attorney,2026-11-19
+24331208797,0,1.0,0.0,1.0,7,la pedestrian accident lawyer,2026-11-19
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer long beach,2026-11-19
+24331208797,0,1.0,0.0,1.0,2,pedestrian accident lawyer california,2026-11-19
+24331208797,1,1.0,198.58,0.0,1,pedestrian accident lawyer,2026-11-20
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer los angeles,2026-11-20
+24331208797,0,1.0,0.0,1.0,2,la pedestrian accident lawyer,2026-11-20
+24331208797,0,0.0,0.0,0.0,3,pedestrian accident lawyer,2026-11-21
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer long beach,2026-11-21
+24331208797,0,0.0,0.0,0.0,41,pedestrian accident lawyer,2026-11-23
+24331208797,0,1.0,0.0,0.0,3,pedestrian accident lawyer los angeles,2026-11-23
+24331208797,0,1.0,0.0,0.0,11,beverly hills pedestrian accident lawyer,2026-11-23
+24331208797,0,1.0,0.0,1.0,2,personal injury lawyer pedestrian hit by car,2026-11-23
+24331208797,0,1.0,0.0,0.45454545454545453,31,pedestrian accident lawyer,2026-11-24
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,9,pedestrian accident attorney,2026-11-24
+24331208797,0,0.9,0.0,0.8,26,pedestrian accident lawyer los angeles,2026-11-24
+24331208797,0,0.5,0.0,0.5,33,beverly hills pedestrian accident lawyer,2026-11-24
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer long beach,2026-11-24
+24331208797,2,1.0,377.26,0.0,1,lawyer for pedestrian hit by car,2026-11-24
+24331208797,0,0.7142857142857143,0.0,0.42857142857142855,17,pedestrian accident lawyer,2026-11-25
+24331208797,0,1.0,0.0,1.0,3,pedestrian accident attorney,2026-11-25
+24331208797,0,0.3333333333333333,0.0,0.3333333333333333,10,pedestrian accident lawyer los angeles,2026-11-25
+24331208797,0,0.7272727272727273,0.0,0.5454545454545454,48,beverly hills pedestrian accident lawyer,2026-11-25
+24331208797,0,1.0,0.0,0.5714285714285714,16,pedestrian accident lawyer los angeles,2026-11-26
+24331208797,0,0.0,0.0,0.0,2,beverly hills pedestrian accident lawyer,2026-11-26
+24331208797,0,1.0,0.0,0.0,1,pedestrian accident lawyer,2026-11-27
+24331208797,0,1.0,0.0,0.0,6,pedestrian accident lawyer los angeles,2026-11-27
+24331208797,0,1.0,0.0,1.0,5,beverly hills pedestrian accident lawyer,2026-11-27
+24331208797,0,1.0,0.0,1.0,6,pedestrian accident lawyer,2026-11-28
+24331208797,0,1.0,0.0,0.0,1,pedestrian accident attorney,2026-11-28
+24331208797,0,0.0,0.0,0.0,2,pedestrian accident lawyer los angeles,2026-11-28
+24331208797,0,0.0,0.0,0.0,8,beverly hills pedestrian accident lawyer,2026-11-28
+24331208797,0,1.0,0.0,1.0,3,pedestrian accident lawyer,2026-11-29
+24331208797,0,0.0,0.0,0.0,1,pedestrian accident lawyer los angeles,2026-11-29
+24331208797,0,1.0,0.0,0.0,2,wrongful death lawsuit,2026-11-01
+24331208797,0,0.5,0.0,0.0,2,best wrongful death lawyer,2026-11-01
+24331208797,0,1.0,0.0,0.3333333333333333,5,wrongful death lawsuit,2026-11-02
+24331208797,0,1.0,0.0,1.0,4,wrongful death lawsuit,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,best wrongful death lawyer,2026-11-04
+24331208797,0,0.14285714285714285,0.0,0.0,7,car accident claim,2026-11-01
+24331208797,0,1.0,0.0,0.5,3,car accident compensation,2026-11-01
+24331208797,0,0.3333333333333333,0.0,0.0,3,car accident settlement,2026-11-01
+24331208797,0,0.6666666666666666,0.0,0.5,7,average car accident settlement,2026-11-01
+24331208797,0,1.0,0.0,0.0,1,car accident payout,2026-11-01
+24331208797,0,0.5555555555555556,0.0,0.2222222222222222,11,car accident claim,2026-11-02
+24331208797,0,1.0,0.0,0.0,2,car accident compensation,2026-11-02
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,3,car accident settlement,2026-11-02
+24331208797,0,1.0,0.0,0.3333333333333333,8,average car accident settlement,2026-11-02
+24331208797,0,1.0,0.0,0.5,3,car accident payout,2026-11-02
+24331208797,0,0.8333333333333334,0.0,0.3333333333333333,9,car accident claim,2026-11-03
+24331208797,0,0.75,0.0,0.0,4,car accident compensation,2026-11-03
+24331208797,0,0.9,0.0,0.3,13,car accident settlement,2026-11-03
+24331208797,1,1.0,29.61,1.0,6,average car accident settlement,2026-11-03
+24331208797,0,1.0,0.0,0.0,1,car accident payout,2026-11-03
+24331208797,0,0.25,0.0,0.25,4,car accident claim,2026-11-04
+24331208797,0,1.0,0.0,0.4,8,car accident compensation,2026-11-04
+24331208797,1,0.8,29.36,0.0,6,car accident settlement,2026-11-04
+24331208797,0,1.0,0.0,0.5,2,average car accident settlement,2026-11-04
+24331208797,0,0.6,0.0,0.2,5,car accident claim,2026-11-05
+24331208797,0,1.0,0.0,0.3333333333333333,3,car accident compensation,2026-11-05
+24331208797,1,1.0,29.79,0.5,3,car accident settlement,2026-11-05
+24331208797,0,1.0,0.0,0.25,5,average car accident settlement,2026-11-05
+24331208797,1,0.8571428571428571,37.19,0.2857142857142857,9,car accident payout,2026-11-05
+24331208797,0,1.0,0.0,0.0,1,average car accident settlement,2026-11-06
+24331208797,0,1.0,0.0,0.0,1,uber accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,uber accident attorney,2026-11-01
+24331208797,0,0.25,0.0,0.0,5,uber accident lawyer los angeles,2026-11-01
+24331208797,0,0.0,0.0,0.0,2,lyft accident attorney,2026-11-01
+24331208797,0,0.0,0.0,0.0,6,uber accident lawyer,2026-11-02
+24331208797,0,1.0,0.0,0.0,2,lyft accident attorney,2026-11-02
+24331208797,0,1.0,0.0,0.0,6,rideshare accident lawyer los angeles,2026-11-02
+24331208797,0,0.0,0.0,0.0,4,rideshare accident lawyer,2026-11-02
+24331208797,0,0.6,0.0,0.2,6,uber accident lawyer,2026-11-03
+24331208797,0,0.8,0.0,0.4,6,uber accident attorney,2026-11-03
+24331208797,0,0.0,0.0,0.0,2,uber accident lawyer los angeles,2026-11-03
+24331208797,0,0.0,0.0,0.0,2,lyft accident attorney,2026-11-03
+24331208797,0,1.0,0.0,0.0,21,rideshare accident lawyer los angeles,2026-11-03
+24331208797,0,1.0,0.0,1.0,2,uber accident lawyer beverly hills,2026-11-03
+24331208797,0,0.0,0.0,0.0,3,rideshare accident lawyer,2026-11-03
+24331208797,0,0.5,0.0,0.5,2,uber accident lawyer,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,lyft accident lawyer,2026-11-04
+24331208797,0,1.0,0.0,0.0,2,uber accident attorney,2026-11-04
+24331208797,0,0.0,0.0,0.0,2,rideshare accident attorney,2026-11-04
+24331208797,0,1.0,0.0,0.0,3,uber accident lawyer los angeles,2026-11-04
+24331208797,0,0.8,0.0,0.0,5,lyft accident attorney,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,uber accident lawyer beverly hills,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,rideshare accident lawyer,2026-11-04
+24331208797,0,1.0,0.0,0.0,1,uber accident attorney,2026-11-05
+24331208797,0,1.0,0.0,1.0,2,rideshare accident attorney,2026-11-05
+24331208797,0,0.5,0.0,0.0,3,uber accident lawyer los angeles,2026-11-05
+24331208797,0,0.0,0.0,0.0,5,uber accident lawyer beverly hills,2026-11-05
+24331208797,0,0.0,0.0,0.0,2,rideshare accident lawyer,2026-11-05
+24331208797,0,1.0,0.0,0.0,1,uber accident attorney,2026-11-06
+24447075486,0,0.25,0.0,0.0,10,car accident lawyer,2026-11-10
+24447075486,0,0.4,0.0,0.0,16,car accident lawyer los angeles,2026-11-10
+24447075486,1,0.625,99.52,0.125,8,car accident attorney,2026-11-10
+24447075486,0,0.6,0.0,0.0,17,car accident lawyer,2026-11-11
+24447075486,0,0.65625,0.0,0.28125,46,car accident lawyer los angeles,2026-11-11
+24447075486,0,0.7,0.0,0.0,14,car accident attorney,2026-11-11
+24447075486,0,0.0,0.0,0.0,1,car accident lawyer,2026-11-12
+24447075486,0,0.6,0.0,0.1,16,car accident lawyer los angeles,2026-11-12
+24447075486,0,1.0,0.0,0.0,2,car accident attorney,2026-11-12
+24447075486,1,0.5454545454545454,99.42,0.09090909090909091,13,car accident lawyer,2026-11-13
+24447075486,0,0.5882352941176471,0.0,0.11764705882352941,24,car accident lawyer los angeles,2026-11-13
+24447075486,0,0.5,0.0,0.3333333333333333,7,car accident attorney,2026-11-13
+24447075486,1,0.5,95.65,0.0,8,car accident lawyer,2026-11-14
+24447075486,0,0.9230769230769231,0.0,0.15384615384615385,21,car accident lawyer los angeles,2026-11-14
+24447075486,1,1.0,98.21,0.3333333333333333,4,car accident attorney,2026-11-14
+24447075486,0,0.3333333333333333,0.0,0.0,3,car accident lawyer,2026-11-15
+24447075486,0,1.0,0.0,0.0,5,car accident lawyer los angeles,2026-11-15
+24447075486,0,0.3333333333333333,0.0,0.0,5,car accident attorney,2026-11-15
+24447075486,0,0.5555555555555556,0.0,0.2222222222222222,29,car accident lawyer,2026-11-16
+24447075486,0,0.4782608695652174,0.0,0.17391304347826086,31,car accident lawyer los angeles,2026-11-16
+24447075486,0,1.0,0.0,0.0,9,car accident attorney,2026-11-16
+24447075486,0,0.6666666666666666,0.0,0.0,8,car accident lawyer,2026-11-17
+24447075486,0,0.8235294117647058,0.0,0.29411764705882354,25,car accident lawyer los angeles,2026-11-17
+24447075486,0,0.6666666666666666,0.0,0.0,7,car accident attorney,2026-11-17
+24447075486,0,0.5454545454545454,0.0,0.18181818181818182,14,car accident lawyer,2026-11-18
+24447075486,1,0.8636363636363636,167.93,0.09090909090909091,49,car accident lawyer los angeles,2026-11-18
+24447075486,0,0.8333333333333334,0.0,0.16666666666666666,8,car accident attorney,2026-11-18
+24447075486,0,0.6666666666666666,0.0,0.6666666666666666,5,car crash lawyer near me,2026-11-18
+24447075486,1,1.0,172.68,0.6,9,car lawyers near me,2026-11-18
+24447075486,0,1.0,0.0,0.25,8,best car accident attorney near me,2026-11-18
+24447075486,0,0.7,0.0,0.1,14,car accident lawyer,2026-11-19
+24447075486,2,0.84375,347.73,0.53125,60,car accident lawyer los angeles,2026-11-19
+24447075486,0,1.0,0.0,0.0,5,car accident attorney,2026-11-19
+24447075486,0,1.0,0.0,0.0,5,car accident lawyer beverly hills,2026-11-19
+24447075486,0,0.0,0.0,0.0,2,car crash lawyer near me,2026-11-19
+24447075486,1,1.0,164.16,0.6666666666666666,8,car lawyers near me,2026-11-19
+24447075486,0,1.0,0.0,0.0,1,car accident lawyers near me,2026-11-19
+24447075486,0,1.0,0.0,0.3333333333333333,9,best car accident attorney near me,2026-11-19
+24447075486,1,0.7368421052631579,173.95,0.21052631578947367,25,car accident lawyer,2026-11-20
+24447075486,0,0.875,0.0,0.16666666666666666,41,car accident lawyer los angeles,2026-11-20
+24447075486,0,0.8181818181818182,0.0,0.18181818181818182,15,car accident attorney,2026-11-20
+24447075486,0,1.0,0.0,0.0,4,car accident lawyer beverly hills,2026-11-20
+24447075486,0,0.5,0.0,0.0,5,car crash lawyer near me,2026-11-20
+24447075486,0,1.0,0.0,0.3333333333333333,4,car lawyers near me,2026-11-20
+24447075486,0,1.0,0.0,0.0,4,car accident lawyers near me,2026-11-20
+24447075486,0,1.0,0.0,0.5,2,best car accident attorney near me,2026-11-20
+24447075486,0,0.8888888888888888,0.0,0.4444444444444444,15,car accident lawyer,2026-11-21
+24447075486,0,1.0,0.0,0.0,3,car accident lawyer los angeles,2026-11-21
+24447075486,0,1.0,0.0,1.0,3,car accident attorney,2026-11-21
+24447075486,0,0.0,0.0,0.0,2,car lawyers near me,2026-11-21
+24447075486,0,1.0,0.0,0.3333333333333333,4,car accident lawyer,2026-11-22
+24447075486,0,1.0,0.0,0.0,6,car accident lawyer los angeles,2026-11-22
+24447075486,0,0.0,0.0,0.0,3,car accident attorney,2026-11-22
+24447075486,0,1.0,0.0,0.0,2,car crash lawyer near me,2026-11-22
+24447075486,0,0.0,0.0,0.0,1,car accident lawyers near me,2026-11-22
+24447075486,0,0.0,0.0,0.0,1,best car accident attorney near me,2026-11-22
+24447075486,0,0.9333333333333333,0.0,0.13333333333333333,27,car accident lawyer,2026-11-23
+24447075486,0,0.7971014492753623,0.0,0.37681159420289856,141,car accident lawyer los angeles,2026-11-23
+24447075486,1,1.0,170.5,0.5,10,car accident attorney,2026-11-23
+24447075486,0,0.0,0.0,0.0,7,car accident lawyer beverly hills,2026-11-23
+24447075486,0,0.0,0.0,0.0,5,car crash lawyer near me,2026-11-23
+24447075486,0,1.0,0.0,0.8888888888888888,17,car lawyers near me,2026-11-23
+24447075486,0,1.0,0.0,1.0,4,car accident lawyers near me,2026-11-23
+24447075486,0,1.0,0.0,0.0,4,best car accident attorney near me,2026-11-23
+24447075486,1,0.7857142857142857,170.31,0.14285714285714285,39,car accident lawyer,2026-11-24
+24447075486,1,0.7,172.46,0.15,81,car accident lawyer los angeles,2026-11-24
+24447075486,0,0.9230769230769231,0.0,0.3076923076923077,21,car accident attorney,2026-11-24
+24447075486,0,1.0,0.0,1.0,13,car accident lawyer beverly hills,2026-11-24
+24447075486,0,1.0,0.0,0.5,4,car crash lawyer near me,2026-11-24
+24447075486,0,1.0,0.0,0.0,3,car lawyers near me,2026-11-24
+24447075486,0,1.0,0.0,0.0,3,car accident lawyers near me,2026-11-24
+24447075486,0,0.75,0.0,0.5,6,best car accident attorney near me,2026-11-24
+24447075486,1,0.8125,170.04,0.375,25,car accident lawyer,2026-11-25
+24447075486,0,1.0,0.0,0.25,13,car accident lawyer los angeles,2026-11-25
+24447075486,1,0.875,172.46,0.5,9,car accident attorney,2026-11-25
+24447075486,0,1.0,0.0,0.7142857142857143,10,car accident lawyer beverly hills,2026-11-25
+24447075486,0,0.0,0.0,0.0,2,best car accident attorney near me,2026-11-25
+24447075486,0,0.75,0.0,0.25,19,car accident lawyer,2026-11-26
+24447075486,0,0.0,0.0,0.0,4,car accident lawyer los angeles,2026-11-26
+24447075486,0,0.0,0.0,0.0,3,car accident attorney,2026-11-26
+24447075486,0,0.0,0.0,0.0,1,car accident lawyer beverly hills,2026-11-26
+24447075486,0,0.0,0.0,0.0,3,car crash lawyer near me,2026-11-26
+24447075486,0,1.0,0.0,0.0,4,car lawyers near me,2026-11-26
+24447075486,0,0.0,0.0,0.0,5,car accident lawyers near me,2026-11-26
+24447075486,0,0.0,0.0,0.0,2,best car accident attorney near me,2026-11-26
+24447075486,0,0.3333333333333333,0.0,0.0,3,car accident lawyer,2026-11-27
+24447075486,0,1.0,0.0,0.0,7,car accident lawyer los angeles,2026-11-27
+24447075486,0,0.4444444444444444,0.0,0.2222222222222222,11,car accident attorney,2026-11-27
+24447075486,0,1.0,0.0,0.0,2,car crash lawyer near me,2026-11-27
+24447075486,0,1.0,0.0,1.0,2,car lawyers near me,2026-11-27
+24447075486,0,1.0,0.0,0.0,2,car accident lawyers near me,2026-11-27
+24447075486,0,1.0,0.0,0.5,17,car accident lawyer,2026-11-28
+24447075486,0,0.5,0.0,0.0,8,car accident lawyer los angeles,2026-11-28
+24447075486,0,0.0,0.0,0.0,7,car accident attorney,2026-11-28
+24447075486,0,0.0,0.0,0.0,1,car accident lawyer beverly hills,2026-11-28
+24447075486,0,0.0,0.0,0.0,2,car crash lawyer near me,2026-11-28
+24447075486,0,0.5,0.0,0.5,4,car lawyers near me,2026-11-28
+24447075486,0,0.0,0.0,0.0,9,car accident lawyers near me,2026-11-28
+24447075486,0,0.0,0.0,0.0,3,best car accident attorney near me,2026-11-28
+24447075486,0,0.7058823529411765,0.0,0.11764705882352941,25,car accident lawyer,2026-11-29
+24447075486,1,0.8571428571428571,140.68,0.8571428571428571,14,car accident lawyer los angeles,2026-11-29
+24447075486,0,1.0,0.0,1.0,7,car accident attorney,2026-11-29
+24447075486,0,0.0,0.0,0.0,4,car crash lawyer near me,2026-11-29
+24447075486,0,1.0,0.0,0.0,2,car lawyers near me,2026-11-29
+24447075486,0,0.0,0.0,0.0,2,car accident lawyers near me,2026-11-29
+24447075486,0,0.0,0.0,0.0,1,best car accident attorney near me,2026-11-29
+24331208797,0,1.0,0.0,0.0,1,bicycle accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,bike crash attorney,2026-11-01
+24331208797,0,0.16666666666666666,0.0,0.0,6,bicycle accident lawyer los angeles,2026-11-01
+24331208797,0,0.0,0.0,0.0,9,bicycle accident lawyer,2026-11-02
+24331208797,0,1.0,0.0,0.0,2,bicycle accident attorney,2026-11-02
+24331208797,0,0.5,0.0,0.0,3,bike crash attorney,2026-11-02
+24331208797,0,0.7142857142857143,0.0,0.14285714285714285,9,bicycle accident lawyer los angeles,2026-11-02
+24331208797,0,0.0,0.0,0.0,3,bicycle accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,3,bicycle accident attorney,2026-11-03
+24331208797,0,0.0,0.0,0.0,4,bike crash attorney,2026-11-03
+24331208797,0,1.0,0.0,0.0,2,bike crash lawyer,2026-11-03
+24331208797,0,0.625,0.0,0.0,11,bicycle accident lawyer los angeles,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,bike crash attorney,2026-11-04
+24331208797,0,0.0,0.0,0.0,3,bicycle accident lawyer los angeles,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,bicycle accident lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,bicycle accident attorney,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,bike crash attorney,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,bike crash lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,20,bicycle accident lawyer los angeles,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,bicycle accident lawyer los angeles,2026-11-12
+24331208797,0,0.0,0.0,0.0,1,bicycle accident attorney,2026-11-13
+24331208797,0,0.8,0.0,0.0,10,bicycle accident lawyer los angeles,2026-11-13
+24331208797,0,0.2727272727272727,0.0,0.09090909090909091,16,bicycle accident lawyer los angeles,2026-11-14
+24331208797,0,0.5,0.0,0.5,3,bicycle accident lawyer,2026-11-15
+24331208797,0,1.0,0.0,0.0,2,bike crash attorney,2026-11-15
+24331208797,0,0.75,0.0,0.25,8,bicycle accident lawyer los angeles,2026-11-15
+24331208797,0,1.0,0.0,0.0,7,bicycle accident lawyer,2026-11-16
+24331208797,0,1.0,0.0,0.0,2,bike crash attorney,2026-11-16
+24331208797,0,0.0,0.0,0.0,1,bike crash lawyer,2026-11-16
+24331208797,0,0.0,0.0,0.0,2,bicycle accident lawyer los angeles,2026-11-16
+24331208797,0,0.6,0.0,0.0,8,bicycle accident lawyer,2026-11-18
+24331208797,0,0.0,0.0,0.0,1,bicycle accident injury attorney,2026-11-18
+24331208797,0,0.8666666666666667,0.0,0.6666666666666666,28,bicycle accident lawyer,2026-11-19
+24331208797,1,1.0,193.68,0.0,2,bike crash lawyer,2026-11-19
+24331208797,0,1.0,0.0,0.0,7,bicycle accident injury attorney,2026-11-19
+24331208797,0,1.0,0.0,1.0,4,cycling accident lawyers,2026-11-19
+24331208797,0,0.5,0.0,0.0,3,bicycle accident lawyer los angeles,2026-11-19
+24331208797,0,1.0,0.0,0.0,1,bicycle accident lawyer,2026-11-20
+24331208797,2,1.0,393.76,1.0,2,bicycle accident injury attorney,2026-11-20
+24331208797,0,1.0,0.0,0.0,5,bicycle accident lawyer los angeles,2026-11-20
+24331208797,0,0.0,0.0,0.0,1,bicycle accident attorney,2026-11-22
+24331208797,0,1.0,0.0,0.0,2,bicycle accident injury attorney,2026-11-22
+24331208797,0,1.0,0.0,0.0,2,bicycle accident lawyer,2026-11-23
+24331208797,0,0.0,0.0,0.0,13,bicycle accident lawyer los angeles,2026-11-23
+24331208797,0,1.0,0.0,0.0,2,bicycle accident attorney,2026-11-24
+24331208797,0,1.0,0.0,1.0,2,bicycle accident injury attorney,2026-11-24
+24331208797,0,0.5555555555555556,0.0,0.0,14,bicycle accident lawyer los angeles,2026-11-24
+24331208797,0,1.0,0.0,0.0,2,bicycle accident attorney,2026-11-25
+24331208797,1,1.0,198.72,0.0,2,bike crash lawyer,2026-11-25
+24331208797,0,0.9473684210526315,0.0,0.47368421052631576,41,bicycle accident lawyer los angeles,2026-11-25
+24331208797,0,1.0,0.0,1.0,2,bicycle accident lawyer,2026-11-26
+24331208797,0,1.0,0.0,0.0,1,bike accident lawyer,2026-11-26
+24331208797,0,1.0,0.0,1.0,2,bike crash lawyer,2026-11-26
+24331208797,0,0.0,0.0,0.0,16,bicycle accident lawyer los angeles,2026-11-26
+24331208797,0,0.0,0.0,0.0,1,bicycle accident lawyer,2026-11-27
+24331208797,0,1.0,0.0,0.0,1,bike crash lawyer,2026-11-27
+24331208797,0,1.0,0.0,0.0,3,bicycle accident lawyer los angeles,2026-11-27
+24331208797,0,1.0,0.0,0.0,2,bike crash lawyer,2026-11-28
+24331208797,0,0.0,0.0,0.0,2,bicycle accident lawyer los angeles,2026-11-28
+24331208797,0,0.0,0.0,0.0,2,los angeles car accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,3,beverly hills car accident attorney,2026-11-01
+24331208797,0,0.0,0.0,0.0,4,beverly hills car accident lawyer,2026-11-01
+24331208797,0,0.5,0.0,0.0,4,car accident attorney los angeles,2026-11-01
+24331208797,0,0.0,0.0,0.0,4,car accident attorney near me los angeles,2026-11-01
+24331208797,0,0.47619047619047616,0.0,0.09523809523809523,27,los angeles car accident lawyer,2026-11-02
+24331208797,0,0.6666666666666666,0.0,0.0,5,car accident lawyer los angeles,2026-11-02
+24331208797,0,0.0,0.0,0.0,32,beverly hills car accident lawyer,2026-11-02
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,5,los angeles car accident attorney,2026-11-02
+24331208797,0,0.0,0.0,0.0,3,car accident attorney los angeles,2026-11-02
+24331208797,0,0.0,0.0,0.0,2,car accident lawyer beverly hills,2026-11-02
+24331208797,0,1.0,0.0,0.2,6,car accident lawyer los angeles ca,2026-11-02
+24331208797,0,1.0,0.0,1.0,2,motor vehicle accident attorney los angeles,2026-11-02
+24331208797,0,0.0,0.0,0.0,3,car accident attorney near me los angeles,2026-11-02
+24331208797,0,0.25,0.0,0.0,11,los angeles car accident lawyer,2026-11-03
+24331208797,0,0.8571428571428571,0.0,0.0,12,car accident lawyer los angeles,2026-11-03
+24331208797,0,1.0,0.0,1.0,2,beverly hills car accident attorney,2026-11-03
+24331208797,0,0.5,0.0,0.5,7,beverly hills car accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,3,los angeles car accident attorney,2026-11-03
+24331208797,0,0.5,0.0,0.5,3,car accident attorney los angeles,2026-11-03
+24331208797,0,0.5,0.0,0.5,4,car accident lawyer beverly hills,2026-11-03
+24331208797,0,0.4,0.0,0.2,6,car accident lawyer los angeles ca,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,car accident attorney near me los angeles,2026-11-03
+24331208797,0,0.6363636363636364,0.0,0.2727272727272727,18,los angeles car accident lawyer,2026-11-04
+24331208797,0,0.4,0.0,0.0,14,car accident lawyer los angeles,2026-11-04
+24331208797,0,0.0,0.0,0.0,8,beverly hills car accident attorney,2026-11-04
+24331208797,0,1.0,0.0,0.0,2,beverly hills car accident lawyer,2026-11-04
+24331208797,0,0.5,0.0,0.0,4,car accident attorney los angeles,2026-11-04
+24331208797,0,0.5,0.0,0.5,3,car accident lawyer beverly hills,2026-11-04
+24331208797,0,0.5,0.0,0.5,3,car accident lawyer los angeles ca,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,motor vehicle accident attorney los angeles,2026-11-04
+24331208797,1,0.5,122.69,0.3333333333333333,8,car accident attorney near me los angeles,2026-11-04
+24331208797,0,1.0,0.0,0.0,3,los angeles car accident lawyer,2026-11-05
+24331208797,1,0.9,99.3,0.6,18,car accident lawyer los angeles,2026-11-05
+24331208797,0,0.0,0.0,0.0,5,beverly hills car accident attorney,2026-11-05
+24331208797,0,0.0,0.0,0.0,17,beverly hills car accident lawyer,2026-11-05
+24331208797,0,1.0,0.0,0.5,21,los angeles car accident attorney,2026-11-05
+24331208797,0,0.3333333333333333,0.0,0.0,3,car accident attorney los angeles,2026-11-05
+24331208797,0,1.0,0.0,1.0,2,car accident lawyer los angeles ca,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,motor vehicle accident attorney los angeles,2026-11-05
+24331208797,0,0.5,0.0,0.0,7,car accident attorney near me los angeles,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,beverly hills car accident attorney,2026-11-06
+24331208797,0,0.5,0.0,0.0,3,motorcycle accident lawyer los angeles,2026-11-01
+24331208797,0,0.0,0.0,0.0,4,motorcycle accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer long beach,2026-11-01
+24331208797,0,0.5555555555555556,0.0,0.0,38,motorcycle accident lawyer los angeles,2026-11-02
+24331208797,0,0.5,0.0,0.0,6,motorcycle accident lawyer,2026-11-02
+24331208797,0,0.6666666666666666,0.0,0.6666666666666666,4,motorcycle injury lawyer,2026-11-02
+24331208797,0,0.5,0.0,0.0,13,motorcycle accident attorney,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,best motorcycle accident lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,16,beverly hills motorcycle accident lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,46,motorcycle accident lawyer los angeles,2026-11-03
+24331208797,0,0.2,0.0,0.2,13,motorcycle accident lawyer,2026-11-03
+24331208797,0,0.5,0.0,0.5,3,motorcycle injury lawyer,2026-11-03
+24331208797,0,0.2222222222222222,0.0,0.1111111111111111,11,motorcycle accident attorney,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer california,2026-11-03
+24331208797,0,0.0,0.0,0.0,3,motorcycle crash lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,best motorcycle accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,15,beverly hills motorcycle accident lawyer,2026-11-03
+24331208797,0,1.0,0.0,1.0,5,motorcycle accident lawyer los angeles,2026-11-04
+24331208797,0,1.0,0.0,1.0,4,motorcycle accident lawyer,2026-11-04
+24331208797,0,0.5,0.0,0.25,5,motorcycle injury lawyer,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident attorney,2026-11-04
+24331208797,0,1.0,0.0,0.0,2,motorcycle accident lawyer long beach,2026-11-04
+24331208797,0,0.5,0.0,0.0,3,motorcycle accident lawyer los angeles,2026-11-05
+24331208797,0,0.0,0.0,0.0,2,motorcycle accident lawyer,2026-11-05
+24331208797,0,0.6666666666666666,0.0,0.0,3,motorcycle injury lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident attorney,2026-11-05
+24331208797,0,1.0,0.0,0.0,4,motorcycle accident lawyer california,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer los angeles,2026-11-12
+24331208797,0,0.0,0.0,0.0,1,best motorcycle accident lawyer,2026-11-12
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer los angeles,2026-11-13
+24331208797,0,0.3333333333333333,0.0,0.0,3,motorcycle accident lawyer california,2026-11-13
+24331208797,0,1.0,0.0,0.0,3,motorcycle accident lawyer los angeles,2026-11-14
+24331208797,0,1.0,0.0,1.0,2,motorcycle lawyers california,2026-11-14
+24331208797,0,0.0,0.0,0.0,1,beverly hills motorcycle accident lawyer,2026-11-14
+24331208797,0,0.0,0.0,0.0,13,motorcycle accident lawyer los angeles,2026-11-15
+24331208797,0,0.0,0.0,0.0,6,motorcycle accident lawyer,2026-11-15
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident attorney,2026-11-15
+24331208797,0,0.8571428571428571,0.0,0.42857142857142855,12,motorcycle crash lawyer,2026-11-15
+24331208797,0,1.0,0.0,0.0,1,motorbike accident injury claim,2026-11-15
+24331208797,0,0.0,0.0,0.0,1,best motorcycle injury attorney,2026-11-15
+24331208797,0,0.5,0.0,0.0,3,motorcycle attorney los angeles,2026-11-15
+24331208797,0,0.0,0.0,0.0,13,motorcycle accident lawyer los angeles,2026-11-16
+24331208797,0,1.0,0.0,0.5,15,motorcycle accident lawyer,2026-11-16
+24331208797,0,1.0,0.0,0.0,1,motorcycle attorneys,2026-11-16
+24331208797,0,1.0,0.0,0.0,2,best motorcycle accident attorney,2026-11-16
+24331208797,0,1.0,0.0,0.0,2,motorcycle accident lawyer long beach,2026-11-16
+24331208797,0,0.0,0.0,0.0,1,motorbike accident attorney,2026-11-16
+24331208797,0,0.6666666666666666,0.0,0.6666666666666666,5,motorcycle accident attorney sacramento,2026-11-16
+24331208797,0,0.0,0.0,0.0,23,beverly hills motorcycle accident lawyer,2026-11-16
+24331208797,0,0.5,0.0,0.0,4,motorcycle attorney los angeles,2026-11-16
+24331208797,0,0.0,0.0,0.0,6,motorcycle accident lawyer los angeles,2026-11-17
+24331208797,0,0.6666666666666666,0.0,0.0,16,motorcycle accident lawyer,2026-11-17
+24331208797,0,0.0,0.0,0.0,1,motorcycle injury lawyer,2026-11-17
+24331208797,0,0.0,0.0,0.0,2,motorcycle accident attorney,2026-11-17
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer california,2026-11-17
+24331208797,0,0.0,0.0,0.0,1,best motorcycle accident lawyer,2026-11-17
+24331208797,0,1.0,0.0,0.0,2,best lawyer for motorcycle accident,2026-11-17
+24331208797,0,0.0,0.0,0.0,8,motorcycle attorney los angeles,2026-11-17
+24331208797,1,1.0,194.91,1.0,9,motorcycle accident lawyer los angeles,2026-11-18
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer,2026-11-18
+24331208797,0,1.0,0.0,0.0,1,motorcycle accident attorney,2026-11-18
+24331208797,0,0.75,0.0,0.25,7,motorcycle attorneys,2026-11-18
+24331208797,0,1.0,0.0,0.0,2,motorcycle attorney california,2026-11-18
+24331208797,0,0.0,0.0,0.0,2,beverly hills motorcycle accident lawyer,2026-11-18
+24331208797,0,0.0,0.0,0.0,11,motorcycle attorney los angeles,2026-11-18
+24331208797,0,1.0,0.0,1.0,14,motorcycle accident lawyer los angeles,2026-11-19
+24331208797,2,0.6666666666666666,398.72,0.3333333333333333,15,motorcycle accident lawyer,2026-11-19
+24331208797,0,0.0,0.0,0.0,2,motorcycle accident attorney,2026-11-19
+24331208797,0,0.0,0.0,0.0,2,motorcycle attorneys,2026-11-19
+24331208797,0,1.0,0.0,0.0,6,the motorcycle lawyer,2026-11-19
+24331208797,0,1.0,0.0,0.5,4,motorcycle accident lawyer long beach,2026-11-19
+24331208797,0,1.0,0.0,0.0,8,motorcycle accident attorney sacramento,2026-11-19
+24331208797,0,0.5,0.0,0.5,7,beverly hills motorcycle accident lawyer,2026-11-19
+24331208797,0,1.0,0.0,0.0,2,motorcycle attorney los angeles,2026-11-19
+24331208797,0,1.0,0.0,0.8333333333333334,24,motorcycle accident lawyer los angeles,2026-11-20
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident attorney,2026-11-20
+24331208797,0,1.0,0.0,0.0,3,motorcycle accident lawyer california,2026-11-20
+24331208797,0,1.0,0.0,1.0,2,motorcycle attorney california,2026-11-20
+24331208797,0,0.5,0.0,0.0,3,motorcycle attorney los angeles,2026-11-20
+24331208797,0,0.75,0.0,0.5,7,best motorcycle lawyers,2026-11-20
+24331208797,0,0.0,0.0,0.0,2,motorcycle accident lawyer,2026-11-21
+24331208797,0,0.0,0.0,0.0,2,motorcycle accident attorney,2026-11-21
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer long beach,2026-11-21
+24331208797,0,1.0,0.0,0.0,3,motorcycle accident lawyer los angeles,2026-11-22
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer,2026-11-22
+24331208797,0,0.0,0.0,0.0,16,motorcycle accident lawyer los angeles,2026-11-23
+24331208797,0,0.0,0.0,0.0,29,motorcycle accident lawyer,2026-11-23
+24331208797,0,0.5,0.0,0.0,3,motorcycle accident lawyer long beach,2026-11-23
+24331208797,0,0.0,0.0,0.0,38,beverly hills motorcycle accident lawyer,2026-11-23
+24331208797,0,0.0,0.0,0.0,2,motorcycle attorney los angeles,2026-11-23
+24331208797,0,1.0,0.0,0.7777777777777778,22,motorcycle accident lawyer los angeles,2026-11-24
+24331208797,0,1.0,0.0,1.0,5,motorcycle accident lawyer,2026-11-24
+24331208797,0,1.0,0.0,0.0,2,motorcycle accident attorney,2026-11-24
+24331208797,0,0.0,0.0,0.0,1,motorcycle accident lawyer california,2026-11-24
+24331208797,1,1.0,197.96,0.0,1,best motorcycle accident attorney,2026-11-24
+24331208797,0,1.0,0.0,0.0,3,motorcycle attorney california,2026-11-24
+24331208797,0,0.3333333333333333,0.0,0.0,4,motorcycle accident attorney sacramento,2026-11-24
+24331208797,0,0.0,0.0,0.0,8,beverly hills motorcycle accident lawyer,2026-11-24
+24331208797,0,1.0,0.0,1.0,3,motorcycle attorney los angeles,2026-11-24
+24331208797,0,1.0,0.0,0.0,32,motorcycle accident lawyer los angeles,2026-11-25
+24331208797,0,1.0,0.0,0.0,4,motorcycle accident lawyer,2026-11-25
+24331208797,0,1.0,0.0,0.0,6,motorcycle accident attorney,2026-11-25
+24331208797,0,0.0,0.0,0.0,1,motorcycle attorneys,2026-11-25
+24331208797,0,0.0,0.0,0.0,1,best motorcycle accident attorney,2026-11-25
+24331208797,0,1.0,0.0,0.0,2,the motorcycle lawyer,2026-11-25
+24331208797,0,1.0,0.0,0.0,2,motorcycle accident attorney sacramento,2026-11-25
+24331208797,0,0.3333333333333333,0.0,0.3333333333333333,34,beverly hills motorcycle accident lawyer,2026-11-25
+24331208797,0,1.0,0.0,0.0,3,motorcycle attorney los angeles,2026-11-25
+24331208797,0,0.0,0.0,0.0,3,motorcycle accident lawyer los angeles,2026-11-26
+24331208797,0,1.0,0.0,0.0,1,motorcycle accident attorney sacramento,2026-11-26
+24331208797,0,0.0,0.0,0.0,1,beverly hills motorcycle accident lawyer,2026-11-26
+24331208797,0,0.0,0.0,0.0,9,motorcycle attorney los angeles,2026-11-26
+24331208797,0,1.0,0.0,0.0,4,motorcycle accident lawyer los angeles,2026-11-27
+24331208797,0,1.0,0.0,0.0,1,motorcycle attorneys,2026-11-27
+24331208797,0,0.0,0.0,0.0,1,best motorcycle accident attorney,2026-11-27
+24331208797,0,1.0,0.0,1.0,2,motorcycle accident attorney sacramento,2026-11-27
+24331208797,0,0.5,0.0,0.0,8,beverly hills motorcycle accident lawyer,2026-11-27
+24331208797,0,0.0,0.0,0.0,1,motorcycle attorney los angeles,2026-11-27
+24331208797,0,1.0,0.0,0.0,3,best motorcycle lawyers,2026-11-27
+24331208797,0,0.0,0.0,0.0,15,motorcycle accident lawyer los angeles,2026-11-28
+24331208797,0,0.0,0.0,0.0,3,motorcycle accident lawyer,2026-11-28
+24331208797,0,0.0,0.0,0.0,6,motorcycle accident attorney,2026-11-28
+24331208797,0,0.0,0.0,0.0,1,motorcycle attorneys,2026-11-28
+24331208797,0,0.0,0.0,0.0,2,motorcycle attorney los angeles,2026-11-28
+24331208797,0,1.0,0.0,1.0,2,best motorcycle lawyers,2026-11-28
+24331208797,0,0.0,0.0,0.0,7,motorcycle accident lawyer los angeles,2026-11-29
+24331208797,0,0.0,0.0,0.0,12,motorcycle accident lawyer,2026-11-29
+24331208797,0,1.0,0.0,0.0,2,motorcycle accident attorney,2026-11-29
+24331208797,1,1.0,216.06,0.0,1,best motorcycle accident attorney,2026-11-29
+24331208797,0,0.0,0.0,0.0,23,motorcycle accident lawyer long beach,2026-11-29
+24331208797,0,0.0,0.0,0.0,4,beverly hills motorcycle accident lawyer,2026-11-29
+24331208797,0,1.0,0.0,1.0,4,motorcycle attorney los angeles,2026-11-29
+24331208797,0,1.0,0.0,1.0,2,best motorcycle lawyers,2026-11-29
+24460857016,0,0.0,0.0,0.0,1,abogado de accidentes,2026-11-11
+24460857016,1,1.0,61.58,0.2,16,abogado de accidentes los angeles,2026-11-11
+24460857016,0,0.0,0.0,0.0,1,abogado accidente de carro,2026-11-11
+24460857016,0,1.0,0.0,1.0,2,abogado de accidentes los angeles,2026-11-12
+24460857016,0,1.0,0.0,0.0,2,abogado de accidentes,2026-11-13
+24460857016,0,1.0,0.0,0.0,2,abogado de accidentes de auto,2026-11-13
+24460857016,2,0.875,110.73,0.0625,25,abogado de accidentes los angeles,2026-11-13
+24460857016,0,1.0,0.0,0.75,5,abogado accidente de carro,2026-11-13
+24460857016,0,1.0,0.0,1.0,4,abogado de accidentes los angeles,2026-11-14
+24460857016,0,1.0,0.0,0.0,1,abogado accidente de carro,2026-11-14
+24460857016,0,0.0,0.0,0.0,10,abogado de accidentes de auto,2026-11-15
+24460857016,0,0.0,0.0,0.0,56,abogado de accidentes de auto,2026-11-16
+24460857016,0,1.0,0.0,0.0,3,abogado accidente de carro,2026-11-16
+24460857016,0,0.0,0.0,0.0,1,abogado de accidentes de auto,2026-11-17
+24460857016,0,1.0,0.0,1.0,5,abogado accidente de carro,2026-11-17
+24460857016,0,1.0,0.0,0.5,6,abogado accidente de carro,2026-11-18
+24460857016,0,0.0,0.0,0.0,5,abogado de accidentes de carro,2026-11-19
+24460857016,0,0.5,0.0,0.0,3,abogado de accidentes de auto,2026-11-20
+24460857016,0,1.0,0.0,0.0,4,abogado accidente de carro,2026-11-20
+24460857016,1,1.0,141.89,0.0,2,abogado accidente de carro,2026-11-21
+24460857016,0,0.0,0.0,0.0,50,abogado de accidentes de auto,2026-11-23
+24460857016,0,0.0,0.0,0.0,1,abogado de accidentes de auto,2026-11-24
+24460857016,0,1.0,0.0,0.0,1,abogado de accidentes automovilisticos,2026-11-26
+24460857016,0,0.0,0.0,0.0,27,abogado de accidentes de auto,2026-11-29
+24331208797,0,0.13333333333333333,0.0,0.0,17,car accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,10,car accident attorney,2026-11-01
+24331208797,0,0.5,0.0,0.0,2,glendale car accident lawyer,2026-11-01
+24331208797,0,1.0,0.0,0.0,1,pasadena car accident lawyer,2026-11-01
+24331208797,0,1.0,0.0,0.0,1,newport beach car accident lawyer,2026-11-01
+24331208797,0,1.0,0.0,0.0,1,santa monica car accident lawyer,2026-11-01
+24331208797,3,0.6666666666666666,241.23,0.3333333333333333,5,san diego car accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,car accident lawyer fresno,2026-11-01
+24331208797,0,0.5,0.0,0.5,3,car accident lawyer mission viejo,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,car accident lawyer carlsbad,2026-11-01
+24331208797,0,0.43478260869565216,0.0,0.0,32,car accident lawyer,2026-11-02
+24331208797,0,0.29411764705882354,0.0,0.0,18,car accident attorney,2026-11-02
+24331208797,0,0.5,0.0,0.0,3,glendale car accident lawyer,2026-11-02
+24331208797,0,0.5,0.0,0.25,6,long beach car accident attorney,2026-11-02
+24331208797,0,0.5,0.0,0.0,3,pasadena car accident lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,santa ana car accident attorney,2026-11-02
+24331208797,0,0.3333333333333333,0.0,0.0,4,bakersfield car accident lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,2,car accident lawyer anaheim,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,car accident attorney irvine,2026-11-02
+24331208797,0,0.25,0.0,0.125,10,car accident lawyer irvine,2026-11-02
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,4,victorville car accident lawyers,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,car accident lawyer huntington beach,2026-11-02
+24331208797,0,0.5,0.0,0.1,12,car accident lawyer riverside,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,car accident lawyer torrance,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,car accident lawyer fullerton,2026-11-02
+24331208797,0,0.78125,0.0,0.1875,35,san diego car accident lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,3,car accident lawyer fresno,2026-11-02
+24331208797,0,0.8421052631578947,0.0,0.631578947368421,35,car accident lawyer mission viejo,2026-11-02
+24331208797,0,1.0,0.0,0.0,2,car accident attorney woodland hills,2026-11-02
+24331208797,0,1.0,0.0,1.0,2,car accident lawyer palm springs,2026-11-02
+24331208797,0,1.0,0.0,0.0,2,car accident lawyer carlsbad,2026-11-02
+24331208797,0,0.0,0.0,0.0,2,garden grove car accident lawyer,2026-11-02
+24331208797,0,0.29411764705882354,0.0,0.08823529411764706,40,car accident lawyer,2026-11-03
+24331208797,0,0.2,0.0,0.06666666666666667,17,car accident attorney,2026-11-03
+24331208797,0,1.0,0.0,0.0,18,glendale car accident lawyer,2026-11-03
+24331208797,0,0.6,0.0,0.4,7,long beach car accident attorney,2026-11-03
+24331208797,0,1.0,0.0,0.0,2,pasadena car accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,santa ana car accident attorney,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,bakersfield car accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,2,newport beach car accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,3,car accident lawyer anaheim,2026-11-03
+24331208797,0,1.0,0.0,1.0,6,car accident attorney irvine,2026-11-03
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,5,car accident lawyer irvine,2026-11-03
+24331208797,0,0.0,0.0,0.0,5,santa monica car accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,2,victorville car accident lawyers,2026-11-03
+24331208797,0,1.0,0.0,0.0,2,car accident lawyer huntington beach,2026-11-03
+24331208797,0,0.2,0.0,0.0,5,car accident lawyer riverside,2026-11-03
+24331208797,0,1.0,0.0,1.0,2,car accident lawyer torrance,2026-11-03
+24331208797,0,0.3333333333333333,0.0,0.16666666666666666,8,san diego car accident lawyer,2026-11-03
+24331208797,0,0.3333333333333333,0.0,0.0,4,car accident lawyer fresno,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,car accident lawyer chula vista,2026-11-03
+24331208797,0,0.6666666666666666,0.0,0.16666666666666666,9,car accident lawyer mission viejo,2026-11-03
+24331208797,1,0.25,84.0,0.0,8,car accident attorney woodland hills,2026-11-03
+24331208797,1,0.2857142857142857,83.11,0.14285714285714285,9,garden grove car accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,1,car accident lawyer costa mesa,2026-11-03
+24331208797,0,0.0,0.0,0.0,9,car accident lawyer,2026-11-04
+24331208797,0,0.14285714285714285,0.0,0.14285714285714285,21,car accident attorney,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,glendale car accident lawyer,2026-11-04
+24331208797,0,1.0,0.0,1.0,2,bakersfield car accident lawyer,2026-11-04
+24331208797,0,1.0,0.0,0.0,2,newport beach car accident lawyer,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,car accident lawyer anaheim,2026-11-04
+24331208797,0,0.0,0.0,0.0,1,car accident attorney irvine,2026-11-04
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,5,car accident lawyer irvine,2026-11-04
+24331208797,0,0.5,0.0,0.0,6,car accident lawyer riverside,2026-11-04
+24331208797,0,0.0,0.0,0.0,4,san diego car accident lawyer,2026-11-04
+24331208797,0,0.5,0.0,0.5,2,car accident lawyer chula vista,2026-11-04
+24331208797,0,0.7857142857142857,0.0,0.2857142857142857,25,car accident lawyer mission viejo,2026-11-04
+24331208797,0,1.0,0.0,1.0,1,garden grove car accident lawyer,2026-11-04
+24331208797,0,1.0,0.0,0.0,2,car accident lawyer costa mesa,2026-11-04
+24331208797,0,0.5454545454545454,0.0,0.09090909090909091,28,car accident lawyer,2026-11-05
+24331208797,0,0.125,0.0,0.125,10,car accident attorney,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,santa ana car accident attorney,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,bakersfield car accident lawyer,2026-11-05
+24331208797,0,1.0,0.0,0.0,3,newport beach car accident lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,3,car accident lawyer anaheim,2026-11-05
+24331208797,0,0.4,0.0,0.0,7,car accident attorney irvine,2026-11-05
+24331208797,0,1.0,0.0,1.0,4,car accident lawyer irvine,2026-11-05
+24331208797,0,0.6666666666666666,0.0,0.0,5,car accident lawyer riverside,2026-11-05
+24331208797,0,0.5,0.0,0.5,3,car accident lawyer torrance,2026-11-05
+24331208797,0,0.42857142857142855,0.0,0.07142857142857142,16,san diego car accident lawyer,2026-11-05
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,4,car accident lawyer fresno,2026-11-05
+24331208797,0,0.75,0.0,0.5,8,car accident lawyer mission viejo,2026-11-05
+24331208797,0,1.0,0.0,0.0,4,car accident attorney woodland hills,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,garden grove car accident lawyer,2026-11-05
+24331208797,0,1.0,0.0,0.0,2,truck accident lawyer glendale,2026-11-01
+24331208797,0,0.3333333333333333,0.0,0.0,4,stockton truck accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,1,beverly hills truck accident lawyer,2026-11-01
+24331208797,0,0.0,0.0,0.0,2,truck accident attorney,2026-11-02
+24331208797,0,0.8,0.0,0.4,8,los angeles truck accident lawyer,2026-11-02
+24331208797,0,0.5,0.0,0.0,2,stockton truck accident lawyer,2026-11-02
+24331208797,0,1.0,0.0,1.0,4,orange county truck accident lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,anaheim truck accident attorney,2026-11-02
+24331208797,0,0.0,0.0,0.0,7,beverly hills truck accident lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,2,los angeles truck accident lawyer,2026-11-03
+24331208797,0,0.0,0.0,0.0,7,stockton truck accident lawyer,2026-11-03
+24331208797,0,1.0,0.0,0.0,1,truck accident lawyer long beach,2026-11-03
+24331208797,0,0.05263157894736842,0.0,0.05263157894736842,20,orange county truck accident lawyer,2026-11-03
+24331208797,0,0.2,0.0,0.0,5,stockton truck accident lawyer,2026-11-04
+24331208797,0,0.0,0.0,0.0,8,orange county truck accident lawyer,2026-11-04
+24331208797,0,0.0,0.0,0.0,3,beverly hills truck accident lawyer,2026-11-04
+24331208797,0,0.5,0.0,0.0,3,truck accident attorney,2026-11-05
+24331208797,0,0.0,0.0,0.0,3,los angeles truck accident lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,riverside truck accident attorney,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,stockton truck accident lawyer,2026-11-05
+24331208797,0,0.0,0.0,0.0,1,truck accident lawyer san diego,2026-11-05
+24331208797,0,0.2,0.0,0.0,7,orange county truck accident lawyer,2026-11-05
+24331208797,0,0.8,0.0,0.0,7,orange county truck accident lawyer,2026-11-06
+24331208797,0,0.0,0.0,0.0,1,brain injury lawyer california,2026-11-01
+24331208797,0,0.0,0.0,0.0,4,brain injury lawyer,2026-11-02
+24331208797,0,0.0,0.0,0.0,1,brain injury lawyer los angeles,2026-11-02
+24331208797,0,0.8,0.0,0.0,8,brain injury lawyer,2026-11-03
+24331208797,0,0.6666666666666666,0.0,0.3333333333333333,8,brain injury lawyer los angeles,2026-11-03
+24331208797,0,1.0,0.0,1.0,4,brain injury lawyer california,2026-11-03
+24331208797,0,0.5,0.0,0.0,3,brain injury lawyer,2026-11-04
+24331208797,0,0.5,0.0,0.5,4,brain injury lawyer los angeles,2026-11-04
+24331208797,0,1.0,0.0,0.0,2,brain injury lawyer,2026-11-05
+24331208797,0,1.0,0.0,0.5,4,brain injury lawyer los angeles,2026-11-05

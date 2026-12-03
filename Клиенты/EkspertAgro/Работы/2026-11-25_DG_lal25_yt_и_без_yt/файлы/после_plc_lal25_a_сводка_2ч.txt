@@ -1,0 +1,64 @@
+=== Сводка изменений за 2 ч (с 2026-11-25 09:34, Варшава), клиент EkspertAgro ===
+
+[1] События сторожа:
+  2026-11-25T09:56:08  general_demand_gen / themes: ПАУЗА темп: за 31 мин расход +124.75 (≈ 121.59 за 30 мин) при 0 заявках (бюджет 300.00)  [расход дня 129.91 €, заявок 0]
+  2026-11-25T10:05:00  general_demand_gen / themes: ВМЕШАТЕЛЬСТВО (не сторож): бюджет 300.0 → 150.0; стратегия ставок / цель MAXIMIZE_CONVERSIONS → TARGET_CPA, tCPA 65  [расход дня 156.65 €, заявок 0]
+  (рутина: «без изменений» 0, ошибок чтения 0)
+
+[2] Изменения в кабинете (история изменений Google Ads):
+  2026-11-25 11:16:16  general_demand_gen / lal25_b: CAMPAIGN UPDATE  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: target_cpa.target_cpa_micros]
+  2026-11-25 11:16:05  general_demand_gen / lal25_a: CAMPAIGN UPDATE  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: target_cpa.target_cpa_micros]
+  2026-11-25 11:13:53  general_demand_gen / lal25_b: CAMPAIGN_BUDGET CREATE бюджет 0.00 → 150.00  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: amount_micros, delivery_method, explicitly_shared, id, name, resource_name]
+  2026-11-25 11:13:53  general_demand_gen / lal25_b: CAMPAIGN CREATE статус UNSPECIFIED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: advertising_channel_type, campaign_budget, contains_eu_political_advertising, demand_gen_c]
+  2026-11-25 11:12:38  general_demand_gen / lal25_a: CAMPAIGN_BUDGET CREATE бюджет 0.00 → 150.00  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: amount_micros, delivery_method, explicitly_shared, id, name, resource_name]
+  2026-11-25 11:12:38  general_demand_gen / lal25_a: CAMPAIGN CREATE статус UNSPECIFIED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: advertising_channel_type, campaign_budget, contains_eu_political_advertising, demand_gen_c]
+  2026-11-25 10:04:43  general_demand_gen / themes: CAMPAIGN_BUDGET UPDATE бюджет 300.00 → 150.00  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: amount_micros]
+  2026-11-25 10:04:20  general_demand_gen / themes: CAMPAIGN UPDATE  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: target_cpa.target_cpa_micros]
+  2026-11-25 09:56:10  general_demand_gen / themes: CAMPAIGN UPDATE статус ENABLED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  Прочие объекты (счётчики):
+    CAMPAIGN_CRITERION CREATE: 16  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    AD_GROUP_AD CREATE: 3  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    AD_GROUP CREATE: 2  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    AD_GROUP_CRITERION CREATE: 2  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    AD_GROUP UPDATE: 1  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+
+[3] Состояние сейчас:
+  ENABLED  general_demand_gen / inmarket: бюджет 300 €, расход сегодня 4.67 €, показы 855, клики 1
+  ENABLED  general_pmax / competitors: бюджет 300 €, расход сегодня 32.86 €, показы 1547, клики 101
+  ENABLED  general_pmax / in_market: бюджет 400 €, расход сегодня 1.91 €, показы 74, клики 4
+  ENABLED  general_search / brand: бюджет 100 €, расход сегодня 0.00 €, показы 1, клики 0
+  ENABLED  shop_pmax / garden_plants: бюджет 350 €, расход сегодня 2.64 €, показы 1202, клики 26
+  ENABLED  shop_search: бюджет 300 €, расход сегодня 55.59 €, показы 408, клики 12
+  ENABLED  shop_tail: бюджет 300 €, расход сегодня 35.60 €, показы 741, клики 14
+  PAUSED   general_demand_gen / themes: бюджет 150 €, расход сегодня 206.91 €, показы 5655, клики 103
+  ВНИМАНИЕ: на паузе, но с расходом сегодня (остановлены в течение дня): general_demand_gen / themes
+
+[4] Темп бюджета против плана месяца:
+  --- Ekspertagro - Теплицы Польша (кампании без фида Merchant Center) ---
+  план месяца (Ноябрь 26, строка «Ekspertagro - Теплицы Польша»): бюджет 6500, заявок 50, цена заявки 130
+  срез: расход по завершённым дням 1–24: 2386; сегодня на сейчас 246; заявок по стандарту (звонки Ringostat + формы Supabase, Google Ads) за месяц 19 (ещё 4 Google без кампании, по проектам не распределены); для сравнения основные конверсии Ads 26.0
+  расход: 2386 из 5200 по линейному плану на 24 дн. (46%) -> ОТСТАЁМ; недобор 2814
+  среднее в день: последние 3 дня 345, 7 дней 240; нужно в день на остаток (6 дн. с сегодня), чтобы выйти на 6500: 686
+  заявки: 19.0 из 50; нужная цена заявки на остаток = (6500 - 2386) / 31.0 = 133 (план 130)
+  --- Ekspertagro - Мерчант (кампании с фидом Merchant Center) ---
+  план месяца (Ноябрь 26, строка «Ekspertagro - Мерчант»): бюджет 4300, заявок 33, цена заявки 130
+  срез: расход по завершённым дням 1–24: 1509; сегодня на сейчас 94; заявок по стандарту (звонки Ringostat + формы Supabase, Google Ads) за месяц 13 (ещё 4 Google без кампании, по проектам не распределены); для сравнения основные конверсии Ads 12.0
+  расход: 1509 из 3440 по линейному плану на 24 дн. (44%) -> ОТСТАЁМ; недобор 1931
+  среднее в день: последние 3 дня 133, 7 дней 94; нужно в день на остаток (6 дн. с сегодня), чтобы выйти на 4300: 465
+  заявки: 13.0 из 33; нужная цена заявки на остаток = (4300 - 1509) / 20.0 = 140 (план 130)
+  --- Всего по аккаунту ---
+  расход по завершённым дням 1–24: 3894 из 10800 плана месяца (сумма проектов)
+  упирается ли в бюджет (7 дн., Search):
+    general_search / brand: дневной бюджет 100, доля показов 100%, потеряно по бюджету 0%, по рейтингу 0% (средневзвешено по расходу)
+    сумма дневных бюджетов Search: 100/день -> потолок на месяц ~3040 (Google тратит до 2x в день, но не больше 30,4x дневного бюджета за месяц)
+    Если «потеряно по бюджету» ~0, повышение бюджета расход не поднимет: тормозят ставки, рейтинг, охват.
+  плашки статуса и упор в бюджет (14 дн.; «ограничено бюджетом» = BUDGET_CONSTRAINED из API):
+    shop_search: статус LEARNING, причины: обучение стратегии; бюджет 300, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 2, макс. расход 85 (28%)
+    shop_tail: статус ELIGIBLE, причины: -; бюджет 300, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 8, макс. расход 183 (61%)
+    shop_pmax / garden_plants: статус ELIGIBLE, причины: -; бюджет 350, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 6, макс. расход 94 (27%)
+    general_pmax / in_market: статус ELIGIBLE, причины: -; бюджет 400, рекомендация по бюджету ЕСТЬ, дней ≥ 90% бюджета 0 из 6, макс. расход 241 (60%)  <-- БЮДЖЕТ
+    general_demand_gen / inmarket: статус LEARNING, причины: обучение стратегии; бюджет 300, рекомендация по бюджету нет, дней ≥ 90% бюджета 1 из 1, макс. расход 396 (132%)
+    general_search / brand: статус LEARNING, причины: обучение стратегии; бюджет 100, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 1, макс. расход 1 (1%)
+    general_pmax / competitors: статус LEARNING, причины: обучение стратегии; бюджет 300, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 2, макс. расход 60 (20%)
+
+Это чтение. Что значимо — внести в Журнал_изменений/Решения и в задачи.

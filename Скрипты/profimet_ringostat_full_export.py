@@ -27,12 +27,19 @@ def last9(x):
     return d[-9:] if len(d) >= 9 else ""
 
 
-def fetch(d0):
+def fetch(d0, fields=FIELDS, d1=None):
+    """Звонки всех направлений с d0 по d1 (по умолчанию по сегодня). `fields` должны включать поля из FIELDS, кроме n_alias и unique_call;
+    если API не знает хотя бы одно имя поля, он отвечает текстом об ошибке вместо списка (2026-11-30) - тогда исключение с этим текстом."""
+    to = f"{d1} 23:59:59" if d1 else pd.Timestamp.now().strftime("%Y-%m-%d 23:59:59")
     r = requests.get("https://api.ringostat.net/calls/list",
-                     params={"export_type": "json", "from": f"{d0} 00:00:00", "to": pd.Timestamp.now().strftime("%Y-%m-%d 23:59:59"), "fields": FIELDS},
+                     params={"export_type": "json", "from": f"{d0} 00:00:00", "to": to, "fields": fields},
                      headers={"Auth-key": AUTH_KEY, "Content-Type": "application/json; charset=utf-8"}, timeout=600)
     r.raise_for_status()
-    df = pd.DataFrame(r.json())
+    try:
+        data = r.json()
+    except ValueError:
+        raise RuntimeError(f"Ringostat вернул не JSON: {r.text[:200]}")
+    df = pd.DataFrame(data)
     for c in ("utm_source", "utm_medium", "utm_campaign", "pool_name"):
         df[c] = df[c].fillna("")
     df["ts"] = pd.to_datetime(df["calldate"], errors="coerce", utc=True)

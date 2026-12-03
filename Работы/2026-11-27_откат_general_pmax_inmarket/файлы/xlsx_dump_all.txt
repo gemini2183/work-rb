@@ -1,0 +1,242 @@
+
+######## 24479597485_20261123_1001.xlsx
+=== [Кампания] 26 rows
+Параметр | Значение
+Название | general_pmax / in-market
+ID | 24479597485
+Статус | ENABLED
+Статус показа | SERVING
+Стратегия ставок | MAXIMIZE_CONVERSIONS
+Дневной бюджет | 200
+Поиск Google | True
+Поисковые партнёры | True
+Контекстно-медийная сеть | True
+Гео: режим включения | PRESENCE_OR_INTEREST
+Гео: режим исключения | PRESENCE
+Шаблон отслеживания | 
+Язык | languageConstants/1000
+Язык | languageConstants/1030
+Гео | Poland
+Устройство: корректировка ставки | DESKTOP: нет
+Устройство: корректировка ставки | MOBILE: нет
+Устройство: корректировка ставки | TABLET: нет
+Устройство: корректировка ставки | CONNECTED_TV: нет
+Расписание | MONDAY 8–18 ч
+Расписание | TUESDAY 8–18 ч
+Расписание | WEDNESDAY 8–18 ч
+Расписание | THURSDAY 8–18 ч
+Расписание | FRIDAY 8–18 ч
+Расписание | SATURDAY 9–16 ч
+=== [Цели конверсий] 15 rows
+Категория | Источник | В основных (biddable)
+ADD_TO_CART | WEBSITE | нет
+CONTACT | WEBSITE | ДА
+PHONE_CALL_LEAD | CALL_FROM_ADS | ДА
+PHONE_CALL_LEAD | WEBSITE | ДА
+PURCHASE | WEBSITE | нет
+SUBMIT_LEAD_FORM | WEBSITE | ДА
+Уровень целей: CAMPAIGN |  | 
+Действия аккаунта (включённые) | Категория | Источник / тип
+form_submit_web | SUBMIT_LEAD_FORM | WEBSITE / WEBPAGE
+addToCart_web | ADD_TO_CART | WEBSITE / WEBPAGE
+Ringostat_calls | PHONE_CALL_LEAD | WEBSITE / GOOGLE_ANALYTICS_4_CUSTOM
+Клик по номеру | CONTACT | WEBSITE / WEBPAGE
+Calls from ads | PHONE_CALL_LEAD | CALL_FROM_ADS / AD_CALL
+PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | PURCHASE | WEBSITE / UPLOAD_CLICKS
+=== [Группы и ключи] 1 rows
+Группа | Статус группы | Ставка группы $ | Ключ | Соответствие | Тип | Статус ключа | Одобрение | Ставка ключа $ | Оценка качества
+=== [Минусы] 8 rows
+Минус-слово | Соответствие | Откуда
+profi met | PHRASE | кампания
+profimet | PHRASE | кампания
+profimetpl | PHRASE | кампания
+mocna szklarnia | EXACT | кампания
+mocna szklarnia pl | EXACT | кампания
+mocnaszklarnia | EXACT | кампания
+mocnaszklarnia pl | EXACT | кампания
+=== [Объявления] 1 rows
+ | Группа | ID | Статус | Одобрение | Поле | Текст | Знаков | Закрепление
+=== [Быстрые ссылки] 7 rows
+Уровень | Группа | Текст ссылки | Описание 1 | Описание 2 | Страница | Якорь | Статус | Primary | ID ассета
+кампания |  | Wszystkie rozmiary | Od kompaktowych do profesjonalnych | Szybka wysyłka z magazynu | https://ekspertagro.pl/#bs1 | #bs1 | ENABLED | ELIGIBLE | 315545297514
+кампания |  | Oszczędność przy zakupie | Rabat od 100 zł na 2+ sztuki | Montaż z rabatem 20% | https://ekspertagro.pl/#bs2 | #bs2 | ENABLED | ELIGIBLE | 315545297517
+кампания |  | Pomoc w wyborze szklarni | Ekspert-ogrodnik odpowie na pytania | Pomożemy wybrać idealny rozmiar | https://ekspertagro.pl/#bs3 | #bs3 | ENABLED | ELIGIBLE | 315545297520
+кампания |  | Szybka dostawa | Darmowa dostawa za 5-10 dni | Wysyłka w całej Polsce | https://ekspertagro.pl/#bs4 | #bs4 | ENABLED | ELIGIBLE | 315545297523
+кампания |  | Sprawdzony producent | Własna produkcja od 2008 roku | Eksport do 7 krajów Europy | https://ekspertagro.pl/#bs5 | #bs5 | ENABLED | ELIGIBLE | 315545297526
+кампания |  | Wygodna płatność | Płatność za pobraniem towaru | Bez wymaganej przedpłaty | https://ekspertagro.pl/#bs6 | #bs6 | ENABLED | ELIGIBLE | 315545297529
+=== [Callouts и ассеты] 12 rows
+Уровень | Тип | Текст / значение | Статус | Primary | ID ассета
+кампания | BUSINESS_NAME |  | ENABLED | ELIGIBLE | 314556660604
+кампания | CALL | +48-172-508-541 | PAUSED | PAUSED | 426265129071
+кампания | CALL | +48-222-572-372 | ENABLED | ELIGIBLE | 440002089836
+кампания | CALLOUT | Najlepsza termoizolacja | ENABLED | ELIGIBLE | 315426059837
+кампания | CALLOUT | Ochrona przed UV | ENABLED | ELIGIBLE | 315426059834
+кампания | CALLOUT | Pełny zestaw montażowy | ENABLED | ELIGIBLE | 315426059843
+кампания | CALLOUT | Trwałość 15+ lat | ENABLED | ELIGIBLE | 315426059831
+кампания | CALLOUT | Wytrzymuje grad i śnieg | ENABLED | ELIGIBLE | 315426059840
+кампания | PRICE |  | ENABLED | ELIGIBLE | 315701787953
+кампания | PROMOTION |  | ENABLED | ELIGIBLE | 315547243524
+кампания | STRUCTURED_SNIPPET | Typy: Szklarnie 3x4 m, Szklarnie 3x6 m, Mini-szklarnie, Wzmocniona konstrukcja | ENABLED | ELIGIBLE | 315776994688
+=== [Картинки] 1 rows
+Группа | Имя файла | Размер | Статус | Primary | ID ассета | Ссылка на файл
+
+######## 24479597485_20261123_1144.xlsx
+=== [Кампания] 26 rows
+Параметр | Значение
+Название | general_pmax / in-market
+ID | 24479597485
+Статус | ENABLED
+Статус показа | SERVING
+Стратегия ставок | MAXIMIZE_CONVERSIONS
+Дневной бюджет | 200
+Поиск Google | True
+Поисковые партнёры | True
+Контекстно-медийная сеть | True
+Гео: режим включения | PRESENCE_OR_INTEREST
+Гео: режим исключения | PRESENCE
+Шаблон отслеживания | 
+Язык | languageConstants/1000
+Язык | languageConstants/1030
+Гео | Poland
+Устройство: корректировка ставки | DESKTOP: нет
+Устройство: корректировка ставки | MOBILE: нет
+Устройство: корректировка ставки | TABLET: нет
+Устройство: корректировка ставки | CONNECTED_TV: нет
+Расписание | MONDAY 8–18 ч
+Расписание | TUESDAY 8–18 ч
+Расписание | WEDNESDAY 8–18 ч
+Расписание | THURSDAY 8–18 ч
+Расписание | FRIDAY 8–18 ч
+Расписание | SATURDAY 9–16 ч
+=== [Цели конверсий] 15 rows
+Категория | Источник | В основных (biddable)
+ADD_TO_CART | WEBSITE | нет
+CONTACT | WEBSITE | ДА
+PHONE_CALL_LEAD | CALL_FROM_ADS | ДА
+PHONE_CALL_LEAD | WEBSITE | ДА
+PURCHASE | WEBSITE | нет
+SUBMIT_LEAD_FORM | WEBSITE | ДА
+Уровень целей: CAMPAIGN |  | 
+Действия аккаунта (включённые) | Категория | Источник / тип
+form_submit_web | SUBMIT_LEAD_FORM | WEBSITE / WEBPAGE
+addToCart_web | ADD_TO_CART | WEBSITE / WEBPAGE
+Ringostat_calls | PHONE_CALL_LEAD | WEBSITE / GOOGLE_ANALYTICS_4_CUSTOM
+Клик по номеру | CONTACT | WEBSITE / WEBPAGE
+Calls from ads | PHONE_CALL_LEAD | CALL_FROM_ADS / AD_CALL
+PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | PURCHASE | WEBSITE / UPLOAD_CLICKS
+=== [Группы и ключи] 1 rows
+Группа | Статус группы | Ставка группы $ | Ключ | Соответствие | Тип | Статус ключа | Одобрение | Ставка ключа $ | Оценка качества
+=== [Минусы] 8 rows
+Минус-слово | Соответствие | Откуда
+profi met | PHRASE | кампания
+profimet | PHRASE | кампания
+profimetpl | PHRASE | кампания
+mocna szklarnia | EXACT | кампания
+mocna szklarnia pl | EXACT | кампания
+mocnaszklarnia | EXACT | кампания
+mocnaszklarnia pl | EXACT | кампания
+=== [Объявления] 1 rows
+ | Группа | ID | Статус | Одобрение | Поле | Текст | Знаков | Закрепление
+=== [Быстрые ссылки] 7 rows
+Уровень | Группа | Текст ссылки | Описание 1 | Описание 2 | Страница | Якорь | Статус | Primary | ID ассета
+кампания |  | Wszystkie rozmiary | Od kompaktowych do profesjonalnych | Szybka wysyłka z magazynu | https://ekspertagro.pl/#bs1 | #bs1 | ENABLED | ELIGIBLE | 315545297514
+кампания |  | Oszczędność przy zakupie | Rabat od 100 zł na 2+ sztuki | Montaż z rabatem 20% | https://ekspertagro.pl/#bs2 | #bs2 | ENABLED | ELIGIBLE | 315545297517
+кампания |  | Pomoc w wyborze szklarni | Ekspert-ogrodnik odpowie na pytania | Pomożemy wybrać idealny rozmiar | https://ekspertagro.pl/#bs3 | #bs3 | ENABLED | ELIGIBLE | 315545297520
+кампания |  | Szybka dostawa | Darmowa dostawa za 5-10 dni | Wysyłka w całej Polsce | https://ekspertagro.pl/#bs4 | #bs4 | ENABLED | ELIGIBLE | 315545297523
+кампания |  | Sprawdzony producent | Własna produkcja od 2008 roku | Eksport do 7 krajów Europy | https://ekspertagro.pl/#bs5 | #bs5 | ENABLED | ELIGIBLE | 315545297526
+кампания |  | Wygodna płatność | Płatność za pobraniem towaru | Bez wymaganej przedpłaty | https://ekspertagro.pl/#bs6 | #bs6 | ENABLED | ELIGIBLE | 315545297529
+=== [Callouts и ассеты] 12 rows
+Уровень | Тип | Текст / значение | Статус | Primary | ID ассета
+кампания | BUSINESS_NAME |  | ENABLED | ELIGIBLE | 314556660604
+кампания | CALL | +48-172-508-541 | PAUSED | PAUSED | 426265129071
+кампания | CALL | +48-222-572-372 | ENABLED | ELIGIBLE | 440002089836
+кампания | CALLOUT | Najlepsza termoizolacja | ENABLED | ELIGIBLE | 315426059837
+кампания | CALLOUT | Ochrona przed UV | ENABLED | ELIGIBLE | 315426059834
+кампания | CALLOUT | Pełny zestaw montażowy | ENABLED | ELIGIBLE | 315426059843
+кампания | CALLOUT | Trwałość 15+ lat | ENABLED | ELIGIBLE | 315426059831
+кампания | CALLOUT | Wytrzymuje grad i śnieg | ENABLED | ELIGIBLE | 315426059840
+кампания | PRICE |  | ENABLED | ELIGIBLE | 315701787953
+кампания | PROMOTION |  | ENABLED | ELIGIBLE | 315547243524
+кампания | STRUCTURED_SNIPPET | Typy: Szklarnie 3x4 m, Szklarnie 3x6 m, Mini-szklarnie, Wzmocniona konstrukcja | ENABLED | ELIGIBLE | 315776994688
+=== [Картинки] 1 rows
+Группа | Имя файла | Размер | Статус | Primary | ID ассета | Ссылка на файл
+
+######## 24479597485_20261127_0953.xlsx
+=== [Кампания] 26 rows
+Параметр | Значение
+Название | general_pmax / in_market
+ID | 24479597485
+Статус | PAUSED
+Статус показа | SERVING
+Стратегия ставок | MAXIMIZE_CONVERSIONS
+Дневной бюджет | 150
+Поиск Google | True
+Поисковые партнёры | True
+Контекстно-медийная сеть | True
+Гео: режим включения | PRESENCE_OR_INTEREST
+Гео: режим исключения | PRESENCE
+Шаблон отслеживания | 
+Язык | languageConstants/1000
+Язык | languageConstants/1030
+Гео | Poland
+Устройство: корректировка ставки | DESKTOP: нет
+Устройство: корректировка ставки | MOBILE: нет
+Устройство: корректировка ставки | TABLET: нет
+Устройство: корректировка ставки | CONNECTED_TV: нет
+Расписание | MONDAY 8–18 ч
+Расписание | TUESDAY 8–18 ч
+Расписание | WEDNESDAY 8–18 ч
+Расписание | THURSDAY 8–18 ч
+Расписание | FRIDAY 8–18 ч
+Расписание | SATURDAY 9–16 ч
+=== [Цели конверсий] 15 rows
+Категория | Источник | В основных (biddable)
+ADD_TO_CART | WEBSITE | нет
+CONTACT | WEBSITE | ДА
+PHONE_CALL_LEAD | CALL_FROM_ADS | ДА
+PHONE_CALL_LEAD | WEBSITE | ДА
+PURCHASE | WEBSITE | нет
+SUBMIT_LEAD_FORM | WEBSITE | ДА
+Уровень целей: CAMPAIGN |  | 
+Действия аккаунта (включённые) | Категория | Источник / тип
+form_submit_web | SUBMIT_LEAD_FORM | WEBSITE / WEBPAGE
+addToCart_web | ADD_TO_CART | WEBSITE / WEBPAGE
+Ringostat_calls | PHONE_CALL_LEAD | WEBSITE / GOOGLE_ANALYTICS_4_CUSTOM
+Клик по номеру | CONTACT | WEBSITE / WEBPAGE
+Calls from ads | PHONE_CALL_LEAD | CALL_FROM_ADS / AD_CALL
+PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | PURCHASE | WEBSITE / UPLOAD_CLICKS
+=== [Группы и ключи] 1 rows
+Группа | Статус группы | Ставка группы $ | Ключ | Соответствие | Тип | Статус ключа | Одобрение | Ставка ключа $ | Оценка качества
+=== [Минусы] 8 rows
+Минус-слово | Соответствие | Откуда
+profi met | PHRASE | кампания
+profimet | PHRASE | кампания
+profimetpl | PHRASE | кампания
+mocna szklarnia | EXACT | кампания
+mocna szklarnia pl | EXACT | кампания
+mocnaszklarnia | EXACT | кампания
+mocnaszklarnia pl | EXACT | кампания
+=== [Объявления] 1 rows
+ | Группа | ID | Статус | Одобрение | Поле | Текст | Знаков | Закрепление
+=== [Быстрые ссылки] 7 rows
+Уровень | Группа | Текст ссылки | Описание 1 | Описание 2 | Страница | Якорь | Статус | Primary | ID ассета
+кампания |  | Wszystkie rozmiary | Od kompaktowych do profesjonalnych | Szybka wysyłka z magazynu | https://ekspertagro.pl/#bs1 | #bs1 | ENABLED | ELIGIBLE | 315545297514
+кампания |  | Pomoc w wyborze szklarni | Ekspert-ogrodnik odpowie na pytania | Pomożemy wybrać idealny rozmiar | https://ekspertagro.pl/#bs3 | #bs3 | ENABLED | ELIGIBLE | 315545297520
+кампания |  | Sprawdzony producent | Własna produkcja od 2008 roku | Eksport do 7 krajów Europy | https://ekspertagro.pl/#bs5 | #bs5 | ENABLED | ELIGIBLE | 315545297526
+кампания |  | Wygodna płatność | Płatność za pobraniem towaru | Bez wymaganej przedpłaty | https://ekspertagro.pl/#bs6 | #bs6 | ENABLED | ELIGIBLE | 315545297529
+кампания |  | Szybka dostawa | Darmowa dostawa w 3–7 dni | Wysyłka w całej Polsce | https://ekspertagro.pl/#bs4 | #bs4 | ENABLED | ELIGIBLE | 442204663075
+кампания |  | Oszczędność przy zakupie | Rabat od 100 zł na 2+ sztuki | 4 prezenty gratis przy zamówieniu | https://ekspertagro.pl/#bs2 | #bs2 | ENABLED | ELIGIBLE | 442204682812
+=== [Callouts и ассеты] 11 rows
+Уровень | Тип | Текст / значение | Статус | Primary | ID ассета
+кампания | BUSINESS_NAME |  | ENABLED | ELIGIBLE | 314556660604
+кампания | CALL | +48-172-508-541 | PAUSED | PAUSED | 426265129071
+кампания | CALL | +48-222-572-372 | ENABLED | ELIGIBLE | 440002089836
+кампания | CALLOUT | 4 prezenty gratis | ENABLED | ELIGIBLE | 442204659379
+кампания | CALLOUT | Najlepsza termoizolacja | ENABLED | ELIGIBLE | 315426059837
+кампания | CALLOUT | Ochrona przed UV | ENABLED | ELIGIBLE | 315426059834
+кампания | CALLOUT | Poliwęglan 6 mm na zimę | ENABLED | ELIGIBLE | 442279464942
+кампания | CALLOUT | Trwałość 15+ lat | ENABLED | ELIGIBLE | 315426059831
+кампания | PRICE |  | ENABLED | ELIGIBLE | 315701787953
+кампания | STRUCTURED_SNIPPET | Typy: Szklarnie 3x4 m, Szklarnie 3x6 m, Mini-szklarnie, Wzmocniona konstrukcja | ENABLED | ELIGIBLE | 315776994688
+=== [Картинки] 1 rows
+Группа | Имя файла | Размер | Статус | Primary | ID ассета | Ссылка на файл

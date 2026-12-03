@@ -5,7 +5,7 @@ cieplarnie z poliwęglanu,cieplarnie z poliwęglanu,BROAD,PAUSED
 cieplarnie z poliwęglanu,cieplarnie z poliwęglanu,PHRASE,ENABLED
 cieplarnie z poliwęglanu,szklarnia,BROAD,ENABLED
 cieplarnie z poliwęglanu,szklarnie,BROAD,ENABLED
-mala szklarnia z poliweglanu,mala szklarnia z poliweglanu,BROAD,ENABLED
+mala szklarnia z poliweglanu,mala szklarnia z poliweglanu,BROAD,PAUSED
 mala szklarnia z poliweglanu,mala szklarnia z poliweglanu,PHRASE,ENABLED
 mala szklarnia z poliweglanu,szklarnie z poliwęglanu,EXACT,ENABLED
 namioty z poliwęglanu,namioty poliwęglanowe,PHRASE,ENABLED
@@ -43,18 +43,18 @@ tunele z poliwęglanu,tunele poliwęglanowe,PHRASE,ENABLED
 tunele z poliwęglanu,tunele poliwęglanowe,BROAD,PAUSED
 tunele z poliwęglanu,tunele z poliwęglanu,BROAD,PAUSED
 tunele z poliwęglanu,tunele z poliwęglanu,PHRASE,ENABLED
-wymiary | poliwęglan 2 5х4,szklarnia z poliwęglanu 2 5x4m,BROAD,ENABLED
+wymiary | poliwęglan 2 5х4,szklarnia z poliwęglanu 2 5x4m,BROAD,PAUSED
 wymiary | poliwęglan 2 5х4,szklarnia z poliwęglanu 2 5x4m,PHRASE,ENABLED
-wymiary | poliwęglan 2 5х4,szklarnie poliwęglanowe 2 5x4,BROAD,ENABLED
+wymiary | poliwęglan 2 5х4,szklarnie poliwęglanowe 2 5x4,BROAD,PAUSED
 wymiary | poliwęglan 2 5х4,szklarnie poliwęglanowe 2 5x4,PHRASE,ENABLED
 wymiary | poliwęglan 2 5х4,szklarnie z poliwęglanu,EXACT,ENABLED
-wymiary | poliwęglan 2 5х4,szklarnie z poliwęglanu 2 5x4,BROAD,ENABLED
+wymiary | poliwęglan 2 5х4,szklarnie z poliwęglanu 2 5x4,BROAD,PAUSED
 wymiary | poliwęglan 2 5х4,szklarnie z poliwęglanu 2 5x4,PHRASE,ENABLED
-wymiary | poliwęglan 2 5х4,szklarnie z poliwęglanu 2 5x4 producent,BROAD,ENABLED
+wymiary | poliwęglan 2 5х4,szklarnie z poliwęglanu 2 5x4 producent,BROAD,PAUSED
 wymiary | poliwęglan 2 5х4,szklarnie z poliwęglanu 2 5x4 producent,PHRASE,ENABLED
-wymiary | poliwęglan 2 5х4,tunele z poliwęglanu 2 5x4,BROAD,ENABLED
+wymiary | poliwęglan 2 5х4,tunele z poliwęglanu 2 5x4,BROAD,PAUSED
 wymiary | poliwęglan 2 5х4,tunele z poliwęglanu 2 5x4,PHRASE,ENABLED
-wymiary | poliwęglan 2 5х4,tunele z poliwęglanu 2 5x4m,BROAD,ENABLED
+wymiary | poliwęglan 2 5х4,tunele z poliwęglanu 2 5x4m,BROAD,PAUSED
 wymiary | poliwęglan 2 5х4,tunele z poliwęglanu 2 5x4m,PHRASE,ENABLED
 wymiary | poliwęglan 2х3,szklarnia z poliwęglanu 2x3m,PHRASE,REMOVED
 wymiary | poliwęglan 2х3,szklarnie poliwęglanowe 2x3,PHRASE,PAUSED
@@ -70,7 +70,7 @@ wymiary | poliwęglan 2х3,tunele z poliwęglanu 2x3,BROAD,REMOVED
 wymiary | poliwęglan 2х3,tunele z poliwęglanu 2x3m,PHRASE,PAUSED
 wymiary | poliwęglan 2х3,tunele z poliwęglanu 2x3m,BROAD,PAUSED
 wymiary | poliwęglan 2х4,szklarnia z poliwęglanu 2x4m,PHRASE,ENABLED
-wymiary | poliwęglan 2х4,szklarnia z poliwęglanu 2x4m,BROAD,ENABLED
+wymiary | poliwęglan 2х4,szklarnia z poliwęglanu 2x4m,BROAD,PAUSED
 wymiary | poliwęglan 2х4,szklarnie poliwęglanowe 2x4,PHRASE,ENABLED
 wymiary | poliwęglan 2х4,szklarnie poliwęglanowe 2x4,BROAD,PAUSED
 wymiary | poliwęglan 2х4,szklarnie z poliwęglanu 2x4,BROAD,PAUSED
@@ -80,7 +80,7 @@ wymiary | poliwęglan 2х4,szklarnie z poliwęglanu 2x4 producent,BROAD,PAUSED
 wymiary | poliwęglan 2х4,szklarnie z poliwęglanu 2x4 z montażem,PHRASE,PAUSED
 wymiary | poliwęglan 2х4,szklarnie z poliwęglanu 2x4 z montażem,BROAD,PAUSED
 wymiary | poliwęglan 2х4,tunele z poliwęglanu 2x4,PHRASE,ENABLED
-wymiary | poliwęglan 2х4,tunele z poliwęglanu 2x4,BROAD,ENABLED
+wymiary | poliwęglan 2х4,tunele z poliwęglanu 2x4,BROAD,PAUSED
 wymiary | poliwęglan 2х4,tunele z poliwęglanu 2x4m,PHRASE,ENABLED
 wymiary | poliwęglan 2х4,tunele z poliwęglanu 2x4m,BROAD,PAUSED
 wymiary | poliwęglan 3х2,szklarnia z poliwęglanu 3x2m,PHRASE,ENABLED
@@ -88,7 +88,7 @@ wymiary | poliwęglan 3х2,szklarnia z poliwęglanu 3x2m,BROAD,PAUSED
 wymiary | poliwęglan 3х2,szklarnie poliwęglanowe 3x2,PHRASE,PAUSED
 wymiary | poliwęglan 3х2,szklarnie poliwęglanowe 3x2,BROAD,PAUSED
 wymiary | poliwęglan 3х2,szklarnie z poliwęglanu 3x2,PHRASE,ENABLED
-wymiary | poliwęglan 3х2,szklarnie z poliwęglanu 3x2,BROAD,ENABLED
+wymiary | poliwęglan 3х2,szklarnie z poliwęglanu 3x2,BROAD,PAUSED
 wymiary | poliwęglan 3х2,szklarnie z poliwęglanu 3x2 producent,PHRASE,ENABLED
 wymiary | poliwęglan 3х2,szklarnie z poliwęglanu 3x2 producent,BROAD,PAUSED
 wymiary | poliwęglan 3х2,szklarnie z poliwęglanu 3x2 z montażem,PHRASE,PAUSED
@@ -108,7 +108,7 @@ wymiary | poliwęglan 3х4,szklarnie z poliwęglanu 3x4 producent,BROAD,REMOVED
 wymiary | poliwęglan 3х4,szklarnie z poliwęglanu 3x4 z montażem,PHRASE,PAUSED
 wymiary | poliwęglan 3х4,szklarnie z poliwęglanu 3x4 z montażem,BROAD,PAUSED
 wymiary | poliwęglan 3х4,tunele z poliwęglanu 3x4,PHRASE,ENABLED
-wymiary | poliwęglan 3х4,tunele z poliwęglanu 3x4,BROAD,ENABLED
+wymiary | poliwęglan 3х4,tunele z poliwęglanu 3x4,BROAD,PAUSED
 wymiary | poliwęglan 3х4,tunele z poliwęglanu 3x4m,PHRASE,ENABLED
 wymiary | poliwęglan 3х4,tunele z poliwęglanu 3x4m,BROAD,PAUSED
 wymiary | poliwęglan 3х6,6x3,BROAD,ENABLED
@@ -146,7 +146,7 @@ wymiary | poliwęglan 4х6,mocna szklarnia pl,BROAD,ENABLED
 wymiary | poliwęglan 4х6,mocnaszklarnia,BROAD,ENABLED
 wymiary | poliwęglan 4х6,mocnaszklarniapl,BROAD,ENABLED
 wymiary | poliwęglan 4х6,szklarnia z poliwęglanu 4x6m,PHRASE,ENABLED
-wymiary | poliwęglan 4х6,szklarnia z poliwęglanu 4x6m,BROAD,ENABLED
+wymiary | poliwęglan 4х6,szklarnia z poliwęglanu 4x6m,BROAD,PAUSED
 wymiary | poliwęglan 4х6,szklarnie poliwęglanowe 4x6,PHRASE,ENABLED
 wymiary | poliwęglan 4х6,szklarnie poliwęglanowe 4x6,BROAD,PAUSED
 wymiary | poliwęglan 4х6,szklarnie z poliwęglanu 4x6,PHRASE,ENABLED
@@ -160,7 +160,7 @@ wymiary | poliwęglan 4х6,tunele z poliwęglanu 4x6,PHRASE,ENABLED
 wymiary | poliwęglan 4х6,tunele z poliwęglanu 4x6m,PHRASE,ENABLED
 wymiary | poliwęglan 4х6,tunele z poliwęglanu 4x6m,BROAD,PAUSED
 wymiary | poliwęglan 4х8,szklarnia z poliwęglanu 4x8m,PHRASE,ENABLED
-wymiary | poliwęglan 4х8,szklarnia z poliwęglanu 4x8m,BROAD,ENABLED
+wymiary | poliwęglan 4х8,szklarnia z poliwęglanu 4x8m,BROAD,PAUSED
 wymiary | poliwęglan 4х8,szklarnie poliwęglanowe 4x8,PHRASE,ENABLED
 wymiary | poliwęglan 4х8,szklarnie poliwęglanowe 4x8,BROAD,PAUSED
 wymiary | poliwęglan 4х8,szklarnie z poliwęglanu 4x8,PHRASE,ENABLED

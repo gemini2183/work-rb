@@ -1,0 +1,17 @@
+{
+ "plan": {
+  "campaign": "general_demand_gen / inmarket",
+  "pause_groups": [
+   "inmarket_g1"
+  ]
+ },
+ "groups": {
+  "inmarket_g1": {
+   "rn": "customers/8826134558/adGroups/206060336287",
+   "bid": 0.01,
+   "tcpa": 0.0,
+   "status": "ENABLED"
+  }
+ },
+ "keywords": {}
+}

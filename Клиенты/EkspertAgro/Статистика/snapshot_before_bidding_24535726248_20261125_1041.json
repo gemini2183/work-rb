@@ -1,0 +1,7 @@
+{
+ "name": "general_demand_gen / inmarket",
+ "status": "ENABLED",
+ "strategy": "TARGET_CPA",
+ "target_cpa": 70.0,
+ "cpc_ceiling": 0.0
+}

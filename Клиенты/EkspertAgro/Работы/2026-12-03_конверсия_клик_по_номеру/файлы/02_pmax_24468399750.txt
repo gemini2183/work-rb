@@ -1,0 +1,89 @@
+=== PMax 24468399750: 2026-11-12 — 2026-12-02 ===
+
+[1] Сеть × день:
+дата       сеть             показы  клики   расход  конв.  zł/конв.
+2026-11-17 SEARCH              289      5     6.20    0.0         —
+2026-11-17 SEARCH_PARTNERS        2      0     0.00    0.0         —
+2026-11-18 SEARCH             1614     33    62.85    0.0         —
+2026-11-18 SEARCH_PARTNERS       21      0     0.00    0.0         —
+2026-11-18 YOUTUBE             208      4     0.46    0.0         —
+2026-11-19 SEARCH             1429     30    73.21    0.0         —
+2026-11-19 SEARCH_PARTNERS       21      0     0.00    0.0         —
+2026-11-19 YOUTUBE            3392     78    20.95    0.0         —
+2026-11-20 SEARCH              718     12    10.21    1.0        10
+2026-11-20 SEARCH_PARTNERS       15      0     0.00    0.0         —
+2026-11-20 YOUTUBE             808     46     9.97    0.0         —
+2026-11-23 SEARCH              549     12     9.61    0.0         —
+2026-11-23 SEARCH_PARTNERS       15      0     0.00    0.0         —
+2026-11-23 YOUTUBE             484     32     2.84    0.0         —
+2026-11-24 SEARCH              341     10     6.94    1.0         7
+2026-11-24 SEARCH_PARTNERS        4      0     0.00    0.0         —
+2026-11-24 YOUTUBE             633     30     2.61    0.0         —
+2026-11-25 SEARCH              644      8     6.44    0.0         —
+2026-11-25 SEARCH_PARTNERS       21      0     0.00    0.0         —
+2026-11-25 YOUTUBE            3986    124    12.67    1.0        13
+2026-11-26 SEARCH              588      7     6.88    0.0         —
+2026-11-26 SEARCH_PARTNERS        2      0     0.00    0.0         —
+2026-11-26 YOUTUBE             207     11     1.30    0.0         —
+2026-11-27 SEARCH              899     17    26.07    0.0         —
+2026-11-27 SEARCH_PARTNERS        9      0     0.00    0.0         —
+2026-11-27 YOUTUBE             479     14     1.43    0.0         —
+2026-11-30 SEARCH              469     10     7.68    0.0         —
+2026-11-30 SEARCH_PARTNERS       15      0     0.00    0.0         —
+2026-12-01 CONTENT             257      6     2.40    0.0         —
+2026-12-01 SEARCH              287     10     7.39    0.0         —
+2026-12-01 SEARCH_PARTNERS        1      0     0.00    0.0         —
+2026-12-01 YOUTUBE             176      8     1.56    0.0         —
+2026-12-02 CONTENT             573      7     4.45    0.0         —
+2026-12-02 SEARCH              559     12    14.13    0.0         —
+2026-12-02 SEARCH_PARTNERS        4      0     0.00    0.0         —
+2026-12-02 YOUTUBE             951     37     4.57    0.0         —
+  (сохранено: ..\Клиенты\EkspertAgro\Работы\2026-12-03_конверсия_клик_по_номеру\файлы\pmax_24468399750_network_by_day_2026-11-12_2026-12-02.csv)
+
+[2] Площадки (показы):
+  показов всего по дням: 2026-11-18: 98, 2026-11-19: 793, 2026-11-20: 258, 2026-11-23: 151, 2026-11-24: 126, 2026-11-25: 786, 2026-11-26: 37, 2026-11-27: 134, 2026-11-30: 15, 2026-12-01: 297, 2026-12-02: 731
+  # тип             показы   доля  площадка (по дням: 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02)
+  1 GOOGLE_PRODUCTS    2382  69.5%  Google Owned & Operated  [93, 772, 236, 127, 111, 660, 25, 128, 15, 45, 170]
+  2 MOBILE_APPLICATION     212   6.2%  1-333903271 (Mobile App: X (iTunes App Store), by X Corp.)  [0, 0, 0, 0, 0, 0, 0, 0, 0, 68, 144]
+  3 WEBSITE            202   5.9%  wp.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 76, 126]
+  4 WEBSITE             92   2.7%  interia.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 56, 36]
+  5 WEBSITE             78   2.3%  olx.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 69]
+  6 WEBSITE             55   1.6%  onet.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 14, 41]
+  7 YOUTUBE_VIDEO       51   1.5%  dzntyCTgJMQ (RELACJA NA ŻYWO - OGLĄDAJ Telewizja Republika)  [0, 6, 7, 0, 5, 29, 4, 0, 0, 0, 0]
+  8 WEBSITE             33   1.0%  o2.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 26]
+  9 WEBSITE             20   0.6%  hypergames.top  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20]
+ 10 WEBSITE             12   0.4%  pudelek.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 5]
+ 11 YOUTUBE_VIDEO       10   0.3%  p3AUnAozskk (PILNE! Zamaskowani funkcjonariusze w siedzibie Gazety Polskiej [NA ŻYWO])  [0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0]
+ 12 WEBSITE              9   0.3%  niezalezna.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9]
+ 13 YOUTUBE_VIDEO        8   0.2%  7ODCSRQ4YJc (JADĘ NA SKUP Z KUKURYDZĄ - PRZYJACHAŁA CIĘŻARÓWKA NA POLE - ŻNIWA 2026)  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8]
+ 14 WEBSITE              8   0.2%  gazetalubuska.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0]
+ 15 WEBSITE              7   0.2%  comfortweather.com  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7]
+ 16 YOUTUBE_VIDEO        7   0.2%  2gP6tc6Tblg (NOWA PANDEMIA? Ebola w Afryce i Ptasia Grypa w USA! Mocne Starcia w Jemenie! Niemcy vs. Ukraina?!)  [0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0]
+ 17 WEBSITE              7   0.2%  flowika.com  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7]
+ 18 WEBSITE              6   0.2%  fakt.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]
+ 19 WEBSITE              6   0.2%  money.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]
+ 20 YOUTUBE_VIDEO        6   0.2%  WaN9aHwAAXY (BURZA W SEJMIE! CZARZASTY NIE WYTRZYMAŁ: WYPROSZĘ PANA Z SALI!)  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]
+ 21 YOUTUBE_VIDEO        6   0.2%  yLAvPrewY1g (NAGŁY RUCH USA W SPRAWIE POLSKI - CHODZI O ROSJĘ)  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]
+ 22 WEBSITE              6   0.2%  tvn24.pl  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]
+ 23 YOUTUBE_VIDEO        6   0.2%  hGpEQvVoB50 (CEP - Płoną ostatnie dwie duże rafinerie. Putin nakazuje uciekać za Ural i na daleki wschód)  [0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0]
+ 24 WEBSITE              5   0.1%  sprzedajemy.pl  [5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+ 25 WEBSITE              5   0.1%  speedoras.com  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5]
+  (сохранено: ..\Клиенты\EkspertAgro\Работы\2026-12-03_конверсия_клик_по_номеру\файлы\pmax_24468399750_placements_2026-11-12_2026-12-02.csv)
+  всего площадок: 168; показано топ-25 из 3426 показов
+
+[3] Конверсии по действиям:
+  2026-11-20  Клик по номеру                              1.0
+  2026-11-24  form_submit_web                             1.0
+  2026-11-25  Клик по номеру                              1.0
+  (сохранено: ..\Клиенты\EkspertAgro\Работы\2026-12-03_конверсия_клик_по_номеру\файлы\pmax_24468399750_conv_by_action_2026-11-12_2026-12-02.csv)
+
+[4] Темп месяца по кампаниям аккаунта:
+  период 2026-12-01 — 2026-12-03 (конверсии Ads, цели аккаунта; план считается по заявкам Ringostat + Supabase + «Calls from ads»)
+  PAUSED   shop_tail                                расход   143.24  конв.    1.0  zł/конв. 143
+  PAUSED   shop_search                              расход   126.42  конв.    0.0  zł/конв. —
+  PAUSED   general_demand_gen / lal25_c             расход    94.35  конв.    0.0  zł/конв. —
+  ENABLED  general_pmax / in_market                 расход    87.32  конв.    0.0  zł/конв. —
+  PAUSED   general_pmax / competitors               расход    76.72  конв.    0.0  zł/конв. —
+  ENABLED  shop_pmax / garden_plants                расход    36.08  конв.    0.0  zł/конв. —
+  ENABLED  general_search / brand                   расход     6.73  конв.    0.0  zł/конв. —
+  ИТОГО расход 570.86, конв. 1.0

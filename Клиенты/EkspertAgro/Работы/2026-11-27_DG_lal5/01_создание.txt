@@ -1,0 +1,36 @@
+=== План (аккаунт 8826134558), было: кампании не создано -> станет: ===
+кампания: general_demand_gen / lal5_a (Demand Gen, ПАУЗА, Maximize conversions без цели CPA), группа: lal5_a_g1
+бюджет в день: 150 (валюта аккаунта); посадочная: https://ekspertagro.pl/; бизнес: Ekspert Agro
+гео: [2616]; языки: [1030, 1000]
+расписание: MONDAY 9:ZERO-17:ZERO; TUESDAY 9:ZERO-17:ZERO; WEDNESDAY 9:ZERO-17:ZERO; THURSDAY 9:ZERO-17:ZERO; FRIDAY 9:ZERO-17:ZERO
+каналы: YouTube in-stream, in-feed, Shorts; Discover/Gmail/Display выключены; оптимизированный таргетинг выключен
+включить: списки [9509968495]; custom_audience []; user_interest []
+исключить списки: [9475706784]
+  видео: ассет 442369466909 | метка vid3_16x9 | объявление lal5_a ad A 16x9
+  видео: ассет 442474862569 | метка vid3_9x16 | объявление lal5_a ad B 9x16
+тексты: заголовков 5, длинных 2, описаний 5; кнопка LEARN_MORE
+Было: кампании «general_demand_gen / lal5_a» нет -> станет: создана на ПАУЗЕ (после --execute).
+Создано (кампания на паузе):
+  campaign_budget_result customers/8826134558/campaignBudgets/16120459137
+  campaign_result customers/8826134558/campaigns/24553564467
+  campaign_criterion_result customers/8826134558/campaignCriteria/24553564467~2616
+  campaign_criterion_result customers/8826134558/campaignCriteria/24553564467~1030
+  campaign_criterion_result customers/8826134558/campaignCriteria/24553564467~1000
+  campaign_criterion_result customers/8826134558/campaignCriteria/24553564467~303668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24553564467~313668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24553564467~323668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24553564467~333668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24553564467~343668
+  ad_group_result customers/8826134558/adGroups/203364803278
+  audience_result customers/8826134558/audiences/366475919
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/203364803278~2511964161048
+  asset_result customers/8826134558/assets/442273101213
+  ad_group_ad_result customers/8826134558/adGroupAds/203364803278~833036947436
+  ad_group_ad_result customers/8826134558/adGroupAds/203364803278~833036947439
+
+=== Чтение обратно из аккаунта ===
+кампания 24553564467 | general_demand_gen / lal5_a | PAUSED | DEMAND_GEN | бюджет в день 150
+группа 203364803278 | lal5_a_g1 | ENABLED | опт.таргетинг False
+объявление 833036947436 | lal5_a ad A 16x9 | ENABLED
+объявление 833036947439 | lal5_a ad B 9x16 | ENABLED
+объявлений: 2

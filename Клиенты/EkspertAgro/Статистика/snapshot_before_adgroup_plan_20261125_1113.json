@@ -1,0 +1,17 @@
+{
+ "plan": {
+  "campaign": "general_demand_gen / lal25_a",
+  "pause_groups": [
+   "lal25_a_g1"
+  ]
+ },
+ "groups": {
+  "lal25_a_g1": {
+   "rn": "customers/8826134558/adGroups/210815339508",
+   "bid": 0.01,
+   "tcpa": 0.0,
+   "status": "ENABLED"
+  }
+ },
+ "keywords": {}
+}

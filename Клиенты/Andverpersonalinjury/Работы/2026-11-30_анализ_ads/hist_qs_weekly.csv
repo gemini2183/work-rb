@@ -1,0 +1,57 @@
+﻿c,historical_creative_quality_score,historical_landing_page_quality_score,historical_search_predicted_ctr,historical_quality_score,impressions,keyword.text,segments.week
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,29,car accident claim,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,25,car accident settlement,2026-11-02
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,22,average car accident settlement,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,27,rideshare accident lawyer los angeles,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,43,bicycle accident lawyer los angeles,2026-11-02
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,59,los angeles car accident lawyer,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,49,car accident lawyer los angeles,2026-11-02
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,58,beverly hills car accident lawyer,2026-11-02
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,29,los angeles car accident attorney,2026-11-02
+main,BELOW_AVERAGE,AVERAGE,BELOW_AVERAGE,3,92,motorcycle accident lawyer los angeles,2026-11-02
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,25,motorcycle accident lawyer,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,26,motorcycle accident attorney,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,31,beverly hills motorcycle accident lawyer,2026-11-02
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,109,car accident lawyer,2026-11-02
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,66,car accident attorney,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,22,glendale car accident lawyer,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,24,car accident lawyer irvine,2026-11-02
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,28,car accident lawyer riverside,2026-11-02
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,63,san diego car accident lawyer,2026-11-02
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,77,car accident lawyer mission viejo,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,46,orange county truck accident lawyer,2026-11-02
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,55,pedestrian accident,2026-11-09
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,35,bicycle accident lawyer los angeles,2026-11-09
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,36,pedestrian accident lawyer,2026-11-16
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,28,pedestrian accident attorney,2026-11-16
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,46,pedestrian accident,2026-11-16
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,44,bicycle accident lawyer,2026-11-16
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,69,motorcycle accident lawyer los angeles,2026-11-16
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,50,motorcycle accident lawyer,2026-11-16
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,32,beverly hills motorcycle accident lawyer,2026-11-16
+main,AVERAGE,AVERAGE,BELOW_AVERAGE,4,28,motorcycle attorney los angeles,2026-11-16
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,99,pedestrian accident lawyer,2026-11-23
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,64,pedestrian accident lawyer los angeles,2026-11-23
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,107,beverly hills pedestrian accident lawyer,2026-11-23
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,89,bicycle accident lawyer los angeles,2026-11-23
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,99,motorcycle accident lawyer los angeles,2026-11-23
+main,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,53,motorcycle accident lawyer,2026-11-23
+main,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,26,motorcycle accident lawyer long beach,2026-11-23
+main,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,93,beverly hills motorcycle accident lawyer,2026-11-23
+main,AVERAGE,AVERAGE,BELOW_AVERAGE,4,24,motorcycle attorney los angeles,2026-11-23
+labh,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,52,car accident lawyer,2026-11-09
+labh,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,128,car accident lawyer los angeles,2026-11-09
+labh,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,40,car accident attorney,2026-11-09
+labh,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,109,car accident lawyer,2026-11-16
+labh,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,215,car accident lawyer los angeles,2026-11-16
+labh,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,50,car accident attorney,2026-11-16
+labh,,,,,23,car lawyers near me,2026-11-16
+labh,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,155,car accident lawyer,2026-11-23
+labh,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,268,car accident lawyer los angeles,2026-11-23
+labh,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,68,car accident attorney,2026-11-23
+labh,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3,32,car accident lawyer beverly hills,2026-11-23
+labh,,,,,32,car lawyers near me,2026-11-23
+labh,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1,25,car accident lawyers near me,2026-11-23
+es,,,,,47,abogado de accidentes los angeles,2026-11-09
+es,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,60,abogado de accidentes de auto,2026-11-16
+es,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2,78,abogado de accidentes de auto,2026-11-23

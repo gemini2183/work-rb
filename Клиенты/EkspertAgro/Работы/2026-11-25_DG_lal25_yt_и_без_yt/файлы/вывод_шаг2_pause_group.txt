@@ -1,0 +1,20 @@
+### 2026-11-25 11:12:46 шаг 2 validate_only
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_adgroup_plan_20261125_1113.json
+
+Объект | Действие | Было → Станет
+группа «lal25_a_g1» | пауза | ENABLED → PAUSED
+
+validate_only OK
+validate_only: ничего не изменено.
+### 2026-11-25 11:13:12 шаг 2 execute
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_adgroup_plan_20261125_1113.json
+
+Объект | Действие | Было → Станет
+группа «lal25_a_g1» | пауза | ENABLED → PAUSED
+
+validate_only OK
+ВЫПОЛНЕНО (одним атомарным вызовом)
+
+Чтение обратно из аккаунта:
+  группа «lal25_a_g1»: PAUSED
+exit=0

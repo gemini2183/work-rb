@@ -1,0 +1,28 @@
+### 2026-11-25 11:14:01 шаг 4 validate_only campaign 24547417121
+Уровень целей до: CUSTOMER
+  до: PURCHASE:WEBSITE biddable=True
+  до: ADD_TO_CART:WEBSITE biddable=True
+  до: PHONE_CALL_LEAD:WEBSITE biddable=True
+  до: PHONE_CALL_LEAD:CALL_FROM_ADS biddable=True
+  до: SUBMIT_LEAD_FORM:WEBSITE biddable=True
+  до: CONTACT:WEBSITE biddable=True
+Шаг 1: уровень целей → CAMPAIGN (validate_only)
+  изменить PURCHASE:WEBSITE: True → False
+  изменить ADD_TO_CART:WEBSITE: True → False
+  изменить CONTACT:WEBSITE: True → False
+Шаг 2: изменений целей: 3 (validate_only, ничего не записано)
+exit=0
+### 2026-11-25 11:14:19 шаг 4 validate_only campaign 24547421708
+Уровень целей до: CUSTOMER
+  до: PURCHASE:WEBSITE biddable=True
+  до: ADD_TO_CART:WEBSITE biddable=True
+  до: PHONE_CALL_LEAD:WEBSITE biddable=True
+  до: PHONE_CALL_LEAD:CALL_FROM_ADS biddable=True
+  до: SUBMIT_LEAD_FORM:WEBSITE biddable=True
+  до: CONTACT:WEBSITE biddable=True
+Шаг 1: уровень целей → CAMPAIGN (validate_only)
+  изменить PURCHASE:WEBSITE: True → False
+  изменить ADD_TO_CART:WEBSITE: True → False
+  изменить CONTACT:WEBSITE: True → False
+Шаг 2: изменений целей: 3 (validate_only, ничего не записано)
+exit=0

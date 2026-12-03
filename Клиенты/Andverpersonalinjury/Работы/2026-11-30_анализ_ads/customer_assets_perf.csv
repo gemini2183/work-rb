@@ -1,0 +1,14 @@
+﻿clicks,impressions,asset.type_,asset.id,asset.policy_summary.approval_status,asset.structured_snippet_asset.values,customer_asset.field_type,customer_asset.status,customer_asset.primary_status,asset.callout_asset.callout_text,asset.call_asset.phone_number,asset.name
+0,0,STRUCTURED_SNIPPET,370550344743,APPROVED,"['Car Accidents', 'Motorcycle Accidents', 'Truck/Bus Accidents', 'Uber/Lyft accidents', 'Pedestrian Accidents', 'Brain Injury', 'Slip/Trip & Fall', 'Wrongful Death', 'Dog Bite']",STRUCTURED_SNIPPET,REMOVED,REMOVED,,,
+0,3,STRUCTURED_SNIPPET,372375208256,APPROVED,"['Car Accidents', 'Motorcycle Accidents', 'Truck/Bus Accidents', 'Uber/Lyft accidents', 'Rear-End Collisions', 'Hit-and-Run Cases']",STRUCTURED_SNIPPET,ENABLED,ELIGIBLE,,,
+4,121,CALLOUT,360482809545,APPROVED,,CALLOUT,ENABLED,ELIGIBLE,Free Consultation 24/7,,
+3,231,CALLOUT,360482809548,APPROVED,,CALLOUT,ENABLED,ELIGIBLE,No Fee Unless You Win,,
+6,330,CALLOUT,360482809557,APPROVED,,CALLOUT,REMOVED,REMOVED,$38.5M Injury Verdict,,
+2,151,CALLOUT,360482809563,APPROVED,,CALLOUT,ENABLED,ELIGIBLE,Personal One-On-One Care,,
+6,206,CALLOUT,360482809566,APPROVED,,CALLOUT,ENABLED,ELIGIBLE,Fast Injury Case Response,,
+8,203,CALLOUT,360482809572,APPROVED,,CALLOUT,ENABLED,ELIGIBLE,Injury Experts Since 2004,,
+5,526,CALLOUT,372475564171,APPROVED,,CALLOUT,ENABLED,ELIGIBLE,Former Insurance Defense,,
+11,316,CALLOUT,372475564174,APPROVED,,CALLOUT,ENABLED,ELIGIBLE,Serving All of California,,
+0,0,CALL,397914774411,DISAPPROVED,,CALL,PAUSED,PAUSED,,(888) 360-4833,
+0,0,CALL,410506478409,DISAPPROVED,,CALL,PAUSED,PAUSED,,+1 (888) 360-4833,
+0,0,IMAGE,369666447729,,,BUSINESS_LOGO,ENABLED,ELIGIBLE,,,Suggested logo #2_1:1

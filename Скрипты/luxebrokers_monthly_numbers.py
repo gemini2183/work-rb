@@ -2,6 +2,8 @@
 # coding: utf-8
 """LuxeBrokers: ежемесячный Excel со всеми уникальными номерами за месяц (только чтение).
 
+Листы: Итоги, Точно Google (явная метка Google), Остальные (источник не подтверждён), Уникальные номера (все), Формы, Ringostat Google, Google Ads Call details.
+
 Источники:
   1. Формы сайта (Tilda → Google Sheets «Tilda_Jewelry_Fast_Sale»): все заявки месяца, все источники.
   2. Ringostat API `calls/list` (проект 141688): только Google-реклама (utm_source=google: пулы
@@ -126,6 +128,19 @@ def main():
     f_set, r_set = set(forms["n10"]) - {""}, set(ring["n10"]) - {""}
     g_set = (set(gads["n10"]) - {""}) if gads is not None else set()
 
+    # метка Google (явная) и спам: спам-номера (без метки Google) исключаются из всех итогов, перечисляются в «Итогах»
+    fg = set(forms.loc[forms["utm_source"].str.lower() == "google", "n10"]) - {""}
+    ring_g = ring[ring["utm_source"].str.lower() == "google"]
+    rs = set(ring_g["n10"]) - {""}
+    sure = fg | rs | g_set
+    spam_kw = ("24 hours", "searchers", "campaigns", " seo", "traffic", "top of search")
+    spam_info = {}
+    for n in sorted((f_set | r_set) - sure):
+        comm = " | ".join(c.strip().replace("\n", " ") for c in forms.loc[forms["n10"] == n, "Комментарий"] if c.strip())
+        if n[3:6] == "555" or any(k in comm.lower() for k in spam_kw):
+            spam_info[n] = comm
+    f_set, r_set = f_set - set(spam_info), r_set - set(spam_info)
+
     rows = []
     for n in sorted(f_set | r_set | g_set):
         rows.append({"Номер": fmt(n), "n10": n,
@@ -143,15 +158,15 @@ def main():
             {"Номер": f"Звонков Google Ads без номера («--»): {no_num}"}]
     summ = pd.concat([summ, pd.DataFrame(tail)], ignore_index=True).fillna("")
 
-    # лист «Только Google»: без SEO и без форм с неизвестным источником
-    fg = set(forms.loc[forms["utm_source"].str.lower() == "google", "n10"]) - {""}
+    # лист «Точно Google»: только номера с явной меткой Google (utm_source=google в форме/Ringostat + Google Ads Call details).
+    # Без SEO, без форм без UTM и без звонков Ringostat без источника.
     rows_g = []
-    for n in sorted(fg | r_set | g_set):
+    for n in sorted(sure):
         rows_g.append({"Номер": fmt(n),
-                       "Форма (utm google)": "да" if n in fg else "", "Ringostat Google": "да" if n in r_set else "",
+                       "Форма (utm google)": "да" if n in fg else "", "Ringostat Google": "да" if n in rs else "",
                        "Google Ads Call details": "да" if n in g_set else "",
                        "Заявок с формы": int(((forms["n10"] == n) & (forms["utm_source"].str.lower() == "google")).sum()),
-                       "Звонков Ringostat": int((ring["n10"] == n).sum()),
+                       "Звонков Ringostat": int((ring_g["n10"] == n).sum()),
                        "Звонков Google Ads": int((gads["n10"] == n).sum()) if gads is not None else 0})
     only_g = pd.DataFrame(rows_g)
     n_only_g = len(only_g)
@@ -159,36 +174,63 @@ def main():
                                               {"Номер": f"Звонков Google Ads без номера («--»): {no_num}"}])],
                        ignore_index=True).fillna("")
 
+    # лист «Остальные»: источник не подтверждён (форма без utm google, звонок Ringostat без источника)
+    rest = (f_set | r_set | g_set) - sure
+    rows_o = []
+    for n in sorted(rest):
+        ff = forms[forms["n10"] == n]
+        rr = ring[(ring["n10"] == n) & (ring["utm_source"].str.lower() != "google")]
+        comm = " | ".join(c.strip().replace("\n", " ") for c in ff["Комментарий"] if c.strip())
+        rows_o.append({"Номер": fmt(n), "Заявок с формы": len(ff),
+                       "Дата первой формы": ff["Дата"].min().strftime("%Y-%m-%d %H:%M") if len(ff) else "",
+                       "Форма": ", ".join(sorted({x for x in ff["Форма"] if x})),
+                       "utm_source": ", ".join(sorted({x for x in ff["utm_source"] if x})) or "нет UTM",
+                       "Звонков Ringostat без источника": len(rr),
+                       "Комментарий": comm[:300]})
+    n_rest = len(rows_o)
+    rest_df = pd.DataFrame(rows_o, columns=["Номер", "Заявок с формы", "Дата первой формы", "Форма", "utm_source",
+                                            "Звонков Ringostat без источника", "Комментарий"])
+    rest_df = pd.concat([rest_df, pd.DataFrame([{"Номер": f"ИТОГО уникальных номеров: {n_rest}"}])],
+                        ignore_index=True).fillna("")
+
     ring_out = ring[["local", "caller", "n10", "pool_name", "utm_medium", "utm_campaign", "disposition", "billsec", "duration", "uniqueid"]].rename(
         columns={"local": "Дата (LA)", "caller": "Номер (как в Ringostat)", "pool_name": "Пул", "utm_medium": "Medium",
                  "utm_campaign": "Кампания (utm)", "disposition": "Статус", "billsec": "Разговор, сек", "duration": "Длительность, сек", "uniqueid": "ID"})
 
     notes = [
         ("Период", f"{start.date()} — {end.date()} (время Лос-Анджелеса)"),
-        ("Форм-заявок", len(forms)), ("Уникальных номеров в формах", len(f_set)),
+        ("ТОЧНО С GOOGLE-РЕКЛАМЫ, уникальных номеров (лист «Точно Google»)", n_only_g),
+        ("   только оставили заявку на сайте (не звонили)", len(fg - rs - g_set)),
+        ("   только позвонили (заявки на сайте нет)", len((rs | g_set) - fg)),
+        ("   и оставили заявку, и позвонили", len(fg & (rs | g_set))),
+        ("   звонков Google Ads без номера («--»), номером не считаются", no_num),
+        ("ОСТАЛЬНЫЕ, источник не подтверждён, уникальных номеров (лист «Остальные»)", n_rest),
+        ("Исключено как спам/фейк (в итоги не входит)", len(spam_info)),
+        ("ВСЕГО уникальных номеров (точно Google + остальные)", n_unique),
+        *[("   " + fmt(n), c[:120] or "пустой комментарий") for n, c in spam_info.items()],
+        ("— детали —", ""),
+        ("Форм-заявок (все, вместе со спамом)", len(forms)), ("Уникальных номеров в формах (без спама)", len(f_set)),
         ("Звонков Ringostat за месяц (все источники)", ring_all), ("Источники Ringostat", str(ring_src)),
-        ("Звонков Ringostat Google (без SEO)", len(ring)), ("Уникальных номеров Ringostat Google", len(r_set)),
+        ("Звонков Ringostat Google (без SEO)", len(ring_g)), ("Уникальных номеров Ringostat Google", len(rs)),
         ("Google Ads Call details", "не приложен" if gads is None else f"{len(gads)} строк, {len(g_set)} уникальных"),
-        ("Всего уникальных номеров в сводке", n_unique),
         ("Номера и в форме, и в Ringostat", len(f_set & r_set)),
-        ("Только Google (формы с utm google + Ringostat Google + Google Ads), уник.", n_only_g),
-        ("Форм-номеров без utm google (в «Только Google» не вошли)", len(f_set - fg)),
     ]
     if gads is not None:
         notes.append(("Номера Google Ads, которых нет в Ringostat", len(g_set - r_set)))
 
     out = OUT_DIR / (a.out or f"LuxeBrokers_Calls_{a.month}.xlsx")
     with pd.ExcelWriter(out, engine="openpyxl") as xw:
-        pd.DataFrame(notes, columns=["Параметр", "Значение"]).to_excel(xw, "Итоги", index=False)
-        only_g.to_excel(xw, "Только Google", index=False)
-        summ.drop(columns="n10").to_excel(xw, "Уникальные номера", index=False)
-        forms.drop(columns="n10").assign(**{"Дата": forms["Дата"].dt.date}).to_excel(xw, "Формы", index=False)
-        ring_out.drop(columns="n10").to_excel(xw, "Ringostat Google", index=False)
+        pd.DataFrame(notes, columns=["Параметр", "Значение"]).to_excel(xw, sheet_name="Итоги", index=False)
+        only_g.to_excel(xw, sheet_name="Точно Google", index=False)
+        rest_df.to_excel(xw, sheet_name="Остальные", index=False)
+        summ.drop(columns="n10").to_excel(xw, sheet_name="Уникальные номера", index=False)
+        forms.drop(columns="n10").assign(**{"Дата": forms["Дата"].dt.date}).to_excel(xw, sheet_name="Формы", index=False)
+        ring_out.drop(columns="n10").to_excel(xw, sheet_name="Ringostat Google", index=False)
         if gads is not None:
-            gads.drop(columns="n10").to_excel(xw, "Google Ads Call details", index=False)
+            gads.drop(columns="n10").to_excel(xw, sheet_name="Google Ads Call details", index=False)
         for ws in xw.book.worksheets:
             for col in ws.columns:
-                ws.column_dimensions[col[0].column_letter].width = min(48, max(10, max(len(str(c.value or "")) for c in col[:60]) + 2))
+                ws.column_dimensions[col[0].column_letter].width = min(60 if ws.title == "Итоги" else 48, max(10, max(len(str(c.value or "")) for c in col[:60]) + 2))
             ws.freeze_panes = "A2"
     print(out)
     for k, v in notes:

@@ -1,0 +1,97 @@
+=== Состояние кампании «Search | Poliweglan | Pl» на 2026-11-30 12:18 (чтение) ===
+[1] id 19158580966; статус ENABLED; стратегия MAXIMIZE_CONVERSIONS; бюджет/день 350.00
+    сеть: Google Search=True, партнёры=True, контекст=False
+    шаблон отслеживания: —; суффикс: utm_source=google&utm_medium=cpc&utm_campaign=s_{campaignid}_{ifsearch:search}{ifcontent:context}&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}
+
+[2] Гео и расписание (критерии кампании):
+    LANGUAGE False
+    LANGUAGE False
+    УСТРОЙСТВО DESKTOP модификатор 0.0
+    УСТРОЙСТВО MOBILE модификатор 0.0
+    УСТРОЙСТВО TABLET модификатор 0.0
+    РАСПИСАНИЕ MONDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ MONDAY 17-21 модификатор 0.0
+    РАСПИСАНИЕ TUESDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ TUESDAY 17-21 модификатор 0.0
+    РАСПИСАНИЕ WEDNESDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ WEDNESDAY 17-21 модификатор 0.0
+    РАСПИСАНИЕ THURSDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ THURSDAY 17-21 модификатор 0.0
+    РАСПИСАНИЕ FRIDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ FRIDAY 17-21 модификатор 0.0
+    РАСПИСАНИЕ SATURDAY 9-16 модификатор 0.0
+
+[3] Группы объявлений (статус, ставка):
+    cieplarnie z poliwęglanu           ENABLED  ставка $0.42  (id 144444639979)
+    mala szklarnia z poliweglanu       ENABLED  ставка $0.45  (id 187715757242)
+    namioty z poliwęglanu              PAUSED   ставка $0.37  (id 144444640019)
+    szklarnie z poliwęglanu [exact]    ENABLED  ставка $0.48  (id 148039625950)
+    szklarnie z poliwęglanu [phrase]   ENABLED  ставка $0.43  (id 148039625990)
+    szklarnie z poliwęglanu producent  ENABLED  ставка $0.41  (id 148039626150)
+    tunele z poliwęglanu               ENABLED  ставка $0.48  (id 148039626190)
+    wymiary | poliwęglan 2 5х4         ENABLED  ставка $0.42  (id 186328500855)
+    wymiary | poliwęglan 2х3           PAUSED   ставка $0.43  (id 144005753453)
+    wymiary | poliwęglan 2х4           ENABLED  ставка $0.35  (id 157478963755)
+    wymiary | poliwęglan 3х2           PAUSED   ставка $0.38  (id 144005753413)
+    wymiary | poliwęglan 3х4           ENABLED  ставка $0.46  (id 144005753213)
+    wymiary | poliwęglan 3х6           ENABLED  ставка $0.33  (id 144005753173)
+    wymiary | poliwęglan 3х8           PAUSED   ставка $0.43  (id 144005753253)
+    wymiary | poliwęglan 4х6           ENABLED  ставка $0.25  (id 157478963675)
+    wymiary | poliwęglan 4х8           ENABLED  ставка $0.47  (id 157478963715)
+
+[4] Активы уровня КАМПАНИИ:
+    STRUCTURED_SNIPPET STRUCTURED_SNIPPET     ENABLED  asset 428793360097: Modele: ['MOCNA', 'MOCNA MAXI', 'MOCNA SZEROKA', 'MOCNA KOMPAKT', 'MOCNA Went Plus', 'NORDSTAR', 'Domek HOBBY', 'STANDARD PLUS', 'MINI']
+    STRUCTURED_SNIPPET STRUCTURED_SNIPPET     ENABLED  asset 429796246416: Service catalog: ['Dostawa w całej Polsce', 'Płatność przy odbiorze', 'Przelew bankowy', 'Części zamienne', 'Wsparcie posprzedażowe']
+    SITELINK           SITELINK               ENABLED  asset 428690900321: «4 prezenty gratis» | Korzyść od 290 do 430 zł | Zapytaj doradcę o szczegóły -> ['https://mocnaszklarnia.pl/#prezent']
+    SITELINK           SITELINK               ENABLED  asset 428793364525: «Płać przy odbiorze» | Bez przedpłaty | Zamówienie potwierdzamy telefonem -> ['https://mocnaszklarnia.pl/#main']
+    SITELINK           SITELINK               ENABLED  asset 428793364549: «Darmowa dostawa» | Po całej Polsce, własny transport | Dostawa w 3-7 dni -> ['https://mocnaszklarnia.pl/#dostawa']
+    SITELINK           SITELINK               ENABLED  asset 428793364564: «Akcesoria do szklarni» | Fundamenty, otwieracze okien | Zestawy do podwiązywania roślin -> ['https://mocnaszklarnia.pl/#akcesoria']
+    SITELINK           SITELINK               ENABLED  asset 428793370429: «Zobacz modele i ceny» | MOCNA od 1299 zł, 2-12 m długości | Wybierz swoją szklarnię -> ['https://mocnaszklarnia.pl/#bs9']
+    SITELINK           SITELINK               ENABLED  asset 428793370450: «MOCNA Went Plus» | Model z wentylacją | Poliwęglan UV, profil 40x20 mm -> ['https://mocnaszklarnia.pl/#mocna-went-plus']
+    SITELINK           SITELINK               ENABLED  asset 428793370471: «Gwarancja do 5 lat» | 2 lata na ramę | 5 lat na poliwęglan -> ['https://mocnaszklarnia.pl/#gwarancja']
+    SITELINK           SITELINK               ENABLED  asset 428878890225: «Szklarnia MOCNA 3 m» | Poliwęglan 4 lub 6 mm z filtrem UV | Profil 40x20 mm, stal ocynkowana -> ['https://mocnaszklarnia.pl/#profimet-mocna']
+    SITELINK           SITELINK               ENABLED  asset 429712429216: «Opinie klientów 4,9» | Ponad 80 recenzji na stronie | Sprawdź, co piszą kupujący -> ['https://mocnaszklarnia.pl/']
+    SITELINK           SITELINK               ENABLED  asset 429712435171: «Rabat przy 2 szklarniach» | 100 zł rabatu przy 2+ szt. | Dostawa pod ten sam adres -> ['https://mocnaszklarnia.pl/']
+    CALLOUT            CALLOUT                ENABLED  asset 323463164380: Gwarancja fabryczna
+    CALLOUT            CALLOUT                ENABLED  asset 323619279417: Darmowa dostawa 3-7 dni
+    CALLOUT            CALLOUT                ENABLED  asset 323619279420: Płatność przy odbiorze
+    CALLOUT            CALLOUT                ENABLED  asset 323619279423: 4 prezenty gratis
+    CALLOUT            CALLOUT                ENABLED  asset 428793364576: Montaż bez spawania
+    CALLOUT            CALLOUT                ENABLED  asset 428793364630: 16 lat doświadczenia
+    CALLOUT            CALLOUT                ENABLED  asset 428793370504: Poliwęglan 4-6 mm UV
+    CALLOUT            CALLOUT                ENABLED  asset 428793370510: Stal ocynkowana
+    CALLOUT            CALLOUT                ENABLED  asset 428793370522: Własna produkcja
+    CALLOUT            CALLOUT                ENABLED  asset 428878898646: Doradca dobierze rozmiar
+    CALLOUT            CALLOUT                ENABLED  asset 428878898658: Dostawa w 3-7 dni
+    CALLOUT            CALLOUT                ENABLED  asset 429610350293: Rabat 100 zł przy 2 szt.
+    CALLOUT            CALLOUT                ENABLED  asset 429610350314: 45 000+ zamówień rocznie
+    CALLOUT            CALLOUT                ENABLED  asset 429712411087: Ocena 4,9 – 80+ opinii
+    CALLOUT            CALLOUT                ENABLED  asset 429712435159: Wyprodukowano w Polsce
+    PROMOTION          PROMOTION              PAUSED   asset 100194433569: szklarnie + prezent | lang=pl | скидка%=0 | сумма_скидки=150.0 PLN | код= | от_суммы=0 | повод=UNKNOWN | —..— -> ['https://mocnaszklarnia.pl/?utm_source=google&utm_medium=cpc&utm_campaign=cid|{campaignid}|{ifsearch:search}{ifcontent:context}&utm_content=rb|cid|{campaignid}|{ifsearch:search}{ifcontent:context}|gid|{adgroupid}|aid|{creative}|position|{adposition}|placement|{placement}|device|{device}|placement|{placement}|region_id|{loc_physical_ms}|targetid|{targetid}|gclid|{gclid}&utm_term={keyword}#akcija']
+    TEXT               BUSINESS_NAME          ENABLED  asset 323482647671: 
+    CALL               CALL                   PAUSED   asset 46261504800: PL +48 732-08-06-98
+    PRICE              PRICE                  ENABLED  asset 428810156029: тип=PRODUCT_TIERS | lang=pl | qualifier=FROM
+        - Szklarnia MOCNA 3 m | Płać przy odbiorze | 1299 PLN | UNSPECIFIED | https://mocnaszklarnia.pl/#mocna
+        - NORDSTAR, proste ściany | Dostawa gratis, 3-7 dni | 1949 PLN | UNSPECIFIED | https://mocnaszklarnia.pl/#nordstar
+        - Domek HOBBY, dwuspadowy | 4 prezenty gratis | 1599 PLN | UNSPECIFIED | https://mocnaszklarnia.pl/#hobby
+        - MOCNA MAXI, wys. 2,2 m | Szer. 4 m, dostawa gratis | 2249 PLN | UNSPECIFIED | https://mocnaszklarnia.pl/#maxi
+        - Szklarnia MINI 2 m | Na małą działkę | 1199 PLN | UNSPECIFIED | https://mocnaszklarnia.pl/#mini
+        - MOCNA KOMPAKT 2,5 m | Gwarancja do 5 lat | 1299 PLN | UNSPECIFIED | https://mocnaszklarnia.pl/#kompakt
+        - MOCNA Went Plus 3 m | Z wentylacją | 1729 PLN | UNSPECIFIED | https://mocnaszklarnia.pl/#wentplus
+        - STANDARD PLUS 3 m | Profil 20x20 mm | 1199 PLN | UNSPECIFIED | https://mocnaszklarnia.pl/#standard
+    IMAGE              BUSINESS_LOGO          ENABLED  asset 75071815196: 
+    IMAGE              BUSINESS_LOGO          ENABLED  asset 286986548910: logo_1x1_Nero_AI_Image_Upscaler_Photo_Face.png
+    IMAGE              AD_IMAGE               ENABLED  asset 297786040282: Изображение из сайта - 2025-10-09 15:48:30.811 (12)_1.9108.jpg
+    IMAGE              AD_IMAGE               ENABLED  asset 322886122180: Изображение из сайта - 2025-10-09 15:48:30.811 (12)_1:1.jpg
+    IMAGE              AD_IMAGE               ENABLED  asset 322937504517: Изображение из сайта - 2025-10-20 18:09:20.381 (9)_1:1.jpg
+    IMAGE              AD_IMAGE               ENABLED  asset 322937504523: Изображение из сайта - 2025-10-20 18:09:20.381 (9)_1,91:1.jpg
+    IMAGE              AD_IMAGE               ENABLED  asset 322937874606: Изображение из сайта - 2026-01-13 15:03:53.889 (7)_1:1.jpg
+    IMAGE              AD_IMAGE               ENABLED  asset 322937937225: Изображение из сайта - 2026-01-13 15:03:53.889 (4)_1:1.jpg
+
+[5] Активы уровня ГРУППЫ (по группам):
+
+[6] Активы уровня АККАУНТА (customer_asset):
+    CALL               CALL                   ENABLED  asset 406966393636: PL 579 773 187
+    IMAGE              BUSINESS_LOGO          ENABLED  asset 286986548910: logo_1x1_Nero_AI_Image_Upscaler_Photo_Face.png
+
+[7] Кампанийные минус-слова: число = 8

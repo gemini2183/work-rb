@@ -4,7 +4,7 @@ description: Звонковые ассеты с одним и тем же ном
 status: обходится
 system: Google Ads
 first_seen: 2026-11-10
-updated: 2026-11-10
+updated: 2026-11-30
 ---
 
 # П-009. Звонковые ассеты с одним и тем же номером: часть одобрена, часть DISAPPROVED (UNVERIFIED_PHONE_NUMBER)
@@ -30,4 +30,4 @@ updated: 2026-11-10
 [[Журнал_изменений]] Landver И-128; [[Звонковый_ассет_Google_Ads_Ringostat]]
 
 ## Использовано (когда решение применили повторно)
-- —
+- 30.11 (чтение `campaign_asset`, Landver, `D:\GitHub\work-rb\Клиенты\Andverpersonalinjury\Работы\2026-11-30_анализ_ads\10_ads.md` разд. 7): повтор. Привязанный по обходу 10.11 ассет 411032321136 сейчас DISAPPROVED, UNVERIFIED_PHONE_NUMBER, NOT_ELIGIBLE на main, labh и es. Дата отклонения в данных нет. Обход привязкой одобренного не удержал ассет; нужна верификация номера в интерфейсе. Задача: `Клиенты/Andverpersonalinjury/Задачи.md`, тема «кампании» (звонковый ассет). Статус П-009 не менял.

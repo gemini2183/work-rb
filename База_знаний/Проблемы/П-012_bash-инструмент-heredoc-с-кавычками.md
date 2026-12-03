@@ -4,7 +4,7 @@ description: Инструмент Bash: многострочный heredoc с а
 status: решена
 system: Окружение
 first_seen: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-03
 ---
 
 # П-012. Инструмент Bash: многострочный heredoc с апострофами/«кавычками» падает (`unexpected EOF`)
@@ -30,4 +30,4 @@ updated: 2026-11-10
 —
 
 ## Использовано (когда решение применили повторно)
-- —
+- 2026-12-03, сборщик скриптов: Bash на Windows отклонил длинную команду целиком (`Claude Code did not run this command: it is too long to hand to the shell on Windows in one piece`), ничего не выполнено; правки сохранены через Write в файлы scratchpad и запущены короткой командой.

@@ -1,0 +1,7 @@
+﻿id,кампания,статус,тип,дата_начала,показы_с_since,почему
+23337404596,shop1 /search,PAUSED,SHOPPING,2025-12-05,0,"нет показов с 2026-09-01, не ENABLED, начата раньше"
+23353591877,general / search / szklarnia/tunel,PAUSED,SEARCH,2025-12-11,0,"нет показов с 2026-09-01, не ENABLED, начата раньше"
+23357721241,Performance Max-1,PAUSED,PERFORMANCE_MAX,2025-12-11,0,"нет показов с 2026-09-01, не ENABLED, начата раньше"
+23553149745,shop2 / search,PAUSED,SHOPPING,2026-02-12,0,"нет показов с 2026-09-01, не ENABLED, начата раньше"
+23568766230,shop / pm,PAUSED,PERFORMANCE_MAX,2026-02-17,0,"нет показов с 2026-09-01, не ENABLED, начата раньше"
+24219196935,shop / pmax,REMOVED,PERFORMANCE_MAX,2026-09-07,0,REMOVED

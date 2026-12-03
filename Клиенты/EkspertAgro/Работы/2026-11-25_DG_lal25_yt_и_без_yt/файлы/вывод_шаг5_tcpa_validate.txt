@@ -1,0 +1,10 @@
+### 2026-11-25 11:15:22 шаг 5 validate_only campaign 24547417121
+до: {'name': 'general_demand_gen / lal25_a', 'status': 'PAUSED', 'strategy': 'MAXIMIZE_CONVERSIONS', 'target_cpa': 0.0, 'cpc_ceiling': 0.0}
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_bidding_24547417121_20261125_1115.json
+Проверка пройдена. НИЧЕГО не изменено (validate_only). Было бы: MAXIMIZE_CONVERSIONS (target_cpa 0.0) → TARGET_CPA (target_cpa 70.0)
+exit=0
+### 2026-11-25 11:15:39 шаг 5 validate_only campaign 24547421708
+до: {'name': 'general_demand_gen / lal25_b', 'status': 'PAUSED', 'strategy': 'MAXIMIZE_CONVERSIONS', 'target_cpa': 0.0, 'cpc_ceiling': 0.0}
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_bidding_24547421708_20261125_1115.json
+Проверка пройдена. НИЧЕГО не изменено (validate_only). Было бы: MAXIMIZE_CONVERSIONS (target_cpa 0.0) → TARGET_CPA (target_cpa 70.0)
+exit=0

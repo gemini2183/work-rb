@@ -1,0 +1,130 @@
+=== разрез: аккаунт 8826134558, 2026-11-17 - 2026-11-27; кампаний 1, типы: PERFORMANCE_MAX x1 ===
+
+[day] Кампания по дням и итого (PERFORMANCE_MAX):
+  24479597485 general_pmax / in_market | PAUSED | PERFORMANCE_MAX | ставки: MAXIMIZE_CONVERSIONS | дневной бюджет: 150.00
+  дата         расход   показы  клики    CPC  просм.  конв.  all_кн     CTR view rate
+  2026-11-17    62.43     4104    132   0.47       0    4.0     4.0   3.22%     0.00%   general_pmax / in_market
+  2026-11-18   189.47     6425    374   0.51       6    7.0     8.0   5.82%     0.09%   general_pmax / in_market
+  2026-11-19   146.48    10197    215   0.68       3    2.0     2.0   2.11%     0.03%   general_pmax / in_market
+  2026-11-20   140.92     2060     69   2.04       1    2.0     2.0   3.35%     0.05%   general_pmax / in_market
+  2026-11-23   115.28     7452    197   0.59       0    3.0     5.0   2.64%     0.00%   general_pmax / in_market
+  2026-11-24   241.15    26906    308   0.78       0    3.0     4.0   1.14%     0.00%   general_pmax / in_market
+  2026-11-25   385.09    22980    251   1.53       0    7.0    10.0   1.09%     0.00%   general_pmax / in_market
+  2026-11-26   395.40    17101    177   2.23       2    3.0     4.0   1.04%     0.01%   general_pmax / in_market
+  2026-11-27   105.11    11945     91   1.16       0    0.0     0.0   0.76%     0.00%   general_pmax / in_market
+  ИТОГО general_pmax / in_market: расход 1781.33, показы 109170, клики 1814, CTR 1.66%, CPC 0.98, просмотры 12, view rate 0.01%, конв. 31.0, all_конв. 39.0
+  потеряно по бюджету / рейтингу (general_pmax / in_market): 6.1% (1 дн. с данными) / 84.1% (1 дн.); 0 дн. = API не отдаёт для типа PERFORMANCE_MAX
+
+[network] По сетям (PERFORMANCE_MAX):
+  строк: 5, расход 1781.33
+    расход   показы  клики    CPC  просм.  конв.  all_кн  сеть
+   1600.13    97087   1059   1.51       0   26.0    33.0  CONTENT
+    119.25     5903    603   0.20       0    4.9     5.9  DISCOVER
+     37.36      150     12   3.11       0    0.0     0.0  SEARCH
+     24.59     5988    140   0.18      12    0.0     0.0  YOUTUBE
+      0.00       42      0      -       0    0.0     0.0  SEARCH_PARTNERS
+
+[device] По устройствам (PERFORMANCE_MAX):
+  строк: 4, расход 1781.33
+    расход   показы  клики    CPC  просм.  конв.  all_кн  устройство
+   1493.85    54373   1539   0.97       9   22.0    28.0  MOBILE
+    202.56     4038    105   1.93       2    6.0     6.0  TABLET
+     84.39    50422    168   0.50       0    3.0     5.0  DESKTOP
+      0.53      337      2   0.26       1    0.0     0.0  CONNECTED_TV
+
+[conversion_action] Конверсии по действиям (PERFORMANCE_MAX):
+    конв. all_конв. view-thr.  действие | категория
+     21.0      21.0         0  Клик по номеру | CONTACT
+      0.0       8.0         0  addToCart_web | ADD_TO_CART
+      8.0       8.0         0  form_submit_web | SUBMIT_LEAD_FORM
+      2.0       2.0         0  Ringostat_calls | PHONE_CALL_LEAD
+
+[hour] По часам суток (PERFORMANCE_MAX):
+  строк: 10, расход 1781.33
+    расход   показы  клики    CPC  просм.  конв.  all_кн  час
+    641.21    30632    380   1.69       3    9.0    12.0  12
+    224.00    11572    168   1.33       2    3.0     3.0  13
+    182.49    10575    183   1.00       5    5.0     7.5  11
+    179.94    20081    283   0.64       1    0.5     0.5  9
+    158.93    15674    191   0.83       0    2.0     3.0  8
+    116.50     8739    180   0.65       1    2.5     3.0  10
+     93.49     5166    137   0.68       0    1.0     1.0  14
+     72.23     2588     92   0.79       0    2.0     3.0  17
+     69.81     2199    108   0.65       0    3.0     3.0  15
+     42.72     1944     92   0.46       0    3.0     3.0  16
+
+[dow] По дням недели (PERFORMANCE_MAX):
+  строк: 5, расход 1781.33
+    расход   показы  клики    CPC  просм.  конв.  all_кн  день недели
+    574.55    29405    625   0.92       6   14.0    18.0  WEDNESDAY
+    541.88    27298    392   1.38       5    5.0     6.0  THURSDAY
+    303.58    31010    440   0.69       0    7.0     8.0  TUESDAY
+    246.03    14005    160   1.54       1    2.0     2.0  FRIDAY
+    115.28     7452    197   0.59       0    3.0     5.0  MONDAY
+
+[audience] Аудитории / сегменты таргета (PERFORMANCE_MAX):
+  не поддерживается для PERFORMANCE_MAX: в PMax сигналы аудиторий (asset_group_signal) не имеют метрик, показы/расход по аудиториям API не отдаёт
+
+[ad_group] Группы объявлений / ассетов (PERFORMANCE_MAX):
+  строк: 1, расход 1781.33
+    расход   показы  клики    CPC  просм.  конв.  all_кн  группа ассетов | статус
+   1781.33   109170   1814   0.98       0   31.0    39.0  Заинтересованные покупатели | ENABLED
+
+[change_history] История изменений (PERFORMANCE_MAX):
+  событий: 45
+  2026-11-27 09:19:06 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус ENABLED -> PAUSED | поля: status
+  2026-11-26 22:44:50 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_CRITERION UPDATE |  | поля: 
+  2026-11-26 22:44:50 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_CRITERION UPDATE |  | поля: 
+  2026-11-26 22:44:50 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_CRITERION UPDATE |  | поля: 
+  2026-11-26 22:44:29 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус PAUSED -> ENABLED | поля: status
+  2026-11-26 22:44:13 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус ENABLED -> PAUSED | поля: status
+  2026-11-26 22:42:27 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: maximize_conversions.target_cpa_micros
+  2026-11-26 22:42:04 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус PAUSED -> ENABLED | поля: status
+  2026-11-26 22:42:01 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_BUDGET UPDATE | бюджет 25.00 -> 150.00 | поля: amount_micros
+  2026-11-26 13:12:54 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_BUDGET UPDATE | бюджет 200.00 -> 25.00 | поля: amount_micros
+  2026-11-26 13:12:45 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: maximize_conversions.target_cpa_micros
+  2026-11-26 13:12:36 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_CRITERION UPDATE |  | поля: 
+  2026-11-26 13:12:36 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_CRITERION UPDATE |  | поля: 
+  2026-11-26 13:12:36 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_CRITERION UPDATE |  | поля: 
+  2026-11-26 13:06:55 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_BUDGET UPDATE | бюджет 400.00 -> 200.00 | поля: amount_micros
+  2026-11-26 13:06:46 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус ENABLED -> PAUSED | поля: status
+  2026-11-26 09:08:29 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус PAUSED -> ENABLED | поля: status
+  2026-11-25 14:13:37 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус ENABLED -> PAUSED | поля: status
+  2026-11-25 08:51:00 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус PAUSED -> ENABLED | поля: status
+  2026-11-25 08:50:54 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: maximize_conversions.target_cpa_micros
+  2026-11-25 08:50:43 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_BUDGET UPDATE | бюджет 546.53 -> 400.00 | поля: amount_micros
+  2026-11-24 10:18:06 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус ENABLED -> PAUSED | поля: status
+  2026-11-24 09:52:05 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: name
+  2026-11-24 09:47:22 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: final_url_suffix
+  2026-11-23 15:56:13 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: maximize_conversions.target_cpa_micros
+  2026-11-23 15:56:13 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_BUDGET UPDATE | бюджет 200.00 -> 546.53 | поля: amount_micros
+  2026-11-23 12:38:25 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET REMOVE |  | поля: asset, campaign, field_type, resource_name, source, status
+  2026-11-23 12:31:26 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET REMOVE |  | поля: asset, campaign, field_type, resource_name, source, status
+  2026-11-23 12:31:26 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET REMOVE |  | поля: asset, campaign, field_type, resource_name, source, status
+  2026-11-23 12:31:26 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET REMOVE |  | поля: asset, campaign, field_type, resource_name, source, status
+  2026-11-23 12:31:26 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET REMOVE |  | поля: asset, campaign, field_type, resource_name, source, status
+  2026-11-23 12:31:26 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET CREATE |  | поля: asset, campaign, field_type, resource_name
+  2026-11-23 12:31:26 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET CREATE |  | поля: asset, campaign, field_type, resource_name
+  2026-11-23 12:31:26 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET CREATE |  | поля: asset, campaign, field_type, resource_name
+  2026-11-23 12:31:26 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN_ASSET CREATE |  | поля: asset, campaign, field_type, resource_name
+  2026-11-23 08:57:02 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус PAUSED -> ENABLED | поля: status
+  2026-11-20 12:51:35 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус ENABLED -> PAUSED | поля: status
+  2026-11-20 09:56:41 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE | статус PAUSED -> ENABLED | поля: status
+  2026-11-19 15:00:49 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: maximize_conversions.target_cpa_micros
+  2026-11-19 14:58:53 | adwhitemcc@gmail.com | GOOGLE_ADS_API | CAMPAIGN UPDATE | статус ENABLED -> PAUSED | поля: status
+  2026-11-19 10:43:35 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: maximize_conversions.target_cpa_micros
+  2026-11-19 10:43:17 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_BUDGET UPDATE | бюджет 120.00 -> 200.00 | поля: amount_micros
+  2026-11-19 10:43:06 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: final_url_suffix, tracking_url_template
+  2026-11-17 10:02:46 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN_ASSET CREATE |  | поля: status
+  2026-11-17 09:59:18 | infobox.anton@gmail.com | GOOGLE_ADS_WEB_CLIENT | CAMPAIGN UPDATE |  | поля: name
+
+=== Итог по разрезам ===
+  day (PERFORMANCE_MAX): ok
+  network (PERFORMANCE_MAX): ok
+  device (PERFORMANCE_MAX): ok
+  conversion_action (PERFORMANCE_MAX): ok
+  hour (PERFORMANCE_MAX): ok
+  dow (PERFORMANCE_MAX): ok
+  audience (PERFORMANCE_MAX): не поддерживается: в PMax сигналы аудиторий (asset_group_signal) не имеют метрик, показы/расход по аудиториям API не отдаёт
+  ad_group (PERFORMANCE_MAX): ok
+  change_history (PERFORMANCE_MAX): ok

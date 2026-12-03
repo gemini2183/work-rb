@@ -1,0 +1,10 @@
+Datetime,Campaign_resource,Resource_type,Operation,Client_type,User_email,Changed_fields,Relevant_fields,Is_relevant
+2026-11-30 10:32:06.329113,customers/7552781705/campaigns/24554241772,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-11-30 09:22:03.339181,customers/7552781705/campaigns/24554241772,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-11-30 08:38:32.175472,customers/7552781705/campaigns/24551322176,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-11-30 08:38:11.363408,customers/7552781705/campaigns/24536034396,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-11-30 08:37:57.034483,customers/7552781705/campaigns/19158580966,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-11-30 08:37:57.034483,customers/7552781705/campaigns/19153311519,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-11-30 08:37:57.034483,customers/7552781705/campaigns/24458942621,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-11-30 08:37:57.034483,customers/7552781705/campaigns/23775369828,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-11-30 08:34:10.436167,customers/7552781705/campaigns/24558749656,CAMPAIGN,UPDATE,GOOGLE_ADS_API,adwhitemcc@gmail.com,status,status,True

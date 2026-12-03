@@ -1,6 +1,6 @@
 Campaign,Day,Start,End
-shop_pmax,MONDAY,08:00,18:00
-shop_pmax,TUESDAY,08:00,18:00
-shop_pmax,WEDNESDAY,08:00,18:00
-shop_pmax,THURSDAY,08:00,18:00
-shop_pmax,FRIDAY,08:00,18:00
+shop_pmax / garden_plants,MONDAY,08:00,18:00
+shop_pmax / garden_plants,TUESDAY,08:00,18:00
+shop_pmax / garden_plants,WEDNESDAY,08:00,18:00
+shop_pmax / garden_plants,THURSDAY,08:00,18:00
+shop_pmax / garden_plants,FRIDAY,08:00,18:00

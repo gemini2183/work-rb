@@ -1,0 +1,30 @@
+=== разрез: аккаунт 8826134558, 2026-11-17 - 2026-11-27; кампаний 1, типы: PERFORMANCE_MAX x1 ===
+
+[asset] Ассеты / ролики (PERFORMANCE_MAX):
+  PMax: метрик по ассетам API не отдаёт (performance_label в v23 недоступен); список активных ассетов:
+  строк: 22
+  Заинтересованные покупатели | HEADLINE | ENABLED | customers/8826134558/assets/315699496979
+  Заинтересованные покупатели | DESCRIPTION | ENABLED | customers/8826134558/assets/315699497009
+  Заинтересованные покупатели | PORTRAIT_MARKETING_IMAGE | ENABLED | customers/8826134558/assets/315887465024
+  Заинтересованные покупатели | SQUARE_MARKETING_IMAGE | ENABLED | customers/8826134558/assets/315887481092
+  Заинтересованные покупатели | SQUARE_MARKETING_IMAGE | ENABLED | customers/8826134558/assets/315887481836
+  Заинтересованные покупатели | MARKETING_IMAGE | ENABLED | customers/8826134558/assets/315887481866
+  Заинтересованные покупатели | MARKETING_IMAGE | ENABLED | customers/8826134558/assets/315964099153
+  Заинтересованные покупатели | LONG_HEADLINE | ENABLED | customers/8826134558/assets/315965185552
+  Заинтересованные покупатели | PORTRAIT_MARKETING_IMAGE | ENABLED | customers/8826134558/assets/316010297373
+  Заинтересованные покупатели | DESCRIPTION | ENABLED | customers/8826134558/assets/317382168565
+  Заинтересованные покупатели | HEADLINE | ENABLED | customers/8826134558/assets/317429892222
+  Заинтересованные покупатели | DESCRIPTION | ENABLED | customers/8826134558/assets/317429892228
+  Заинтересованные покупатели | PORTRAIT_MARKETING_IMAGE | ENABLED | customers/8826134558/assets/334846522025
+  Заинтересованные покупатели | PORTRAIT_MARKETING_IMAGE | ENABLED | customers/8826134558/assets/334846731131
+  Заинтересованные покупатели | SQUARE_MARKETING_IMAGE | ENABLED | customers/8826134558/assets/334846731137
+  Заинтересованные покупатели | DESCRIPTION | ENABLED | customers/8826134558/assets/334869311645
+  Заинтересованные покупатели | MARKETING_IMAGE | ENABLED | customers/8826134558/assets/334935734749
+  Заинтересованные покупатели | SQUARE_MARKETING_IMAGE | ENABLED | customers/8826134558/assets/334975800582
+  Заинтересованные покупатели | MARKETING_IMAGE | ENABLED | customers/8826134558/assets/334976062794
+  Заинтересованные покупатели | YOUTUBE_VIDEO | ENABLED | customers/8826134558/assets/442280151228
+  Заинтересованные покупатели | HEADLINE | ENABLED | customers/8826134558/assets/442841034619
+  Заинтересованные покупатели | HEADLINE | ENABLED | customers/8826134558/assets/443177221988
+
+=== Итог по разрезам ===
+  asset (PERFORMANCE_MAX): ok

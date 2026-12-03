@@ -1,0 +1,290 @@
+
+=== LocalServicesCampaign:SystemGenerated:000658c5f642aebe (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-01  SUN         24 ч        15 ч     0.00      34     0.0  ЧАСТИЧНЫЙ
+2026-11-02  MON         24 ч        18 ч   729.69      59     2.0  ПЕРЕХОДНЫЙ
+                                                               23:20 infobox.anton: CAMPAIGN_CRITERION REMOVE campaign,criterion_id,local_service_id.s
+2026-11-03  TUE         24 ч         5 ч     0.00      10     0.0  ЧАСТИЧНЫЙ
+2026-11-04  WED         24 ч         3 ч     0.00       3     0.0  ЧАСТИЧНЫЙ
+2026-11-05  THU         24 ч         4 ч     0.00       7     0.0  ЧАСТИЧНЫЙ
+2026-11-06  FRI         24 ч         5 ч     0.00       6     0.0  ПЕРЕХОДНЫЙ
+                                                               00:20 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-07  SAT         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-08  SUN         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-09  MON         24 ч         3 ч     0.00       3     0.0  ПЕРЕХОДНЫЙ
+                                                               03:22 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-10  TUE         24 ч         3 ч     0.00       3     0.0  ЧАСТИЧНЫЙ
+2026-11-11  WED         24 ч         2 ч     0.00       3     0.0  ЧАСТИЧНЫЙ
+2026-11-12  THU         24 ч         3 ч     0.00       4     0.0  ЧАСТИЧНЫЙ
+2026-11-13  FRI         24 ч         5 ч     0.00       6     0.0  ЧАСТИЧНЫЙ
+2026-11-14  SAT         24 ч         2 ч     0.00       2     0.0  ЧАСТИЧНЫЙ
+2026-11-15  SUN         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-16  MON         24 ч         7 ч     0.00      12     0.0  ЧАСТИЧНЫЙ
+2026-11-17  TUE         24 ч         3 ч     0.00       3     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED         24 ч         4 ч     0.00       5     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU         24 ч         4 ч     0.00       5     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI         24 ч         6 ч     0.00       9     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-22  SUN         24 ч         1 ч     0.00       1     0.0  ЧАСТИЧНЫЙ
+2026-11-23  MON         24 ч         2 ч     0.00       2     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE         24 ч         7 ч   390.00       8     1.0  ЧАСТИЧНЫЙ
+2026-11-25  WED         24 ч         3 ч     0.00       4     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU         24 ч         1 ч     0.00       1     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI         24 ч         3 ч     0.00       3     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT         24 ч         2 ч     0.00       4     0.0  ЧАСТИЧНЫЙ
+2026-11-29  SUN         24 ч         1 ч     0.00       1     0.0  ЧАСТИЧНЫЙ
+2026-11-30  MON         24 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== dg_search_segment (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-01  SUN         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-02  MON         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-03  TUE         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-04  WED         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-05  THU         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-06  FRI         10 ч         0 ч     0.00       0     0.0  ПЕРЕХОДНЫЙ
+                                                               00:36 infobox.anton: CAMPAIGN UPDATE status
+2026-11-07  SAT         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-08  SUN         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-09  MON         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-10  TUE         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-11  WED         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-12  THU         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-13  FRI         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-14  SAT         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-15  SUN         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-16  MON         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-17  TUE         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-22  SUN         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-23  MON         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-25  WED         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-29  SUN         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-30  MON         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== search / car accident / es ca / lp - tilda (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-01  SUN         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-02  MON         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-03  TUE         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-04  WED         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-05  THU         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-06  FRI         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-07  SAT         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-08  SUN         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-09  MON         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-10  TUE         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-11  WED         24 ч         3 ч    61.58      18     0.0  ПЕРЕХОДНЫЙ
+                                                               03:04 adwhitemcc: CAMPAIGN_BUDGET CREATE amount_micros,delivery_method,explicitly
+                                                               03:04 adwhitemcc: CAMPAIGN CREATE advertising_channel_type,ai_max_setting.
+                                                               03:04 adwhitemcc: AD_GROUP CREATE campaign,cpc_bid_micros,id,name,resource
+                                                               03:04 adwhitemcc: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.match_type
+                                                               03:04 adwhitemcc: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.match_type
+                                                               03:04 adwhitemcc: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.match_type
+                                                               … и ещё 6 правок
+2026-11-12  THU         24 ч         1 ч     0.00       2     0.0  ЧАСТИЧНЫЙ
+2026-11-13  FRI         24 ч         8 ч   110.73      34     0.0  ПЕРЕХОДНЫЙ
+                                                               07:36 infobox.anton: AD_GROUP_CRITERION UPDATE status
+                                                               07:37 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-14  SAT         24 ч         2 ч     0.00       5     0.0  ПЕРЕХОДНЫЙ
+                                                               03:52 infobox.anton: AD_GROUP_CRITERION UPDATE status
+                                                               03:54 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               03:54 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               03:54 infobox.anton: AD_GROUP_CRITERION REMOVE ad_group,criterion_id,keyword.match_type
+                                                               03:54 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               03:54 infobox.anton: AD_GROUP_CRITERION REMOVE ad_group,criterion_id,keyword.match_type
+                                                               … и ещё 1 правок
+2026-11-15  SUN         24 ч         2 ч     0.00      10     0.0  ЧАСТИЧНЫЙ
+2026-11-16  MON         24 ч         3 ч     0.00      59     0.0  ЧАСТИЧНЫЙ
+2026-11-17  TUE         24 ч         2 ч     0.00       6     0.0  ПЕРЕХОДНЫЙ
+                                                               07:37 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               07:37 infobox.anton: AD_GROUP UPDATE cpc_bid_micros
+2026-11-18  WED         24 ч         2 ч     0.00       6     0.0  ПЕРЕХОДНЫЙ
+                                                               11:44 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               11:44 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               11:44 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               11:44 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               11:44 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               11:44 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               … и ещё 4 правок
+2026-11-19  THU         24 ч         2 ч     0.00       5     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI         24 ч         3 ч     0.00       7     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT         24 ч         1 ч   141.89       2     0.0  ПЕРЕХОДНЫЙ
+                                                               11:47 infobox.anton: CAMPAIGN UPDATE status
+2026-11-22  SUN         24 ч         0 ч     0.00       0     0.0  ПЕРЕХОДНЫЙ
+                                                               13:52 infobox.anton: CAMPAIGN UPDATE status
+                                                               13:53 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               13:53 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               13:53 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               13:53 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               13:53 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               … и ещё 4 правок
+2026-11-23  MON         24 ч         1 ч     0.00      50     0.0  ПЕРЕХОДНЫЙ
+                                                               07:42 infobox.anton: AD_GROUP UPDATE cpc_bid_micros
+2026-11-24  TUE         24 ч         1 ч     0.00       1     0.0  ЧАСТИЧНЫЙ
+2026-11-25  WED         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU         24 ч         1 ч     0.00       1     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-29  SUN         24 ч         1 ч     0.00      27     0.0  ПЕРЕХОДНЫЙ
+                                                               10:28 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:28 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:28 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:28 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:28 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:28 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+2026-11-30  MON         24 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== search / car accident / la+bh / lp - tilda (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-01  SUN         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-02  MON         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-03  TUE         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-04  WED         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-05  THU         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-06  FRI         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-07  SAT         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-08  SUN         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-09  MON         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-10  TUE         24 ч         9 ч    99.52      34     0.0  ПЕРЕХОДНЫЙ
+                                                               08:04 adwhitemcc: CAMPAIGN_BUDGET CREATE amount_micros,delivery_method,explicitly
+                                                               08:04 adwhitemcc: CAMPAIGN CREATE advertising_channel_type,ai_max_setting.
+                                                               08:04 adwhitemcc: AD_GROUP CREATE campaign,cpc_bid_micros,id,name,resource
+                                                               08:04 adwhitemcc: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.match_type
+                                                               08:04 adwhitemcc: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.match_type
+                                                               08:04 adwhitemcc: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.match_type
+                                                               … и ещё 2 правок
+2026-11-11  WED         24 ч        16 ч     0.00      77     0.0  ПЕРЕХОДНЫЙ
+                                                               01:34 adwhitemcc: AD_GROUP_ASSET REMOVE ad_group,asset,field_type,resource_name,
+                                                               01:34 adwhitemcc: AD_GROUP_ASSET REMOVE ad_group,asset,field_type,resource_name,
+2026-11-12  THU         24 ч         5 ч     0.00      19     0.0  ЧАСТИЧНЫЙ
+2026-11-13  FRI         24 ч        13 ч    99.42      44     0.0  ПЕРЕХОДНЫЙ
+                                                               07:38 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-14  SAT         24 ч         7 ч   193.86      33     0.0  ЧАСТИЧНЫЙ
+2026-11-15  SUN         24 ч         8 ч     0.00      13     0.0  ЧАСТИЧНЫЙ
+2026-11-16  MON         24 ч        16 ч     0.00      69     0.0  ЧАСТИЧНЫЙ
+2026-11-17  TUE         24 ч        10 ч     0.00      40     0.0  ПЕРЕХОДНЫЙ
+                                                               07:36 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-18  WED         24 ч        17 ч   340.61      93     0.0  ПЕРЕХОДНЫЙ
+                                                               11:40 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               11:40 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               11:40 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               11:41 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               11:42 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               11:42 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               … и ещё 15 правок
+2026-11-19  THU         24 ч        18 ч   511.89     104     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI         24 ч        22 ч   173.95     100     0.0  ЧИСТЫЙ
+2026-11-21  SAT         24 ч         8 ч     0.00      23     0.0  ПЕРЕХОДНЫЙ
+                                                               11:47 infobox.anton: CAMPAIGN UPDATE status
+2026-11-22  SUN         24 ч         8 ч     0.00      17     0.0  ПЕРЕХОДНЫЙ
+                                                               13:52 infobox.anton: CAMPAIGN UPDATE status
+2026-11-23  MON         24 ч        19 ч   170.50     215     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE         24 ч        21 ч   342.77     170     0.0  ЧИСТЫЙ
+2026-11-25  WED         24 ч        18 ч   342.50      59     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU         24 ч        14 ч     0.00      41     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI         24 ч         9 ч     0.00      27     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT         24 ч        12 ч     0.00      51     0.0  ЧАСТИЧНЫЙ
+2026-11-29  SUN         24 ч        15 ч   140.68      55     0.0  ПЕРЕХОДНЫЙ
+                                                               10:22 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:22 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:22 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:22 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:22 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               10:22 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               … и ещё 10 правок
+2026-11-30  MON         24 ч         1 ч     0.00       5     0.0  НЕ ЗАКОНЧЕН
+
+=== search / car+truck injuries / s / lp - tilda (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-01  SUN         24 ч        23 ч   241.23     129     0.0  ЧИСТЫЙ
+2026-11-02  MON         24 ч        24 ч     0.00     469     0.0  ЧИСТЫЙ
+2026-11-03  TUE         24 ч        23 ч   211.52     485     0.0  ЧИСТЫЙ
+2026-11-04  WED         24 ч        22 ч   152.05     235     0.0  ЧИСТЫЙ
+2026-11-05  THU         24 ч        24 ч   263.51     298     0.0  ЧИСТЫЙ
+2026-11-06  FRI         24 ч         1 ч     0.00      10     0.0  ПЕРЕХОДНЫЙ
+                                                               00:36 infobox.anton: CAMPAIGN UPDATE status
+2026-11-07  SAT         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-08  SUN         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-09  MON         24 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-10  TUE         24 ч         0 ч     0.00       0     0.0  ПЕРЕХОДНЫЙ
+                                                               08:04 adwhitemcc: AD_GROUP UPDATE cpc_bid_micros
+                                                               08:04 adwhitemcc: AD_GROUP_AD CREATE ad,ad_group,resource_name,status
+                                                               08:04 adwhitemcc: AD_GROUP_AD UPDATE ad,status
+                                                               08:04 adwhitemcc: AD_GROUP UPDATE status
+                                                               08:04 adwhitemcc: AD_GROUP UPDATE status
+                                                               08:04 adwhitemcc: AD_GROUP UPDATE status
+                                                               … и ещё 17 правок
+2026-11-11  WED         24 ч         0 ч     0.00       0     0.0  ПЕРЕХОДНЫЙ
+                                                               06:02 adwhitemcc: AD_GROUP_AD UPDATE ad,status
+                                                               06:02 adwhitemcc: AD_GROUP_AD CREATE ad,ad_group,resource_name,status
+                                                               06:03 adwhitemcc: AD_GROUP_AD UPDATE ad,status
+                                                               06:03 adwhitemcc: AD_GROUP_AD CREATE ad,ad_group,resource_name,status
+                                                               06:14 adwhitemcc: AD_GROUP UPDATE cpc_bid_micros
+                                                               06:14 adwhitemcc: AD_GROUP UPDATE cpc_bid_micros
+                                                               … и ещё 12 правок
+2026-11-12  THU         24 ч         6 ч     0.00       7     0.0  ПЕРЕХОДНЫЙ
+                                                               01:40 infobox.anton: CAMPAIGN UPDATE status
+                                                               06:03 adwhitemcc: AD_GROUP UPDATE status
+                                                               06:03 adwhitemcc: AD_GROUP UPDATE status
+2026-11-13  FRI         24 ч         9 ч     0.00      23     0.0  ПЕРЕХОДНЫЙ
+                                                               07:39 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               07:40 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               07:40 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               07:40 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               07:40 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               07:40 infobox.anton: AD_GROUP_CRITERION UPDATE cpc_bid_micros
+                                                               … и ещё 1 правок
+2026-11-14  SAT         24 ч        16 ч    73.86      63     0.0  ПЕРЕХОДНЫЙ
+                                                               03:44 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               03:44 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               03:44 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               03:44 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               03:44 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               03:44 infobox.anton: AD_GROUP_CRITERION CREATE ad_group,criterion_id,keyword.text,negat
+                                                               … и ещё 88 правок
+2026-11-15  SUN         24 ч        19 ч   291.00      88     0.0  ЧАСТИЧНЫЙ
+2026-11-16  MON         24 ч        20 ч     0.00     165     0.0  ЧИСТЫЙ
+2026-11-17  TUE         24 ч         8 ч     0.00      53     0.0  ПЕРЕХОДНЫЙ
+                                                               00:16 infobox.anton: CAMPAIGN UPDATE manual_cpc.enhanced_cpc_enabled,target_i
+                                                               07:06 infobox.anton: CAMPAIGN UPDATE target_impression_share.cpc_bid_ceiling_
+                                                               07:06 infobox.anton: CAMPAIGN UPDATE target_impression_share.location_fractio
+                                                               07:35 infobox.anton: AD_GROUP_CRITERION UPDATE status
+                                                               07:35 infobox.anton: AD_GROUP_CRITERION UPDATE status
+                                                               07:35 infobox.anton: AD_GROUP_CRITERION UPDATE status
+                                                               … и ещё 8 правок
+2026-11-18  WED         24 ч        15 ч   194.91      78     0.0  ПЕРЕХОДНЫЙ
+                                                               11:39 infobox.anton: CAMPAIGN UPDATE target_impression_share.location_fractio
+                                                               11:45 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               11:46 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-19  THU         24 ч        18 ч   592.40     122     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI         24 ч        12 ч   971.18      52     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT         24 ч         1 ч     0.00       9     0.0  ПЕРЕХОДНЫЙ
+                                                               11:47 infobox.anton: CAMPAIGN UPDATE status
+2026-11-22  SUN         24 ч         3 ч     0.00       7     0.0  ПЕРЕХОДНЫЙ
+                                                               13:52 infobox.anton: CAMPAIGN UPDATE status
+                                                               13:54 infobox.anton: CAMPAIGN UPDATE target_impression_share.cpc_bid_ceiling_
+2026-11-23  MON         24 ч        13 ч     0.00     160     0.0  ПЕРЕХОДНЫЙ
+                                                               07:43 infobox.anton: CAMPAIGN UPDATE target_impression_share.cpc_bid_ceiling_
+2026-11-24  TUE         24 ч        16 ч   575.22     168     0.0  ПЕРЕХОДНЫЙ
+                                                               08:15 infobox.anton: CAMPAIGN UPDATE target_impression_share.cpc_bid_ceiling_
+2026-11-25  WED         24 ч        18 ч   198.72     208     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU         24 ч        11 ч     0.00      53     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI         24 ч        11 ч     0.00      37     0.0  ПЕРЕХОДНЫЙ
+                                                               12:40 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               12:40 infobox.anton: CAMPAIGN UPDATE target_impression_share.location_fractio
+2026-11-28  SAT         24 ч        10 ч     0.00      50     0.0  ЧАСТИЧНЫЙ
+2026-11-29  SUN         24 ч         9 ч   216.06      59     0.0  ПЕРЕХОДНЫЙ
+                                                               10:23 infobox.anton: AD_GROUP UPDATE status
+                                                               10:23 infobox.anton: AD_GROUP UPDATE status
+                                                               10:23 infobox.anton: CAMPAIGN UPDATE target_impression_share.cpc_bid_ceiling_
+2026-11-30  MON         24 ч         2 ч     0.00       9     0.0  НЕ ЗАКОНЧЕН
+
+Считать цену заявки и тренды — по ЧИСТЫМ дням (или одинаковым дням недели). ПЕРЕХОДНЫЕ, ЧАСТИЧНЫЕ, ВЫХОДНЫЕ называть вслух и не смешивать с чистыми.

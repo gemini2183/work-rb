@@ -1,0 +1,138 @@
+﻿c,ad_group.status,ad_group.name,clicks,cost_micros,impressions,status,creative_quality_score,post_click_quality_score,search_predicted_ctr,quality_score,keyword.text
+main,PAUSED,Car Accident,1,14.8,10,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,ABOVE_AVERAGE,7.0,car accident attorney
+main,PAUSED,Car Accident,0,0.0,6,ENABLED,,,,,car wreck lawyer
+main,PAUSED,Car Accident,0,0.0,6,ENABLED,,,,,car accident lawyers
+main,PAUSED,Car Accident,0,0.0,1,ENABLED,,,,,car accident injury lawyer
+main,PAUSED,Car Accident,0,0.0,12,ENABLED,,,,,car accident injury attorney
+main,PAUSED,Car Accident,0,0.0,1,ENABLED,,,,,car collision lawyer
+main,PAUSED,Car Accident,0,0.0,3,ENABLED,,,,,attorney for car accident
+main,PAUSED,Truck Accident,0,0.0,2,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,truck accident lawyer
+main,PAUSED,Truck Accident,0,0.0,1,ENABLED,,,,,truck wreck lawyer
+main,PAUSED,Truck Accident,0,0.0,3,ENABLED,,,,,truck accident lawyers
+main,PAUSED,Truck Accident,0,0.0,2,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,truck accident lawyer los angeles
+main,PAUSED,Truck Accident,0,0.0,3,ENABLED,,,,,truck accident injury lawyer
+main,PAUSED,Truck Accident,0,0.0,3,ENABLED,,,,,truck wreck attorney
+main,PAUSED,Pedestrian - Exact,1,198.58,153,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,pedestrian accident lawyer
+main,PAUSED,Pedestrian - Exact,0,0.0,43,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,pedestrian accident attorney
+main,PAUSED,Pedestrian - Exact,1,147.51,101,PAUSED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,pedestrian accident
+main,PAUSED,Pedestrian - Exact,0,0.0,2,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,pedestrian injury lawyer
+main,PAUSED,Pedestrian - Exact,0,0.0,4,PAUSED,,,,,pedestrian injury claim
+main,PAUSED,Pedestrian - Exact,0,0.0,1,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,best pedestrian accident attorney
+main,PAUSED,Pedestrian - Exact,0,0.0,91,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,pedestrian accident lawyer los angeles
+main,PAUSED,Pedestrian - Exact,0,0.0,19,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,la pedestrian accident lawyer
+main,PAUSED,Pedestrian - Exact,0,0.0,2,ENABLED,AVERAGE,ABOVE_AVERAGE,BELOW_AVERAGE,6.0,pedestrian hit by car lawyer
+main,PAUSED,Pedestrian - Exact,0,0.0,2,PAUSED,,,,,pedestrian hit by cyclist claim
+main,PAUSED,Pedestrian - Exact,0,0.0,129,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,beverly hills pedestrian accident lawyer
+main,PAUSED,Pedestrian - Exact,0,0.0,22,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,pedestrian accident lawyer long beach
+main,PAUSED,Pedestrian - Exact,2,217.35,15,PAUSED,,,,,compensation pedestrian hit by a car
+main,PAUSED,Pedestrian - Exact,0,0.0,8,ENABLED,BELOW_AVERAGE,AVERAGE,BELOW_AVERAGE,3.0,pedestrian accident lawyer california
+main,PAUSED,Pedestrian - Exact,2,377.26,1,ENABLED,,,,,lawyer for pedestrian hit by car
+main,PAUSED,Pedestrian - Exact,0,0.0,2,ENABLED,,,,,personal injury lawyer pedestrian hit by car
+main,PAUSED,Wrongful Death - Exact,0,0.0,11,ENABLED,,,,,wrongful death lawsuit
+main,PAUSED,Wrongful Death - Exact,0,0.0,3,ENABLED,,,,,best wrongful death lawyer
+main,PAUSED,Car Accident - Settlement,0,0.0,36,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident claim
+main,PAUSED,Car Accident - Settlement,0,0.0,20,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident compensation
+main,PAUSED,Car Accident - Settlement,2,59.15,28,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident settlement
+main,PAUSED,Car Accident - Settlement,1,29.61,29,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,average car accident settlement
+main,PAUSED,Car Accident - Settlement,1,37.19,14,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,car accident payout
+main,PAUSED,Rideshare - Exact,0,0.0,15,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,uber accident lawyer
+main,PAUSED,Rideshare - Exact,0,0.0,1,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,lyft accident lawyer
+main,PAUSED,Rideshare - Exact,0,0.0,11,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,uber accident attorney
+main,PAUSED,Rideshare - Exact,0,0.0,4,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,rideshare accident attorney
+main,PAUSED,Rideshare - Exact,0,0.0,13,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,uber accident lawyer los angeles
+main,PAUSED,Rideshare - Exact,0,0.0,11,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,lyft accident attorney
+main,PAUSED,Rideshare - Exact,0,0.0,27,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,rideshare accident lawyer los angeles
+main,PAUSED,Rideshare - Exact,0,0.0,8,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,uber accident lawyer beverly hills
+main,PAUSED,Rideshare - Exact,0,0.0,10,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,rideshare accident lawyer
+main,PAUSED,Bicycle - Exact,0,0.0,66,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,bicycle accident lawyer
+main,PAUSED,Bicycle - Exact,0,0.0,12,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,bicycle accident attorney
+main,PAUSED,Bicycle - Exact,0,0.0,1,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,bike accident lawyer
+main,PAUSED,Bicycle - Exact,0,0.0,14,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,bike crash attorney
+main,PAUSED,Bicycle - Exact,2,392.4,13,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,bike crash lawyer
+main,PAUSED,Bicycle - Exact,2,393.76,14,ENABLED,,,,,bicycle accident injury attorney
+main,PAUSED,Bicycle - Exact,0,0.0,4,ENABLED,,,,,cycling accident lawyers
+main,PAUSED,Bicycle - Exact,0,0.0,183,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,bicycle accident lawyer los angeles
+main,PAUSED,Car Accident - LA/BH Exact,0,0.0,61,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,los angeles car accident lawyer
+main,PAUSED,Car Accident - LA/BH Exact,1,99.3,49,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer los angeles
+main,PAUSED,Car Accident - LA/BH Exact,0,0.0,19,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,beverly hills car accident attorney
+main,PAUSED,Car Accident - LA/BH Exact,0,0.0,62,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,beverly hills car accident lawyer
+main,PAUSED,Car Accident - LA/BH Exact,0,0.0,29,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,los angeles car accident attorney
+main,PAUSED,Car Accident - LA/BH Exact,0,0.0,17,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident attorney los angeles
+main,PAUSED,Car Accident - LA/BH Exact,0,0.0,9,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,car accident lawyer beverly hills
+main,PAUSED,Car Accident - LA/BH Exact,0,0.0,17,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer los angeles ca
+main,PAUSED,Car Accident - LA/BH Exact,0,0.0,4,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,motor vehicle accident attorney los angeles
+main,PAUSED,Car Accident - LA/BH Exact,1,122.69,23,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident attorney near me los angeles
+main,ENABLED,Motorcycle - Exact,1,194.91,281,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,motorcycle accident lawyer los angeles
+main,ENABLED,Motorcycle - Exact,4,777.56,138,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,motorcycle accident lawyer
+main,ENABLED,Motorcycle - Exact,0,0.0,16,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,motorcycle injury lawyer
+main,ENABLED,Motorcycle - Exact,0,0.0,51,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,motorcycle accident attorney
+main,ENABLED,Motorcycle - Exact,0,0.0,13,ENABLED,ABOVE_AVERAGE,AVERAGE,BELOW_AVERAGE,5.0,motorcycle accident lawyer california
+main,ENABLED,Motorcycle - Exact,0,0.0,15,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,motorcycle crash lawyer
+main,ENABLED,Motorcycle - Exact,0,0.0,13,ENABLED,ABOVE_AVERAGE,AVERAGE,BELOW_AVERAGE,5.0,motorcycle attorneys
+main,ENABLED,Motorcycle - Exact,2,414.02,6,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,best motorcycle accident attorney
+main,ENABLED,Motorcycle - Exact,0,0.0,4,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,best motorcycle accident lawyer
+main,ENABLED,Motorcycle - Exact,0,0.0,8,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,the motorcycle lawyer
+main,ENABLED,Motorcycle - Exact,0,0.0,36,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,motorcycle accident lawyer long beach
+main,ENABLED,Motorcycle - Exact,0,0.0,1,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,motorbike accident attorney
+main,ENABLED,Motorcycle - Exact,0,0.0,1,PAUSED,,,,,motorbike accident injury claim
+main,ENABLED,Motorcycle - Exact,0,0.0,7,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,motorcycle attorney california
+main,ENABLED,Motorcycle - Exact,0,0.0,2,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,motorcycle lawyers california
+main,ENABLED,Motorcycle - Exact,0,0.0,2,ENABLED,AVERAGE,AVERAGE,BELOW_AVERAGE,4.0,best lawyer for motorcycle accident
+main,ENABLED,Motorcycle - Exact,0,0.0,1,ENABLED,,,,,best motorcycle injury attorney
+main,ENABLED,Motorcycle - Exact,0,0.0,22,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,motorcycle accident attorney sacramento
+main,ENABLED,Motorcycle - Exact,0,0.0,157,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,beverly hills motorcycle accident lawyer
+main,ENABLED,Motorcycle - Exact,0,0.0,55,ENABLED,AVERAGE,AVERAGE,BELOW_AVERAGE,4.0,motorcycle attorney los angeles
+main,ENABLED,Motorcycle - Exact,0,0.0,14,ENABLED,,,,,best motorcycle lawyers
+main,PAUSED,Car Accident - Exact,0,0.0,126,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,car accident lawyer
+main,PAUSED,Car Accident - Exact,0,0.0,76,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,car accident attorney
+main,PAUSED,Car Accident - Exact,0,0.0,24,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,glendale car accident lawyer
+main,PAUSED,Car Accident - Exact,0,0.0,13,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,long beach car accident attorney
+main,PAUSED,Car Accident - Exact,0,0.0,6,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,pasadena car accident lawyer
+main,PAUSED,Car Accident - Exact,0,0.0,3,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,santa ana car accident attorney
+main,PAUSED,Car Accident - Exact,0,0.0,8,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,bakersfield car accident lawyer
+main,PAUSED,Car Accident - Exact,0,0.0,8,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,newport beach car accident lawyer
+main,PAUSED,Car Accident - Exact,0,0.0,9,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer anaheim
+main,PAUSED,Car Accident - Exact,0,0.0,15,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident attorney irvine
+main,PAUSED,Car Accident - Exact,0,0.0,24,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer irvine
+main,PAUSED,Car Accident - Exact,0,0.0,6,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,santa monica car accident lawyer
+main,PAUSED,Car Accident - Exact,0,0.0,6,ENABLED,,,,,victorville car accident lawyers
+main,PAUSED,Car Accident - Exact,0,0.0,3,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,car accident lawyer huntington beach
+main,PAUSED,Car Accident - Exact,0,0.0,28,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,car accident lawyer riverside
+main,PAUSED,Car Accident - Exact,0,0.0,6,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer torrance
+main,PAUSED,Car Accident - Exact,0,0.0,1,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer fullerton
+main,PAUSED,Car Accident - Exact,3,241.23,68,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,san diego car accident lawyer
+main,PAUSED,Car Accident - Exact,0,0.0,12,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer fresno
+main,PAUSED,Car Accident - Exact,0,0.0,3,ENABLED,,,,,car accident lawyer chula vista
+main,PAUSED,Car Accident - Exact,0,0.0,80,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,car accident lawyer mission viejo
+main,PAUSED,Car Accident - Exact,1,84.0,14,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,car accident attorney woodland hills
+main,PAUSED,Car Accident - Exact,0,0.0,2,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,car accident lawyer palm springs
+main,PAUSED,Car Accident - Exact,0,0.0,3,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,car accident lawyer carlsbad
+main,PAUSED,Car Accident - Exact,1,83.11,13,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,garden grove car accident lawyer
+main,PAUSED,Car Accident - Exact,0,0.0,3,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer costa mesa
+main,PAUSED,Truck Accident - Exact,0,0.0,5,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,truck accident attorney
+main,PAUSED,Truck Accident - Exact,0,0.0,13,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,los angeles truck accident lawyer
+main,PAUSED,Truck Accident - Exact,0,0.0,2,ENABLED,,,,,truck accident lawyer glendale
+main,PAUSED,Truck Accident - Exact,0,0.0,1,ENABLED,,,,,riverside truck accident attorney
+main,PAUSED,Truck Accident - Exact,0,0.0,19,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,stockton truck accident lawyer
+main,PAUSED,Truck Accident - Exact,0,0.0,1,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,truck accident lawyer san diego
+main,PAUSED,Truck Accident - Exact,0,0.0,1,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,truck accident lawyer long beach
+main,PAUSED,Truck Accident - Exact,0,0.0,46,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,orange county truck accident lawyer
+main,PAUSED,Truck Accident - Exact,0,0.0,1,ENABLED,,,,,anaheim truck accident attorney
+main,PAUSED,Truck Accident - Exact,0,0.0,11,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,beverly hills truck accident lawyer
+main,PAUSED,Brain Injury - Exact,0,0.0,17,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,brain injury lawyer
+main,PAUSED,Brain Injury - Exact,0,0.0,17,ENABLED,AVERAGE,AVERAGE,BELOW_AVERAGE,4.0,brain injury lawyer los angeles
+main,PAUSED,Brain Injury - Exact,0,0.0,5,ENABLED,ABOVE_AVERAGE,AVERAGE,BELOW_AVERAGE,5.0,brain injury lawyer california
+labh,ENABLED,Car Accident - LA/BH Exact,5,709.37,316,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,car accident lawyer
+labh,ENABLED,Car Accident - LA/BH Exact,5,828.8,611,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident lawyer los angeles
+labh,ENABLED,Car Accident - LA/BH Exact,4,540.69,158,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,car accident attorney
+labh,ENABLED,Car Accident - LA/BH Exact,0,0.0,41,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,car accident lawyer beverly hills
+labh,ENABLED,Car Accident - LA/BH Exact,0,0.0,34,ENABLED,ABOVE_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,3.0,car crash lawyer near me
+labh,ENABLED,Car Accident - LA/BH Exact,2,336.84,55,ENABLED,,,,,car lawyers near me
+labh,ENABLED,Car Accident - LA/BH Exact,0,0.0,31,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,1.0,car accident lawyers near me
+labh,ENABLED,Car Accident - LA/BH Exact,0,0.0,38,ENABLED,BELOW_AVERAGE,BELOW_AVERAGE,AVERAGE,3.0,best car accident attorney near me
+es,ENABLED,Abogado Accidentes Auto - Exact,0,0.0,3,PAUSED,,,,,abogado de accidentes
+es,ENABLED,Abogado Accidentes Auto - Exact,0,0.0,150,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,abogado de accidentes de auto
+es,ENABLED,Abogado Accidentes Auto - Exact,0,0.0,5,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,abogado de accidentes de carro
+es,ENABLED,Abogado Accidentes Auto - Exact,0,0.0,1,ENABLED,AVERAGE,BELOW_AVERAGE,BELOW_AVERAGE,2.0,abogado de accidentes automovilisticos
+es,ENABLED,Abogado Accidentes Auto - Exact,3,172.31,47,PAUSED,,,,,abogado de accidentes los angeles
+es,ENABLED,Abogado Accidentes Auto - Exact,1,141.89,27,ENABLED,,,,,abogado accidente de carro

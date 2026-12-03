@@ -1,0 +1,3 @@
+до: {'name': 'general_demand_gen / lal5_a', 'status': 'PAUSED', 'strategy': 'MAXIMIZE_CONVERSIONS', 'target_cpa': 0.0, 'cpc_ceiling': 0.0}
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_bidding_24553564467_20261127_1524.json
+Прочитано обратно: {'name': 'general_demand_gen / lal5_a', 'status': 'PAUSED', 'strategy': 'TARGET_CPA', 'target_cpa': 70.0, 'cpc_ceiling': 0.0}

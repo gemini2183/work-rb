@@ -1,0 +1,86 @@
+{
+  "customer_id": "7552781705",
+  "created_at": "2026-12-03 15:02:16",
+  "executed": false,
+  "goal_name": "Poliweglan: уникальные звонки офлайн + форма + звонок из объявления",
+  "goal_resource_name": "",
+  "goal_created_by_this_run": false,
+  "action_resource_names": [
+    "customers/7552781705/conversionActions/7832373577",
+    "customers/7552781705/conversionActions/6793834996",
+    "customers/7552781705/conversionActions/933558643"
+  ],
+  "keep_goals": [],
+  "campaigns": [
+    {
+      "campaign_id": 19158580966,
+      "campaign": "Search | Poliweglan | Pl",
+      "status": "ENABLED",
+      "channel": "SEARCH",
+      "strategy": "MAXIMIZE_CONVERSIONS",
+      "portfolio": "",
+      "target_cpa": 25.0,
+      "target_roas": null,
+      "budget": 350.0,
+      "config_resource_name": "customers/7552781705/conversionGoalCampaignConfigs/19158580966",
+      "level": "CAMPAIGN",
+      "custom_goal": "",
+      "goals": [
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~DEFAULT~WEBSITE",
+          "category": "DEFAULT",
+          "origin": "WEBSITE",
+          "biddable": false
+        },
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~PURCHASE~WEBSITE",
+          "category": "PURCHASE",
+          "origin": "WEBSITE",
+          "biddable": false
+        },
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~DOWNLOAD~APP",
+          "category": "DOWNLOAD",
+          "origin": "APP",
+          "biddable": false
+        },
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~ADD_TO_CART~WEBSITE",
+          "category": "ADD_TO_CART",
+          "origin": "WEBSITE",
+          "biddable": false
+        },
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~PHONE_CALL_LEAD~WEBSITE",
+          "category": "PHONE_CALL_LEAD",
+          "origin": "WEBSITE",
+          "biddable": true
+        },
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~PHONE_CALL_LEAD~CALL_FROM_ADS",
+          "category": "PHONE_CALL_LEAD",
+          "origin": "CALL_FROM_ADS",
+          "biddable": true
+        },
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~SUBMIT_LEAD_FORM~WEBSITE",
+          "category": "SUBMIT_LEAD_FORM",
+          "origin": "WEBSITE",
+          "biddable": true
+        },
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~OUTBOUND_CLICK~WEBSITE",
+          "category": "OUTBOUND_CLICK",
+          "origin": "WEBSITE",
+          "biddable": false
+        },
+        {
+          "resource_name": "customers/7552781705/campaignConversionGoals/19158580966~CONTACT~WEBSITE",
+          "category": "CONTACT",
+          "origin": "WEBSITE",
+          "biddable": false
+        }
+      ]
+    }
+  ]
+}

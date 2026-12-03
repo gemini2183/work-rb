@@ -1,0 +1,13 @@
+### 2026-11-25 11:33:33 read-back-only 24547417121
+
+=== Чтение из аккаунта ===
+кампания 24547417121 | general_demand_gen / lal25_a | PAUSED | DEMAND_GEN | TARGET_CPA tCPA 70 | бюджет в день 150 | гео-режим PRESENCE_OR_INTEREST
+шаблон отслеживания: 
+гео: ['2616'] | языки: ['1000', '1030'] | строк расписания: 5
+группа 210815339508 | lal25_a_g1 | PAUSED | опт.таргетинг False
+   каналы группы 210815339508: discover False, gmail False, display False, yt_in_stream True, yt_in_feed True, yt_shorts True (Maps через API не читается)
+   Audience 365646642 группы 210815339508: general_demand_gen / lal25_a аудитория 20261125_111235 | включено списков ['9509955865'] [] | исключено ['9475706784']
+объявление 832584000681 (группа 210815339508) | lal25_a ad A 16x9 | ENABLED | UNKNOWN / REVIEW_IN_PROGRESS | кнопка «»
+объявление 832584000684 (группа 210815339508) | lal25_a ad B 9x16 | ENABLED | UNKNOWN / REVIEW_IN_PROGRESS | кнопка «»
+объявлений: 2
+exit=0

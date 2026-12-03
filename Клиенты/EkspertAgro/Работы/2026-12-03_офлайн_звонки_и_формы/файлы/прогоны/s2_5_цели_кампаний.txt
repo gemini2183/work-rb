@@ -1,0 +1,437 @@
+######## campaign 24479597485
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_pmax / in_market: стратегия MAXIMIZE_CONVERSIONS, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: True
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  Ringostat_calls: 1.979431 / 1.979431
+  addToCart_web: 0.0 / 14.0
+  form_submit_web: 14.0 / 14.0
+  Клик по номеру: 31.999968 / 31.999968
+######## campaign 24397252446
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  shop_tail: стратегия MANUAL_CPC, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: False
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  Ringostat_calls: 3.333333 / 3.333333
+  addToCart_web: 2.0 / 3.0
+  form_submit_web: 3.0 / 3.0
+  Клик по номеру: 0.0 / 1.340462
+######## campaign 24468399750
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  shop_pmax / garden_plants: стратегия MAXIMIZE_CONVERSIONS, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: True
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  addToCart_web: 0.0 / 1.0
+  form_submit_web: 1.0 / 1.0
+  Клик по номеру: 2.0 / 2.0
+######## campaign 24532288983
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_demand_gen / themes: стратегия TARGET_CPA, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: False
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  нет конверсий ни по одному действию
+######## campaign 24535726248
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_demand_gen / inmarket: стратегия TARGET_CPA, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: False
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  нет конверсий ни по одному действию
+######## campaign 24547417121
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_demand_gen / lal25_a: стратегия TARGET_CPA, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: False
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  нет конверсий ни по одному действию
+######## campaign 24547421708
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_demand_gen / lal25_b: стратегия TARGET_CPA, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: False
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  Клик по номеру: 0.0 / 1.0
+######## campaign 24553564467
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_demand_gen / lal5_a: стратегия TARGET_CPA, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: False
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  нет конверсий ни по одному действию
+######## campaign 24557553490
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_demand_gen / lal25_c: стратегия TARGET_CPA, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: False
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  Ringostat_calls: 1.0 / 1.0
+######## campaign 24558760234
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_demand_gen / lal25_d: стратегия TARGET_CPA, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: False
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  нет конверсий ни по одному действию
+######## campaign 24544024282
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_search / brand: стратегия TARGET_SPEND, уровень целей CUSTOMER
+  PURCHASE / WEBSITE / для ставок: True
+  ADD_TO_CART / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: True
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  нет конверсий ни по одному действию
+######## campaign 24544208764
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_pmax / competitors: стратегия MAXIMIZE_CONVERSIONS, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: True
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  addToCart_web: 0.0 / 2.0
+  form_submit_web: 2.0 / 2.0
+  Клик по номеру: 17.0 / 17.0
+######## campaign 24230255260
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  shop_pmax: стратегия MAXIMIZE_CONVERSIONS, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: True
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  Ringostat_calls: 2.0 / 2.0
+  addToCart_web: 0.0 / 4.529736
+  form_submit_web: 4.51701 / 4.51701
+  Клик по номеру: 11.355546 / 11.355546
+######## campaign 23593683252
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  general_pmax: стратегия MAXIMIZE_CONVERSIONS, уровень целей CAMPAIGN
+  PURCHASE / WEBSITE / для ставок: False
+  ADD_TO_CART / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: True
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  Calls from ads: 17.986346 / 17.986346
+  Ringostat_calls: 5.597822 / 5.597822
+  addToCart_web: 0.0 / 46.397325
+  form_submit_web: 46.49277 / 46.49277
+  Клик по номеру: 56.896931 / 56.896931
+######## campaign 23568766230
+== Конверсионные действия (не удалённые, не скрытые)
+  7406963665 form_submit_web | WEBPAGE | SUBMIT_LEAD_FORM | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/hx09CNGX9csbENvKoOhB
+  7407240462 addToCart_web | WEBPAGE | ADD_TO_CART | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/bmcxCI6KhswbENvKoOhB
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | событие GA4 «Ringostat_calls»
+  7448690615 Клик по номеру | WEBPAGE | CONTACT | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | send_to AW-17666942299/ojnTCLf_598bENvKoOhB
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | основное | в колонке «Конверсии»: да | счёт ONE_PER_CLICK
+  7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | UPLOAD_CLICKS | PURCHASE | основное | в колонке «Конверсии»: да | счёт MANY_PER_CLICK
+
+== Цели аккаунта (category / origin / используется для ставок)
+  PURCHASE / WEBSITE / True
+  ADD_TO_CART / WEBSITE / True
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  CONTACT / WEBSITE / True
+
+== Настройка целей кампании
+  shop / pm: стратегия MAXIMIZE_CONVERSIONS, уровень целей CUSTOMER
+  PURCHASE / WEBSITE / для ставок: True
+  ADD_TO_CART / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  CONTACT / WEBSITE / для ставок: True
+
+== Конверсии кампании по действиям 2026-09-04…2026-12-03 (conversions / all_conversions)
+  нет конверсий ни по одному действию

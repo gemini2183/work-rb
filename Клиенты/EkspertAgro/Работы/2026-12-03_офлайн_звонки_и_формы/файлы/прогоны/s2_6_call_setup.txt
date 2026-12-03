@@ -1,0 +1,34 @@
+== Учёт звонков аккаунта (call reporting)
+  номер переадресации / учёт звонков включён: True; конверсии по звонкам: True; действие аккаунта: customers/8826134558/conversionActions/179
+
+== Звонковые конверсионные действия (не удалённые)
+  customers/8826134558/conversionActions/179: настройки ссылаются на это действие, но запросом conversion_action оно не отдаётся
+  7412458214 Ringostat_calls | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD | ENABLED | основное (primary_for_goal=True) | в «Конверсиях»: да | счёт ONE_PER_CLICK | phone_call_duration_seconds=60 | окно 30 дн.
+  7461371247 Calls from ads | AD_CALL | PHONE_CALL_LEAD | ENABLED | основное (primary_for_goal=True) | в «Конверсиях»: да | счёт ONE_PER_CLICK | phone_call_duration_seconds=0 | окно 30 дн.
+
+== Звонковые ассеты
+  ассет 314554726915 номер …-956 (PL) | call_conversion_reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION | своё действие: (нет) | привязок: 0
+  ассет 314554726918 номер …6-98 (PL) | call_conversion_reporting_state=USE_RESOURCE_LEVEL_CALL_CONVERSION_ACTION | своё действие: customers/8826134558/conversionActions/179 | привязок: 0
+  ассет 315700577477 номер …-224 (PL) | call_conversion_reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION | своё действие: customers/8826134558/conversionActions/179 | привязок: 2
+      campaign_asset: general / search / poliweglan (PAUSED) [ENABLED]
+      campaign_asset: general / search / szklarnia/tunel (PAUSED) [ENABLED]
+  ассет 334977666765 номер …-145 (PL) | call_conversion_reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION | своё действие: customers/8826134558/conversionActions/179 | привязок: 2
+      campaign_asset: Performance Max-1 (PAUSED) [PAUSED]
+      campaign_asset: shop / pmax (REMOVED) [ENABLED]
+  ассет 423963891625 номер … 694 (PL) | call_conversion_reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION | своё действие: customers/8826134558/conversionActions/179 | привязок: 2
+      campaign_asset: shop_pmax (PAUSED) [ENABLED]
+      campaign_asset: shop_pmax / garden_plants (ENABLED) [ENABLED]
+  ассет 426265129071 номер …-541 (PL) | call_conversion_reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION | своё действие: customers/8826134558/conversionActions/179 | привязок: 4
+      campaign_asset: general_pmax (PAUSED) [PAUSED]
+      campaign_asset: general_pmax_rozmiary (PAUSED) [PAUSED]
+      campaign_asset: general_pmax / in_market (ENABLED) [PAUSED]
+      campaign_asset: general_pmax / competitors (PAUSED) [PAUSED]
+  ассет 440002089836 номер …-372 (PL) | call_conversion_reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION | своё действие: customers/8826134558/conversionActions/179 | привязок: 1
+      campaign_asset: general_pmax / in_market (ENABLED) [ENABLED]
+
+== Звонки из объявлений call_view 2026-09-04…2026-12-03
+  строк: 87
+  где показан номер AD, тип HIGH_END_MOBILE_SEARCH: 87, из них с длительностью > 0: 83 | не короче порога 0 с действия 7461371247 «Calls from ads»: 87
+
+== Конверсии по звонковым действиям аккаунта 2026-09-04…2026-12-03 (conversions / all_conversions)
+  Calls from ads: 24.0 / 24.0

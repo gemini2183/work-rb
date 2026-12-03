@@ -1,0 +1,48 @@
+
+== main: запросов 466; видно показов 2447/3028 (81%), кликов 17/30 (57%), расхода $1924/$3982 (48%)
+  1 целевой: ищет юриста по ДТП/травме: n=352 | показы 2179 (89%) | клики 10 (59%) | расход $1439 (75%) | CTR 0.46% (10/2179) [0.25–0.84]
+  1б юрист по травме без вида ДТП: n=7 | показы 8 (0%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/8) [0.00–32.44]
+  2 выплаты / страховой claim (инфо, деньги): n=47 | показы 93 (4%) | клики 4 (24%) | расход $240 (12%) | CTR 4.30% (4/93) [1.69–10.54]
+  3 неоднозначно: юрист + транспорт без слова о ДТП: n=19 | показы 56 (2%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/56) [0.00–6.42]
+  4 не та услуга / не по теме группы: n=5 | показы 9 (0%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/9) [0.00–29.92]
+  5 имя другой фирмы / человека: n=4 | показы 6 (0%) | клики 1 (6%) | расход $15 (1%) | CTR 16.67% (1/6) [3.01–56.35]
+  6 инфо/новости о ДТП без запроса юриста: n=27 | показы 89 (4%) | клики 1 (6%) | расход $83 (4%) | CTR 1.12% (1/89) [0.20–6.09]
+  7 прочее: n=5 | показы 7 (0%) | клики 1 (6%) | расход $148 (8%) | CTR 14.29% (1/7) [2.57–51.31]
+   примеры 1б юрист по травме без вида ДТП : accident lawyers bakersfield ca; accident attorney fresno; accident attorneys los angeles ca; accident lawyer attorney; accident lawyers in los angeles ca; accident lawyers in riverside; accidents attorney
+   примеры 2 выплаты / страховой claim (инфо, деньги) : car accident payout; pedestrian hit by car in crosswalk settlement; typical car accident settlement amounts with injury; car accident injury settlement; car accident lawsuit settlement average; car injury claim; car accident settlement payouts; average payout for pedestrian hit by car; car lawsuit settlements; insurance accident claim; average payout for car accident; accident payment; accident payout service; average auto accident injury settlement
+   примеры 3 неоднозначно: юрист + транспорт без слова о ДТП : motorcycle attorneys; motorcycle lawyer; motorcycle lawyer los angeles; motorcycle attorney los angeles; lyft lawyer; bicycle lawyer; motorcycle lawyers los angeles; uber lawyer; auto lawyers; lawyer for auto; the motorcycle lawyer; uber lawyers; auto attorney; auto damage lawyer
+   примеры 4 не та услуга / не по теме группы : wrongful suit; death lawyers; unlawful death lawsuit; death attorney; wrongful lawsuit
+   примеры 5 имя другой фирмы / человека : the broadway law firm; janelle bailey; mr accidentes; rana abuershaid
+   примеры 6 инфо/новости о ДТП без запроса юриста : car crash garden grove; pedestrian hit by car; pedestrian struck by car; hit and run pedestrian; pedestrian hit; pedestrian vehicle accident; car hits pedestrian; got hit by a car as a pedestrian; person hit by car; car hit a pedestrian; car hit pedestrian; car struck pedestrian; hit pedestrian; hitting pedestrian
+   примеры 7 прочее : crosswalk accident; pedestrian incident; pedestrian lawsuit; car runs into pedestrians; motorcyclist lawyer
+
+== labh: запросов 86; видно показов 1209/1284 (94%), кликов 16/16 (100%), расхода $2416/$2416 (100%)
+  1 целевой: ищет юриста по ДТП/травме: n=76 | показы 1168 (97%) | клики 16 (100%) | расход $2416 (100%) | CTR 1.37% (16/1168) [0.84–2.21]
+  1б юрист по травме без вида ДТП: n=3 | показы 5 (0%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/5) [0.00–43.45]
+  2 выплаты / страховой claim (инфо, деньги): n=1 | показы 8 (1%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/8) [0.00–32.44]
+  3 неоднозначно: юрист + транспорт без слова о ДТП: n=5 | показы 26 (2%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/26) [0.00–12.87]
+  6 инфо/новости о ДТП без запроса юриста: n=1 | показы 2 (0%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/2) [0.00–65.76]
+
+== es: запросов 15; видно показов 227/233 (97%), кликов 4/4 (100%), расхода $314/$314 (100%)
+  1 целевой: ищет юриста по ДТП/травме: n=15 | показы 227 (100%) | клики 4 (100%) | расход $314 (100%) | CTR 1.76% (4/227) [0.69–4.44]
+
+== all: запросов 567; видно показов 3883/4545 (85%), кликов 37/50 (74%), расхода $4654/$6712 (69%)
+  1 целевой: ищет юриста по ДТП/травме: n=443 | показы 3574 (92%) | клики 30 (81%) | расход $4169 (90%) | CTR 0.84% (30/3574) [0.59–1.20]
+  1б юрист по травме без вида ДТП: n=10 | показы 13 (0%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/13) [0.00–22.81]
+  2 выплаты / страховой claim (инфо, деньги): n=48 | показы 101 (3%) | клики 4 (11%) | расход $240 (5%) | CTR 3.96% (4/101) [1.55–9.74]
+  3 неоднозначно: юрист + транспорт без слова о ДТП: n=24 | показы 82 (2%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/82) [0.00–4.48]
+  4 не та услуга / не по теме группы: n=5 | показы 9 (0%) | клики 0 (0%) | расход $0 (0%) | CTR 0.00% (0/9) [0.00–29.92]
+  5 имя другой фирмы / человека: n=4 | показы 6 (0%) | клики 1 (3%) | расход $15 (0%) | CTR 16.67% (1/6) [3.01–56.35]
+  6 инфо/новости о ДТП без запроса юриста: n=28 | показы 91 (2%) | клики 1 (3%) | расход $83 (2%) | CTR 1.10% (1/91) [0.19–5.97]
+  7 прочее: n=5 | показы 7 (0%) | клики 1 (3%) | расход $148 (3%) | CTR 14.29% (1/7) [2.57–51.31]
+
+== гео в тексте запроса (все три кампании, только видимые запросы)
+  es | los angeles: CTR 6.38% (3/47) [2.19–17.16] | $172
+  es | другой город / без гео: CTR 0.56% (1/180) [0.10–3.08] | $142
+  labh | beverly hills: CTR 0.00% (0/34) [0.00–10.15] | $0
+  labh | los angeles: CTR 0.86% (5/581) [0.37–2.00] | $829
+  labh | near me: CTR 1.16% (2/172) [0.32–4.14] | $264
+  labh | другой город / без гео: CTR 2.13% (9/422) [1.13–4.00] | $1323
+  main | beverly hills: CTR 0.00% (0/223) [0.00–1.69] | $0
+  main | los angeles: CTR 0.25% (2/796) [0.07–0.91] | $222
+  main | другой город / без гео: CTR 1.05% (15/1428) [0.64–1.73] | $1702

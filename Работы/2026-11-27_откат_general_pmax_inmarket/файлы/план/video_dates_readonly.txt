@@ -1,0 +1,42 @@
+read at 2026-11-27T10:45:38
+--- показы видео-ассетов по дням (asset_group_asset, YOUTUBE_VIDEO), 2026-09-01..2026-11-27; campaigns 24360520273, 24468399750, 24479597485
+general_pmax / in_market 440182042302 first 2026-11-17 last 2026-11-20 impr 22
+general_pmax / in_market 440182042866 first 2026-11-17 last 2026-11-23 impr 88
+general_pmax / in_market 440182043469 first 2026-11-18 last 2026-11-26 impr 31
+general_pmax / in_market 440107471762 first 2026-11-18 last 2026-11-26 impr 549
+general_pmax / in_market 440182047006 first 2026-11-18 last 2026-11-20 impr 82
+general_pmax / in_market 442280151228 first 2026-11-24 last 2026-11-27 impr 19
+general_pmax_rozmiary 430040734094 first 2026-10-16 last 2026-11-10 impr 135
+general_pmax_rozmiary 430040734397 first 2026-10-16 last 2026-11-10 impr 423
+general_pmax_rozmiary 430225534089 first 2026-10-16 last 2026-11-10 impr 73
+general_pmax_rozmiary 430039693961 first 2026-10-16 last 2026-11-10 impr 143
+general_pmax_rozmiary 430140556435 first 2026-10-16 last 2026-11-10 impr 548
+general_pmax_rozmiary 430039693664 first 2026-10-16 last 2026-11-10 impr 173
+general_pmax_rozmiary 430140557293 first 2026-10-16 last 2026-11-10 impr 62
+general_pmax_rozmiary 430141018456 first 2026-10-16 last 2026-11-10 impr 141
+general_pmax_rozmiary 430140523567 first 2026-10-16 last 2026-11-10 impr 132
+general_pmax_rozmiary 430140557095 first 2026-10-16 last 2026-11-10 impr 85
+general_pmax_rozmiary 430140556294 first 2026-10-16 last 2026-11-10 impr 148
+general_pmax_rozmiary 430140556336 first 2026-10-16 last 2026-11-10 impr 246
+general_pmax_rozmiary 430140523900 first 2026-10-16 last 2026-11-17 impr 116
+general_pmax_rozmiary 430140523153 first 2026-10-16 last 2026-11-10 impr 174
+general_pmax_rozmiary 430225084365 first 2026-10-16 last 2026-11-10 impr 249
+general_pmax_rozmiary 430139914063 first 2026-10-16 last 2026-11-10 impr 123
+general_pmax_rozmiary 430140516709 first 2026-10-16 last 2026-11-10 impr 427
+general_pmax_rozmiary 430039694534 first 2026-10-16 last 2026-11-17 impr 239
+general_pmax_rozmiary 430039693466 first 2026-10-16 last 2026-11-10 impr 687
+general_pmax_rozmiary 430141018264 first 2026-10-16 last 2026-11-10 impr 486
+shop_pmax / garden_plants 440531092605 first 2026-11-19 last 2026-11-23 impr 17
+shop_pmax / garden_plants 440531073450 first 2026-11-19 last 2026-11-24 impr 16
+shop_pmax / garden_plants 440531085867 first 2026-11-25 last 2026-11-25 impr 1
+shop_pmax / garden_plants 442600400548 first 2026-11-25 last 2026-11-25 impr 6
+shop_pmax / garden_plants 442807763328 first 2026-11-25 last 2026-11-27 impr 12
+shop_pmax / garden_plants 442677366345 first 2026-11-25 last 2026-11-26 impr 40
+
+--- даты кампаний (первый день с показами)
+general_pmax_rozmiary first 2026-10-15 last 2026-11-17
+shop_pmax / garden_plants first 2026-11-17 last 2026-11-27
+general_pmax / in_market first 2026-11-17 last 2026-11-27
+
+--- change_event CAMPAIGN с полем asset_automation_settings, 2026-10-30..2026-11-27
+всего событий CAMPAIGN: 38 ; из них с automation или CREATE: 0

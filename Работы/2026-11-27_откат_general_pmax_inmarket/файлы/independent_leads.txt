@@ -1,0 +1,78 @@
+SUPABASE rows total since 16.11: 25
+== формы этой кампании (utm_campaign точно general_pmax|general_pmax_in_market или id 24479597485)
+11-18 12:06 Wed phone ***333 burst False src google camp general_pmax cid_in_content 24479597485 net  plc en-mils.comfortweather.com gclid True 
+11-23 12:04 Mon phone ***893 burst False src google camp general_pmax cid_in_content 24479597485 net  plc  gclid True 
+11-23 17:08 Mon phone ***994 burst False src google camp general_pmax cid_in_content 24479597485 net  plc ad-kaik.ai gclid True 
+11-24 08:47 Tue phone ***996 burst False src google camp general_pmax cid_in_content 24479597485 net  plc ad-kaik.ai gclid True 
+11-25 11:31 Wed phone ***757 burst False src google camp general_pmax_in_market cid_in_content 24479597485 net  plc www.fakt.pl gclid True 
+11-25 12:02 Wed phone ***562 burst False src google camp general_pmax_in_market cid_in_content 24479597485 net  plc weather.com gclid True 
+11-25 12:15 Wed phone ***308 burst False src google camp general_pmax_in_market cid_in_content 24479597485 net  plc ad-kaik.ai gclid True 
+11-26 14:11 Thu phone ***440 burst False src google camp general_pmax_in_market cid_in_content 24479597485 net  plc www.fakt.pl gclid True 
+11-27 09:05 Fri phone ***702 burst False src google camp general_pmax_in_market cid_in_content 24479597485 net  plc dorzeczy.pl gclid True 
+== все формы по дням и utm_campaign (для контроля соседних меток)
+('11-17', '(пусто)', '(пусто)', False) 1
+('11-18', 'general_pmax', 'google', True) 1
+('11-19', '(пусто)', '(пусто)', False) 1
+('11-19', 'RB / camp / image_new2 / contact', 'facebook', False) 3
+('11-20', '(пусто)', '(пусто)', False) 1
+('11-21', '(пусто)', '(пусто)', False) 1
+('11-23', 'RB / camp / image_new2 / contact', 'facebook', False) 3
+('11-23', 'general_pmax', 'google', True) 2
+('11-24', 'RB / camp / image_new', 'facebook', False) 1
+('11-24', 'RB / camp / image_new2 / contact', 'facebook', False) 2
+('11-24', 'general_pmax', 'google', True) 1
+('11-24', 'shop_pmax', 'google', True) 1
+('11-25', 'RB / camp / image_new2 / contact', 'facebook', False) 1
+('11-25', 'general_pmax_in_market', 'google', True) 3
+('11-26', 'RB / camp / image_new2 / contact', 'facebook', False) 1
+('11-26', 'general_pmax_in_market', 'google', True) 1
+('11-27', 'general_pmax_in_market', 'google', True) 1
+RINGOSTAT calls since 17.11: 36
+== звонки с меткой этой кампании (все входящие, без фильтра уникальности)
+2026-11-17T16:54:43 in caller ***205 PROPER billsec 218 camp general_pmax pool Google CPC General cid 24479597485
+2026-11-18T12:23:27 in caller ***381 PROPER billsec 303 camp general_pmax pool Google CPC General cid 24479597485
+2026-11-22T08:46:58 in caller ***205 REPEATED billsec 9 camp general_pmax pool Google CPC General cid 24479597485
+2026-11-26T12:33:23 in caller ***633 PROPER billsec 472 camp general_pmax_in_market pool Google CPC General - pmax cid None
+2026-11-26T12:45:38 in caller ***017 ANSWERED billsec 19 camp general_pmax_in_market pool Google CPC General - pmax cid None
+2026-11-26T12:46:06 in caller ***017 PROPER billsec 32 camp general_pmax_in_market pool Google CPC General - pmax cid None
+2026-11-26T12:48:31 in caller ***017 NO ANSWER billsec 0 camp general_pmax_in_market pool Google CPC General - pmax cid None
+2026-11-26T13:26:47 in caller ***149 PROPER billsec 31 camp general_pmax_in_market pool Google CPC General - pmax cid None
+== уникальные звонки по стандарту leads_standard
+                    ts         day                        camp                                     pool  via_call_view
+0  2026-11-17 16:54:43  2026-11-17                general_pmax                       Google CPC General          False
+1  2026-11-18 08:37:55  2026-11-18       general_pmax_rozmiary                Google CPC General - pmax          False
+2  2026-11-18 11:40:47  2026-11-18         __unresolved_pmax__                Google CPC General - pmax          False
+3  2026-11-18 12:23:27  2026-11-18                general_pmax                       Google CPC General          False
+4  2026-11-18 13:25:11  2026-11-18         __unresolved_pmax__                Google CPC General - pmax          False
+5  2026-11-19 08:49:42  2026-11-19         __unresolved_pmax__                Google CPC General - pmax          False
+6  2026-11-19 10:13:15  2026-11-19   shop_pmax / garden_plants               Google CPC Merchant - pmax          False
+7  2026-11-19 15:24:33  2026-11-19   shop_pmax / garden_plants               Google CPC Merchant - pmax          False
+8  2026-11-20 14:07:10  2026-11-20         __unresolved_pmax__                Google CPC General - pmax          False
+9  2026-11-24 10:23:35  2026-11-24                   shop_tail                       Google CPC General          False
+10 2026-11-24 12:48:11  2026-11-24                   shop_tail                       Google CPC General          False
+11 2026-11-24 14:18:05  2026-11-24                 shop_search                       Google CPC General          False
+12 2026-11-24 17:35:18  2026-11-24  general_pmax / competitors  Google CPC General - pmax / competitors          False
+13 2026-11-25 09:32:05  2026-11-25  general_pmax / competitors  Google CPC General - pmax / competitors          False
+14 2026-11-25 09:58:14  2026-11-25                 shop_search                       Google CPC General          False
+15 2026-11-25 12:38:16  2026-11-25   shop_pmax / garden_plants               Google CPC Merchant - pmax          False
+16 2026-11-26 12:33:23  2026-11-26    general_pmax / in_market                Google CPC General - pmax          False
+17 2026-11-26 12:45:38  2026-11-26    general_pmax / in_market                Google CPC General - pmax          False
+18 2026-11-26 13:26:47  2026-11-26    general_pmax / in_market                Google CPC General - pmax          False
+19 2026-11-27 09:03:28  2026-11-27                 shop_search                       Google CPC General          False
+20 2026-11-27 09:07:29  2026-11-27  general_pmax / competitors  Google CPC General - pmax / competitors          False
+21 2026-11-27 09:14:47  2026-11-27  general_pmax / competitors  Google CPC General - pmax / competitors          False
+call_view этой кампании:
+                    t  dur          cid                      camp
+0 2026-11-18 08:37:56   18  24479597485  general_pmax / in_market
+формы Google по стандарту (кампания по резолверу сторожа):
+           day      p9     src                      camp  has_phone
+1   2026-11-18  ***333  google              general_pmax       True
+7   2026-11-23  ***893  google              general_pmax       True
+8   2026-11-23  ***994  google              general_pmax       True
+12  2026-11-24  ***996  google              general_pmax       True
+13  2026-11-24  ***170  google                 shop_pmax       True
+18  2026-11-25  ***757  google  general_pmax / in_market       True
+19  2026-11-25  ***562  google  general_pmax / in_market       True
+20  2026-11-25  ***308  google  general_pmax / in_market       True
+21  2026-11-26  ***440  google  general_pmax / in_market       True
+23  2026-11-27  ***702  google  general_pmax / in_market       True

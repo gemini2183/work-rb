@@ -1,0 +1,18 @@
+Клиент: ProfiMet | период 2026-11-30 -> 2026-11-30 | весь аккаунт
+Сохранено: D:\GitHub\work-rb\Клиенты\ProfiMet\Статистика\gads_change_history_2026-11-30_to_2026-11-30.csv (9 изменений)
+
+Из них потенциально влияющих на метрики (ставки/бюджет/таргетинг/статус): 9
+                  Datetime Operation Relevant_fields              User_email           Client_type
+2026-11-30 10:32:06.329113    UPDATE          status infobox.anton@gmail.com GOOGLE_ADS_WEB_CLIENT
+2026-11-30 09:22:03.339181    UPDATE          status infobox.anton@gmail.com GOOGLE_ADS_WEB_CLIENT
+2026-11-30 08:38:32.175472    UPDATE          status infobox.anton@gmail.com GOOGLE_ADS_WEB_CLIENT
+2026-11-30 08:38:11.363408    UPDATE          status infobox.anton@gmail.com GOOGLE_ADS_WEB_CLIENT
+2026-11-30 08:37:57.034483    UPDATE          status infobox.anton@gmail.com GOOGLE_ADS_WEB_CLIENT
+2026-11-30 08:37:57.034483    UPDATE          status infobox.anton@gmail.com GOOGLE_ADS_WEB_CLIENT
+2026-11-30 08:37:57.034483    UPDATE          status infobox.anton@gmail.com GOOGLE_ADS_WEB_CLIENT
+2026-11-30 08:37:57.034483    UPDATE          status infobox.anton@gmail.com GOOGLE_ADS_WEB_CLIENT
+2026-11-30 08:34:10.436167    UPDATE          status    adwhitemcc@gmail.com        GOOGLE_ADS_API
+
+Правок по дням:
+      Date  Changes_count
+2026-11-30              9

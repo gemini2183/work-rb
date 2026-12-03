@@ -47,6 +47,15 @@ updated: 2026-08-19
 В LSA нет ключевых слов/минус-слов, как в обычном Search — таргетинг только
 через чекбоксы "сфер деятельности и услуг".
 
+## Действующий клиент и direct business search (справка прочитана 2026-11-25, не протестировано)
+
+- [About direct business search](https://support.google.com/localservices/answer/14545473): показ по поиску названия фирмы; «you'll only be charged for leads from new customers». Google спрашивает звонящего, обращался ли он раньше; ответил «да» - лид не оплачивается. Источник лида виден в списке лидов: фильтр «All search intents» → «Direct Business». Выключатель: Profile & budget → Settings → Direct business search.
+- Для лидов не из этого источника такого правила в прочитанных справках нет. Сторонний случай (март 2026, direct business search выключен): за звонок действующего клиента Google вернуть $400 отказался ([SERoundtable](https://www.seroundtable.com/google-local-service-ads-existing-client-call-41025.html)).
+- API (`local_services_lead`): в запрошенных полях источника поиска (search intent) нет, смотреть в кабинете.
+- [How leads work](https://support.google.com/localservices/answer/7195435), 25.11: пропущенный в рабочие часы звонок оплачивается, если звонящий держался больше 20 секунд (это новее раздела ниже).
+
+**Форма обращения (проверено в браузере 2026-11-25, Landver):** https://support.google.com/localservices/gethelp → тема (до 100 знаков) → категория. При категории «Dispute charges» форма пишет, что специалисты поддержки помочь не смогут, и контактов не даёт. При «Other» доступен Email (Chat был недоступен). Поля: Contact Name, End Customer Company Name, Contact Email, Email cc, выбор CID из списка, Summary (до 1000 знаков).
+
 ## Оплата пропущенных звонков
 
 Валидным (оплачиваемым) лидом официально считается:

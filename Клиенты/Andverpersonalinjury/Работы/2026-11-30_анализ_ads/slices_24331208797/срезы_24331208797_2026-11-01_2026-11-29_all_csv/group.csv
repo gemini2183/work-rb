@@ -1,0 +1,13 @@
+﻿Группа,Статус,Потолок цены клика,imp,clk,cost,conv,mark
+Motorcycle - Exact,ENABLED,150.0,843,7,1386.49,0.0,РАСХОД БЕЗ КОНВ.
+Pedestrian - Exact,PAUSED,150.0,595,6,940.7,0.0,РАСХОД БЕЗ КОНВ.
+Bicycle - Exact,PAUSED,120.0,307,4,786.16,0.0,
+Car Accident - Exact,PAUSED,85.0,560,5,408.34,0.0,
+Car Accident - LA/BH Exact,PAUSED,100.0,290,2,221.99,0.0,
+Car Accident - Settlement,PAUSED,30.0,127,4,125.95,0.0,
+Brain Injury - Exact,PAUSED,100.0,39,1,97.23,0.0,
+Car Accident,PAUSED,15.0,39,1,14.8,0.0,
+Rideshare - Exact,PAUSED,100.0,100,0,0.0,0.0,
+Truck Accident,PAUSED,25.0,14,0,0.0,0.0,
+Truck Accident - Exact,PAUSED,75.0,100,0,0.0,0.0,
+Wrongful Death - Exact,PAUSED,100.0,14,0,0.0,0.0,

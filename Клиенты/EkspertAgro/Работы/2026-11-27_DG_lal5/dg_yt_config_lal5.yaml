@@ -1,0 +1,51 @@
+# Скрипты/gads_dg_yt_builder.py: EkspertAgro, Demand Gen только YouTube, look-alike 5%. 27.11.2026.
+# Копия конфига lal25_a от 25.11 (изменены имя, метки, аудитория). Запуск из Скрипты: --config <этот файл> [--execute]
+# После создания: убрать plc_{placement} из меток (gads_ad_tracking_set.py), цели, tCPA.
+
+campaign_name: "general_demand_gen / lal5_a"
+utm_campaign: general_demand_gen_lal5_a     # без пробелов; содержит general_demand_gen (пул Ringostat DG)
+ad_group_name: lal5_a_g1               # допущение: по образцу inmarket_g1
+budget_per_day: 150                           # PLN, по умолчанию, как стартовый у lal25_a
+final_url: https://ekspertagro.pl/            # как у объявлений образца
+business_name: "Ekspert Agro"
+
+geo: [2616]                                   # Польша
+geo_mode: PRESENCE_OR_INTEREST                # решение пользователя 25.11; сборщик этот ключ НЕ читает: то же значение зашито в коде
+languages: [1030, 1000]                       # pl + en
+schedule:
+  - {days: [MON, TUE, WED, THU, FRI], start: "9:00", end: "17:00"}
+
+include:
+  user_lists: [9509968495]                    # look-alike 5% (BALANCED), PL
+  custom_audiences: []
+  user_interests: []
+
+exclude:
+  user_lists: [9475706784]                    # уже купившие (CRM)
+
+audience_description: "EA general_demand_gen / lal5_a: look-alike 5% PL (9509968495), исключены купившие (9475706784)"
+
+videos:                                       # пара morning V3, как в inmarket
+  - {asset_id: 442369466909, label: vid3_16x9, ad_name: lal5_a ad A 16x9}   # YouTube xb13kyfPwTM
+  - {asset_id: 442474862569, label: vid3_9x16, ad_name: lal5_a ad B 9x16}   # YouTube 5fpKTP4YvJ4
+
+texts:                                        # 25_тексты.md №1-12; замены 35_факты.md: табл. A (№4, 7, 8), табл. B (№10)
+  headlines:
+    - "Płatność przy odbiorze"
+    - "Sprawdzasz, potem płacisz"
+    - "Producent szklarni od 2008"
+    - "Darmowa dostawa w 3–7 dni"
+    - "Prezenty o wartości 249 zł"
+  long_headlines:
+    - "Szklarnia z poliwęglanu od producenta. Płacisz dopiero przy odbiorze, bez przedpłat"
+    - "Przy zamówieniu szklarni prezenty o wartości 249 zł. Darmowa dostawa w 3–7 dni"
+  descriptions:
+    - "Płacisz przy odbiorze, bez przedpłat. Szklarnia od producenta, darmowa dostawa w 3–7 dni."
+    - "Poliwęglan 4 lub 6 mm z ochroną UV, ocynkowany profil stalowy. Żywotność ponad 15 lat."
+    - "Przy zamówieniu szklarni w prezencie okno boczne i akcesoria, razem o wartości 249 zł."
+    - "Własne warzywa od wiosny do jesieni. Wcześniejszy siew i ochrona przed wiatrem i deszczem."
+    - "Szklarnie od 1 199 zł. Producent od 2008 roku. Doradca oddzwoni i potwierdzi zamówienie."
+
+call_to_action: LEARN_MORE
+logo_asset_id: 315822292116
+logo_file: null

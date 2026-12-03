@@ -1,0 +1,78 @@
+{
+ "cta_users": [
+  {
+   "campaign_id": 24532288983,
+   "campaign": "general_demand_gen / themes",
+   "campaign_status": "PAUSED",
+   "group": "search_themes_g1",
+   "ad_id": 832375521786,
+   "ad": "search_themes ad A 16x9",
+   "ad_status": "ENABLED"
+  },
+  {
+   "campaign_id": 24532288983,
+   "campaign": "general_demand_gen / themes",
+   "campaign_status": "PAUSED",
+   "group": "search_themes_g1",
+   "ad_id": 832375521789,
+   "ad": "search_themes ad B 9x16",
+   "ad_status": "ENABLED"
+  },
+  {
+   "campaign_id": 24535726248,
+   "campaign": "general_demand_gen / inmarket",
+   "campaign_status": "ENABLED",
+   "group": "inmarket_g1",
+   "ad_id": 832534446385,
+   "ad": "inmarket ad A 16x9",
+   "ad_status": "ENABLED"
+  },
+  {
+   "campaign_id": 24535726248,
+   "campaign": "general_demand_gen / inmarket",
+   "campaign_status": "ENABLED",
+   "group": "inmarket_g1",
+   "ad_id": 832534446388,
+   "ad": "inmarket ad B 9x16",
+   "ad_status": "ENABLED"
+  },
+  {
+   "campaign_id": 24547417121,
+   "campaign": "general_demand_gen / lal25_a",
+   "campaign_status": "PAUSED",
+   "group": "lal25_a_g1",
+   "ad_id": 832584000681,
+   "ad": "lal25_a ad A 16x9",
+   "ad_status": "ENABLED"
+  },
+  {
+   "campaign_id": 24547417121,
+   "campaign": "general_demand_gen / lal25_a",
+   "campaign_status": "PAUSED",
+   "group": "lal25_a_g1",
+   "ad_id": 832584000684,
+   "ad": "lal25_a ad B 9x16",
+   "ad_status": "ENABLED"
+  }
+ ],
+ "referenced_assets": [
+  {
+   "id": 315822292116,
+   "type": "IMAGE",
+   "name": "logo-1.png",
+   "video_title": ""
+  },
+  {
+   "id": 442369466909,
+   "type": "YOUTUBE_VIDEO",
+   "name": "",
+   "video_title": "Ekspert_Agro_morning_V3_PL_24s_16x9.mp4"
+  },
+  {
+   "id": 442474862569,
+   "type": "YOUTUBE_VIDEO",
+   "name": "",
+   "video_title": "Ekspert_Agro_morning_V3_PL_24s_9x16.mp4"
+  }
+ ]
+}

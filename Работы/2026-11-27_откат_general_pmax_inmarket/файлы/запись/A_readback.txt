@@ -1,0 +1,37 @@
+read at 2026-11-27T10:53:20
+-- SELECT campaign.id,campaign.status,asset_group.id,asset_group_asset.field_type,asset_group_asset.status,asset_group_asset.source,asset_group_asset.policy_summary.approval_status,asset.id,asset.text_asset.text FROM asset_group_asset WHERE campaign.id=24479597485 AND asset_group_asset.status!='REMOVED' AND asset_group_asset.field_type IN ('HEADLINE','LONG_HEADLINE','DESCRIPTION') ORDER BY asset_group_asset.field_type, asset.id
+HEADLINE 315699496979 ENABLED ADVERTISER APPROVED camp=PAUSED group=6774334868 len=27 | Szklarnie TIG z poliwęglanu
+HEADLINE 315699496982 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=23 | Szklarnie od producenta
+HEADLINE 315699496985 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=28 | Szklarnie TIG — od 2008 roku
+HEADLINE 315699496988 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=24 | Wytrzymałe szklarnie TIG
+HEADLINE 315699496991 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=28 | Szklarnie dla Twojej działki
+HEADLINE 315699496994 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=24 | Rabat od 100 zł za 2 szt
+HEADLINE 315699497000 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=22 | Płatność przy odbiorze
+HEADLINE 315699497006 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=20 | Plony w każdą pogodę
+HEADLINE 315965185549 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=29 | Szklarnie ogrodowe poliwęglan
+HEADLINE 317429892222 ENABLED AUTOMATICALLY_CREATED APPROVED camp=PAUSED group=6774334868 len=16 | Dostawa w Polsce
+HEADLINE 442100129255 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=27 | Sprzedaż w 7 krajach Europy
+HEADLINE 442100131721 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=25 | Darmowa dostawa w 3–7 dni
+HEADLINE 442841034619 ENABLED ADVERTISER APPROVED camp=PAUSED group=6774334868 len=23 | Szklarnie z poliwęglanu
+HEADLINE 443177221988 ENABLED ADVERTISER APPROVED camp=PAUSED group=6774334868 len=26 | Szklarnie TIG z poliwęglan
+LONG_HEADLINE 315965185552 ENABLED ADVERTISER APPROVED camp=PAUSED group=6774334868 len=88 | Szklarnie TIG. Własna produkcja. Sprawdzona jakość. Ceny od producenta. Darmowa dostawa!
+LONG_HEADLINE 442100131886 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=85 | Szklarnie TIG. 4 prezenty gratis przy zamówieniu szklarni. Darmowa dostawa w 3–7 dni!
+DESCRIPTION 315699497009 ENABLED ADVERTISER APPROVED camp=PAUSED group=6774334868 len=88 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń!
+DESCRIPTION 317382168565 ENABLED AUTOMATICALLY_CREATED APPROVED camp=PAUSED group=6774334868 len=62 | Wybierz trwałe tunele i modele domek idealne do Twojego ogrodu
+DESCRIPTION 317429892228 ENABLED AUTOMATICALLY_CREATED APPROVED camp=PAUSED group=6774334868 len=66 | Ekspert Agro – Szklarnie ogrodowe z poliwęglanu | Dostawa w Polsce
+DESCRIPTION 334869311645 ENABLED ADVERTISER APPROVED camp=PAUSED group=6774334868 len=83 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa.
+DESCRIPTION 442100447471 ENABLED ADVERTISER UNKNOWN camp=PAUSED group=6774334868 len=87 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Sprzedaż w 7 krajach Europy. Dzwoń!
+--- сравнение добавленного (дословный текст -> id; ожидаемый id из плана)
+OK HEADLINE ожидали 315699496982 получили ['315699496982'] | Szklarnie od producenta
+OK HEADLINE ожидали 315699496985 получили ['315699496985'] | Szklarnie TIG — od 2008 roku
+OK HEADLINE ожидали 315699496988 получили ['315699496988'] | Wytrzymałe szklarnie TIG
+OK HEADLINE ожидали 315699496991 получили ['315699496991'] | Szklarnie dla Twojej działki
+OK HEADLINE ожидали 315699496994 получили ['315699496994'] | Rabat od 100 zł za 2 szt
+OK HEADLINE ожидали 442100131721 получили ['442100131721'] | Darmowa dostawa w 3–7 dni
+OK HEADLINE ожидали 315699497000 получили ['315699497000'] | Płatność przy odbiorze
+OK HEADLINE ожидали 442100129255 получили ['442100129255'] | Sprzedaż w 7 krajach Europy
+OK HEADLINE ожидали 315699497006 получили ['315699497006'] | Plony w każdą pogodę
+OK HEADLINE ожидали 315965185549 получили ['315965185549'] | Szklarnie ogrodowe poliwęglan
+OK LONG_HEADLINE ожидали 442100131886 получили ['442100131886'] | Szklarnie TIG. 4 prezenty gratis przy zamówieniu szklarni. Darmowa dostawa w 3–7 dni!
+OK DESCRIPTION ожидали 442100447471 получили ['442100447471'] | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Sprzedaż w 7 krajach Europy. Dzwoń!
+расхождений: 0; строк привязок текстов: 21

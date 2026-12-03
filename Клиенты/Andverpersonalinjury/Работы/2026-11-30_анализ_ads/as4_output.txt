@@ -1,0 +1,164 @@
+== платные клики по посадочным и дням (clicks>0)
+campaign.id|segments.date|page|metrics.clicks|metrics.cost_micros
+24331208797|2026-11-01|california-car-accident-lawyer|3|241.23
+24331208797|2026-11-03|california-car-truck-accident#ldv-injuries|1|29.61
+24331208797|2026-11-03|california-car-accident-lawyer|3|181.91
+24331208797|2026-11-04|california-car-accident-settlement#ldv-faq|1|29.36
+24331208797|2026-11-04|california-car-accident-lawyer|1|122.69
+24331208797|2026-11-05|brain-injury-lawyer-california|1|97.23
+24331208797|2026-11-05|california-car-accident-settlement#ldv-reviews|1|29.79
+24331208797|2026-11-05|california-car-accident-settlement|1|37.19
+24331208797|2026-11-05|california-car-accident-lawyer|1|99.3
+24447075486|2026-11-10|california-car-accident-lawyer|1|99.52
+24460857016|2026-11-11|abogado-accidentes-auto-lawyer-california|1|61.58
+24460857016|2026-11-13|abogado-accidentes-auto-lawyer-california|2|110.73
+24447075486|2026-11-13|california-car-accident-lawyer|1|99.42
+24331208797|2026-11-14|pedestrian-bicycle-accident-lawyer-california|1|73.86
+24447075486|2026-11-14|california-car-accident-lawyer|2|193.86
+24331208797|2026-11-15|california-car-truck-accident#ldv-crash-scenarios|1|147.51
+24331208797|2026-11-15|pedestrian-bicycle-accident-lawyer-california|1|143.49
+24447075486|2026-11-18|california-car-accident-lawyer|2|340.61
+24331208797|2026-11-18|motorcycle-accident-lawyer-california|1|194.91
+24331208797|2026-11-19|pedestrian-bicycle-accident-lawyer-california|1|193.68
+24331208797|2026-11-19|motorcycle-accident-lawyer-california|2|398.72
+24447075486|2026-11-19|california-car-accident-lawyer|3|511.89
+24447075486|2026-11-20|california-car-accident-lawyer|1|173.95
+24331208797|2026-11-20|motorcycle-accident-lawyer-california|2|378.84
+24331208797|2026-11-20|pedestrian-bicycle-accident-lawyer-california|3|592.34
+24460857016|2026-11-21|abogado-accidentes-auto-lawyer-california|1|141.89
+24447075486|2026-11-23|california-car-accident-lawyer|1|170.5
+24331208797|2026-11-24|motorcycle-accident-lawyer-california|1|197.96
+24331208797|2026-11-24|pedestrian-bicycle-accident-lawyer-california|2|377.26
+24447075486|2026-11-24|california-car-accident-lawyer|2|342.77
+24331208797|2026-11-25|pedestrian-bicycle-accident-lawyer-california|1|198.72
+24447075486|2026-11-25|california-car-accident-lawyer|2|342.5
+24447075486|2026-11-29|california-car-accident-lawyer|1|140.68
+24331208797|2026-11-29|california-car-truck-accident#ldv-crash-scenarios|1|216.06
+
+== платные клики по ключам и дням
+campaign.id|ad_group.name|metrics.clicks|metrics.cost_micros|ad_group_criterion.keyword.text|segments.device|segments.click_type|segments.date
+24331208797|Car Accident - Exact|3|241.23|san diego car accident lawyer|DESKTOP|URL_CLICKS|2026-11-01
+24331208797|Car Accident|1|14.8|car accident attorney|DESKTOP|URL_CLICKS|2026-11-03
+24331208797|Car Accident - LA/BH Exact|1|122.69|car accident attorney near me los angeles|DESKTOP|URL_CLICKS|2026-11-04
+24331208797|Car Accident - LA/BH Exact|1|99.3|car accident lawyer los angeles|DESKTOP|URL_CLICKS|2026-11-05
+24331208797|Brain Injury - Exact|1|97.23|brain injury attorney|DESKTOP|URL_CLICKS|2026-11-05
+24460857016|Abogado Accidentes Auto - Exact|1|61.58|abogado de accidentes los angeles|DESKTOP|URL_CLICKS|2026-11-11
+24447075486|Car Accident - LA/BH Exact|1|99.42|car accident lawyer|DESKTOP|URL_CLICKS|2026-11-13
+24460857016|Abogado Accidentes Auto - Exact|2|110.73|abogado de accidentes los angeles|DESKTOP|URL_CLICKS|2026-11-13
+24447075486|Car Accident - LA/BH Exact|1|95.65|car accident lawyer|DESKTOP|URL_CLICKS|2026-11-14
+24447075486|Car Accident - LA/BH Exact|1|167.93|car accident lawyer los angeles|DESKTOP|URL_CLICKS|2026-11-18
+24447075486|Car Accident - LA/BH Exact|1|172.68|car lawyers near me|DESKTOP|URL_CLICKS|2026-11-18
+24447075486|Car Accident - LA/BH Exact|2|347.73|car accident lawyer los angeles|DESKTOP|URL_CLICKS|2026-11-19
+24447075486|Car Accident - LA/BH Exact|1|164.16|car lawyers near me|DESKTOP|URL_CLICKS|2026-11-19
+24331208797|Motorcycle - Exact|2|398.72|motorcycle accident lawyer|DESKTOP|URL_CLICKS|2026-11-19
+24331208797|Pedestrian - Exact|1|198.58|pedestrian accident lawyer|DESKTOP|URL_CLICKS|2026-11-20
+24447075486|Car Accident - LA/BH Exact|1|173.95|car accident lawyer|DESKTOP|URL_CLICKS|2026-11-20
+24331208797|Bicycle - Exact|2|393.76|bicycle accident injury attorney|DESKTOP|URL_CLICKS|2026-11-20
+24331208797|Motorcycle - Exact|2|378.84|motorcycle accident lawyer|DESKTOP|URL_CLICKS|2026-11-20
+24447075486|Car Accident - LA/BH Exact|1|170.5|car accident attorney|DESKTOP|URL_CLICKS|2026-11-23
+24447075486|Car Accident - LA/BH Exact|1|170.31|car accident lawyer|DESKTOP|URL_CLICKS|2026-11-24
+24447075486|Car Accident - LA/BH Exact|1|172.46|car accident lawyer los angeles|DESKTOP|URL_CLICKS|2026-11-24
+24447075486|Car Accident - LA/BH Exact|1|170.04|car accident lawyer|DESKTOP|URL_CLICKS|2026-11-25
+24447075486|Car Accident - LA/BH Exact|1|172.46|car accident attorney|DESKTOP|URL_CLICKS|2026-11-25
+24331208797|Bicycle - Exact|1|198.72|bike crash lawyer|DESKTOP|URL_CLICKS|2026-11-25
+24447075486|Car Accident - LA/BH Exact|1|140.68|car accident lawyer los angeles|DESKTOP|URL_CLICKS|2026-11-29
+24331208797|Car Accident - Settlement|1|29.61|average car accident settlement|DESKTOP|SITELINKS|2026-11-03
+24331208797|Motorcycle - Exact|1|216.06|best motorcycle accident attorney|DESKTOP|SITELINKS|2026-11-29
+24331208797|Car Accident - Exact|1|84.0|car accident attorney woodland hills|MOBILE|URL_CLICKS|2026-11-03
+24331208797|Car Accident - Exact|1|83.11|garden grove car accident lawyer|MOBILE|URL_CLICKS|2026-11-03
+24331208797|Car Accident - Settlement|1|37.19|car accident payout|MOBILE|URL_CLICKS|2026-11-05
+24447075486|Car Accident - LA/BH Exact|1|99.52|car accident attorney|MOBILE|URL_CLICKS|2026-11-10
+24331208797|Pedestrian - Exact|1|73.86|compensation pedestrian hit by a car|MOBILE|URL_CLICKS|2026-11-14
+24447075486|Car Accident - LA/BH Exact|1|98.21|car accident attorney|MOBILE|URL_CLICKS|2026-11-14
+24331208797|Motorcycle - Exact|1|194.91|motorcycle accident lawyer los angeles|MOBILE|URL_CLICKS|2026-11-18
+24331208797|Bicycle - Exact|1|193.68|bike crash lawyer|MOBILE|URL_CLICKS|2026-11-19
+24460857016|Abogado Accidentes Auto - Exact|1|141.89|abogado accidente de carro|MOBILE|URL_CLICKS|2026-11-21
+24331208797|Pedestrian - Exact|2|377.26|lawyer for pedestrian hit by car|MOBILE|URL_CLICKS|2026-11-24
+24331208797|Motorcycle - Exact|1|197.96|best motorcycle accident attorney|MOBILE|URL_CLICKS|2026-11-24
+24331208797|Car Accident - Settlement|1|29.36|car accident settlement|MOBILE|SITELINKS|2026-11-04
+24331208797|Car Accident - Settlement|1|29.79|car accident settlement|MOBILE|SITELINKS|2026-11-05
+24331208797|Pedestrian - Exact|1|147.51|pedestrian accident|MOBILE|SITELINKS|2026-11-15
+24331208797|Pedestrian - Exact|1|143.49|compensation pedestrian hit by a car|TABLET|URL_CLICKS|2026-11-15
+
+== запросы с кликами по дням
+campaign.id|metrics.clicks|metrics.top_impression_percentage|metrics.cost_micros|metrics.absolute_top_impression_percentage|metrics.impressions|search_term_view.search_term|segments.keyword.info.text|segments.keyword.ad_group_criterion|segments.date
+24331208797|1|1.0|14.8|1.0|1|the broadway law firm|car accident attorney|customers/2136216123/adGroupCriteria/196130859330~42051120|2026-11-03
+24331208797|1|1.0|147.51|0.0|1|crosswalk accident|pedestrian accident|customers/2136216123/adGroupCriteria/196916314730~108731680|2026-11-15
+24331208797|1|1.0|143.49|1.0|2|pedestrian hit by car in crosswalk settlement|compensation pedestrian hit by a car|customers/2136216123/adGroupCriteria/196916314730~452057067776|2026-11-15
+24331208797|1|1.0|29.36|0.0|1|car accident injury settlement|car accident settlement|customers/2136216123/adGroupCriteria/202050998078~89625457|2026-11-04
+24331208797|1|1.0|29.61|1.0|2|typical car accident settlement amounts with injury|average car accident settlement|customers/2136216123/adGroupCriteria/202050998078~679455759|2026-11-03
+24331208797|1|0.5|37.19|0.5|3|car accident payout|car accident payout|customers/2136216123/adGroupCriteria/202050998078~298222281596|2026-11-05
+24447075486|1|0.625|99.42|0.125|10|car accident lawyer|car accident lawyer|customers/2136216123/adGroupCriteria/203057955818~10050513|2026-11-13
+24447075486|1|0.6|95.65|0.0|6|car accident lawyer|car accident lawyer|customers/2136216123/adGroupCriteria/203057955818~10050513|2026-11-14
+24447075486|1|0.7058823529411765|173.95|0.23529411764705882|22|car accident lawyer|car accident lawyer|customers/2136216123/adGroupCriteria/203057955818~10050513|2026-11-20
+24447075486|1|0.76|170.31|0.16|34|car accident lawyer|car accident lawyer|customers/2136216123/adGroupCriteria/203057955818~10050513|2026-11-24
+24447075486|1|0.8125|170.04|0.375|25|car accident lawyer|car accident lawyer|customers/2136216123/adGroupCriteria/203057955818~10050513|2026-11-25
+24447075486|1|0.75|167.93|0.25|14|car accident lawyer los angeles|car accident lawyer los angeles|customers/2136216123/adGroupCriteria/203057955818~15647503|2026-11-18
+24447075486|2|0.625|347.73|0.125|12|car accident lawyer los angeles|car accident lawyer los angeles|customers/2136216123/adGroupCriteria/203057955818~15647503|2026-11-19
+24447075486|1|0.3333333333333333|172.46|0.0|3|car accident attorney los angeles|car accident lawyer los angeles|customers/2136216123/adGroupCriteria/203057955818~15647503|2026-11-24
+24447075486|1|1.0|140.68|1.0|2|los angeles car accident lawyer|car accident lawyer los angeles|customers/2136216123/adGroupCriteria/203057955818~15647503|2026-11-29
+24447075486|1|1.0|99.52|1.0|1|car accident attorney near me|car accident attorney|customers/2136216123/adGroupCriteria/203057955818~38149030|2026-11-10
+24447075486|1|1.0|98.21|0.0|1|auto accident lawyer|car accident attorney|customers/2136216123/adGroupCriteria/203057955818~38149030|2026-11-14
+24447075486|1|1.0|170.5|0.3333333333333333|4|car accident attorney|car accident attorney|customers/2136216123/adGroupCriteria/203057955818~38149030|2026-11-23
+24447075486|1|1.0|172.46|0.6666666666666666|7|car accident attorney|car accident attorney|customers/2136216123/adGroupCriteria/203057955818~38149030|2026-11-25
+24447075486|1|1.0|172.68|1.0|1|car accident injury lawyers|car lawyers near me|customers/2136216123/adGroupCriteria/203057955818~296376908130|2026-11-18
+24447075486|1|1.0|164.16|0.0|2|car accident lawyer near me|car lawyers near me|customers/2136216123/adGroupCriteria/203057955818~296376908130|2026-11-19
+24331208797|1|0.9|99.3|0.6|18|car accident lawyer los angeles|car accident lawyer los angeles|customers/2136216123/adGroupCriteria/203847030449~15647503|2026-11-05
+24331208797|1|0.0|122.69|0.0|1|best car accident attorney in los angeles|car accident attorney near me los angeles|customers/2136216123/adGroupCriteria/203847030449~521650767552|2026-11-04
+24331208797|2|0.6666666666666666|398.72|0.3333333333333333|15|motorcycle accident lawyers|motorcycle accident lawyer|customers/2136216123/adGroupCriteria/204102632520~33897481|2026-11-19
+24331208797|1|1.0|197.96|0.0|1|motorcycle crash attorney|best motorcycle accident attorney|customers/2136216123/adGroupCriteria/204102632520~4835518202|2026-11-24
+24460857016|1|1.0|61.58|0.0|2|abogados de accidentes los angeles|abogado de accidentes los angeles|customers/2136216123/adGroupCriteria/205665879081~414800472868|2026-11-11
+24460857016|2|0.8333333333333334|110.73|0.08333333333333333|18|abogados de accidentes los angeles|abogado de accidentes los angeles|customers/2136216123/adGroupCriteria/205665879081~414800472868|2026-11-13
+24460857016|1|1.0|141.89|0.0|2|abogados choques de autos|abogado accidente de carro|customers/2136216123/adGroupCriteria/205665879081~490407111552|2026-11-21
+24331208797|1|0.2|83.11|0.2|6|car crash garden grove|garden grove car accident lawyer|customers/2136216123/adGroupCriteria/209483864308~409126465420|2026-11-03
+
+== бакеты ключ-день по absolute_top_impression_percentage (all)
+  0: CTR 0.54% (11/2021) [0.30-0.97]; ключ-дней 436
+  1-25: CTR 1.04% (10/964) [0.56-1.90]; ключ-дней 55
+  26-50: CTR 1.42% (13/914) [0.83-2.42]; ключ-дней 82
+  51-75: CTR 1.55% (5/323) [0.66-3.57]; ключ-дней 15
+  76-100: CTR 2.48% (8/323) [1.26-4.81]; ключ-дней 65
+== бакеты ключ-день по absolute_top_impression_percentage (main)
+  0: CTR 0.56% (9/1603) [0.30-1.06]; ключ-дней 365
+  1-25: CTR 0.26% (1/392) [0.05-1.43]; ключ-дней 31
+  26-50: CTR 1.62% (9/555) [0.86-3.05]; ключ-дней 63
+  51-75: CTR 0.44% (1/226) [0.08-2.46]; ключ-дней 9
+  76-100: CTR 2.78% (7/252) [1.35-5.62]; ключ-дней 55
+== бакеты ключ-день по absolute_top_impression_percentage (labh)
+  0: CTR 0.40% (1/248) [0.07-2.25]; ключ-дней 54
+  1-25: CTR 1.13% (6/531) [0.52-2.44]; ключ-дней 22
+  26-50: CTR 1.13% (4/353) [0.44-2.88]; ключ-дней 18
+  51-75: CTR 4.35% (4/92) [1.70-10.65]; ключ-дней 5
+  76-100: CTR 1.67% (1/60) [0.29-8.86]; ключ-дней 7
+== бакеты ключ-день по top_impression_percentage (all)
+  0: CTR 0.00% (0/1081) [0.00-0.35]; ключ-дней 234
+  1-25: CTR 0.50% (1/199) [0.09-2.79]; ключ-дней 20
+  26-50: CTR 0.50% (3/596) [0.17-1.47]; ключ-дней 80
+  51-75: CTR 1.16% (9/777) [0.61-2.19]; ключ-дней 58
+  76-100: CTR 1.80% (34/1892) [1.29-2.50]; ключ-дней 261
+== бакеты ключ-день по top_impression_percentage (main)
+  0: CTR 0.00% (0/858) [0.00-0.45]; ключ-дней 202
+  1-25: CTR 0.53% (1/189) [0.09-2.94]; ключ-дней 19
+  26-50: CTR 0.41% (2/492) [0.11-1.47]; ключ-дней 68
+  51-75: CTR 1.23% (5/406) [0.53-2.85]; ключ-дней 40
+  76-100: CTR 1.75% (19/1083) [1.13-2.72]; ключ-дней 194
+== бакеты ключ-день по top_impression_percentage (labh)
+  0: CTR 0.00% (0/71) [0.00-5.13]; ключ-дней 23
+  1-25: CTR 0.00% (0/10) [0.00-27.75]; ключ-дней 1
+  26-50: CTR 0.99% (1/101) [0.17-5.40]; ключ-дней 11
+  51-75: CTR 1.08% (4/371) [0.42-2.74]; ключ-дней 18
+  76-100: CTR 1.50% (11/731) [0.84-2.67]; ключ-дней 53
+== недели (пн)
+campaign.id|metrics.clicks|metrics.search_absolute_top_impression_share|metrics.search_impression_share|metrics.search_rank_lost_impression_share|metrics.search_top_impression_share|metrics.top_impression_percentage|metrics.cost_micros|metrics.absolute_top_impression_percentage|metrics.impressions|segments.week
+24331208797|3|0.0999|0.28912213740458015|0.5610687022900763|0.0999|0.3333333333333333|241.23|0.0784313725490196|129|2026-10-26
+24331208797|10|0.0999|0.2384677636903156|0.7615322363096844|0.10578869248414519|0.49597238204833144|627.08|0.1611047180667434|1497|2026-11-02
+24331208797|3|0.12645011600928074|0.734338747099768|0.265661252900232|0.25986078886310904|0.7227722772277227|364.86|0.36633663366336633|181|2026-11-09
+24331208797|9|0.2196275495122672|0.6825302985515814|0.3148093408217558|0.43186520839491577|0.7659574468085106|1758.49|0.35638297872340424|486|2026-11-16
+24331208797|5|0.11593499878729081|0.47489691971865144|0.5251030802813486|0.30414746543778803|0.768361581920904|990.0|0.3785310734463277|735|2026-11-23
+24447075486|4|0.0999|0.3463414634146341|0.6536585365853659|0.20365853658536584|0.6064516129032258|392.8|0.12258064516129032|220|2026-11-09
+24447075486|6|0.1590749824807288|0.5529081990189209|0.41345480028030834|0.4386825508058865|0.7803921568627451|1026.45|0.24705882352941178|446|2026-11-16
+24447075486|6|0.20183982683982685|0.5205627705627706|0.4751082251082251|0.420995670995671|0.804635761589404|996.45|0.31125827814569534|618|2026-11-23
+24460857016|3|0.0999|0.1935483870967742|0.3387096774193548|0.12903225806451613|0.8857142857142857|172.31|0.2571428571428571|69|2026-11-09
+24460857016|1|0.0999|0.10541310541310542|0.8945868945868946|0.0999|0.9285714285714286|141.89|0.35714285714285715|85|2026-11-16
+24460857016|0|0.0999|0.0999|0.9001|0.0999|1.0|0.0|0.0|79|2026-11-23
+

@@ -1,0 +1,55 @@
+# Конфиг для Скрипты/gads_dg_image_builder.py: EkspertAgro, Demand Gen БЕЗ YouTube (Discover, Gmail, КМС), look-alike 2.5%. Создан 2026-11-25.
+# Запуск (из папки Скрипты):
+#   python gads_dg_image_builder.py --customer-id 8826134558 --config <этот файл>             # validate_only
+#   python gads_dg_image_builder.py --customer-id 8826134558 --config <этот файл> --execute   # запись, кампания и группа на ПАУЗЕ (только по «да»)
+# Все картинки и логотип заданы id существующих ассетов: в validate_only уходят они сами, заглушки не нужны, новых загрузок нет.
+
+campaign_name: "general_demand_gen / lal25_b"
+client_folder: EkspertAgro
+budget_per_day: 150                          # PLN, решение пользователя 25.11
+bidding:
+  strategy: TARGET_CPA
+  target_cpa: 70                             # PLN, решение пользователя 25.11
+  target_cpa_at_create: false                # tCPA отдельным шагом после создания (задание 25.11)
+geo_ids: [2616]
+geo_mode: PRESENCE_OR_INTEREST               # задан явно: по умолчанию у сборщика PRESENCE
+languages: [1030, 1000]
+upgraded_targeting: false
+schedule:
+  - {days: [MON, TUE, WED, THU, FRI], start: "9:00", end: "17:00"}
+final_url: https://ekspertagro.pl/
+utm_campaign: general_demand_gen_lal25_b  # без пробелов; содержит general_demand_gen (пул Ringostat DG)
+# свой шаблон вместо дефолтного сборщика: формат utm_content как в видеокампаниях DG, без utm_term
+tracking_template: "{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_lal25_b&utm_content=img_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}"
+business_name: "Ekspert Agro"
+logo_asset_id: 315822292116                  # 500x500 PNG, 88 КБ
+images:                                      # порядок в каждом формате: D лето, C дверь открыта, A сосна
+  landscape: [334976062794, 334935734749, 315887481866]
+  square: [334846731137, 334975800582, 315887481836]
+  portrait: [334846731131, 334846522025, 315887465024]
+groups:
+  - name: lal25_b_g1               # допущение: по образцу inmarket_g1
+    status: PAUSED
+    channels: {discover: true, gmail: true, display: true, youtube_in_stream: false, youtube_in_feed: false, youtube_shorts: false, maps: false}
+    optimized_targeting: false
+    include: {user_lists: [9509955865]}      # look-alike 2.5% PL
+    exclude: {user_lists: [9475706784]}      # уже купившие
+    audience_description: "EA general_demand_gen / lal25_b: look-alike 2.5% PL (9509955865), исключены купившие (9475706784)"
+    ad_name: lal25_b multi asset
+    cta: Learn more
+    headlines:                               # 25_тексты.md №15-19; замена №18 по 35_факты.md табл. A
+      - "Szklarnie z poliwęglanu"
+      - "Płatność przy odbiorze"
+      - "Producent szklarni od 2008"
+      - "Darmowa dostawa w 3–7 dni"
+      - "Prezenty o wartości 249 zł"
+    descriptions:                            # 25_тексты.md №20-24; замены: №20 табл. A, №22 табл. B
+      - "Płacisz przy odbiorze, bez przedpłat. Szklarnie: darmowa dostawa w 3–7 dni."
+      - "Szklarnie: poliwęglan 4 lub 6 mm z UV i profil ocynkowany. Żywotność ponad 15 lat."
+      - "Przy zamówieniu szklarni w prezencie okno boczne i akcesoria, razem o wartości 249 zł."
+      - "Szklarnia na własne warzywa: wcześniejszy siew i ochrona przed wiatrem i deszczem."
+      - "Szklarnie od 1 199 zł. Producent od 2008 roku. Doradca oddzwoni i potwierdzi zamówienie."
+goals:
+  "on": [SUBMIT_LEAD_FORM:WEBSITE, PHONE_CALL_LEAD:WEBSITE, PHONE_CALL_LEAD:CALL_FROM_ADS]
+  "off": [PURCHASE:WEBSITE, ADD_TO_CART:WEBSITE, CONTACT:WEBSITE]
+snapshot_dir: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика

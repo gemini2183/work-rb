@@ -1,0 +1,70 @@
+== date x network: impr clicks cost conv
+2026-11-17 CONTENT 550 28 49.91 3.0
+2026-11-17 YOUTUBE 2838 28 5.52 0.0
+2026-11-17 DISCOVER 716 76 7.0 1.0
+2026-11-18 SEARCH 79 6 23.23 0.0
+2026-11-18 SEARCH_PARTNERS 28 0 0.0 0.0
+2026-11-18 CONTENT 2117 113 125.94 5.0
+2026-11-18 YOUTUBE 2320 79 13.34 0.0
+2026-11-18 DISCOVER 1881 176 26.97 2.0
+2026-11-19 SEARCH 28 1 0.02 0.0
+2026-11-19 SEARCH_PARTNERS 9 0 0.0 0.0
+2026-11-19 CONTENT 8668 112 125.14 2.0
+2026-11-19 YOUTUBE 489 15 3.01 0.0
+2026-11-19 DISCOVER 1003 87 18.31 0.0
+2026-11-20 CONTENT 1909 47 134.25 1.0
+2026-11-20 YOUTUBE 16 0 0.08 0.0
+2026-11-20 DISCOVER 135 22 6.6 1.0
+2026-11-23 CONTENT 6669 89 94.46 2.0
+2026-11-23 YOUTUBE 14 0 0.02 0.0
+2026-11-23 DISCOVER 769 108 20.8 1.0
+2026-11-24 SEARCH 43 5 14.11 0.0
+2026-11-24 SEARCH_PARTNERS 5 0 0.0 0.0
+2026-11-24 CONTENT 25704 192 199.81 3.0
+2026-11-24 YOUTUBE 208 12 1.89 0.0
+2026-11-24 DISCOVER 946 99 25.33 0.0
+2026-11-25 CONTENT 22800 240 380.9 7.0
+2026-11-25 YOUTUBE 57 2 0.21 0.0
+2026-11-25 DISCOVER 123 9 3.97 0.0
+2026-11-26 CONTENT 16784 151 384.95 3.0
+2026-11-26 YOUTUBE 46 4 0.51 0.0
+2026-11-26 DISCOVER 271 22 9.93 0.0
+2026-11-27 CONTENT 11885 87 104.77 0.0
+2026-11-27 DISCOVER 59 4 0.35 0.0
+== date x hour: cost clicks conv
+2026-11-17 10h: 0zl/0cl/0.0conv/9impr; 11h: 2zl/7cl/0.0conv/930impr; 12h: 6zl/9cl/0.0conv/754impr; 13h: 7zl/6cl/0.0conv/362impr; 14h: 8zl/22cl/0.0conv/473impr; 15h: 18zl/26cl/2.0conv/604impr; 16h: 17zl/33cl/2.0conv/592impr; 17h: 5zl/29cl/0.0conv/380impr
+2026-11-18 8h: 16zl/29cl/0.0conv/356impr; 9h: 17zl/53cl/0.5conv/715impr; 10h: 6zl/34cl/0.0conv/652impr; 11h: 24zl/51cl/1.5conv/707impr; 12h: 15zl/26cl/3.0conv/675impr; 13h: 18zl/42cl/0.0conv/791impr; 14h: 26zl/43cl/0.0conv/810impr; 15h: 49zl/68cl/1.0conv/1096impr; 16h: 17zl/24cl/1.0conv/500impr; 17h: 1zl/4cl/0.0conv/123impr
+2026-11-19 8h: 10zl/20cl/0.0conv/252impr; 9h: 3zl/13cl/0.0conv/669impr; 10h: 11zl/34cl/1.0conv/999impr; 11h: 28zl/27cl/0.0conv/1356impr; 12h: 27zl/44cl/1.0conv/2396impr; 13h: 37zl/36cl/0.0conv/1887impr; 14h: 31zl/41cl/0.0conv/2626impr; 15h: 0zl/0cl/0.0conv/12impr
+2026-11-20 9h: 1zl/3cl/0.0conv/4impr; 10h: 27zl/22cl/0.0conv/484impr; 11h: 30zl/14cl/0.0conv/687impr; 12h: 84zl/30cl/2.0conv/885impr
+2026-11-23 9h: 1zl/7cl/0.0conv/222impr; 10h: 5zl/15cl/0.5conv/1037impr; 11h: 18zl/30cl/0.5conv/1374impr; 12h: 7zl/14cl/0.0conv/619impr; 13h: 2zl/5cl/0.0conv/318impr; 14h: 4zl/18cl/0.0conv/458impr; 15h: 3zl/14cl/0.0conv/487impr; 16h: 9zl/35cl/0.0conv/852impr; 17h: 67zl/59cl/2.0conv/2085impr
+2026-11-24 8h: 63zl/80cl/2.0conv/6531impr; 9h: 116zl/166cl/0.0conv/14947impr; 10h: 62zl/62cl/1.0conv/5428impr
+2026-11-25 8h: 1zl/1cl/0.0conv/12impr; 9h: 1zl/3cl/0.0conv/37impr; 10h: 0zl/1cl/0.0conv/38impr; 11h: 81zl/51cl/3.0conv/5249impr; 12h: 143zl/111cl/1.0conv/10136impr; 13h: 134zl/71cl/2.0conv/6709impr; 14h: 26zl/13cl/1.0conv/799impr
+2026-11-26 9h: 4zl/8cl/0.0conv/65impr; 10h: 5zl/12cl/0.0conv/92impr; 11h: 1zl/3cl/0.0conv/272impr; 12h: 359zl/146cl/2.0conv/15167impr; 13h: 27zl/8cl/1.0conv/1505impr
+2026-11-27 8h: 68zl/61cl/0.0conv/8523impr; 9h: 37zl/30cl/0.0conv/3421impr
+== account: cost by campaign by day 17-27
+general / search / poliweglan {'18': 15, '19': 66}
+general / search / rozmiary / katalog {'17': 12, '18': 56, '19': 49, '20': 71}
+general_demand_gen / inmarket {'24': 396, '25': 7}
+general_demand_gen / lal25_a {'25': 1, '26': 263}
+general_demand_gen / lal25_b {'25': 3, '26': 555}
+general_demand_gen / lal25_c {'26': 0}
+general_demand_gen / lal25_d {'27': 50}
+general_demand_gen / themes {'24': 9, '25': 207}
+general_pmax / competitors {'23': 0, '24': 60, '25': 85, '26': 2, '27': 9}
+general_pmax / in_market {'17': 62, '18': 189, '19': 146, '20': 141, '23': 115, '24': 241, '25': 385, '26': 395, '27': 105}
+general_pmax_rozmiary {'17': 2}
+general_search / brand {'24': 1, '26': 2, '27': 3}
+shop_pmax / garden_plants {'17': 6, '18': 63, '19': 94, '20': 20, '23': 12, '24': 10, '25': 19, '26': 8, '27': 0}
+shop_search {'23': 57, '24': 85, '25': 106, '26': 95, '27': 12}
+shop_tail {'17': 17, '18': 23, '19': 19, '23': 31, '24': 183, '25': 62, '26': 68, '27': 2}
+== Ringostat: канал General - pmax (все метки)
+2026-11-18T08:37:55 in ***665 ANSWERED 18 src google camp general_pmax_rozmiary Google CPC General - pmax
+2026-11-18T11:40:47 in ***755 PROPER 46 src google camp general_pmax_in-market Google CPC General - pmax
+2026-11-18T13:25:11 in ***669 ANSWERED 3 src google camp general_pmax_in-market Google CPC General - pmax
+2026-11-19T08:49:42 in ***357 ANSWERED 14 src google camp general_pmax_in-market Google CPC General - pmax
+2026-11-20T14:07:10 in ***308 ANSWERED 27 src google camp general_pmax_in-market Google CPC General - pmax
+2026-11-26T12:33:23 in ***633 PROPER 472 src google camp general_pmax_in_market Google CPC General - pmax
+2026-11-26T12:45:38 in ***017 ANSWERED 19 src google camp general_pmax_in_market Google CPC General - pmax
+2026-11-26T12:46:06 in ***017 PROPER 32 src google camp general_pmax_in_market Google CPC General - pmax
+2026-11-26T12:48:31 in ***017 NO ANSWER 0 src google camp general_pmax_in_market Google CPC General - pmax
+2026-11-26T13:26:47 in ***149 PROPER 31 src google camp general_pmax_in_market Google CPC General - pmax

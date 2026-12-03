@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Макет /dzen v3 — Мокрый Нос франшиза (черновик)</title>
+<style>
+  /* Шрифт, цвета и приёмы взяты с https://franchise.mokryinos.ru/ */
+  @font-face{font-family:TTNorms;src:url('https://static.tildacdn.com/tild6464-6133-4731-b132-633161386163/TTNorms-Regular.woff') format('woff');font-weight:400}
+  @font-face{font-family:TTNorms;src:url('https://static.tildacdn.com/tild3136-3962-4330-a664-386363383965/TTNorms-Medium.woff') format('woff');font-weight:500}
+  @font-face{font-family:TTNorms;src:url('https://static.tildacdn.com/tild3236-3838-4263-a365-333063626463/TTNorms-Bold.woff') format('woff');font-weight:700}
+  :root{--brand:#b41d92;--pink:#c95d99;--pale:#f0bbda;--green:#77b838;--ink:#252525;--mut:#717171;--bg:#fafafa;--grey:#f1f1f1}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font:400 16px/1.35 TTNorms,Arial,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
+  img{display:block;max-width:100%}
+  .in{max-width:1200px;margin:0 auto;padding:0 20px}
+  .todo{background:#ffe27a;color:#4a3800;padding:0 5px;border-radius:4px}
+  h1,h2{font-weight:400;letter-spacing:-.2px}
+  h1 b,h2 b{font-weight:700}
+  h2{font-size:28px;line-height:1.15}
+
+  /* розовый овал «от руки», как на главной */
+  .ov{position:relative;white-space:nowrap;z-index:0}
+  .ov svg{position:absolute;left:-5%;top:-12%;width:110%;height:128%;z-index:-1;overflow:visible;pointer-events:none}
+  .ov:after{content:"";position:absolute;inset:-6% 8%;z-index:-2;background:radial-gradient(closest-side,#f0bbda66,#f0bbda00)}
+
+  .ast{list-style:none;display:grid;gap:9px}
+  .ast li{position:relative;padding-left:28px}
+  .ast li:before{content:"✱";position:absolute;left:0;top:0;color:var(--pink);font-weight:700}
+
+  /* ШАПКА */
+  .top{padding:12px 0}
+  .top .in{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .top img{height:36px}
+  .top span{font-size:13px;color:var(--mut);text-align:right}
+
+  /* ПЕРВЫЙ ЭКРАН: телефон */
+  .hero{background:linear-gradient(180deg,var(--bg) 55%,#f2c9e0 100%);padding-bottom:26px}
+  .hgrid{display:flex;flex-direction:column;padding:0 14px}
+  .mph{order:-1;position:relative;margin:0 -14px}
+  .mph img{width:100%;height:124px;object-fit:cover;object-position:50% 30%;border-radius:0 0 18px 18px}
+  .pill{display:inline-block;border:1px solid var(--pink);color:var(--pink);border-radius:30px;padding:5px 16px;font-size:13px;background:#fff}
+  .mph .pill{position:absolute;left:14px;bottom:10px;border:0;box-shadow:0 4px 14px #0002}
+  .htext>.pill{display:none}
+  h1{font-size:28px;line-height:1.14;margin:12px 0 7px}
+  .sub{font-size:15px;margin-bottom:12px}
+  .htext .ast{display:none}
+
+  .card{background:#fff;border-radius:18px;padding:15px 18px 16px;box-shadow:0 14px 44px #c95d9940}
+  .card h3{font-size:19px;font-weight:500;line-height:1.2}
+  .card .s{font-size:13px;color:var(--mut);margin-top:2px}
+  .f{width:100%;height:46px;border:0;border-bottom:1px solid #bdbdbd;border-radius:0;background:transparent;font:400 17px TTNorms,Arial,sans-serif;color:var(--ink)}
+  .f:focus{outline:0;border-bottom:2px solid var(--brand)}
+  .lbl{font-size:13px;color:var(--mut);margin:10px 0 6px}
+  .chips{display:flex;gap:6px;margin-bottom:12px}
+  .chips label{flex:1}
+  .chips input{position:absolute;opacity:0;pointer-events:none}
+  .chips span{display:block;text-align:center;padding:8px 4px;border:1px solid #ddd;border-radius:30px;font-size:14px;cursor:pointer}
+  .chips input:checked+span{border-color:var(--pink);color:var(--brand);background:#fdf0f7;font-weight:500}
+  .btn{display:block;width:100%;min-height:54px;border:0;border-radius:40px;background:var(--green);color:#fff;font:500 19px/1.2 TTNorms,Arial,sans-serif;padding:15px 22px;cursor:pointer;text-align:center;text-decoration:none;box-shadow:0 10px 24px #77b83855;transition:.15s}
+  .btn:hover{filter:brightness(1.06)}
+  .btn:active{transform:translateY(2px)}
+  .ok{font-size:11.5px;color:var(--mut);margin-top:12px;line-height:1.3;display:grid;gap:6px}
+  .ok label{display:flex;gap:7px;align-items:flex-start}
+  .ok input{margin-top:1px;accent-color:var(--brand);flex:none}
+  .ok u{text-underline-offset:2px}
+
+  .side{display:none}
+
+  /* ТРИ ЦИФРЫ */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+  .stat{border:1px solid var(--pink);border-radius:14px;padding:10px 9px 12px;background:#ffffffb3}
+  .stat b{display:block;font-weight:400;font-size:25px;line-height:1.1;white-space:nowrap}
+  .stat b small{font-size:13px}
+  .stat span{display:block;font-size:12px;line-height:1.25;margin-top:5px}
+
+  section.s{padding:40px 0}
+  .grey{background:var(--grey)}
+  .head{margin-bottom:20px}
+  .head .pill{margin-top:12px}
+
+  /* ЧТО ВНУТРИ */
+  .inside{display:grid;gap:12px}
+  .it{background:#fff;border-radius:14px;padding:20px;box-shadow:0 10px 30px #00000008}
+  .it h4{font-size:19px;font-weight:500;line-height:1.2;margin-bottom:10px}
+  .it p{border-left:1px solid var(--brand);padding-left:12px;font-size:15px}
+  .it.cta{background:var(--pink);color:#fff;box-shadow:0 14px 36px #c95d9950;position:relative}
+  .it.cta h4{font-weight:400;font-size:23px;margin-bottom:18px}
+  .it.cta a{display:inline-block;border:1.5px solid #fff;border-radius:40px;color:#fff;text-decoration:none;padding:12px 28px;font-weight:500;font-size:17px}
+
+  /* ПОСЛЕ ЗАЯВКИ */
+  .steps{display:grid;gap:10px;counter-reset:n}
+  .step{background:#fff;border-radius:14px;padding:16px 18px 16px 64px;position:relative}
+  .step:before{counter-increment:n;content:counter(n);position:absolute;left:18px;top:16px;width:32px;height:32px;border:1px solid var(--pink);border-radius:50%;display:grid;place-items:center;color:var(--brand);font-size:17px}
+  .step h4{font-size:18px;font-weight:500}
+  .step p{font-size:14.5px;color:var(--mut);margin-top:3px}
+  .free{margin-top:14px;border:1px dashed #555;border-radius:14px;padding:13px 18px;font-size:15px;text-align:center}
+
+  /* ОТЗЫВЫ */
+  .rv{display:grid;gap:14px}
+  .r{background:#fff;border-radius:14px;padding:18px;box-shadow:0 10px 30px #00000008}
+  .rtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .r small{display:block;font-size:11px;color:var(--mut)}
+  .r .name{font-size:19px}
+  .date{background:var(--green);color:#fff;border-radius:20px;padding:4px 10px;font-size:12px;font-weight:500;white-space:nowrap}
+  .city{margin-top:8px;font-size:16px}
+  .city em{font-style:normal;color:var(--mut);font-size:14px}
+  .media{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+  .media img,.vid{height:106px;width:100%;object-fit:cover;border-radius:8px}
+  .vid{background:linear-gradient(135deg,#f6d3e8,#eaa9cf);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--brand);font-weight:500;font-size:13px;border:0;cursor:pointer;font-family:inherit}
+  .vid i{width:34px;height:34px;border:1.5px solid var(--brand);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:13px;padding-left:2px}
+  .fact{position:relative;padding-left:20px;font-size:16px}
+  .fact:before{content:"✱";position:absolute;left:0;top:16px;color:var(--green);font-weight:700}
+  .fact b{font-weight:700}
+
+  /* ФИНАЛЬНАЯ ФОРМА */
+  .fin .in{display:grid;gap:20px}
+  .fin .ast{margin-top:14px;font-size:15px}
+  .fin .card{margin-top:18px}
+  .fin .card .btn{margin-top:18px}
+  .fin .pic{display:none}
+
+  footer{background:var(--grey);border-top:1px solid #e2e2e2;padding:22px 0 100px;font-size:11.5px;color:var(--mut);line-height:1.5}
+  footer img{height:32px;margin-bottom:10px}
+
+  .stick{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 14px;background:#fffffff2;box-shadow:0 -6px 20px #0000001f;transform:translateY(120%);transition:.25s}
+  .stick.on{transform:none}
+  .note{background:#fff3cd;color:#5c4400;font-size:12px;padding:10px 20px 96px}
+
+  /* ПЛАНШЕТ И ДЕСКТОП */
+  @media(min-width:900px){
+    body{font-size:17px}
+    .top{padding:16px 0}
+    .top img{height:44px}
+    .top span{font-size:16px}
+    .in{padding:0 40px}
+    .hgrid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:32px;padding:0 32px;align-items:center;max-width:1560px;margin:0 auto}
+    .mph{display:none}
+    .htext>.pill{display:inline-block}
+    h1{font-size:40px;margin:18px 0 16px}
+    .sub{font-size:19px;margin-bottom:18px}
+    .htext .ast{display:grid;font-size:19px}
+    .card{padding:24px 28px}
+    .card h3{font-size:23px}
+    .card .s{font-size:14px}
+    .hero{padding:6px 0 34px}
+    .stats{gap:12px;margin-top:24px}
+    .stat{padding:14px 14px 16px;border-radius:16px}
+    .stat b{font-size:34px}
+    .stat b small{font-size:17px}
+    .stat span{font-size:14px}
+    section.s{padding:64px 0}
+    h2{font-size:38px}
+    .head{margin-bottom:30px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+    .head .pill{margin:0}
+    .inside{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+    .step{padding:22px 20px 20px}
+    .step:before{position:static;margin-bottom:14px}
+    .step:not(:last-child):after{content:"→";position:absolute;right:-24px;top:34px;color:var(--pink);font-size:22px}
+    .rv{grid-template-columns:repeat(3,1fr)}
+    .media img,.vid{height:116px}
+    .fin .in{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+    .fin .pic{display:block;height:100%;min-height:520px;max-height:640px;width:100%;object-fit:cover;border-radius:14px}
+    .stick{display:none}
+    .note{padding:10px 40px}
+    footer{padding:30px 0}
+  }
+  @media(min-width:1200px){
+    .hgrid{grid-template-columns:minmax(0,1fr) 390px minmax(260px,.68fr);padding:0 0 0 40px}
+    .side{display:grid;gap:10px;grid-template-rows:minmax(0,.9fr) minmax(0,1.1fr);height:600px;overflow:hidden}
+    .side img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:14px 0 0 14px}
+    .inside{grid-template-columns:repeat(4,1fr)}
+  }
+</style>
+</head>
+<body>
+
+<div class="top"><div class="in">
+  <img src="https://static.tildacdn.com/tild3334-3239-4130-a632-616664396465/logo_Mokryinos_purpu.svg" alt="Мокрый нос">
+  <span>Франшиза сети зоомагазинов</span>
+</div></div>
+
+<!-- 1. ПЕРВЫЙ ЭКРАН -->
+<section class="hero">
+  <div class="hgrid">
+    <div class="htext">
+      <span class="pill">Вы прочитали историю — теперь цифры</span>
+      <h1>Бизнес-план <b>зоомагазина</b> для <span class="ov">вашего города<svg viewBox="0 0 200 60" preserveAspectRatio="none"><ellipse cx="100" cy="30" rx="98" ry="27" transform="rotate(-2.5 100 30)" fill="none" stroke="#f0bbda" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></span></h1>
+      <p class="sub">Сколько вложить, когда выйти в плюс и сколько можно зарабатывать — посчитаем и пришлём в мессенджер.</p>
+      <ul class="ast">
+        <li><b>3 варианта расчёта</b> под разные размеры магазина</li>
+        <li>Доход от <b class="todo">250 000 ₽/мес.</b></li>
+        <li>Помогаем пройти запуск за <b>45 дней</b></li>
+      </ul>
+      <div class="stats desk"></div>
+    </div>
+
+    <form class="card" id="f1" onsubmit="return false">
+      <h3>Получите бизнес-план бесплатно</h3>
+      <div class="s">Без обязательств. Занимает 30 секунд.</div>
+      <input class="f" type="text" placeholder="Ваше имя">
+      <input class="f" type="text" placeholder="Город для расчёта">
+      <input class="f" type="tel" placeholder="Телефон">
+      <div class="lbl">Как с вами связаться</div>
+      <div class="chips">
+        <label><input type="radio" name="m" checked><span>Telegram</span></label>
+        <label><input type="radio" name="m"><span>WhatsApp</span></label>
+        <label><input type="radio" name="m"><span>Звонок</span></label>
+      </div>
+      <button class="btn">Получить бизнес-план</button>
+      <div class="ok">
+        <label><input type="checkbox"> <span>Согласен с <u>политикой обработки персональных данных</u></span></label>
+        <label><input type="checkbox"> <span>Согласен получать рассылку от ООО «Нос Ритейл»</span></label>
+      </div>
+    </form>
+
+    <div class="side">
+      <img src="https://static.tildacdn.com/tild6132-6665-4433-b135-323832666165/img.jpg" alt="Пара с собакой">
+      <img src="https://static.tildacdn.com/tild3631-3731-4662-a631-383065316466/44b4f132.webp" alt="Вход в зоомагазин Мокрый нос" style="object-position:50% 12%">
+    </div>
+
+    <div class="mph">
+      <img src="https://static.tildacdn.com/tild6264-6361-4063-b233-303836303664/_.jpg" alt="Девушка с собакой">
+      <span class="pill">Вы прочитали историю — теперь цифры</span>
+    </div>
+
+    <div class="stats mob">
+      <div class="stat"><b>с 2012</b><span>года работает сеть «Мокрый нос»</span></div>
+      <div class="stat"><b>2,8 <small>млрд ₽</small></b><span>товарооборот сети за 2025 год</span></div>
+      <div class="stat"><b><span class="todo" style="font-size:inherit;display:inline;margin:0">215</span></b><span>магазинов в сети</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. ЧТО ВНУТРИ -->
+<section class="s grey"><div class="in">
+  <div class="head"><h2>Что будет в вашем <span class="ov"><b>бизнес-плане</b><svg viewBox="0 0 200 60" preserveAspectRatio="none"><ellipse cx="100" cy="30" rx="98" ry="27" transform="rotate(-2.5 100 30)" fill="none" stroke="#f0bbda" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></span></h2></div>
+  <div class="inside">
+    <div class="it"><h4>Вложения<br>и окупаемость</h4><p>Сколько вложить и когда выйдете в плюс <span class="todo">срок — у клиента</span></p></div>
+    <div class="it"><h4>Прибыль<br>для вашего города</h4><p>Расчёт прибыли и финансовая модель под город, который вы укажете в заявке</p></div>
+    <div class="it"><h4>Три варианта<br>расчёта</h4><p>Для магазинов разных размеров: от небольшого уголка до крупного с широким ассортиментом</p></div>
+    <div class="it cta"><h4>Хотите такой же зоомагазин в своём городе?</h4><a href="#f1">Получить план</a></div>
+  </div>
+</div></section>
+
+<!-- 3. ЧТО ПОСЛЕ ЗАЯВКИ -->
+<section class="s"><div class="in">
+  <div class="head"><h2>Что будет <b>после заявки</b></h2></div>
+  <div class="steps">
+    <div class="step"><h4>Вы оставляете заявку</h4><p>Имя, город и телефон</p></div>
+    <div class="step"><h4>Мы считаем под ваш город</h4><p>Проводим все необходимые расчёты <span class="todo">срок — у клиента</span></p></div>
+    <div class="step"><h4>Отправляем в мессенджер</h4><p>Бизнес-план и расчёт прибыли</p></div>
+  </div>
+</div></section>
+
+<!-- 4. ОТЗЫВЫ: данные и фото с карточек главной страницы -->
+<section class="s grey"><div class="in">
+  <div class="head"><h2>Партнёры, которые <span class="ov"><b>уже открылись</b><svg viewBox="0 0 200 60" preserveAspectRatio="none"><ellipse cx="100" cy="30" rx="98" ry="27" transform="rotate(-2.5 100 30)" fill="none" stroke="#f0bbda" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></span></h2></div>
+  <div class="rv">
+    <div class="r">
+      <div class="rtop"><div><small>Имя партнёра</small><div class="name">Денис</div></div><span class="date">Открытие: 24.03.2022</span></div>
+      <div class="city">пгт. Боброво <em>· 20 тыс. чел.</em></div>
+      <div class="media"><img src="https://static.tildacdn.com/tild3230-3161-4131-b332-303432613532/3943b166.webp" alt="Магазин Дениса"><button class="vid"><i>▶</i>Смотреть видео-отзыв</button></div>
+      <div class="fact"><small>Факт о партнёре:</small>Самая высокая выручка за день — <b>122&nbsp;000&nbsp;₽</b></div>
+    </div>
+    <div class="r">
+      <div class="rtop"><div><small>Имя партнёра</small><div class="name">Виктория</div></div><span class="date">Открытие: 02.12.2020</span></div>
+      <div class="city">Новосибирск <em>· 1,6 млн чел.</em></div>
+      <div class="media"><img src="https://static.tildacdn.com/tild3131-3030-4261-a130-383333373664/bfc0134d.webp" alt="Магазин Виктории"><button class="vid"><i>▶</i>Смотреть видео-отзыв</button></div>
+      <div class="fact"><small>Факт о партнёре:</small>В управлении уже <b>4 магазина</b></div>
+    </div>
+    <div class="r">
+      <div class="rtop"><div><small>Имя партнёра</small><div class="name">Елена</div></div><span class="date">Открытие: 28.12.2020</span></div>
+      <div class="city">Ангарск <em>· 221 тыс. чел.</em></div>
+      <div class="media"><img src="https://static.tildacdn.com/tild3461-3433-4962-a565-343465366666/8af51b09.webp" alt="Магазин Елены"><button class="vid"><i>▶</i>Смотреть видео-отзыв</button></div>
+      <div class="fact"><small>Факт о партнёре:</small>Рекорд по рентабельности валовой прибыли — <b>48%</b></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 5. ФИНАЛЬНАЯ ФОРМА -->
+<section class="s fin" id="f2"><div class="in">
+  <div>
+    <h2>Получите бизнес-план с расчётом <span class="ov"><b>для вашего города</b><svg viewBox="0 0 200 60" preserveAspectRatio="none"><ellipse cx="100" cy="30" rx="98" ry="27" transform="rotate(-2.5 100 30)" fill="none" stroke="#f0bbda" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></span></h2>
+    <ul class="ast"><li>Оставьте заявку — проведём расчёты и отправим вам в мессенджер. Бесплатно, без обязательств.</li></ul>
+    <form class="card" onsubmit="return false">
+      <input class="f" type="text" placeholder="Ваше имя">
+      <input class="f" type="text" placeholder="Город для расчёта">
+      <input class="f" type="tel" placeholder="Телефон">
+      <div class="lbl">Как с вами связаться</div>
+      <div class="chips">
+        <label><input type="radio" name="m2" checked><span>Telegram</span></label>
+        <label><input type="radio" name="m2"><span>WhatsApp</span></label>
+        <label><input type="radio" name="m2"><span>Звонок</span></label>
+      </div>
+      <button class="btn">Получить бизнес-план</button>
+      <div class="ok">
+        <label><input type="checkbox"> <span>Согласен с <u>политикой обработки персональных данных</u></span></label>
+        <label><input type="checkbox"> <span>Согласен получать рассылку от ООО «Нос Ритейл»</span></label>
+      </div>
+    </form>
+  </div>
+  <img class="pic" src="https://static.tildacdn.com/tild3134-3031-4637-a536-663066633339/4f3e6c35.webp" alt="Покупатели с собакой в магазине Мокрый нос">
+</div></section>
+
+<footer><div class="in">
+  <img src="https://static.tildacdn.com/tild3334-3239-4130-a632-616664396465/logo_Mokryinos_purpu.svg" alt="Мокрый нос">
+  © Мокрый нос. Отдел развития франчайзинговой сети. ООО «НОС РИТЕЙЛ», ИНН 5401982307, КПП 540101001. Юридический адрес: 107140, г. Москва, ул. Краснопрудная, д. 15, помещ. 3А/2.
+</div></footer>
+
+<div class="note"><b>Макет v3 (не часть страницы).</b> Жёлтым — то, что должен подтвердить клиент: доход (в title /dzen 180 000 ₽, в заголовке 250 000 ₽), число магазинов (на главной 215, на /dzen 114 и 213), сроки.</div>
+
+<div class="stick" id="stick"><a class="btn" href="#f1">Получить бизнес-план</a></div>
+<script>
+  // цифры: на телефоне идут под формой, на десктопе — под текстом слева
+  const st=document.querySelector('.stats.mob'),desk=document.querySelector('.stats.desk'),grid=document.querySelector('.hgrid');
+  const mq=matchMedia('(min-width:900px)');
+  desk.style.display='none';
+  const place=()=>{ if(mq.matches){document.querySelector('.htext').appendChild(st)} else {grid.appendChild(st)} };
+  mq.addEventListener('change',place);place();
+
+  // липкая кнопка: когда первая форма ушла с экрана и финальная ещё не видна
+  const a=document.getElementById('f1'),b=document.getElementById('f2'),s=document.getElementById('stick');
+  let va=true,vb=false;
+  const up=()=>s.classList.toggle('on',!va&&!vb);
+  new IntersectionObserver(e=>{va=e[0].isIntersecting;up()}).observe(a);
+  new IntersectionObserver(e=>{vb=e[0].isIntersecting;up()}).observe(b);
+</script>
+</body>
+</html>

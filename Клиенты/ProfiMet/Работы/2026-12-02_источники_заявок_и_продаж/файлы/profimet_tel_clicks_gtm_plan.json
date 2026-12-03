@@ -1,0 +1,93 @@
+{
+  "format": "gtm_tel_click_tag",
+  "note": "План для просмотра; применяется только gtm_tel_click_tag.py --execute (маркеры __SB_URL__ и __SB_KEY__ подставляются в момент записи).",
+  "gtm_account": "6003760261",
+  "gtm_container": "44158621",
+  "table": "profimet_tel_clicks",
+  "workspace_name": "tel-click-profimet_tel_clicks-2026-12-03",
+  "version_name": "Нажатия tel - profimet_tel_clicks 2026-12-03",
+  "built_in_variables": [
+    "clickUrl"
+  ],
+  "new_triggers": [
+    {
+      "name": "pm клик tel",
+      "type": "linkClick",
+      "filter": [
+        {
+          "type": "startsWith",
+          "parameter": [
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{Click URL}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "tel:"
+            }
+          ]
+        }
+      ],
+      "waitForTags": {
+        "type": "boolean",
+        "value": "false"
+      },
+      "checkValidation": {
+        "type": "boolean",
+        "value": "false"
+      }
+    }
+  ],
+  "new_tags": [
+    {
+      "name": "pm tel click визит",
+      "type": "html",
+      "firingTriggerNames": [
+        "pm клик tel"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "consentSettings": {
+        "consentStatus": "notSet"
+      },
+      "notes": "Каждое нажатие на tel: -> строка в profimet_tel_clicks (время до секунды UTC, номер, rngst.clientId, клик Google, utm, согласие, устройство). Без условия согласия, consent пишется. Ничего не сохраняет на устройстве. Скрипт gtm_tel_click_tag.py. Существующие триггеры и теги не менялись.",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "html",
+          "value": "<script>\n(function() {\n  // Нажатие на tel: -> Supabase (profimet_tel_clicks). Ничего не сохраняет на устройстве. Согласие не требуется; его состояние пишется в consent.\n  var SB_URL = '__SB_URL__';\n  var SB_KEY = '__SB_KEY__';\n  var href = String('{{Click URL}}' || '');\n  if (href.toLowerCase().indexOf('tel:') === -1) { return; }\n  var clickTs = new Date().toISOString().substring(0, 19) + 'Z';\n\n  function phoneDigits(h) {\n    var s = h;\n    try { s = decodeURIComponent(s); } catch (e) {}\n    s = s.replace(/^[\\s\\S]*?tel:/i, '').split(/[;?,#]/)[0];\n    var d = s.replace(/\\D/g, '');\n    return d.length > 11 ? d.slice(-11) : d;\n  }\n\n  function adGranted() {\n    try {\n      var e = window.google_tag_data.ics.entries.ad_storage;\n      var v = (e.update !== undefined) ? e.update : e.default;\n      return v === true || v === 'granted';\n    } catch (x) { return false; }\n  }\n\n  function readClientId() {\n    try {\n      var c = document.cookie.match(/(?:^|; )rngst=([^;]*)/);\n      if (!c) { return ''; }\n      var o = JSON.parse(decodeURIComponent(c[1]));\n      return (o && o.clientId) ? String(o.clientId) : '';\n    } catch (e) { return ''; }\n  }\n\n  function deviceClass(ua) {\n    if (/iPad|Tablet|Android(?!.*Mobi)/i.test(ua)) { return 'tablet'; }\n    if (/Mobi|iPhone|iPod|Android/i.test(ua)) { return 'mobile'; }\n    return 'desktop';\n  }\n\n  var q = new URLSearchParams(window.location.search);\n  var src = 'url';\n  var m = {\n    gclid: q.get('gclid') || '', gbraid: q.get('gbraid') || '', wbraid: q.get('wbraid') || '',\n    utm_source: q.get('utm_source') || '', utm_medium: q.get('utm_medium') || '',\n    utm_campaign: q.get('utm_campaign') || '', utm_content: q.get('utm_content') || ''\n  };\n  // метка из хранилища браузера: запись не старше 30 дней; нет хранилища или запись битая - false, тег не падает\n  function fromStore(key, needClick) {\n    try {\n      var raw = localStorage.getItem(key);\n      var o = raw ? JSON.parse(raw) : null;\n      if (!o || !o._ts || !((Date.now() - o._ts) < 30 * 24 * 3600 * 1000)) { return false; }\n      if (needClick && !(o.gclid || o.gbraid || o.wbraid)) { return false; }\n      m.gclid = o.gclid || ''; m.gbraid = o.gbraid || ''; m.wbraid = o.wbraid || '';\n      m.utm_source = o.utm_source || ''; m.utm_medium = o.utm_medium || '';\n      m.utm_campaign = o.utm_campaign || ''; m.utm_content = o.utm_content || '';\n      return true;\n    } catch (e) { return false; }\n  }\n  // сохранённую метку берём, только если в адресе нет ни клика Google, ни utm_source: иначе свежий заход (например, с Facebook)\n  // получил бы старый клик Google\n  if (!m.gclid && !m.gbraid && !m.wbraid && !m.utm_source) {\n    if (fromStore('rb_gclid', true)) { src = 'rb_gclid'; }\n    else if (fromStore('rb_utm', false)) { src = 'rb_utm'; }\n  }\n  var click = m.gclid || m.gbraid || m.wbraid;\n  // пишутся и нажатия без клика Google\n  if (!click && !m.utm_source) { src = 'none'; }\n  var ua = String((navigator && navigator.userAgent) || '');\n\n  var body = JSON.stringify({\n    click_ts: clickTs,\n    phone_norm: phoneDigits(href),\n    phone_href: href.substring(0, 100),\n    rngst_client_id: readClientId(),\n    click_key: click,\n    gclid: m.gclid, gbraid: m.gbraid, wbraid: m.wbraid,\n    utm_source: m.utm_source, utm_medium: m.utm_medium, utm_campaign: m.utm_campaign, utm_content: m.utm_content,\n    page_url: String(window.location.href || '').substring(0, 300),\n    consent: adGranted() ? 'granted' : 'denied',\n    mark_source: src,\n    click_type: 'tel_link',\n    device_class: deviceClass(ua),\n    user_agent: ua.substring(0, 150)\n  });\n  try {\n    fetch(SB_URL + '/rest/v1/profimet_tel_clicks', {\n      method: 'POST', keepalive: true,\n      headers: { 'Content-Type': 'application/json', 'apikey': SB_KEY, 'Authorization': 'Bearer ' + SB_KEY, 'Prefer': 'return=minimal' },\n      body: body\n    }).catch(function() {});\n  } catch (e) {}\n})();\n</script>\n"
+        },
+        {
+          "type": "boolean",
+          "key": "supportDocumentWrite",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "name": "pm gclid память",
+      "type": "html",
+      "firingTriggerId": [
+        "2147479553"
+      ],
+      "tagFiringOption": "oncePerEvent",
+      "consentSettings": {
+        "consentStatus": "notSet"
+      },
+      "notes": "All Pages: gclid/gbraid/wbraid из адреса + utm захода + время -> localStorage.rb_gclid. Без условия согласия; ничего не отправляет; перезаписывает только новый клик Google. Читает тег «pm tel click визит» (срок 30 дн.). Скрипт gtm_tel_click_tag.py. rb_utm и существующие теги не менялись.",
+      "parameter": [
+        {
+          "type": "template",
+          "key": "html",
+          "value": "<script>\n(function() {\n  // Клик Google из адреса -> localStorage.rb_gclid (с utm этого захода и временем _ts). Без условия согласия.\n  // Пишет, только если в адресе есть gclid, gbraid или wbraid, поэтому запись заменяет только новый клик Google.\n  // Ничего никуда не отправляет. Читает эту запись тег нажатия на tel:, он же проверяет срок.\n  try {\n    var q = new URLSearchParams(window.location.search);\n    var take = function(n) { return String(q.get(n) || '').substring(0, 512); };\n    var o = { gclid: take('gclid'), gbraid: take('gbraid'), wbraid: take('wbraid') };\n    if (!o.gclid && !o.gbraid && !o.wbraid) { return; }\n    o.utm_source = take('utm_source'); o.utm_medium = take('utm_medium');\n    o.utm_campaign = take('utm_campaign'); o.utm_content = take('utm_content');\n    o._ts = Date.now();\n    localStorage.setItem('rb_gclid', JSON.stringify(o));\n  } catch (e) {}\n})();\n</script>\n"
+        },
+        {
+          "type": "boolean",
+          "key": "supportDocumentWrite",
+          "value": "false"
+        }
+      ]
+    }
+  ]
+}
