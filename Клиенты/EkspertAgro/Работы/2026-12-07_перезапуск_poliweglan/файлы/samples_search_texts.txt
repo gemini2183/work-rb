@@ -1,0 +1,626 @@
+
+###### campaign_settings_24544024282_20261207_1059.xlsx
+=== Кампания
+Параметр | Значение
+Название | general_search / brand
+ID | 24544024282
+Статус | ENABLED
+Статус показа | SERVING
+Стратегия ставок | TARGET_SPEND
+Дневной бюджет | 100
+Поиск Google | True
+Поисковые партнёры | False
+Контекстно-медийная сеть | False
+Гео: режим включения | PRESENCE_OR_INTEREST
+Гео: режим исключения | PRESENCE
+Шаблон отслеживания | 
+Язык | languageConstants/1000
+Язык | languageConstants/1030
+Устройство: корректировка ставки | DESKTOP: нет
+Устройство: корректировка ставки | MOBILE: нет
+Устройство: корректировка ставки | TABLET: нет
+Расписание | MONDAY 8–18 ч
+Расписание | TUESDAY 8–18 ч
+Расписание | WEDNESDAY 8–18 ч
+Расписание | THURSDAY 8–18 ч
+Расписание | FRIDAY 8–18 ч
+=== Цели конверсий
+Категория | Источник | В основных (biddable)
+ADD_TO_CART | WEBSITE | ДА
+CONTACT | WEBSITE | ДА
+PHONE_CALL_LEAD | CALL_FROM_ADS | ДА
+PHONE_CALL_LEAD | WEBSITE | ДА
+PURCHASE | WEBSITE | ДА
+SUBMIT_LEAD_FORM | WEBSITE | ДА
+ |  | 
+Уровень целей: CUSTOMER |  | 
+ |  | 
+Действия аккаунта (включённые) | Категория | Источник / тип
+form_submit_web | SUBMIT_LEAD_FORM | WEBSITE / WEBPAGE
+addToCart_web | ADD_TO_CART | WEBSITE / WEBPAGE
+Ringostat_calls | PHONE_CALL_LEAD | WEBSITE / GOOGLE_ANALYTICS_4_CUSTOM
+Клик по номеру | CONTACT | WEBSITE / WEBPAGE
+Calls from ads | PHONE_CALL_LEAD | CALL_FROM_ADS / AD_CALL
+PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | PURCHASE | WEBSITE / UPLOAD_CLICKS
+Ringostat Static Matched | PHONE_CALL_LEAD | WEBSITE / UPLOAD_CLICKS
+Ringostat — уникальный звонок (офлайн, gclid) | PHONE_CALL_LEAD | WEBSITE / UPLOAD_CLICKS
+=== Группы и ключи
+Группа | Статус группы | Ставка группы $ | Ключ | Соответствие | Тип | Статус ключа | Одобрение | Ставка ключа $ | Оценка качества
+brand ekspertagro | ENABLED | 0.01 | ekspert agro | EXACT | ключ | ENABLED | DISAPPROVED |  | 8
+brand ekspertagro | ENABLED | 0.01 | ekspert agro | PHRASE | ключ | ENABLED | DISAPPROVED |  | 8
+brand ekspertagro | ENABLED | 0.01 | ekspert agro cena | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspert agro opinie | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspert agro poliwęglan | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspert agro szklarnia | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspert agro szklarnie | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspertagro | EXACT | ключ | ENABLED | DISAPPROVED |  | 10
+brand ekspertagro | ENABLED | 0.01 | ekspertagro | PHRASE | ключ | ENABLED | DISAPPROVED |  | 10
+brand ekspertagro | ENABLED | 0.01 | ekspertagro cena | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspertagro opinie | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspertagro poliwęglan | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspertagro szklarnia | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspertagro szklarnie | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspertagro.pl | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+brand ekspertagro | ENABLED | 0.01 | ekspertagro.pl | PHRASE | ключ | ENABLED | DISAPPROVED |  | 
+tig | ENABLED | 0.01 | szklarnie tig | EXACT | ключ | ENABLED | DISAPPROVED |  | 10
+tig | ENABLED | 0.01 | szklarnie tig | PHRASE | ключ | ENABLED | DISAPPROVED |  | 10
+tig | ENABLED | 0.01 | tig cena | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+tig | ENABLED | 0.01 | tig pl | EXACT | ключ | ENABLED | DISAPPROVED |  | 10
+tig | ENABLED | 0.01 | tig pl | PHRASE | ключ | ENABLED | DISAPPROVED |  | 10
+tig | ENABLED | 0.01 | tig szklarnia | EXACT | ключ | ENABLED | DISAPPROVED |  | 
+tig | ENABLED | 0.01 | tig szklarnia | PHRASE | ключ | ENABLED | DISAPPROVED |  | 
+tig | ENABLED | 0.01 | tig szklarnie | EXACT | ключ | ENABLED | DISAPPROVED |  | 10
+tig | ENABLED | 0.01 | tig szklarnie | PHRASE | ключ | ENABLED | DISAPPROVED |  | 10
+=== Объявления
+ | Группа | ID | Статус | Одобрение | Поле | Текст | Знаков | Закрепление
+Объявление | brand ekspertagro | 832522961408 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/ |  | 
+ |  |  |  |  | Заголовок 1 | Ekspertagro – szklarnie | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Ekspertagro od producenta TIG | 29 | 
+ |  |  |  |  | Заголовок 3 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 4 | 4 prezenty gratis do szklarni | 29 | 
+ |  |  |  |  | Заголовок 5 | Prezenty o wartości 249 zł | 26 | 
+ |  |  |  |  | Заголовок 6 | Darmowa dostawa w 3–7 dni | 25 | 
+ |  |  |  |  | Заголовок 7 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 8 | Producent szklarni od 2008 r. | 29 | 
+ |  |  |  |  | Заголовок 9 | Własny magazyn, szybka wysyłka | 30 | 
+ |  |  |  |  | Заголовок 10 | Oficjalny sklep Ekspertagro | 27 | 
+ |  |  |  |  | Заголовок 11 | Szklarnie ogrodowe i tunele | 27 | 
+ |  |  |  |  | Заголовок 12 | Oficjalna strona producenta | 27 | 
+ |  |  |  |  | Заголовок 13 | Dobierz szklarnię w 5 minut | 27 | 
+ |  |  |  |  | Заголовок 14 | Rabat od 100 zł na 2 szklarnie | 30 | 
+ |  |  |  |  | Заголовок 15 | Ocynkowany profil, poliwęglan | 29 | 
+ |  |  |  |  | Описание 1 | Szklarnie z poliwęglanu prosto od producenta. Darmowa dostawa w 3–7 dni. Zamów! | 79 | 
+ |  |  |  |  | Описание 2 | Przy zamówieniu szklarni 4 prezenty o wartości 249 zł. Płacisz przy odbiorze. | 77 | 
+ |  |  |  |  | Описание 3 | Poliwęglan 4 lub 6 mm, ocynkowany profil, instrukcja po polsku w komplecie. | 75 | 
+ |  |  |  |  | Описание 4 | Producent szklarni od 2008 roku. Własny magazyn i szybka wysyłka. Dobierz szklarnię! | 84 | 
+Объявление | tig | 832522963670 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | tig/szklarnie |  | 
+ |  |  |  |  | Заголовок 1 | TIG Ekspertagro – szklarnie | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie TIG od producenta | 27 | 
+ |  |  |  |  | Заголовок 3 | Producent TIG – szklarnie | 25 | 
+ |  |  |  |  | Заголовок 4 | Szklarnie TIG z poliwęglanu | 27 | 
+ |  |  |  |  | Заголовок 5 | Szklarnie od 2008 roku | 22 | 
+ |  |  |  |  | Заголовок 6 | Szklarnie TIG – 4 prezenty | 26 | 
+ |  |  |  |  | Заголовок 7 | Szklarnie TIG, dostawa 3–7 dni | 30 | 
+ |  |  |  |  | Заголовок 8 | Poliwęglan 4 lub 6 mm od TIG | 28 | 
+ |  |  |  |  | Заголовок 9 | Prezenty o wartości 249 zł | 26 | 
+ |  |  |  |  | Заголовок 10 | Darmowa dostawa w 3–7 dni | 25 | 
+ |  |  |  |  | Заголовок 11 | Oficjalny sklep producenta TIG | 30 | 
+ |  |  |  |  | Заголовок 12 | Oficjalna strona producenta | 27 | 
+ |  |  |  |  | Заголовок 13 | Sprawdź cenę szklarni TIG | 25 | 
+ |  |  |  |  | Заголовок 14 | Szklarnie TIG – własny magazyn | 30 | 
+ |  |  |  |  | Заголовок 15 | Rabat od 100 zł na 2 szklarnie | 30 | 
+ |  |  |  |  | Описание 1 | Zamów szklarnię prosto od producenta. Darmowa dostawa w 3–7 dni. Zobacz ofertę! | 79 | 
+ |  |  |  |  | Описание 2 | Przy zamówieniu szklarni 4 prezenty o wartości 249 zł. Płatność przy odbiorze. | 78 | 
+ |  |  |  |  | Описание 3 | Szklarnie z poliwęglanu 4 lub 6 mm i stali ocynkowanej. Komplet z instrukcją po polsku. | 87 | 
+ |  |  |  |  | Описание 4 | Sprawdź cenę szklarni od producenta. Rabat od 100 zł przy zamówieniu 2 szklarni. | 80 | 
+=== Быстрые ссылки
+Уровень | Группа | Текст ссылки | Описание 1 | Описание 2 | Страница | Якорь | Статус | Primary | ID ассета
+=== Callouts и ассеты
+Уровень | Тип | Текст / значение | Статус | Primary | ID ассета
+=== Картинки
+Группа | Имя файла | Размер | Статус | Primary | ID ассета | Ссылка на файл
+tig |  | 340×340 | ENABLED | ELIGIBLE | 445373626869 | https://tpc.googlesyndication.com/simgad/5681817693870785141
+
+###### campaign_settings_24353873699_20261207_1059.xlsx
+=== Кампания
+Параметр | Значение
+Название | general / search / rozmiary / katalog
+ID | 24353873699
+Статус | PAUSED
+Статус показа | SERVING
+Стратегия ставок | MANUAL_CPC
+Дневной бюджет | 150
+Поиск Google | True
+Поисковые партнёры | False
+Контекстно-медийная сеть | False
+Гео: режим включения | PRESENCE_OR_INTEREST
+Гео: режим исключения | PRESENCE
+Шаблон отслеживания | 
+Язык | languageConstants/1000
+Язык | languageConstants/1030
+Устройство: корректировка ставки | DESKTOP: нет
+Устройство: корректировка ставки | MOBILE: нет
+Устройство: корректировка ставки | TABLET: нет
+Расписание | MONDAY 8–18 ч
+Расписание | TUESDAY 8–18 ч
+Расписание | WEDNESDAY 8–18 ч
+Расписание | THURSDAY 8–18 ч
+Расписание | FRIDAY 8–18 ч
+=== Цели конверсий
+Категория | Источник | В основных (biddable)
+ADD_TO_CART | WEBSITE | нет
+CONTACT | WEBSITE | нет
+PHONE_CALL_LEAD | CALL_FROM_ADS | ДА
+PHONE_CALL_LEAD | WEBSITE | ДА
+PURCHASE | WEBSITE | нет
+SUBMIT_LEAD_FORM | WEBSITE | ДА
+ |  | 
+Уровень целей: CAMPAIGN |  | 
+ |  | 
+Действия аккаунта (включённые) | Категория | Источник / тип
+form_submit_web | SUBMIT_LEAD_FORM | WEBSITE / WEBPAGE
+addToCart_web | ADD_TO_CART | WEBSITE / WEBPAGE
+Ringostat_calls | PHONE_CALL_LEAD | WEBSITE / GOOGLE_ANALYTICS_4_CUSTOM
+Клик по номеру | CONTACT | WEBSITE / WEBPAGE
+Calls from ads | PHONE_CALL_LEAD | CALL_FROM_ADS / AD_CALL
+PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | PURCHASE | WEBSITE / UPLOAD_CLICKS
+Ringostat Static Matched | PHONE_CALL_LEAD | WEBSITE / UPLOAD_CLICKS
+Ringostat — уникальный звонок (офлайн, gclid) | PHONE_CALL_LEAD | WEBSITE / UPLOAD_CLICKS
+=== Группы и ключи
+Группа | Статус группы | Ставка группы $ | Ключ | Соответствие | Тип | Статус ключа | Одобрение | Ставка ключа $ | Оценка качества
+2x4 | ENABLED | 0.01 | szklarnia 2x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+2x4 | ENABLED | 0.01 | szklarnia 2x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+2x4 | ENABLED | 0.01 | szklarnia ogrodowa 2x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+2x4 | ENABLED | 0.01 | szklarnia poliwęglan 2x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+2x4 | ENABLED | 0.01 | szklarnia z poliwęglanu 2x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 6
+2x4 | ENABLED | 0.01 | szklarnia z poliwęglanu 2x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+2x4 | ENABLED | 0.01 | szklarnie z poliwęglanu 2x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+2x4 | ENABLED | 0.01 | szklarnie z poliwęglanu 2x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+2x4 | ENABLED | 0.01 | tunel ogrodowy 2x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 4
+2x4 | ENABLED | 0.01 | tunel ogrodowy 2x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 4
+2x4 | ENABLED | 0.01 | tunel poliwęglan 2x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 
+2x4 | ENABLED | 0.01 | tunel z poliwęglanu 2x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+2x4 | ENABLED | 0.01 | tunel z poliwęglanu 2x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x4 | ENABLED | 0.01 | szklarnia 3x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x4 | ENABLED | 0.01 | szklarnia 3x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x4 | ENABLED | 0.01 | szklarnia ogrodowa 3x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x4 | ENABLED | 0.01 | szklarnia poliwęglan 3x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x4 | ENABLED | 0.01 | szklarnia z poliwęglanu 3x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x4 | ENABLED | 0.01 | szklarnia z poliwęglanu 3x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x4 | ENABLED | 0.01 | szklarnie z poliwęglanu 3x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x4 | ENABLED | 0.01 | szklarnie z poliwęglanu 3x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x4 | ENABLED | 0.01 | tunel ogrodowy 3x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x4 | ENABLED | 0.01 | tunel ogrodowy 3x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x4 | ENABLED | 0.01 | tunel poliwęglan 3x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x4 | ENABLED | 0.01 | tunel z poliwęglanu 3x4 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x4 | ENABLED | 0.01 | tunel z poliwęglanu 3x4 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x6 | ENABLED | 0.01 | szklarnia 3x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 8
+3x6 | ENABLED | 0.01 | szklarnia 3x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 8
+3x6 | ENABLED | 0.01 | szklarnia ogrodowa 3x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 5
+3x6 | ENABLED | 0.01 | szklarnia poliwęglan 3x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x6 | ENABLED | 0.01 | szklarnia z poliwęglanu 3x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x6 | ENABLED | 0.01 | szklarnia z poliwęglanu 3x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x6 | ENABLED | 0.01 | szklarnie z poliwęglanu 3x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x6 | ENABLED | 0.01 | szklarnie z poliwęglanu 3x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x6 | ENABLED | 0.01 | tunel ogrodowy 3x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x6 | ENABLED | 0.01 | tunel ogrodowy 3x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+3x6 | ENABLED | 0.01 | tunel poliwęglan 3x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x6 | ENABLED | 0.01 | tunel z poliwęglanu 3x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+3x6 | ENABLED | 0.01 | tunel z poliwęglanu 3x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+4x6 | ENABLED | 0.01 | szklarnia 4x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+4x6 | ENABLED | 0.01 | szklarnia 4x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+4x6 | ENABLED | 0.01 | szklarnia ogrodowa 4x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 6
+4x6 | ENABLED | 0.01 | szklarnia poliwęglan 4x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 8
+4x6 | ENABLED | 0.01 | szklarnia z poliwęglanu 4x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+4x6 | ENABLED | 0.01 | szklarnia z poliwęglanu 4x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+4x6 | ENABLED | 0.01 | szklarnie z poliwęglanu 4x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+4x6 | ENABLED | 0.01 | szklarnie z poliwęglanu 4x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+4x6 | ENABLED | 0.01 | tunel ogrodowy 4x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 5
+4x6 | ENABLED | 0.01 | tunel ogrodowy 4x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 5
+4x6 | ENABLED | 0.01 | tunel poliwęglan 4x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 4
+4x6 | ENABLED | 0.01 | tunel z poliwęglanu 4x6 | EXACT | ключ | ENABLED | DISAPPROVED | 8 | 7
+4x6 | ENABLED | 0.01 | tunel z poliwęglanu 4x6 | PHRASE | ключ | ENABLED | DISAPPROVED | 8 | 7
+=== Объявления
+ | Группа | ID | Статус | Одобрение | Поле | Текст | Знаков | Закрепление
+Объявление | 4x6 | 828070865249 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/szklarni?tfc_charact:9246142%5B1500649011%5D=4m&tfc_charact:9246152%5B1500649011%5D=6m&tfc_div=::: |  | 
+ |  |  |  |  | Путь | szklarnie/4x6 |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnia 4x6 z Poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie 4x6 od Producenta | 27 | 
+ |  |  |  |  | Заголовок 3 | Szklarnia 4x6 od 2799 zł | 24 | 
+ |  |  |  |  | Заголовок 4 | Tunel 4x6 z Poliwęglanu | 23 | 
+ |  |  |  |  | Заголовок 5 | Płatność przy Odbiorze | 22 | 
+ |  |  |  |  | Заголовок 6 | Darmowa Dostawa po Polsce | 25 | 
+ |  |  |  |  | Заголовок 7 | Producent Szklarni od 2008 r. | 29 | 
+ |  |  |  |  | Заголовок 8 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 9 | Profil Ocynkowany 40x20 mm | 26 | 
+ |  |  |  |  | Заголовок 10 | Żywotność ponad 15 lat | 22 | 
+ |  |  |  |  | Заголовок 11 | Wybierz Model i Cenę | 20 | 
+ |  |  |  |  | Заголовок 12 | Faktura VAT | 11 | 
+ |  |  |  |  | Заголовок 13 | Rabat od 100 zł przy 2 szt. | 27 | 
+ |  |  |  |  | Описание 1 | Szklarnie 4x6 m z poliwęglanu 4 i 6 mm od producenta. Zobacz modele i ceny w katalogu. | 86 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Płatność przy odbiorze i darmowa dostawa po Polsce. Montaż według instrukcji w zestawie. | 88 | DESCRIPTION_2
+ |  |  |  |  | Описание 3 | Własna produkcja od 2008 roku. Stal ocynkowana 40x20 mm, żywotność ponad 15 lat. | 80 | 
+ |  |  |  |  | Описание 4 | Rabat od 100 zł przy zamówieniu dwóch szklarni na jeden adres. Wystawiamy fakturę VAT. | 86 | 
+Объявление | 3x6 | 827944277166 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/szklarni?tfc_charact:9246142%5B1500649011%5D=3m&tfc_charact:9246152%5B1500649011%5D=6m&tfc_div=::: |  | 
+ |  |  |  |  | Путь | szklarnie/3x6 |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnia 3x6 z Poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie 3x6 od Producenta | 27 | 
+ |  |  |  |  | Заголовок 3 | Szklarnia 3x6 od 1949 zł | 24 | 
+ |  |  |  |  | Заголовок 4 | Tunel 3x6 z Poliwęglanu | 23 | 
+ |  |  |  |  | Заголовок 5 | Płatność przy Odbiorze | 22 | 
+ |  |  |  |  | Заголовок 6 | Darmowa Dostawa po Polsce | 25 | 
+ |  |  |  |  | Заголовок 7 | Producent Szklarni od 2008 r. | 29 | 
+ |  |  |  |  | Заголовок 8 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 9 | Profil Ocynkowany 40x20 mm | 26 | 
+ |  |  |  |  | Заголовок 10 | Żywotność ponad 15 lat | 22 | 
+ |  |  |  |  | Заголовок 11 | Wybierz Model i Cenę | 20 | 
+ |  |  |  |  | Заголовок 12 | Faktura VAT | 11 | 
+ |  |  |  |  | Заголовок 13 | Rabat od 100 zł przy 2 szt. | 27 | 
+ |  |  |  |  | Описание 1 | Szklarnie 3x6 m z poliwęglanu 4 i 6 mm od producenta. Zobacz modele i ceny w katalogu. | 86 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Płatność przy odbiorze i darmowa dostawa po Polsce. Montaż według instrukcji w zestawie. | 88 | DESCRIPTION_2
+ |  |  |  |  | Описание 3 | Własna produkcja od 2008 roku. Stal ocynkowana 40x20 mm, żywotność ponad 15 lat. | 80 | 
+ |  |  |  |  | Описание 4 | Rabat od 100 zł przy zamówieniu dwóch szklarni na jeden adres. Wystawiamy fakturę VAT. | 86 | 
+Объявление | 3x4 | 827990709310 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/szklarni?tfc_charact:9246142%5B1500649011%5D=3m&tfc_charact:9246152%5B1500649011%5D=4m&tfc_div=::: |  | 
+ |  |  |  |  | Путь | szklarnie/3x4 |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnia 3x4 z Poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie 3x4 od Producenta | 27 | 
+ |  |  |  |  | Заголовок 3 | Szklarnia 3x4 od 1599 zł | 24 | 
+ |  |  |  |  | Заголовок 4 | Tunel 3x4 z Poliwęglanu | 23 | 
+ |  |  |  |  | Заголовок 5 | Płatność przy Odbiorze | 22 | 
+ |  |  |  |  | Заголовок 6 | Darmowa Dostawa po Polsce | 25 | 
+ |  |  |  |  | Заголовок 7 | Producent Szklarni od 2008 r. | 29 | 
+ |  |  |  |  | Заголовок 8 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 9 | Profil Ocynkowany 40x20 mm | 26 | 
+ |  |  |  |  | Заголовок 10 | Żywotność ponad 15 lat | 22 | 
+ |  |  |  |  | Заголовок 11 | Wybierz Model i Cenę | 20 | 
+ |  |  |  |  | Заголовок 12 | Faktura VAT | 11 | 
+ |  |  |  |  | Заголовок 13 | Rabat od 100 zł przy 2 szt. | 27 | 
+ |  |  |  |  | Описание 1 | Szklarnie 3x4 m z poliwęglanu 4 i 6 mm od producenta. Zobacz modele i ceny w katalogu. | 86 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Płatność przy odbiorze i darmowa dostawa po Polsce. Montaż według instrukcji w zestawie. | 88 | DESCRIPTION_2
+ |  |  |  |  | Описание 3 | Własna produkcja od 2008 roku. Stal ocynkowana 40x20 mm, żywotność ponad 15 lat. | 80 | 
+ |  |  |  |  | Описание 4 | Rabat od 100 zł przy zamówieniu dwóch szklarni na jeden adres. Wystawiamy fakturę VAT. | 86 | 
+Объявление | 2x4 | 827945112849 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/szklarni?tfc_charact:9246142%5B1500649011%5D=2m&tfc_charact:9246152%5B1500649011%5D=4m&tfc_div=::: |  | 
+ |  |  |  |  | Путь | szklarnie/2x4 |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnia 2x4 z Poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie 2x4 od Producenta | 27 | 
+ |  |  |  |  | Заголовок 3 | Szklarnia 2x4 od 1499 zł | 24 | 
+ |  |  |  |  | Заголовок 4 | Tunel 2x4 z Poliwęglanu | 23 | 
+ |  |  |  |  | Заголовок 5 | Płatność przy Odbiorze | 22 | 
+ |  |  |  |  | Заголовок 6 | Darmowa Dostawa po Polsce | 25 | 
+ |  |  |  |  | Заголовок 7 | Producent Szklarni od 2008 r. | 29 | 
+ |  |  |  |  | Заголовок 8 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 9 | Profil Ocynkowany 20x20 mm | 26 | 
+ |  |  |  |  | Заголовок 10 | Żywotność ponad 15 lat | 22 | 
+ |  |  |  |  | Заголовок 11 | Wybierz Model i Cenę | 20 | 
+ |  |  |  |  | Заголовок 12 | Faktura VAT | 11 | 
+ |  |  |  |  | Заголовок 13 | Rabat od 100 zł przy 2 szt. | 27 | 
+ |  |  |  |  | Описание 1 | Szklarnie 2x4 m z poliwęglanu 4 i 6 mm od producenta. Zobacz modele i ceny w katalogu. | 86 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Płatność przy odbiorze i darmowa dostawa po Polsce. Montaż według instrukcji w zestawie. | 88 | DESCRIPTION_2
+ |  |  |  |  | Описание 3 | Własna produkcja od 2008 roku. Stal ocynkowana 20x20 mm, żywotność ponad 15 lat. | 80 | 
+ |  |  |  |  | Описание 4 | Rabat od 100 zł przy zamówieniu dwóch szklarni na jeden adres. Wystawiamy fakturę VAT. | 86 | 
+=== Быстрые ссылки
+Уровень | Группа | Текст ссылки | Описание 1 | Описание 2 | Страница | Якорь | Статус | Primary | ID ассета
+кампания |  | Szklarnie 3x4 – katalog | Poliwęglan 4 i 6 mm, profil 40x20 | Zobacz modele i ceny | https://ekspertagro.pl/szklarni |  | ENABLED | ELIGIBLE | 429850155956
+кампания |  | Szklarnie 3x6 – katalog | Poliwęglan 4 i 6 mm, profil 40x20 | Zobacz modele i ceny | https://ekspertagro.pl/szklarni |  | ENABLED | ELIGIBLE | 429850158164
+кампания |  | Fundament do szklarni | Dopasowany do wymiarów | Zobacz ofertę | https://ekspertagro.pl/fundament-do-szklarni |  | ENABLED | ELIGIBLE | 429850158236
+кампания |  | Wysyłka i płatność | Darmowa wysyłka po Polsce | Płatność przy odbiorze | https://ekspertagro.pl/wysylka-i-platnosc |  | ENABLED | ELIGIBLE | 429850193945
+кампания |  | Wszystkie szklarnie | 12 modeli od producenta | Wybierz rozmiar i poliwęglan | https://ekspertagro.pl/szklarni |  | ENABLED | ELIGIBLE | 429850194056
+кампания |  | Akcesoria do szklarni | Dodatki do szklarni | Zobacz ofertę | https://ekspertagro.pl/akcesoria-do-szklarni |  | ENABLED | ELIGIBLE | 429850194164
+=== Callouts и ассеты
+Уровень | Тип | Текст / значение | Статус | Primary | ID ассета
+кампания | CALLOUT | 12 modeli szklarni | ENABLED | ELIGIBLE | 429850158458
+кампания | CALLOUT | Darmowa dostawa | ENABLED | ELIGIBLE | 429850187342
+кампания | CALLOUT | Faktura VAT | ENABLED | ELIGIBLE | 429951863842
+кампания | CALLOUT | Poliwęglan 4 i 6 mm | ENABLED | ELIGIBLE | 430036308144
+кампания | CALLOUT | Producent od 2008 roku | ENABLED | ELIGIBLE | 429850194446
+кампания | CALLOUT | Płatność przy odbiorze | ENABLED | ELIGIBLE | 429850187288
+=== Картинки
+Группа | Имя файла | Размер | Статус | Primary | ID ассета | Ссылка на файл
+
+###### campaign_settings_23353591877_20261207_1100.xlsx
+=== Кампания
+Параметр | Значение
+Название | general / search / szklarnia/tunel
+ID | 23353591877
+Статус | PAUSED
+Статус показа | SERVING
+Стратегия ставок | TARGET_SPEND
+Дневной бюджет | 300
+Поиск Google | True
+Поисковые партнёры | False
+Контекстно-медийная сеть | False
+Гео: режим включения | PRESENCE_OR_INTEREST
+Гео: режим исключения | PRESENCE
+Шаблон отслеживания | {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=s_{campaignid}_{ifsearch:search}{ifcontent:context}&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}
+Язык | languageConstants/1000
+Язык | languageConstants/1030
+Устройство: корректировка ставки | DESKTOP: нет
+Устройство: корректировка ставки | MOBILE: нет
+Устройство: корректировка ставки | TABLET: нет
+Расписание | MONDAY 7–17 ч
+Расписание | TUESDAY 7–17 ч
+Расписание | WEDNESDAY 7–17 ч
+Расписание | THURSDAY 7–17 ч
+Расписание | FRIDAY 7–17 ч
+Расписание | SATURDAY 9–18 ч
+=== Цели конверсий
+Категория | Источник | В основных (biddable)
+ADD_TO_CART | WEBSITE | нет
+CONTACT | WEBSITE | нет
+PHONE_CALL_LEAD | CALL_FROM_ADS | ДА
+PHONE_CALL_LEAD | WEBSITE | ДА
+PURCHASE | WEBSITE | нет
+SUBMIT_LEAD_FORM | WEBSITE | ДА
+ |  | 
+Уровень целей: CAMPAIGN |  | 
+ |  | 
+Действия аккаунта (включённые) | Категория | Источник / тип
+form_submit_web | SUBMIT_LEAD_FORM | WEBSITE / WEBPAGE
+addToCart_web | ADD_TO_CART | WEBSITE / WEBPAGE
+Ringostat_calls | PHONE_CALL_LEAD | WEBSITE / GOOGLE_ANALYTICS_4_CUSTOM
+Клик по номеру | CONTACT | WEBSITE / WEBPAGE
+Calls from ads | PHONE_CALL_LEAD | CALL_FROM_ADS / AD_CALL
+PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) | PURCHASE | WEBSITE / UPLOAD_CLICKS
+Ringostat Static Matched | PHONE_CALL_LEAD | WEBSITE / UPLOAD_CLICKS
+Ringostat — уникальный звонок (офлайн, gclid) | PHONE_CALL_LEAD | WEBSITE / UPLOAD_CLICKS
+=== Группы и ключи
+Группа | Статус группы | Ставка группы $ | Ключ | Соответствие | Тип | Статус ключа | Одобрение | Ставка ключа $ | Оценка качества
+cena | ENABLED | 10 | male | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+cena | ENABLED | 10 | małe | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+cena | ENABLED | 10 | namiot | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+cena | ENABLED | 10 | namioty | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+cena | ENABLED | 10 | szklarnia ceny | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+cena | ENABLED | 10 | szklarnia ile kosztuje | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+cena | ENABLED | 10 | szklarnie ogrodowe ceny | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+cena | ENABLED | 10 | szklarnie tanie | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+cena | ENABLED | 10 | wyprzedaż | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+kupić | ENABLED | 10 | mala | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+kupić | ENABLED | 10 | male | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+kupić | ENABLED | 10 | mała | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+kupić | ENABLED | 10 | małe | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+kupić | ENABLED | 10 | namiot | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+kupić | ENABLED | 10 | namioty | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+kupić | ENABLED | 10 | szklarnia ogrodowa jaką kupić | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+kupić | ENABLED | 10 | szklarnia ogrodowa kupic | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+kupić | ENABLED | 10 | szklarnie gdzie kupić | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+kupić | ENABLED | 10 | szklarnie kupić | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+kupić | ENABLED | 10 | wyprzedaż | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | gotowe szklarnie | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+reszta | ENABLED | 10 | mala | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | male | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | mała | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | małe | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | namiot | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | namioty | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | ogrodowa szklarnia | EXACT | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | plastikowa szklarnia | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+reszta | ENABLED | 10 | szklarnia dla roślin | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+reszta | ENABLED | 10 | szklarnia ogrodowa | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | szklarnie ogrodowe | EXACT | минус группы | ENABLED | UNSPECIFIED |  | 
+reszta | ENABLED | 10 | wyprzedaż | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | 3x4 | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | 3x6 | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | namiot | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | namioty | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | ogrodowa | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | ogrodowe | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | producent | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | szklarnia | EXACT | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia [exact] | ENABLED | 8 | tunel | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | tunele | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia [exact] | ENABLED | 8 | wyprzedaż | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | 3x4 | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | 3x6 | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | folię | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | mala | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | male | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | mała | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | namiot | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | namioty | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | szklarnia | EXACT | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | szklarnie ogrodowe | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia ogrodowa | ENABLED | 8 | tunel | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | tunele | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia ogrodowa | ENABLED | 8 | wyprzedaż | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent | ENABLED | 8 | namiot | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent | ENABLED | 8 | namioty | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent | ENABLED | 8 | producent szklarni | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia producent | ENABLED | 8 | producent szklarni ogrodowych | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia producent | ENABLED | 8 | szklarnie producent | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia producent | ENABLED | 8 | tunel | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent | ENABLED | 8 | tunele | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent | ENABLED | 8 | wyprzedaż | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent polski | ENABLED | 8 | namiot | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent polski | ENABLED | 8 | namioty | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent polski | ENABLED | 8 | polski producent szklarni | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia producent polski | ENABLED | 8 | polski producent szklarni ogrodowych | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia producent polski | ENABLED | 8 | polskie szklarnie | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia producent polski | ENABLED | 8 | szklarnie polskiej produkcji | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+szklarnia producent polski | ENABLED | 8 | tunel | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent polski | ENABLED | 8 | tunele | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+szklarnia producent polski | ENABLED | 8 | wyprzedaż | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | mala | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | male | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | mała | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | namiot | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | namioty | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | szklarnia poliwęglan | EXACT | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | szklarnia z poliwęglanu | EXACT | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | szklarnie poliweglanowe | EXACT | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | szklarnie z poliwęglanu | EXACT | минус группы | ENABLED | UNSPECIFIED |  | 
+tunele ogrodowe | ENABLED | 8 | tunele ogrodowe | PHRASE | ключ | ENABLED | DISAPPROVED | 0.4 | 
+tunele ogrodowe | ENABLED | 8 | wyprzedaż | BROAD | минус группы | ENABLED | UNSPECIFIED |  | 
+=== Объявления
+ | Группа | ID | Статус | Одобрение | Поле | Текст | Знаков | Закрепление
+Объявление | cena | 787834609638 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | szklarnia [exact] | 787834609641 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | szklarnia producent polski | 787834609644 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | szklarnia ogrodowa | 787834609647 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | tunele ogrodowe | 787834609650 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Tunele TIG z poliwęglanu | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Tunele od producenta | 20 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Tunele TIG — od 2008 roku | 25 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe Tunele TIG | 21 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Tunele dla Twojej działki | 25 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Tunele z poliwęglanu} | 30 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | kupić | 787834609653 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | szklarnia producent | 787834609656 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | reszta | 787834609659 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+=== Быстрые ссылки
+Уровень | Группа | Текст ссылки | Описание 1 | Описание 2 | Страница | Якорь | Статус | Primary | ID ассета
+кампания |  | Wszystkie rozmiary | Od kompaktowych do profesjonalnych | Szybka wysyłka z magazynu | https://ekspertagro.pl/#bs1 | #bs1 | ENABLED | ELIGIBLE | 315545297514
+кампания |  | Oszczędność przy zakupie | Rabat od 100 zł na 2+ sztuki | Montaż z rabatem 20% | https://ekspertagro.pl/#bs2 | #bs2 | ENABLED | ELIGIBLE | 315545297517
+кампания |  | Pomoc w wyborze szklarni | Ekspert-ogrodnik odpowie na pytania | Pomożemy wybrać idealny rozmiar | https://ekspertagro.pl/#bs3 | #bs3 | ENABLED | ELIGIBLE | 315545297520
+кампания |  | Szybka dostawa | Darmowa dostawa za 5-10 dni | Wysyłka w całej Polsce | https://ekspertagro.pl/#bs4 | #bs4 | ENABLED | ELIGIBLE | 315545297523
+кампания |  | Sprawdzony producent | Własna produkcja od 2008 roku | Eksport do 7 krajów Europy | https://ekspertagro.pl/#bs5 | #bs5 | ENABLED | ELIGIBLE | 315545297526
+кампания |  | Wygodna płatność | Płatność za pobraniem towaru | Bez wymaganej przedpłaty | https://ekspertagro.pl/#bs6 | #bs6 | ENABLED | ELIGIBLE | 315545297529
+=== Callouts и ассеты
+Уровень | Тип | Текст / значение | Статус | Primary | ID ассета
+кампания | BUSINESS_LOGO | logo-1.png | ENABLED | ELIGIBLE | 315822292116
+кампания | CALL | +48-225-987-224 | ENABLED | ELIGIBLE | 315700577477
+кампания | CALLOUT | Najlepsza termoizolacja | ENABLED | ELIGIBLE | 315426059837
+кампания | CALLOUT | Ochrona przed UV | ENABLED | ELIGIBLE | 315426059834
+кампания | CALLOUT | Pełny zestaw montażowy | ENABLED | ELIGIBLE | 315426059843
+кампания | CALLOUT | Trwałość 15+ lat | ENABLED | ELIGIBLE | 315426059831
+кампания | CALLOUT | Wytrzymuje grad i śnieg | ENABLED | ELIGIBLE | 315426059840
+кампания | STRUCTURED_SNIPPET | Typy: Szklarnie 3x4 m, Szklarnie 3x6 m, Mini-szklarnie, Wzmocniona konstrukcja | ENABLED | ELIGIBLE | 315776994688
+=== Картинки
+Группа | Имя файла | Размер | Статус | Primary | ID ассета | Ссылка на файл

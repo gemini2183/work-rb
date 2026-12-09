@@ -1,0 +1,42 @@
+
+=== Чтение из аккаунта: кампания 24604858955 ===
+кампания: general_demand_gen / feed | PAUSED | primary PAUSED | DEMAND_GEN
+бюджет в день: 50 (общий: False)
+стратегия: TARGET_CPA | tCPA 100
+Merchant Center: 5690794627 | feed_label: не задан
+гео-режим: PRESENCE / исключения PRESENCE
+шаблон отслеживания: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_feed&utm_content=prod_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}
+суффикс URL: -
+гео: ['2616'] | языки: ['1000', '1030']
+расписание: ['MON 9:00-17:00', 'TUE 9:00-17:00', 'WED 9:00-17:00', 'THU 9:00-17:00', 'FRI 9:00-17:00'] | прочие критерии кампании: {'DEVICE': 4}
+группа 208393227531 | feed_g1 | ENABLED | опт.таргетинг False
+  каналы вкл: ['youtube_in_feed', 'youtube_shorts', 'discover']; выкл: ['youtube_in_stream', 'gmail', 'display']; Maps через API не читается
+правило отбора из конфига сейчас даёт товаров: 119
+дерево товаров группы 208393227531: узлов 121
+  включённых значений 119 (первые 5: ['108374611122', '114516080024', '120227161902', '121396387852', '133884544782'])
+  SUBDIVISION корень
+  UNIT        product_item_id = (всё остальное) | ИСКЛЮЧЕНО
+  сверка с конфигом: СОВПАДАЕТ
+объявление 833889086874 (группа 208393227531) | feed ad products | DEMAND_GEN_PRODUCT_AD | ENABLED | UNKNOWN / REVIEW_IN_PROGRESS
+  URL ['https://ekspertagro.pl/'] | шаблон на объявлении: -
+  заголовок «Szklarnie – płacisz przy odbiorze» | описание «Darmowa dostawa w 3–7 dni. Bez przedpłat. 4 prezenty przy zamówieniu szklarni.» | бизнес «Ekspert Agro» | путь szklarnie/
+  логотип 315822292116
+  кнопка: ассет 446561591639 «general_demand_gen / feed_cta_20261207_120233» SHOP_NOW
+объявлений: 1
+Audience 367713577 (группа 208393227531) | general_demand_gen / feed audience 20261207_120233 | включено ['9509955865'] | исключено ['9475706784']
+цели: уровень CAMPAIGN
+  PURCHASE:WEBSITE biddable=False
+  ADD_TO_CART:WEBSITE biddable=False
+  PHONE_CALL_LEAD:WEBSITE biddable=True
+  PHONE_CALL_LEAD:CALL_FROM_ADS biddable=True
+  SUBMIT_LEAD_FORM:WEBSITE biddable=True
+  CONTACT:WEBSITE biddable=False
+  сверка с конфигом: СОВПАДАЕТ
+
+счёт товаров по дереву группы 208393227531:
+товары (shopping_product, merchant кампании): всего строк 164, допущенных 120
+  под фильтром: 119 строк, из них допущенных 119; типы: {'szklarnie': 66, '(без типа)': 53}
+  вне фильтра: 45 строк, из них допущенных 1; типы допущенных вне: {'(без типа)': 1}
+  типы всех вне фильтра: {'(без типа)': 28, 'fundamenty': 8, 'akcesoria': 9}
+  примеры допущенных ВНЕ фильтра (первые 5): Fundament ze stali ocynkowanej pod szklarnię 2,1×6 m
+  первое слово названия у допущенных вне фильтра: {'Fundament': 1}

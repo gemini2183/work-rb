@@ -1,0 +1,46 @@
+regex: _(\d+)_ | pmax_keywords: ['pmax', 'performance max', 'general / pm'] | static: Google CPC General - pm | excluded: ['(organic)', 'Google Карты Бизнес'] | unique_scheme: clients | window: 60
+resolve s_23337339547_search -> general / search / poliweglan
+resolve rb_cid_23337339547_search|gid_1884291119 -> general / search / poliweglan
+входящих с 15.11: 53
+
+номер 579775271 звонков: 0
+
+номер 225987224 звонков: 8
+    2 | пул: Google CPC General | utm_campaign: general_pmax
+    2 | пул: Google CPC General | utm_campaign: RB+/+camp+/+image_new
+    2 | пул: Google CPC General | utm_campaign: shop_search_24210390946_search
+    1 | пул: Google CPC General | utm_campaign: RB+/+camp+/+image_new+/+contact
+    1 | пул: Google CPC General | utm_campaign: shop_tail_24397252446_search
+    последний звонок: 2026-11-27T12:41
+
+номер 579774294 звонков: 1
+    1 | пул: Google CPC Demand Gen | utm_campaign: general_demand_gen_lal25_c
+    последний звонок: 2026-11-27T14:35
+
+номер 225987216 звонков: 12
+    5 | пул: Google CPC General | utm_campaign: RB+/+camp+/+image_new
+    3 | пул: Google CPC General | utm_campaign: RB+/+camp+/+image_new2+/+contact
+    2 | пул: Google CPC General | utm_campaign: shop_tail_24397252446_search
+    2 | пул: Google CPC General | utm_campaign: shop_search_24210390946_search
+    последний звонок: 2026-12-02T12:25
+
+номер 222565341 звонков: 14
+    10 | пул: Google CPC General - pmax / competitors | utm_campaign: general_pmax_competitors
+    1 | пул: Google CPC General | utm_campaign: general_pmax
+    1 | пул: Google CPC General | utm_campaign: RB+/+camp+/+image_new2+/+contact
+    1 | пул: - | utm_campaign: -
+    1 | пул: - | utm_campaign: general_pmax_competitors
+    последний звонок: 2026-12-07T09:27
+
+номер 739109802 звонков: 1
+    1 | пул: Google CPC Demand Gen | utm_campaign: general_demand_gen_lal25_c
+    последний звонок: 2026-12-03T15:07
+
+номер 222572372 звонков: 13
+    8 | пул: Google CPC General - pmax | utm_campaign: general_pmax_in_market
+    4 | пул: Google CPC General - pmax | utm_campaign: general_pmax_in-market
+    1 | пул: Google CPC General - pmax | utm_campaign: general_pmax_rozmiary
+    последний звонок: 2026-12-04T10:31
+
+звонки с utm_campaign кампании 23337339547 с 15.11: 0 []
+звонки с utm_campaign s_* с 15.11: 0 Counter()

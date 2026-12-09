@@ -1,0 +1,25 @@
+Версия 23 (Клик по номеру: rngst + клик → Supabase 2026-11-12): тегов 19, триггеров 5
+  тег    3 googtag  Тег Google  <- триггеры ['2147479573']
+  тег    5 html     Ringostat Script  <- триггеры ['2147479553']
+  тег    8 gclidw   Связывание конверсий  <- триггеры ['2147479573']
+  тег    9 gaawe    GA4 - form_submit  <- триггеры ['6']
+  тег   10 gaawe    GA4 - addToCart  <- триггеры ['7']
+  тег   11 awct     GADS - form_submit_web  <- триггеры ['6']
+  тег   12 awct     GADS - addToCart_web  <- триггеры ['6']
+  тег   13 html     YM ' init  <- триггеры ['2147479553']
+  тег   14 html     YM form_submit  <- триггеры ['6']
+  тег   15 html     YM addToCart  <- триггеры ['7']
+  тег   17 awct     GADS - click_num_web  <- триггеры ['16']
+  тег   18 html     Chatbot  <- триггеры ['19']
+  тег   21 cvt_5RM3Q Facebook / Pixel  <- триггеры ['2147479553']
+  тег   22 cvt_5RM3Q Facebook / Lead  <- триггеры ['6']
+  тег   23 cvt_5RM3Q Facebook / addToCart  <- триггеры ['7']
+  тег   24 html     Supabase - Leads  <- триггеры ['6']
+  тег   29 html     UTM - сохранить в браузере  <- триггеры ['2147479553']
+  тег   35 html     Ringostat Phone call  <- триггеры ['34']
+  тег   36 html     Клик по номеру - rngst и клик в Supabase  <- триггеры ['16']
+  триггер    6 customEvent    Форма - все - Тильда
+  триггер    7 customEvent    addToCart
+  триггер   16 click          Клики tel
+  триггер   19 pageview       polityka-cookie
+  триггер   34 customEvent    Ringostat Phone call

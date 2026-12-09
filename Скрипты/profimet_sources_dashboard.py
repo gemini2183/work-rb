@@ -224,6 +224,36 @@ def apply_sales_form_check(sales, frm=date(2026, 8, 1)):
     return sales
 
 
+def assist_sources(sales, sheet, ringo, frm=date(2026, 8, 1)):
+    """Вспомогательное участие (решение пользователя 2026-12-04): рекламные источники, с которых у номера было обращение за 60 дн до первой строки заказа
+    и дальше до конца даты продажи, но которые не стали источником продажи (первым касанием). Обращения: строки CRM обоих сайтов, входящие рекламные звонки
+    Ringostat; формы без метки проверяются на следы рекламы так же, как первое касание. Колонка «assist» — кортеж источников."""
+    from profimet_our_leads import resolve_unlabeled
+    sales = sales.copy()
+    hist = sheet[sheet["site"].isin([SITE, "szklarniaprofimet.pl"]) & (sheet["p9"] != "")]
+    calls = ringo[(ringo["call_type"] == "in") & ringo["category"].isin(list(AD_SRC))]
+    orders = {o: g for o, g in sheet[(sheet["site"] == SITE) & (sheet["order"] != "")].groupby("order")}
+    found, unlabeled = [], []
+    for order, sale_date in zip(sales["order"], sales["sale_date"]):
+        g = orders[order]
+        phones, t0 = set(g["p9"]) - {""}, g["ts"].min()
+        lo, hi = t0 - pd.Timedelta(days=WINDOW), max(t0, (pd.Timestamp(sale_date) + pd.Timedelta(days=1)).tz_localize(W))
+        h = hist[hist["p9"].isin(phones) & (hist["ts"] >= lo) & (hist["ts"] <= hi)]
+        c = calls[calls["p9"].isin(phones) & (calls["ts"] >= lo) & (calls["ts"] <= hi)]
+        found.append((set(h["src"]) | set(c["category"])) & set(AD_SRC))
+        f = h[(h["type"] == "форма") & (h["src"] == "") & (h["ts"] >= pd.Timestamp(frm).tz_localize(W))]
+        unlabeled.append(list(f.index))
+    idx = sorted({i for x in unlabeled for i in x})
+    if idx:
+        forms = hist.loc[idx, ["ts", "p9", "gclid"]]
+        days = forms["ts"].dt.tz_convert(W).dt.date
+        verdict = resolve_unlabeled(forms, GA4_KEY, GA4_PROPERTY, days.min(), days.max())["verdict"]
+        for s, x in zip(found, unlabeled):
+            s.update(v for v in (verdict[i] for i in x) if v in AD_SRC)
+    sales["assist"] = [tuple(a for a in AD_SRC if a in s and a != src) for s, src in zip(found, sales["src2"])]
+    return sales
+
+
 def _last9(x):
     d = re.sub(r"\D", "", str(x or ""))
     return d[-9:] if len(d) >= 9 else ""
@@ -590,6 +620,7 @@ def daily_table(frm, to, ads, fb, contacts, sales, client, scheme=None, ours=Non
     sm_rs = sales[sales["restored"]].groupby(["touch_date", "src2"]).size()
     sc = scheme.groupby(["day", "rule"])["qty"].sum() if scheme is not None else None
     cdx = client.set_index(["day", "src2"])
+    sm_as = sales[["touch_date", "assist"]].explode("assist").dropna().groupby(["touch_date", "assist"]).size()  # вспомогательное участие — в день первого касания заказа
     a, y, b = ads[ads["src"] == "Google Ads"].set_index("date"), ads[ads["src"] == "YouTube"].set_index("date"), fb.set_index("date")
     rows = []
     for d in pd.date_range(frm, to).date:
@@ -625,7 +656,7 @@ def daily_table(frm, to, ads, fb, contacts, sales, client, scheme=None, ours=Non
                          "Повторы": rep_n, "Повторы_звонок_и_форма": rep_mix_n, "Формы_Facebook_не_cpc": fb_nocpc_n, "Продажи_отменены_позже": int(sm_c.get((d, src), 0)), "Продажи_реклама_старше_60": int(sm_o.get((d, src), 0)), "Продажи_ожидается": round(float(sm_x.get((d, src), 0)), 2),
                          "Продажи_не_включены": int(sm_nc.get((d, src), 0)), "Продажи_НМ_форма_не_реклама": int(sm_nf.get(d, 0)) if src == "Нет метки" else 0,
                          "Продажи_НМ_форма_не_найдена": int(sm_nn.get(d, 0)) if src == "Нет метки" else 0, "Продажи_НМ_звонок_сайт": int(sm_nt.get(d, 0)) if src == "Нет метки" else 0,
-                         "Продажи_восстановлены": int(sm_rs.get((d, src), 0))})
+                         "Продажи_восстановлены": int(sm_rs.get((d, src), 0)), "Продажи_вспомогательные": int(sm_as.get((d, src), 0))})
     return pd.DataFrame(rows)
 
 
@@ -663,6 +694,12 @@ CLIENT_TEXT = {
         "Источник у части заказов клиент выбирает вручную, поэтому у отдельных заказов он может отличаться от нашего расчёта.",
 }
 
+
+ASSIST_TITLE = "Вспомогательные продажи (доля)"
+ASSIST_HEAD = "Наш режим: вспомогательные продажи (источник участвовал, но не был первым касанием)"
+ASSIST_NOTE = ("Заказы, где у покупателя было обращение с этого источника, но первым касанием был другой (за 60 дней до заказа и дальше до даты продажи). "
+               "В скобках доля: вспомогательные ÷ (продажи по первому касанию + вспомогательные). Один заказ может помогать у нескольких источников, поэтому итога нет. "
+               "Дата, как у продаж: день первого касания заказа. Только режим «Наш».")
 
 ROW = {s: 9 + i for i, s in enumerate(SOURCES)}   # строка источника на листе «Дашборд»: Google Ads 9, YouTube 10, Facebook 11, Нет метки 12, Телефон 13, Прочее 14
 TOT = 9 + len(SOURCES)                              # строка «Итого» (15)
@@ -753,6 +790,19 @@ def table_cells(sep=","):
                   f"H{T}": f'=IFERROR(G{T}/C{T}*100{sep}"")', f"I{T}": f'=IFERROR(B{T}/G{T}{sep}"")', f"J{T}": f"=SUM(J{g}:J{f})",
                   f"K{T}": f"=SUM(K{g}:K{pr})", f"L{T}": f'=IFERROR(K{T}/G{T}*100{sep}"")', f"M{T}": f'=IFERROR(B{T}/K{T}{sep}"")'})
     cells.update(forecast_cells(sep))
+    cells.update(assist_cells(sep))
+    return cells
+
+
+def assist_cells(sep=","):
+    """Колонка P листа «Дашборд» (только режим «Наш»): заказы, где источник участвовал, но не был первым касанием, и их доля от всех заказов с участием источника
+    (первое касание из колонки K + вспомогательные). «Итого» не суммируется: один заказ может помогать у нескольких источников."""
+    cells = {}
+    for src in SOURCES:
+        r = ROW[src]
+        z = _S("Z", r, sep)
+        cells[f"P{r}"] = (f'=IF(LEFT($B$7{sep}3)="Как"{sep}"—"{sep}IF({z}=0{sep}0{sep}{z}&" ("&TEXT({z}/(K{r}+{z}){sep}"0%")&")"))') if src in AD_SRC else "—"
+    cells[f"P{TOT}"] = "—"
     return cells
 
 
@@ -790,16 +840,16 @@ def write_xlsx_dynamic(path, daily, usd_eur, frm, to, orders_tbl=None, diff_tbl=
                "Наш режим: продажи, где рекламный контакт старше 60 дней (в источник не засчитан)",
                "Наш режим: продажи ожидается (прогноз по когорте)", "Наш режим: продажи не включены (первое касание не рекламное)",
                "Наш режим: из них «Нет метки» — форма, не реклама", "Наш режим: из них «Нет метки» — форма, источник не найден",
-               "Наш режим: из них «Нет метки» — звонок на номер сайта", "Наш режим: продажи «Нет метки», реклама найдена проверкой формы (уже в продажах)"])
+               "Наш режим: из них «Нет метки» — звонок на номер сайта", "Наш режим: продажи «Нет метки», реклама найдена проверкой формы (уже в продажах)", ASSIST_HEAD])
     for c in wd[1]:
         c.font, c.fill = bold, head
     for _, r in daily.iterrows():
         wd.append([r["Дата"], r["Источник"], r["Цена"], r["Клики"], r["Показы"], r["Конверсии"], r["Звонки"], r["Продажи"],
                    r["Конверсии_клиент"], r["Звонки_клиент"], r["Продажи_клиент"], r["Формы_восстановлены"], r["Формы_не_реклама"],
-                   r["Формы_не_найдено"], r["Повторы"], r["Повторы_звонок_и_форма"], r["Формы_Facebook_не_cpc"], r["Продажи_отменены_позже"], r["Продажи_реклама_старше_60"], r["Продажи_ожидается"], r["Продажи_не_включены"], r["Продажи_НМ_форма_не_реклама"], r["Продажи_НМ_форма_не_найдена"], r["Продажи_НМ_звонок_сайт"], r["Продажи_восстановлены"]])
+                   r["Формы_не_найдено"], r["Повторы"], r["Повторы_звонок_и_форма"], r["Формы_Facebook_не_cpc"], r["Продажи_отменены_позже"], r["Продажи_реклама_старше_60"], r["Продажи_ожидается"], r["Продажи_не_включены"], r["Продажи_НМ_форма_не_реклама"], r["Продажи_НМ_форма_не_найдена"], r["Продажи_НМ_звонок_сайт"], r["Продажи_восстановлены"], r["Продажи_вспомогательные"]])
         wd.cell(wd.max_row, 1).number_format = "DD.MM.YYYY"
     wd.freeze_panes = "A2"
-    for col, w in zip("ABCDEFGHIJKLMNOPQRSTUVWXY", (12, 12, 22, 10, 12, 20, 14, 10, 24, 24, 28, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22)):
+    for col, w in zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", (12, 12, 22, 10, 12, 20, 14, 10, 24, 24, 28, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22)):
         wd.column_dimensions[col].width = w
 
     # --- Списки: готовые периоды (динамические от сегодняшней даты и статические месяцы/недели)
@@ -880,6 +930,11 @@ def write_xlsx_dynamic(path, daily, usd_eur, frm, to, orders_tbl=None, diff_tbl=
     ws[f"O{TOT}"].font = bold
     ws.column_dimensions["N"].width = 16
     ws.column_dimensions["O"].width = 20
+    ws["P8"] = ASSIST_TITLE
+    ws["P8"].font, ws["P8"].fill, ws["P8"].alignment = bold, head, Alignment(horizontal="center", wrap_text=True)
+    for r in range(9, TOT + 1):
+        ws[f"P{r}"].alignment = Alignment(horizontal="right")
+    ws.column_dimensions["P"].width = 22
     ws.column_dimensions["A"].width = 46
     for col in "BCDEFGHIJKLM":
         ws.column_dimensions[col].width = 14
@@ -953,7 +1008,7 @@ def refresh_google_sheet(file_id, daily, frm, to):
     # Сначала готовим и проверяем ВСЕ данные (json.dumps упадёт на NaN), и только потом очищаем листы: сбой не оставит таблицу пустой.
     rows = [[clean(x) for x in (ser(r["Дата"]), r["Источник"], r["Цена"], r["Клики"], r["Показы"], r["Конверсии"], r["Звонки"], r["Продажи"],
                                       r["Конверсии_клиент"], r["Звонки_клиент"], r["Продажи_клиент"],
-                                      r["Формы_восстановлены"], r["Формы_не_реклама"], r["Формы_не_найдено"], r["Повторы"], r["Повторы_звонок_и_форма"], r["Формы_Facebook_не_cpc"], r["Продажи_отменены_позже"], r["Продажи_реклама_старше_60"], r["Продажи_ожидается"], r["Продажи_не_включены"], r["Продажи_НМ_форма_не_реклама"], r["Продажи_НМ_форма_не_найдена"], r["Продажи_НМ_звонок_сайт"], r["Продажи_восстановлены"])]
+                                      r["Формы_восстановлены"], r["Формы_не_реклама"], r["Формы_не_найдено"], r["Повторы"], r["Повторы_звонок_и_форма"], r["Формы_Facebook_не_cpc"], r["Продажи_отменены_позже"], r["Продажи_реклама_старше_60"], r["Продажи_ожидается"], r["Продажи_не_включены"], r["Продажи_НМ_форма_не_реклама"], r["Продажи_НМ_форма_не_найдена"], r["Продажи_НМ_звонок_сайт"], r["Продажи_восстановлены"], r["Продажи_вспомогательные"])]
             for _, r in daily.iterrows()]
     f0, t0 = pd.Timestamp(frm), pd.Timestamp(to)
     st = [[f"Весь период ({f0:%d.%m.%Y}–{t0:%d.%m.%Y})", ser(f0.date()), ser(t0.date())]]
@@ -963,7 +1018,7 @@ def refresh_google_sheet(file_id, daily, frm, to):
     json.dumps(rows), json.dumps(st)
 
     # Данные: очистить и записать заново (даты — числами: так таблица не зависит от локали)
-    s.post(base + "/values/Данные!A2:Y5000:clear", json={}, timeout=60).raise_for_status()
+    s.post(base + "/values/Данные!A2:Z5000:clear", json={}, timeout=60).raise_for_status()
     s.put(base + "/values/Данные!A2?valueInputOption=USER_ENTERED", json={"values": rows}, timeout=120).raise_for_status()
 
     # Списки: статическая часть (весь период, месяцы, недели, «Свой период») начиная с 8-й строки; динамические 2–7 не трогаем
@@ -996,7 +1051,7 @@ def ensure_youtube_row(s, base, ids):
 
 def write_dashboard_cells(s, base):
     """Таблица A9:O{TOT}, подписи N8/O8 и пояснения под таблицей — из кода (локаль таблицы ru_RU: разделитель аргументов «;»)."""
-    cells = {**table_cells(";"), "N8": "Продажи: ожидается (прогноз по когорте)", "O8": "Цена продажи: ожидается (расход ÷ ожидаемые продажи)"}
+    cells = {**table_cells(";"), "N8": "Продажи: ожидается (прогноз по когорте)", "O8": "Цена продажи: ожидается (расход ÷ ожидаемые продажи)", "P8": ASSIST_TITLE}
     for r, f in notes_formulas(";").items():
         cells[f"A{r}"] = f
     data = [{"range": f"Дашборд!{ref}", "values": [[v]]} for ref, v in cells.items()]
@@ -1013,7 +1068,7 @@ def patch_live_dashboard(s, base, ids):
              "Наш режим: продажи, где рекламный контакт старше 60 дней (в источник не засчитан)",
              "Наш режим: продажи ожидается (прогноз по когорте)", "Наш режим: продажи не включены (первое касание не рекламное)",
              "Наш режим: из них «Нет метки» — форма, не реклама", "Наш режим: из них «Нет метки» — форма, источник не найден",
-             "Наш режим: из них «Нет метки» — звонок на номер сайта", "Наш режим: продажи «Нет метки», реклама найдена проверкой формы (уже в продажах)"]
+             "Наш режим: из них «Нет метки» — звонок на номер сайта", "Наш режим: продажи «Нет метки», реклама найдена проверкой формы (уже в продажах)", ASSIST_HEAD]
     s.put(base + "/values/Данные!L1?valueInputOption=USER_ENTERED", json={"values": [heads]}, timeout=60).raise_for_status()
     s.put(base + "/values/Данные!F1?valueInputOption=USER_ENTERED",
           json={"values": [["Конверсии (наш режим: звонки Ringostat + формы CRM, одна лестница 60 дн)"]]}, timeout=60).raise_for_status()
@@ -1030,6 +1085,14 @@ def patch_live_dashboard(s, base, ids):
         {"repeatCell": {"range": {"sheetId": dash, "startRowIndex": 8, "endRowIndex": TOT, "startColumnIndex": 14, "endColumnIndex": 15},
                         "cell": {"userEnteredFormat": {"numberFormat": {"type": "CURRENCY", "pattern": "#,##0.00\" €\""}, "horizontalAlignment": "RIGHT"}},
                         "fields": "userEnteredFormat(numberFormat,horizontalAlignment)"}},
+        {"copyPaste": {"source": {"sheetId": dash, "startRowIndex": 7, "endRowIndex": TOT, "startColumnIndex": 14, "endColumnIndex": 15},
+                       "destination": {"sheetId": dash, "startRowIndex": 7, "endRowIndex": TOT, "startColumnIndex": 15, "endColumnIndex": 16}, "pasteType": "PASTE_FORMAT"}},
+        {"repeatCell": {"range": {"sheetId": dash, "startRowIndex": 8, "endRowIndex": TOT, "startColumnIndex": 15, "endColumnIndex": 16},
+                        "cell": {"userEnteredFormat": {"numberFormat": {"type": "NUMBER", "pattern": "#,##0"}, "horizontalAlignment": "RIGHT"}},
+                        "fields": "userEnteredFormat(numberFormat,horizontalAlignment)"}},
+        {"updateDimensionProperties": {"range": {"sheetId": dash, "dimension": "COLUMNS", "startIndex": 15, "endIndex": 16}, "properties": {"pixelSize": 170}, "fields": "pixelSize"}},
+        {"updateCells": {"range": {"sheetId": dash, "startRowIndex": 7, "endRowIndex": 8, "startColumnIndex": 15, "endColumnIndex": 16},
+                         "rows": [{"values": [{"note": ASSIST_NOTE}]}], "fields": "note"}},
         {"repeatCell": {"range": {"sheetId": dash, "startRowIndex": TOT - 1, "endRowIndex": TOT, "startColumnIndex": 0, "endColumnIndex": 15},
                         "cell": {"userEnteredFormat": {"textFormat": {"bold": True}}}, "fields": "userEnteredFormat.textFormat.bold"}},
         {"setDataValidation": {"range": {"sheetId": dash, "startRowIndex": 6, "endRowIndex": 7, "startColumnIndex": 1, "endColumnIndex": 2},
@@ -1371,6 +1434,10 @@ def main():
     ads, fb = ads_daily_split(a.frm, a.to), fb_daily(a.frm, a.to)
     contacts, sales = contacts_with_new_flag(sheet), sales_with_source(sheet)
     sales = apply_sales_form_check(sales)  # проверка форм «Нет метки» у продаж и отбор рекламных продаж (наш режим)
+    sales = assist_sources(sales, sheet, ringo)  # колонка «Вспомогательные продажи»
+    _a = sales[(sales["touch_date"] >= pd.Timestamp(a.frm).date()) & (sales["touch_date"] <= pd.Timestamp(a.to).date())]
+    _x = _a.explode("assist").dropna(subset=["assist"])
+    print("Вспомогательные продажи по месяцу первого касания:", {f"{s} {m:02d}": int(n) for (s, m), n in _x.groupby(["assist", _x["touch_date"].map(lambda d: d.month)]).size().items()})
     _c = sales[(sales["touch_date"] >= date(2026, 8, 1)) & (sales["touch_date"] <= pd.Timestamp(a.to).date())]
     print("Продажи нашего режима (касание с 01.08): рекламных", int(_c["counted"].sum()), "из", len(_c), "| не включены:", _c[~_c["counted"]]["reason"].value_counts().to_dict(),
           "| «Нет метки» → реклама:", int(_c["restored"].sum()))

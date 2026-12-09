@@ -1,0 +1,60 @@
+[
+ {
+  "metricName": "DeadClickCount",
+  "information": []
+ },
+ {
+  "metricName": "ExcessiveScroll",
+  "information": []
+ },
+ {
+  "metricName": "RageClickCount",
+  "information": []
+ },
+ {
+  "metricName": "QuickbackClick",
+  "information": []
+ },
+ {
+  "metricName": "ScriptErrorCount",
+  "information": []
+ },
+ {
+  "metricName": "ErrorClickCount",
+  "information": []
+ },
+ {
+  "metricName": "ScrollDepth",
+  "information": []
+ },
+ {
+  "metricName": "Traffic",
+  "information": [
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 14,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Campaign": null
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Campaign": "topics_tilda"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Campaign": "24331208797_search"
+   }
+  ]
+ },
+ {
+  "metricName": "EngagementTime",
+  "information": []
+ }
+]

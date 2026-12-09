@@ -1,0 +1,12 @@
+
+поток calls:
+было: действия «Ringostat — уникальный звонок (офлайн, gclid)» в аккаунте 8826134558 нет
+станет: «Ringostat — уникальный звонок (офлайн, gclid)» | UPLOAD_CLICKS | PHONE_CALL_LEAD | ENABLED | одна на клик | окно клика 90 дн. | ВТОРИЧНАЯ (не основная)
+Создана: customers/8826134558/conversionActions/7928309962
+Прочитано обратно: customers/8826134558/conversionActions/7928309962 | статус ENABLED | основная: False | категория PHONE_CALL_LEAD | счёт ONE_PER_CLICK | окно клика 90
+
+поток static:
+было: действия «Ringostat Static Matched» в аккаунте 8826134558 нет
+станет: «Ringostat Static Matched» | UPLOAD_CLICKS | PHONE_CALL_LEAD | ENABLED | одна на клик | окно клика 90 дн. | ВТОРИЧНАЯ (не основная)
+Создана: customers/8826134558/conversionActions/7928309887
+Прочитано обратно: customers/8826134558/conversionActions/7928309887 | статус ENABLED | основная: False | категория PHONE_CALL_LEAD | счёт ONE_PER_CLICK | окно клика 90

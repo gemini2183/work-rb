@@ -1,0 +1,567 @@
+﻿маркер,категория,вердикт,фраз «не наш» закрывает,из них только этим маркером,в «наш» (351),возможно тест1 (выплаты 216),возможно тест2 (нужен ли юрист 144),возможно тест3 (дорожные 12),возможно остальные 664,ключи кабинета (8),запросы LA+BH с кликами (клики / расход),запросы car+truck с кликами (клики / расход),запросы прочих кампаний с кликами (клики / расход),уже закрыт (чем),причина «под вопросом» / «не брать»,примеры «не наш»
+no personal injury,без травм,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer no personal injury
+claim form,"бланки, номера, служебные запросы",брать,5,1,0,0,0,0,0,0,,,,,,car accident claim form; motor accident claim form; motor accident injury claim form
+claim number,"бланки, номера, служебные запросы",брать,2,1,0,0,0,0,0,0,,,,,,car accident claim number; car accident claim number lookup
+claim workshop,"бланки, номера, служебные запросы",брать,2,0,0,0,0,0,0,0,,,,,,car accident claim workshop; car accident claim workshop near me
+icd,"бланки, номера, служебные запросы",брать,2,1,0,0,0,0,0,0,,,,,,car accident without injury icd 10; injury car accident icd 10
+legit,"бланки, номера, служебные запросы",брать,2,2,0,0,0,0,0,0,,,,,,is auto accident team legit; is compensate car accident legit
+workshop,"бланки, номера, служебные запросы",брать,2,0,0,0,0,0,0,0,,,,,,car accident claim workshop; car accident claim workshop near me
+z code,"бланки, номера, служебные запросы",брать,2,0,0,0,0,0,0,0,,,,,,z code for car accident; z code for injury
+claim documents,"бланки, номера, служебные запросы",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim documents
+claim history,"бланки, номера, служебные запросы",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim history
+claim management,"бланки, номера, служебные запросы",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim management
+claim online,"бланки, номера, служебные запросы",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim online
+claim report,"бланки, номера, служебные запросы",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim report
+claims book,"бланки, номера, служебные запросы",брать,1,0,0,0,0,0,0,0,,,,,,motor accident claims book
+claims department,"бланки, номера, служебные запросы",брать,1,0,0,0,0,0,0,0,,,,,,car accident claims department phone number
+claims management,"бланки, номера, служебные запросы",брать,1,0,0,0,0,0,0,0,,,,,,car accident claims management companies
+claims ombudsman,"бланки, номера, служебные запросы",брать,1,0,0,0,0,0,0,0,,,,,,car accident claims ombudsman
+department phone number,"бланки, номера, служебные запросы",брать,1,0,0,0,0,0,0,0,,,,,,car accident claims department phone number
+format,"бланки, номера, служебные запросы",брать,1,0,0,0,0,0,0,0,,,,,,car accident claim letter format
+lookup,"бланки, номера, служебные запросы",брать,1,0,0,0,0,0,0,0,,,,,,car accident claim number lookup
+ombudsman,"бланки, номера, служебные запросы",брать,1,0,0,0,0,0,0,0,,,,,,car accident claims ombudsman
+scam,"бланки, номера, служебные запросы",брать,1,1,0,0,0,0,0,0,,,,,,car accident compensation scam
+scams,"бланки, номера, служебные запросы",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim scams
+salary,вакансии и заработок юристов,брать,5,5,0,0,0,0,0,0,,,,,,auto accident lawyer salary; car accident attorney salary; car crash lawyer salary
+lawyers make,вакансии и заработок юристов,брать,3,3,0,0,0,0,0,0,,,,,,how much do auto accident lawyers make; how much do car accident lawyers make; how much do car crash lawyers make
+jobs,вакансии и заработок юристов,брать,2,2,0,0,0,0,0,0,,,,,,personal injury attorney los angeles jobs; personal injury lawyer los angeles jobs
+attorneys make,вакансии и заработок юристов,брать,1,1,0,0,0,0,0,0,,,,,,how much do car accident attorneys make
+job,вакансии и заработок юристов,брать,1,1,0,0,0,0,0,0,,,,,,job car accident
+insurance cover,вопрос об условиях страховки,брать,8,0,0,0,0,0,0,0,,,,,,does auto insurance cover lawsuit; does car insurance cover accident; does car insurance cover accident injuries
+does car insurance,вопрос об условиях страховки,брать,6,0,0,0,0,0,0,0,,,,,,does car insurance cover accident; does car insurance cover accident injuries; does car insurance cover attorney fees
+accident forgiveness,вопрос об условиях страховки,брать,4,0,0,0,0,0,0,0,,,,,,which car insurance companies have accident forgiveness; which car insurance companies offer accident forgiveness; which car insurance has accident forgiveness
+forgiveness,вопрос об условиях страховки,брать,4,0,0,0,0,0,0,0,,,,,,which car insurance companies have accident forgiveness; which car insurance companies offer accident forgiveness; which car insurance has accident forgiveness
+does auto insurance,вопрос об условиях страховки,брать,2,0,0,0,0,0,0,0,,,,,,does auto insurance cover lawsuit; does auto insurance provide lawyer
+insurance pays,вопрос об условиях страховки,брать,2,0,0,0,0,0,0,0,,,,,,whose auto insurance pays accident; whose car insurance pays for an accident
+car insurance attorneys,вопрос об условиях страховки,брать,1,0,0,0,0,0,0,0,,,,,,are car insurance attorneys good
+do car insurance,вопрос об условиях страховки,брать,1,0,0,0,0,0,0,0,,,,,,do car insurance have lawyers
+insurance pay,вопрос об условиях страховки,брать,1,0,0,0,0,0,0,0,,,,,,will car insurance pay for an accident
+insurance provide,вопрос об условиях страховки,брать,1,0,0,0,0,0,0,0,,,,,,does auto insurance provide lawyer
+insurance settlements,вопрос об условиях страховки,брать,1,0,0,0,0,0,0,0,,,,,,are car accident insurance settlements taxable
+fort,гео: город другого штата,брать,28,11,0,0,0,0,0,0,,,,,,auto accident attorney fort worth texas; auto accident attorney fort worth tx; auto accident lawyer fort smith arkansas
+dallas,гео: город другого штата,брать,26,16,0,0,0,0,0,0,,,,,,6 car wreck dallas; auto accident lawyer dallas; auto accident lawyer dallas tx
+orlando,гео: город другого штата,брать,14,12,0,0,0,0,0,0,,,,,,auto accident injury attorney in orlando; auto accident lawyer orlando; best car accident lawyer orlando
+austin,гео: город другого штата,брать,13,9,0,0,0,0,0,0,,,,,,austin auto accident lawyer; austin car accident injury lawyer; austin car crash lawyer
+chicago,гео: город другого штата,брать,13,11,0,0,0,0,0,0,,,,,,auto accident lawyers in chicago; car accident attorney chicago; car accident injury lawyer chicago
+miami,гео: город другого штата,брать,12,10,0,0,0,0,0,0,,,,,,best car accident lawyer miami; blakeley car accident & personal injury lawyers miami gardens reviews; car accident attorney in miami
+queens,гео: город другого штата,брать,12,9,0,0,0,0,0,0,,,,,,auto accident lawyer queens; best car accident attorney queens; car accident attorney queens
+jacksonville,гео: город другого штата,брать,11,3,0,0,0,0,0,0,,,,,,auto accident lawyer jacksonville fl; blakeley car accident & personal injury lawyers jacksonville; car accident attorney jacksonville
+lauderdale,гео: город другого штата,брать,10,1,0,0,0,0,0,0,,,,,,blakeley car accident & personal injury lawyers fort lauderdale; blakeley car accident & personal injury lawyers fort lauderdale photos; blakeley car accident & personal injury lawyers fort lauderdale reviews
+raleigh,гео: город другого штата,брать,10,5,0,0,0,0,0,0,,,,,,auto accident lawyers raleigh nc; car accident attorney raleigh; car accident attorney raleigh nc
+greenville,гео: город другого штата,брать,9,5,0,0,0,0,0,0,,,,,,auto accident lawyer greenville sc; car accident attorney greenville; car accident attorney greenville nc
+louisville,гео: город другого штата,брать,9,4,0,0,0,0,0,0,,,,,,car accident attorney louisville; car accident attorney louisville ky; car accident attorney louisville tyler thompson
+st louis,гео: город другого штата,брать,9,9,0,0,0,0,0,0,,,,,,auto accident lawyer st louis; car accident attorney st louis; car accident lawyer in st louis
+charleston,гео: город другого штата,брать,8,4,0,0,0,0,0,0,,,,,,car accident attorney charleston; car accident attorney charleston sc; car accident lawyer charleston sc
+el paso,гео: город другого штата,брать,8,6,0,0,0,0,0,0,,,,,,auto accident lawyer el paso; car accident attorney el paso; car accident attorney el paso tx
+nashville,гео: город другого штата,брать,8,7,0,0,0,0,0,0,,,,,,auto accident lawyer nashville; car accident attorney nashville tn; car accident lawyer nashville
+greensboro,гео: город другого штата,брать,7,3,0,0,0,0,0,0,,,,,,auto accident lawyer greensboro nc; car accident attorney greensboro nc; car accident lawyer greensboro
+orleans,гео: город другого штата,брать,7,0,0,0,0,0,0,0,,,,,,auto accident lawyer in new orleans; auto accident lawyer new orleans; car accident attorney in new orleans
+tacoma,гео: город другого штата,брать,7,4,0,0,0,0,0,0,,,,,,car accident attorney tacoma; car accident lawyer tacoma; car accident lawyer tacoma wa
+tampa,гео: город другого штата,брать,7,6,0,0,0,0,0,0,,,1 / 0.70,,,auto accident injury attorney in tampa; auto accident lawyer tampa; auto accident lawyer tampa fl
+tulsa,гео: город другого штата,брать,7,6,0,0,0,0,0,0,,,,,,auto accident lawyer tulsa oklahoma; car accident attorney tulsa; car accident lawyer tulsa
+augusta,гео: город другого штата,брать,6,3,0,0,0,0,0,0,,,,,,augusta car accident attorney; augusta car accident lawyer; augusta ga car accident lawyer
+birmingham,гео: город другого штата,брать,6,4,0,0,0,0,0,0,,,,,,auto accident injury attorney in birmingham; birmingham auto accident lawyer; birmingham car accident lawyer
+charlotte,гео: город другого штата,брать,6,2,0,0,0,0,0,0,,,,,,car accident attorney charlotte nc; car accident lawyer charlotte nc; car accident lawyers near charlotte nc
+columbia,гео: город другого штата,брать,6,3,0,0,0,0,0,0,,,,,,auto accident lawyer columbia sc; car accident attorney columbia; car accident attorney west columbia
+denver,гео: город другого штата,брать,6,6,0,0,0,0,0,0,,,1 / 0.41,,,car accident attorney denver; car accident lawyer denver; car crash lawyer denver
+grand rapids,гео: город другого штата,брать,6,5,0,0,0,0,0,0,,,,,,car accident lawyer grand rapids; grand rapids auto accident lawyer; grand rapids car accident attorney
+huntsville,гео: город другого штата,брать,6,3,0,0,0,0,0,0,,,,,,auto accident lawyer huntsville al; car accident attorney huntsville; car accident attorney huntsville al
+memphis,гео: город другого штата,брать,6,4,0,0,0,0,0,0,,,,,,car accident attorney memphis; car accident attorney memphis tn; car accident lawyer memphis tn
+seattle,гео: город другого штата,брать,6,6,0,0,0,0,0,0,,,,,,auto accident lawyer seattle; car accident attorney seattle; car accident attorney seattle 2026
+tucson,гео: город другого штата,брать,6,5,0,0,0,0,0,0,,,,,,auto accident lawyer tucson; car accident attorney tucson; car accident lawyer tucson az
+tyler,гео: город другого штата,брать,6,0,0,0,0,0,0,0,,,,,,car accident attorney louisville tyler thompson; car accident attorney tyler tx; car accident lawyer louisville tyler thompson
+wichita,гео: город другого штата,брать,6,2,0,0,0,0,0,0,,,,,,auto accident lawyer wichita ks; bretz personal injury & car accident lawyer wichita wichita ks; car accident attorney wichita ks
+boston,гео: город другого штата,брать,5,4,0,0,0,0,0,0,,,,,,auto accident lawyer boston; boston car accident lawyer; car accident attorney boston
+columbus,гео: город другого штата,брать,5,0,0,0,0,0,0,0,,,,,,auto accident lawyer columbus ohio; car accident attorney columbus ohio; car accident lawyer columbus ga
+honolulu,гео: город другого штата,брать,5,5,0,0,0,0,0,0,,,,,,auto accident lawyer honolulu; car accident attorney honolulu; car accident lawyer honolulu
+knoxville,гео: город другого штата,брать,5,3,0,0,0,0,0,0,,,,,,car accident attorney knoxville tn; car accident lawyer knoxville tn; knoxville car accident attorney
+palm beach,гео: город другого штата,брать,5,0,0,0,0,0,0,0,,,,,,blakeley car accident & personal injury lawyers west palm beach; car accident attorney west palm beach; car accident lawyer west palm beach
+portland,гео: город другого штата,брать,5,4,0,0,0,0,0,0,,,,,,car accident attorney portland; car accident lawyer portland oregon; portland auto accident lawyer
+reno,гео: город другого штата,брать,5,5,0,0,0,0,0,0,,,,,,auto accident lawyer reno; car accident attorney reno; car accident lawyer reno
+rouge,гео: город другого штата,брать,5,0,0,0,0,0,0,0,,,,,,baton rouge car accident attorney; baton rouge car wreck lawyer; car accident attorney baton rouge
+yakima,гео: город другого штата,брать,5,4,0,0,0,0,0,0,,,,,,car accident attorney yakima; car accident lawyer yakima; car accident lawyer yakima wa
+albuquerque,гео: город другого штата,брать,4,4,0,0,0,0,0,0,,,,,,albuquerque auto accident lawyer; albuquerque car accident attorney; albuquerque car accident lawyer
+buffalo,гео: город другого штата,брать,4,1,0,0,0,0,0,0,,,,,,auto accident lawyer buffalo ny; car accident attorney buffalo; car accident attorney buffalo ny
+hartford,гео: город другого штата,брать,4,3,0,0,0,0,0,0,,,,,,car accident attorney hartford; car accident attorney hartford ct; hartford car accident attorney
+killeen,гео: город другого штата,брать,4,2,0,0,0,0,0,0,,,,,,car accident attorney killeen; car accident attorney killeen tx; car accident lawyer killeen tx
+long island,гео: город другого штата,брать,4,0,0,0,0,0,0,0,,,,,,car accident attorney long island; car accident lawyer long island; car accident lawyer on long island
+myrtle,гео: город другого штата,брать,4,0,0,0,0,0,0,0,,,,,,car accident lawyer myrtle beach; myrtle beach auto accident lawyer; myrtle beach car accident attorney
+rochester,гео: город другого штата,брать,4,2,0,0,0,0,0,0,,,,,,car accident attorney rochester ny; car accident lawyer rochester ny; rochester car accident attorney
+springfield,гео: город другого штата,брать,4,0,0,0,0,0,0,0,,,,,,auto accident lawyer springfield mo; car accident attorney springfield mo; car accident lawyer springfield mo
+tuscaloosa,гео: город другого штата,брать,4,3,0,0,0,0,0,0,,,,,,auto accident lawyer tuscaloosa alabama; tuscaloosa car accident attorney; tuscaloosa car accident lawyer
+alexandria,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,alexandria car crash lawyer; car crash lawyer alexandria; car wreck lawyer alexandria la
+arlington,гео: город другого штата,брать,3,1,0,0,0,0,0,0,,,,,,auto accident injury attorney in arlington; car accident lawyer arlington tx; car wreck lawyer arlington tx
+baltimore,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,auto accident lawyer baltimore; baltimore auto accident lawyer; car accident attorney baltimore
+cincinnati,гео: город другого штата,брать,3,2,0,0,0,0,0,0,,,,,,auto accident lawyer in cincinnati ohio; cincinnati auto accident lawyer; cincinnati car accident lawyer
+dayton,гео: город другого штата,брать,3,2,0,0,0,0,0,0,,,,,,car accident attorney dayton ohio; car accident lawyer dayton oh; dayton car accident attorney
+durham,гео: город другого штата,брать,3,1,0,0,0,0,0,0,,,,,,car accident attorney durham nc; car accident lawyer durham nc; durham car accident attorney
+edinburg,гео: город другого штата,брать,3,2,0,0,0,0,0,0,,,,,,car accident attorney edinburg; car accident lawyer edinburg tx; edinburg car accident lawyer
+everett,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,car accident attorney everett; car accident lawyer everett; everett car accident lawyer
+kent,гео: город другого штата,брать,3,1,0,0,0,0,0,0,,,,,,auto accident attorney kent wa; car accident lawyer kent; car accident lawyer kent wa
+lafayette,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,car accident attorney lafayette la; car accident lawyer lafayette la; lafayette car accident lawyer
+lexington,гео: город другого штата,брать,3,2,0,0,0,0,0,0,,,,,,car wreck lawyer lexington ky; lexington car accident attorney; lexington car accident lawyer
+macon,гео: город другого штата,брать,3,1,0,0,0,0,0,0,,,,,,car accident attorney macon ga; car accident lawyer macon; car accident lawyer macon ga
+marietta,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,marietta car accident injury lawyer; marietta car accident lawyer; marietta car crash lawyer
+milwaukee,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,car accident attorney milwaukee; milwaukee car accident attorney; milwaukee car accident lawyer
+minneapolis,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,car accident attorney minneapolis; minneapolis car accident attorney; minneapolis car accident lawyer
+moines,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,car accident attorney des moines; des moines car accident attorney; des moines car accident lawyer
+petersburg,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,car accident attorney st petersburg; st petersburg car accident attorney; st petersburg car accident lawyer
+pittsburgh,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,car accident lawyer pittsburgh; pittsburgh car accident attorney; pittsburgh car accident lawyer
+quincy,гео: город другого штата,брать,3,1,0,0,0,0,0,0,,,,,,auto accident lawyer quincy il; car accident attorney in quincy ma; quincy car accident lawyer
+salem,гео: город другого штата,брать,3,0,0,0,0,0,0,0,,,,,,car accident attorney salem oregon; car accident attorney winston salem nc; car accident lawyer winston salem nc
+yonkers,гео: город другого штата,брать,3,3,0,0,0,0,0,0,,,,,,car accident attorney yonkers; car accident lawyer yonkers; yonkers car accident lawyer
+bronx,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,bronx auto accident lawyer; bronx car accident attorney
+cleveland,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,auto accident lawyer cleveland oh; car accident attorney cleveland
+decatur,гео: город другого штата,брать,2,1,0,0,0,0,0,0,,,,,,car accident lawyer decatur il; decatur car accident lawyer
+detroit,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,car accident attorney detroit; detroit car accident lawyer
+fairfax,гео: город другого штата,брать,2,1,0,0,0,0,0,0,,,,,,car accident lawyer fairfax va; fairfax car accident lawyer
+fayetteville,гео: город другого штата,брать,2,1,0,0,0,0,0,0,,,,,,auto accident lawyer fayetteville arkansas; fayetteville car accident lawyer
+gainesville,гео: город другого штата,брать,2,1,0,0,0,0,0,0,,,,,,car accident attorney gainesville fl; gainesville car accident attorney
+harrisburg,гео: город другого штата,брать,2,0,0,0,0,0,0,0,,,,,,car accident attorney harrisburg pa; car accident lawyer harrisburg pa
+henderson,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,henderson car accident attorney; henderson car accident lawyer
+indianapolis,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,car accident lawyer indianapolis; indianapolis car accident attorney
+jonesboro,гео: город другого штата,брать,2,0,0,0,0,0,0,0,,,,,,car accident attorney jonesboro ga; car accident lawyer jonesboro ar
+kalamazoo,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,car crash lawyer kalamazoo; kalamazoo car accident lawyer
+katy,гео: город другого штата,брать,2,0,0,0,0,0,0,0,,,,,,car accident attorney katy tx; car accident lawyer katy tx
+lubbock,гео: город другого штата,брать,2,1,0,0,0,0,0,0,,,,,,car accident lawyer lubbock tx; lubbock car accident lawyer
+manassas,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,rodriguez law firm car accident injury lawyer manassas; rodriguez law firm car accident injury lawyer manassas reviews
+morgantown,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,morgantown car accident lawyer; morgantown car wreck lawyer
+pensacola,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,pensacola auto accident lawyer; pensacola car accident lawyer
+philly,гео: город другого штата,брать,2,0,0,0,0,0,0,0,,,,,,philly injury lawyer philadelphia car accident attorneys; philly injury lawyer philadelphia car accident attorneys reviews
+pueblo,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,auto accident lawyer pueblo; pueblo car accident attorney
+rockford,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,rockford car accident attorney; rockford car accident lawyer
+roswell,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,hammers car accident & personal injury lawyers roswell office; hammers car accident & personal injury lawyers roswell office reviews
+savannah,гео: город другого штата,брать,2,2,0,0,0,0,0,0,,,,,,savannah car accident attorney; savannah car accident lawyer
+victoria,гео: город другого штата,брать,2,1,0,0,0,0,0,0,,,,,,car accident attorney victoria tx; car accident compensation victoria
+winston,гео: город другого штата,брать,2,0,0,0,0,0,0,0,,,,,,car accident attorney winston salem nc; car accident lawyer winston salem nc
+yuma,гео: город другого штата,брать,2,1,0,0,0,0,0,0,,,,,,car accident lawyer yuma az; yuma car accident lawyer
+albany,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car wreck lawyer albany ga
+allentown,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,allentown car accident lawyer
+anchorage,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,anchorage car accident attorney
+anniston,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,anniston car wreck lawyer
+augustine,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney near st augustine fl
+bellevue,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,bellevue car accident attorney
+bloomington,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident injury lawyer bloomington il
+boca,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,big ben injury law pllc car accident lawyer boca raton
+boynton,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney boynton beach
+bradford,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident claim bradford
+bridgeport,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer bridgeport ct
+bullhead,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer bullhead city
+chattanooga,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car wreck lawyer chattanooga
+daytona,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney daytona beach
+delray,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,delray beach car accident lawyer
+douglasville,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer douglasville ga
+duluth,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,duluth car accident lawyer
+edmond,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer edmond ok
+erie,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney erie pa
+eugene,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney eugene oregon
+frisco,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,frisco car accident attorney
+gastonia,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,gastonia car accident lawyer
+glynn,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,glynn county car accident lawyer
+gulfport,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car.accident attorney gulfport ms
+hackensack,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer hackensack
+hamilton,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer hamilton
+hillsboro,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer hillsboro
+hutchinson,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,bretz personal injury & car accident lawyer hutchinson
+irving,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,irving car accident attorney
+issaquah,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,issaquah car accident lawyer
+johnson city,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,johnson city car accident lawyer
+joliet,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,joliet car accident lawyer
+kc,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,kc car crash lawyers
+kenosha,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer kenosha
+kingman,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,kingman car accident lawyer
+kingsport,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,kingsport car accident lawyer
+kokomo,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,kokomo car accident attorney
+lansing,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,east lansing car accident lawyer
+laredo,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer laredo tx
+little rock,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer little rock
+longview,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer longview tx
+mass,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer in mass
+mcallen,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car crash lawyer mcallen tx
+montgomery,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,montgomery car wreck lawyer
+ocala,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney ocala fl
+odessa,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney odessa tx
+peoria,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,parker and parker personal injury and car accident lawyer peoria
+phenix,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,phenix city car wreck lawyer
+plantation,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer plantation
+pleasant grove,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,pleasant grove car wreck lawyer
+prattville,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,prattville car wreck lawyer
+puyallup,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,puyallup car accident attorney
+quartzsite,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,quartzsite car accident lawyer
+roanoke,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer roanoke va
+rock hill,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,rock hill car accident lawyer
+round rock,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,auto accident lawyer round rock
+royal oak,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,royal oak car accident lawyer
+sarasota,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,sarasota car accident attorney
+scottsdale,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,scottsdale car accident lawyer
+spartanburg,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,langley injury & car accident lawyers spartanburg reviews
+spokane,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,spokane car accident attorney
+st lucie,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,port st lucie car accident lawyer
+sylacauga,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,sylacauga car wreck lawyer
+syracuse,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer syracuse ny
+tallahassee,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney tallahassee fl
+toledo,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney toledo ohio
+tysons,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,rodriguez law firm car accident injury lawyer tysons reviews
+uniontown,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,uniontown car accident lawyer
+utica,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer utica ny
+vero beach,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney vero beach
+vidalia,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,vidalia car accident lawyer
+waycross,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,waycross car accident lawyer
+wellington,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,wellington car accident lawyer
+white plains,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,white plains car accident lawyer
+winter haven,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident attorney winter haven
+winter park,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,car accident attorney winter park
+worcester,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer worcester ma
+youngstown,гео: город другого штата,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer youngstown ohio
+ypsilanti,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,ypsilanti car accident lawyer
+zephyrhills,гео: город другого штата,брать,1,1,0,0,0,0,0,0,,,,,,zephyrhills car accident attorney
+toronto,гео: другая страна,брать,7,7,0,0,0,0,0,0,,,,,,car accident attorney toronto; car accident injury lawyer toronto; car accident lawyer toronto
+canada,гео: другая страна,брать,6,3,0,0,0,0,0,0,,,,,,car accident compensation settlement calculator canada; car accident injury claim lawyers canada; car accident injury claim lawyers with free consultation canada
+solicitors,гео: другая страна,брать,6,4,0,0,0,0,0,0,,,3 / 4.28,,,car accident claim solicitors near me; car accident injury claim solicitors; car crash claim solicitors
+vancouver,гео: другая страна,брать,6,2,0,0,0,0,0,0,,,,,,auto accident lawyer vancouver wa; car accident attorney vancouver wa; car accident lawyer vancouver
+edmonton,гео: другая страна,брать,5,5,0,0,0,0,0,0,,,,,,car accident injury lawyer edmonton; car accident lawyer edmonton; edmonton car accident lawyer
+alberta,гео: другая страна,брать,4,4,0,0,0,0,0,0,,,,,,alberta car accident compensation; alberta car accident injury claim; car accident injury claim alberta
+bihar,гео: другая страна,брать,4,0,0,0,0,0,0,0,,,,,,motor accident claim bihar; road accident claim bihar; road accident claim in bihar
+calgary,гео: другая страна,брать,4,4,0,0,0,0,0,0,,,,,,car accident injury lawyer calgary; car accident lawyer calgary; motor vehicle accident lawyer calgary
+delhi,гео: другая страна,брать,3,0,0,0,0,0,0,0,,,,,,motor accident compensation lawyer delhi rohini; road accident claim in delhi; road accident compensation in delhi
+kaise,гео: другая страна,брать,3,0,0,0,0,0,0,0,,,,,,accident car ka claim kaise kare; road accident claim kaise kare; road accident claim kaise milta hai
+perth,гео: другая страна,брать,3,3,0,0,0,0,0,0,,,,,,car accident compensation perth; car accident lawyer perth; car crash lawyer perth
+philippines,гео: другая страна,брать,3,3,0,0,0,0,0,0,,,,,,compensation for death in car accident philippines; vehicle accident law philippines; vehicular accident law in the philippines
+qld,гео: другая страна,брать,3,2,0,0,0,0,0,0,,,,,,car accident claims qld; car accident compensation qld; motor vehicle accident compensation qld
+singapore,гео: другая страна,брать,3,3,0,0,0,0,0,0,,,,,,car accident claim singapore; car accident injury claim singapore; traffic accident lawyer singapore
+adelaide,гео: другая страна,брать,2,2,0,0,0,0,0,0,,,,,,car accident lawyer adelaide; motor vehicle accident lawyers adelaide
+belfast,гео: другая страна,брать,2,0,0,0,0,0,0,0,,,,,,car accident claims belfast; car crash solicitors belfast
+brampton,гео: другая страна,брать,2,2,0,0,0,0,0,0,,,,,,auto accident lawyer brampton; car accident lawyer brampton
+brisbane,гео: другая страна,брать,2,2,0,0,0,0,0,0,,,,,,car accident lawyer brisbane; motor vehicle accident lawyer brisbane
+hai,гео: другая страна,брать,2,0,0,0,0,0,0,0,,,,,,road accident claim kaise milta hai; road accident claim kitna milta hai
+ireland,гео: другая страна,брать,2,1,0,0,0,0,0,0,,,,,,car accident claims northern ireland; car accident compensation ireland
+kare,гео: другая страна,брать,2,0,0,0,0,0,0,0,,,,,,accident car ka claim kaise kare; road accident claim kaise kare
+kitna,гео: другая страна,брать,2,0,0,0,0,0,0,0,,,,,,road accident claim kitna milta h; road accident claim kitna milta hai
+london,гео: другая страна,брать,2,1,0,0,0,0,0,0,,,,,,car accident claim london; car accident lawyer london ontario
+malaysia,гео: другая страна,брать,2,0,0,0,0,0,0,0,,,,,,car accident insurance claim malaysia; fatal accident claims in malaysia
+ottawa,гео: другая страна,брать,2,2,0,0,0,0,0,0,,,,,,car accident lawyer ottawa; car accident lawyer ottawa preszler injury lawyers
+sydney,гео: другая страна,брать,2,2,0,0,0,0,0,0,,,,,,car accident lawyer sydney; motor vehicle accident lawyer sydney
+africa,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident law south africa
+bangladesh,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,road accident compensation in bangladesh
+basildon,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,auto accident claims basildon
+bristol,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer near bristol va
+ctp,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,ctp car accident compensation calculator
+dublin,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,car accident claims dublin
+essex,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,car accident lawyer essex county
+ethiopia,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,ethiopia car accident lawyer
+glasgow,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,car accident claims glasgow
+halifax,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer halifax
+haryana,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,road accident claim in haryana
+hindi,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,motor accident claim in hindi
+icbc,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,icbc car accident compensation
+india,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,road accident compensation in india
+indian,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,indian girl died in car accident in us compensation
+japan,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident compensation japan
+jharkhand,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,road accident compensation in jharkhand
+kenya,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,road accident compensation in kenya
+kgm,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,auto accident claims kgm
+kitchener,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer kitchener
+langley,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,langley injury & car accident lawyers spartanburg reviews
+liverpool,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,car crash solicitors liverpool
+manchester,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident claim manchester
+mississauga,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer mississauga
+montreal,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer montreal
+nrma,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident claim nrma
+nsw,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident compensation nsw
+odisha,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,road accident compensation in odisha
+panama,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,car accident attorney panama city
+racv,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident claim racv
+rajasthan,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,road accident claim in rajasthan
+scotland,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident compensation scotland
+tamil,гео: другая страна,брать,1,0,0,0,0,0,0,0,,,,,,motor accident claim original petition meaning in tamil
+windsor,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer windsor
+winnipeg,гео: другая страна,брать,1,1,0,0,0,0,0,0,,,,,,car accident lawyer winnipeg
+tx,гео: другой штат (код),брать,34,1,0,0,0,0,0,0,,,,,,auto accident attorney fort worth tx; auto accident lawyer austin tx; auto accident lawyer dallas tx
+nc,гео: другой штат (код),брать,25,1,0,0,0,0,0,0,,,,,,auto accident lawyer greensboro nc; auto accident lawyers raleigh nc; car accident attorney charlotte nc
+ga,гео: другой штат (код),брать,19,5,0,0,0,0,0,0,,,,,,augusta ga car accident lawyer; auto accident lawyer atlanta ga; car accident attorney ga
+fl,гео: другой штат (код),брать,13,1,0,0,0,0,0,0,,,,,,auto accident lawyer jacksonville fl; auto accident lawyer tampa fl; car accident attorney fl
+nj,гео: другой штат (код),брать,13,9,0,0,0,0,0,0,,,,,,car accident attorney nj; car accident lawyer elizabeth nj; car accident lawyer in nj
+ny,гео: другой штат (код),брать,10,0,0,0,0,0,0,0,,,,,,auto accident lawyer buffalo ny; car accident attorney buffalo ny; car accident attorney rochester ny
+wa,гео: другой штат (код),брать,10,2,0,0,0,0,0,0,,,,,,auto accident attorney kent wa; auto accident lawyer vancouver wa; car accident attorney vancouver wa
+sc,гео: другой штат (код),брать,9,1,0,0,0,0,0,0,,,,,,auto accident lawyer columbia sc; auto accident lawyer greenville sc; car accident attorney charleston sc
+az,гео: другой штат (код),брать,8,3,0,0,0,0,0,0,,,,,,az car accident attorney; az car accident lawyer; car accident attorney az
+dc,гео: другой штат (код),брать,8,5,0,0,0,0,0,0,,,,,,auto accident lawyer dc; car accident attorney washington dc; car accident lawyer dc
+tn,гео: другой штат (код),брать,6,0,0,0,0,0,0,0,,,,,,car accident attorney knoxville tn; car accident attorney memphis tn; car accident attorney nashville tn
+va,гео: другой штат (код),брать,6,2,0,0,0,0,0,0,,,,,,car accident attorney richmond va; car accident lawyer fairfax va; car accident lawyer near bristol va
+okc,гео: другой штат (код),брать,5,5,0,0,0,0,0,0,,,,,,auto accident lawyer okc; car accident attorney okc; car accident lawyer okc
+dfw,гео: другой штат (код),брать,4,4,0,0,0,0,0,0,,,,,,car accident attorney dfw; car accident lawyer dfw; car wreck lawyer dfw
+kcmo,гео: другой штат (код),брать,1,1,0,0,0,0,0,0,,,,,,car wreck lawyers kcmo
+ohio,гео: другой штат (название),брать,12,4,0,0,0,0,0,0,,,,,,auto accident lawyer columbus ohio; auto accident lawyer in cincinnati ohio; auto accident lawyer ohio
+kansas,гео: другой штат (название),брать,11,3,0,0,0,0,0,0,,,,,,auto accident lawyer kansas city; car accident attorney kansas; car accident attorney kansas city
+virginia,гео: другой штат (название),брать,11,7,0,0,0,0,0,0,,,,,,auto accident lawyer virginia; auto accident lawyer virginia beach; car accident attorney virginia
+oklahoma,гео: другой штат (название),брать,8,3,0,0,0,0,0,0,,,,,,auto accident injury lawyer in oklahoma city; auto accident lawyer oklahoma; auto accident lawyer tulsa oklahoma
+maryland,гео: другой штат (название),брать,7,7,0,0,0,0,0,0,,,,,,auto accident lawyer maryland; car accident attorney in maryland; car accident attorney maryland
+new orleans,гео: другой штат (название),брать,7,0,0,0,0,0,0,0,,,,,,auto accident lawyer in new orleans; auto accident lawyer new orleans; car accident attorney in new orleans
+utah,гео: другой штат (название),брать,7,7,0,0,0,0,0,0,,,,,,auto accident attorney utah; auto accident lawyer utah; best car accident lawyer utah
+delaware,гео: другой штат (название),брать,5,5,0,0,0,0,0,0,,,,,,auto accident lawyer delaware; car accident attorney delaware; car accident lawyer delaware
+michigan,гео: другой штат (название),брать,5,5,0,0,0,0,0,0,,,,,,auto accident lawyer michigan; michigan auto accident lawyer; michigan car accident attorney
+alabama,гео: другой штат (название),брать,4,3,0,0,0,0,0,0,,,,,,alabama auto accident lawyer; alabama car accident attorney; alabama car wreck lawyer
+carolina,гео: другой штат (название),брать,4,4,0,0,0,0,0,0,,,,,,car wreck lawyer south carolina; north carolina auto accident lawyer; north carolina car accident attorney
+hawaii,гео: другой штат (название),брать,4,4,0,0,0,0,0,0,,,,,,auto accident lawyer hawaii; car accident attorney hawaii; hawaii auto accident lawyer
+illinois,гео: другой штат (название),брать,4,4,0,0,0,0,0,0,,,,,,car accident lawyer illinois; car crash attorney wauconda illinois; illinois car accident attorney
+massachusetts,гео: другой штат (название),брать,4,4,0,0,0,0,0,0,,,,,,car accident attorney massachusetts; car accident lawyer in massachusetts; car accident lawyer massachusetts
+arkansas,гео: другой штат (название),брать,3,1,0,0,0,0,0,0,,,,,,auto accident lawyer fayetteville arkansas; auto accident lawyer fort smith arkansas; car wreck lawyer arkansas
+indiana,гео: другой штат (название),брать,3,3,0,0,0,0,0,0,,,,,,car accident lawyer indiana; indiana car accident attorney; indiana car accident lawyer
+kentucky,гео: другой штат (название),брать,3,3,0,0,0,0,0,0,,,,,,car accident lawyer kentucky; kentucky car accident attorney; kentucky car accident lawyer
+louisiana,гео: другой штат (название),брать,3,3,0,0,0,0,0,0,,,,,,auto accident lawyer in louisiana; louisiana car accident attorney; vehicle accident lawyer louisiana
+tennessee,гео: другой штат (название),брать,3,3,0,0,0,0,0,0,,,,,,car accident attorney tennessee; car accident lawyer tennessee; tennessee car accident attorney
+wisconsin,гео: другой штат (название),брать,3,2,0,0,0,0,0,0,,,,,,9 car accident wisconsin; car accident attorney wisconsin; wisconsin car accident attorney
+mexico,гео: другой штат (название),брать,2,0,0,0,0,0,0,0,,,,,,new mexico auto accident lawyer; new mexico car accident attorney
+new mexico,гео: другой штат (название),брать,2,0,0,0,0,0,0,0,,,,,,new mexico auto accident lawyer; new mexico car accident attorney
+pennsylvania,гео: другой штат (название),брать,2,2,0,0,0,0,0,0,,,,,,pennsylvania auto accident lawyer; pennsylvania car accident attorney
+iowa,гео: другой штат (название),брать,1,1,0,0,0,0,0,0,,,,,,iowa car accident attorney
+minnesota,гео: другой штат (название),брать,1,1,0,0,0,0,0,0,,,,,,minnesota car accident attorney
+vermont,гео: другой штат (название),брать,1,1,0,0,0,0,0,0,,,,,,vermont car accident attorney
+against me,"другая сторона: виновник, защита",брать,6,5,0,0,0,0,0,0,,,,,,car accident injury claim against me; car accident lawsuit against me; car accident personal injury claim against me
+defendant,"другая сторона: виновник, защита",брать,4,4,0,0,0,0,0,0,,,,,,attorney car accident defendant; car accident attorney for defendant; car accident lawyer for defendant
+false,"другая сторона: виновник, защита",брать,4,3,0,0,0,0,0,0,,,,,,car accident false injury claim; false bodily injury claim car accident; false car accident claim against me
+fraudulent,"другая сторона: виновник, защита",брать,1,1,0,0,0,0,0,0,,,,,,fraudulent car accident injury claim
+sue my,"другая сторона: виновник, защита",брать,1,1,0,0,0,0,0,0,,,,,,can i sue my accident attorney
+compensation act,"другая страна: формулировка (road/motor accident, госсхема)",брать,4,0,0,0,0,0,0,0,,,,,,motor accident compensation act; motor accident compensation act 1979; motor accident compensation act 1999
+victims compensation,"другая страна: формулировка (road/motor accident, госсхема)",брать,3,0,0,0,0,0,0,0,,,,,,road accident victims compensation; road accident victims compensation fund; road accident victims compensation law
+compensation scheme,"другая страна: формулировка (road/motor accident, госсхема)",брать,2,1,0,0,0,0,0,0,,,,,,government car accident compensation scheme; road accident victim compensation scheme 2018
+budget direct,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim budget direct
+claim by government,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,0,0,0,0,0,0,0,,,,,,road accident claim by government
+claim gov,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim gov
+claim government,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,1,0,0,0,0,0,0,,,,,,car accident claim government
+compensation fund,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,0,0,0,0,0,0,0,,,,,,road accident victims compensation fund
+compensation regulation,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,0,0,0,0,0,0,0,,,,,,motor accident compensation regulation
+government compensation,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,0,0,0,0,0,0,0,,,,,,road accident government compensation
+motor claim,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,0,0,0,0,0,0,0,,,,,,motor claim repair car accident insurance injury claim reviews
+road traffic,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,0,0,0,0,0,0,0,,,,,,road traffic accident injury compensation calculator
+universal credit,"другая страна: формулировка (road/motor accident, госсхема)",брать,1,0,0,0,0,0,0,0,,,,,,car accident compensation and universal credit
+fall injury,"другая услуга, медицина, коды",брать,1,1,0,0,0,0,0,0,,,,,,fall injury lawyers near me
+victims of crime,"другая услуга, медицина, коды",брать,1,1,0,0,0,0,0,0,,,,,,victims of crime compensation car accident
+judgment,"законы и суды, общая информация",брать,3,0,0,0,0,0,0,0,,,,,,motor accident claim judgment; motor accident claim judgment supreme court; motor accident claims recent judgment
+original petition,"законы и суды, общая информация",брать,2,0,0,0,0,0,0,0,,,,,,motor accident claim original petition meaning in tamil; motor accident claims original petition
+amendment,"законы и суды, общая информация",брать,1,0,0,0,0,0,0,0,,,,,,motor accident injuries amendment claim farming practices prohibition bill 2025
+jurisdiction,"законы и суды, общая информация",брать,1,0,0,0,0,0,0,0,,,,,,motor accident claim jurisdiction
+multiplier,"законы и суды, общая информация",брать,1,0,0,0,0,0,0,0,,,,,,motor accident claim multiplier table
+tort,"законы и суды, общая информация",брать,1,1,0,0,0,0,0,0,,,,,,is auto accident a tort
+whos at fault,кто виноват (общая информация),брать,3,0,0,0,0,0,0,0,,,,,,3 car accident who's at fault; 4 car accident who's at fault; 4 car collision who's at fault
+whose,кто виноват (общая информация),брать,3,0,0,0,0,0,0,0,,,,,,whose auto insurance pays accident; whose car insurance pays for an accident; whose insurance is responsible in a car accident
+taxable,"налоги, доход, публичность",брать,14,12,0,0,0,0,0,0,,,,,,are car accident injury settlements taxable; are car accident insurance payouts taxable; are car accident insurance settlements taxable
+taxed,"налоги, доход, публичность",брать,3,3,0,0,0,0,0,0,,,,,,do car accident injury settlements get taxed; do car accident settlements get taxed; is car accident settlement money taxed
+tax free,"налоги, доход, публичность",брать,1,0,0,0,0,0,0,0,,,,,,are car accident settlements tax free
+allstate,страховка: бренды,брать,1,1,0,0,0,0,0,0,,,,,,car accident claim allstate
+autozone,страховка: бренды,брать,1,1,0,0,0,0,0,0,,,,,,autozone car accident settlements
+esurance,страховка: бренды,брать,1,1,0,0,0,0,0,0,,,,,,esurance car accident
+state farm,страховка: бренды,брать,1,1,0,0,0,0,0,0,,,,,,car accident claim state farm
+depreciation,только ущерб имуществу,брать,2,2,0,0,0,0,0,0,,,,,,car accident depreciation claim; car accident depreciation compensation
+loss of use,только ущерб имуществу,брать,2,2,0,0,0,0,0,0,,,,,,car accident claim loss of use; loss of use after car accident
+quit claim,только ущерб имуществу,брать,1,1,0,0,0,0,0,0,,,,,,car accident quit claim
+repair claim,только ущерб имуществу,брать,1,0,0,0,0,0,0,0,,,,,,car accident repair claim
+dimopoulos,чужая фирма / имя / правовая форма,брать,10,0,0,0,0,0,0,0,,,,,,auto accident lawyer phoenix dimopoulos; car accident attorney las vegas dimopoulos law; car accident attorney phoenix dimopoulos
+pc,чужая фирма / имя / правовая форма,брать,7,2,0,0,0,0,0,0,,,,,,car accident lawyer pros pc; car accident lawyer qlw law group pc; car accident lawyer qlw law group pc brooklyn
+blakeley,чужая фирма / имя / правовая форма,брать,6,0,0,0,0,0,0,0,,,,,,blakeley car accident & personal injury lawyers fort lauderdale; blakeley car accident & personal injury lawyers fort lauderdale photos; blakeley car accident & personal injury lawyers fort lauderdale reviews
+1 800,чужая фирма / имя / правовая форма,брать,4,0,0,0,0,0,0,0,,,,,,1 800 car accident; 1 800 car crash; 1 800 car wreck
+800,чужая фирма / имя / правовая форма,брать,4,0,0,0,0,0,0,0,,,,,,1 800 car accident; 1 800 car crash; 1 800 car wreck
+naz,чужая фирма / имя / правовая форма,брать,4,2,0,0,0,0,0,0,,,,,,joe naz car accident attorney; joe naz car accident attorney irvine; joe naz car accident attorney orange county
+pllc,чужая фирма / имя / правовая форма,брать,4,3,0,0,0,0,0,0,,,,,,auto accident attorneys pllc; big ben injury law pllc car accident lawyer boca raton; herrman & herrman pllc car accident injury lawyers reviews
+corporation,чужая фирма / имя / правовая форма,брать,3,0,0,0,0,0,0,0,,,,,,car accident attorney jalilvand law corporation; car accident lawyer in beverly hills jalilvand law corporation; car accident lawyer near me jalilvand law corporation
+law corporation,чужая фирма / имя / правовая форма,брать,3,0,0,0,0,0,0,0,,,,,,car accident attorney jalilvand law corporation; car accident lawyer in beverly hills jalilvand law corporation; car accident lawyer near me jalilvand law corporation
+qlw,чужая фирма / имя / правовая форма,брать,3,0,0,0,0,0,0,0,,,,,,car accident lawyer qlw law group pc; car accident lawyer qlw law group pc brooklyn; car accident lawyer qlw law group pc brooklyn reviews
+cz law,чужая фирма / имя / правовая форма,брать,2,2,0,0,0,0,0,0,,,,,,car accident attorney los angeles cz law; los angeles car accident attorney cz law
+inc,чужая фирма / имя / правовая форма,брать,2,2,0,0,0,0,0,0,,,,,,car accident lawyer general inc; car accident lawyer inc
+1800,чужая фирма / имя / правовая форма,брать,1,1,0,0,0,0,0,0,,,,,,1800 car wreck reviews
+888,чужая фирма / имя / правовая форма,брать,1,1,0,0,0,0,0,0,,,,,,1 888 hit by car accident lawyers
+esq,чужая фирма / имя / правовая форма,брать,1,1,0,0,0,0,0,0,,,,,,john porchia 3rd esq car accident lawyer
+j law,чужая фирма / имя / правовая форма,брать,1,0,0,0,0,0,0,0,,,,,,j law firm los angeles
+llc,чужая фирма / имя / правовая форма,брать,1,0,0,0,0,0,0,0,,,2 / 15.13,,,i car accident lawyer llc las vegas
+z,шум: одиночные буквы (мусор инструмента подсказок),брать,8,4,0,0,0,0,0,0,,,,,,wreck z; z attorney; z car meaning
+q,шум: одиночные буквы (мусор инструмента подсказок),брать,7,6,0,0,0,0,0,0,,,,,,q accident; q auto and injury attorneys; q auto injury
+lincoln lawyer,шум: счётчик машин / людей в ДТП (новости),брать,6,2,0,0,0,0,0,0,,,,,,lincoln lawyer car crash; lincoln lawyer car crash episode; lincoln lawyer car crash scene
+6 injured,шум: счётчик машин / людей в ДТП (новости),брать,2,2,0,0,0,0,0,0,,,,,,6 injured in car accident; 6 injured in car crash
+episode,шум: счётчик машин / людей в ДТП (новости),брать,2,0,0,0,0,0,0,0,,,,,,lincoln lawyer car crash episode; which episode lincoln lawyer car crash
+285,шум: счётчик машин / людей в ДТП (новости),брать,1,0,0,0,0,0,0,0,,,,,,8 car wreck on 285
+5 injured,шум: счётчик машин / людей в ДТП (новости),брать,1,1,0,0,0,0,0,0,,,,,,5 injured in car accident
+7 injured,шум: счётчик машин / людей в ДТП (новости),брать,1,1,0,0,0,0,0,0,,,,,,7 injured in car crash
+8 injured,шум: счётчик машин / людей в ДТП (новости),брать,1,1,0,0,0,0,0,0,,,,,,8 injured in car accident
+9 injured,шум: счётчик машин / людей в ДТП (новости),брать,1,1,0,0,0,0,0,0,,,,,,9 injured in car accident
+blog,шум: счётчик машин / людей в ДТП (новости),брать,1,1,0,0,0,0,0,0,,,,,,car accident attorney blog
+linkedin,шум: счётчик машин / людей в ДТП (новости),брать,1,0,0,0,0,0,0,0,,,,,,kj injury & accident lawyers pc linkedin
+rc car,шум: счётчик машин / людей в ДТП (новости),брать,1,1,0,0,0,0,0,0,,,,,,rc car injury
+scene,шум: счётчик машин / людей в ДТП (новости),брать,1,0,0,0,0,0,0,0,,,,,,lincoln lawyer car crash scene
+season,шум: счётчик машин / людей в ДТП (новости),брать,1,0,0,0,0,0,0,0,,,,,,lincoln lawyer season 3 car crash
+insurance claims,вопрос об условиях страховки,под вопросом,2,0,0,0,0,0,1,0,,,,,задевает «возможно»: остальные 664 1 (напр. fatal car accident insurance claims),2 car insurance claims in a month; 2 car insurance claims in one year
+insurance payouts,вопрос об условиях страховки,под вопросом,1,0,0,0,0,0,0,0,,1 / 30.98,,,"запросы car+truck с кликами: 1 кл., расход 30.98, конверсий 0 (напр. insurance payouts for car accidents)",are car accident insurance payouts taxable
+wilmington,гео: город другого штата,под вопросом,2,0,0,0,0,0,1,0,,,,,задевает «возможно»: остальные 664 1 (напр. car accident attorney wilmington),car accident attorney wilmington nc; car accident lawyer wilmington nc
+pa,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,16,7,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,auto accident lawyer lancaster pa; auto accident lawyer york pa; car accident attorney erie pa
+mo,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,7,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,auto accident lawyer springfield mo; car accident attorney kansas city mo; car accident attorney springfield mo
+al,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,5,1,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,auto accident lawyer huntsville al; big al car accident attorney; car accident attorney huntsville al
+ct,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,5,2,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident attorney groton ct; car accident attorney hartford ct; car accident attorney new haven ct
+ms,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,5,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident attorney jackson ms; car accident lawyer jackson ms; car wreck lawyer jackson ms
+il,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,4,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,auto accident lawyer quincy il; car accident injury lawyer bloomington il; car accident lawyer chicago il
+ks,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,4,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,auto accident lawyer wichita ks; bretz personal injury & car accident lawyer wichita wichita ks; car accident attorney wichita ks
+ky,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,4,1,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident attorney louisville ky; car accident lawyer louisville ky; car wreck lawyer lexington ky
+ar,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,3,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident lawyer jonesboro ar; car wreck lawyer fort smith ar; car wreck lawyer near fort smith ar
+ma,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,3,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident attorney boston ma; car accident attorney in quincy ma; car accident lawyer worcester ma
+nt,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,2,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,motor accident compensation act nt; motor accident compensation nt
+md,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,1,1,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident lawyer upper marlboro md
+mn,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,1,1,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident lawyer mn
+ne,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,1,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident attorney omaha ne
+nh,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,1,1,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car accident lawyer amherst nh
+wv,"гео: другой штат (код, совпадает с обычным словом)",под вопросом,1,0,0,0,0,0,0,0,,,,,двухбуквенный код совпадает с обычным словом или сокращением,car wreck lawyer huntington wv
+washington,гео: другой штат (название),под вопросом,12,7,0,0,0,0,0,0,,,,,Washington Blvd есть в LA: возможный тёзка в гео клиента,2025 washington compensation program car accident; auto accident lawyers washington state; car accident attorney washington dc
+beach,гео: тёзка внутри Калифорнии,под вопросом,18,0,0,0,0,0,10,0,,,4 / 10.53,,задевает «возможно»: остальные 664 10 (напр. auto accident attorney long beach; auto accident lawyer long beach),auto accident lawyer virginia beach; blakeley car accident & personal injury lawyers west palm beach; car accident attorney boynton beach
+ontario,гео: тёзка внутри Калифорнии,под вопросом,5,4,0,0,0,0,3,0,,,,,задевает «возможно»: остальные 664 3 (напр. car accident lawyer ontario; car accident lawyer ontario ca),car accident claim ontario; car accident injury claim ontario; car accident injury compensation ontario
+long,гео: тёзка внутри Калифорнии,под вопросом,4,0,0,13,0,0,25,0,,,1 / 2.05,,"задевает «возможно»: тест1 выплаты 13, остальные 664 25 (напр. how long after a car accident can i claim injury; how long after accident can you claim injury)",car accident attorney long island; car accident lawyer long island; car accident lawyer on long island
+francisco,гео: тёзка внутри Калифорнии,под вопросом,2,0,0,0,0,0,4,0,,,1 / 0.97,,задевает «возможно»: остальные 664 4 (напр. car accident attorney san francisco; car accident lawyer san francisco ca),pedestrian accident by car san francisco los angeles attorney; truck accident lawyer san francisco
+fresno,гео: тёзка внутри Калифорнии,под вопросом,1,1,0,0,0,0,9,0,,,,,задевает «возможно»: остальные 664 9 (напр. auto accident lawyer fresno; auto accident lawyer fresno ca),dhanjan car accident and injury lawyers of fresno
+glendale,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,6,0,,,4 / 7.31,,задевает «возможно»: остальные 664 6 (напр. auto accident attorney glendale; car accident attorney glendale),car accident lawyer glendale az
+hollywood,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,3,0,,,,,задевает «возможно»: остальные 664 3 (напр. car accident attorney hollywood; hollywood car accident attorney),car accident lawyer hollywood fl
+huntington,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,2,0,,,2 / 1.04,,задевает «возможно»: остальные 664 2 (напр. car accident attorney huntington beach; car accident lawyer huntington),car wreck lawyer huntington wv
+irvine,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,7,0,,,2 / 47.88,,задевает «возможно»: остальные 664 7 (напр. auto accident attorney irvine; auto accident lawyer irvine),joe naz car accident attorney irvine
+lancaster,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,1,0,,,,,задевает «возможно»: остальные 664 1 (напр. lancaster car accident lawyer),auto accident lawyer lancaster pa
+newport,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,4,0,,,1 / 7.44,,задевает «возможно»: остальные 664 4 (напр. car accident attorney newport beach; newport beach car accident attorney),car accident lawyer pros newport beach
+orange,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,6,0,,,,,задевает «возможно»: остальные 664 6 (напр. auto accident lawyer orange county; car accident attorney orange),joe naz car accident attorney orange county
+richmond,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,3,0,,,,,задевает «возможно»: остальные 664 3 (напр. car accident attorney richmond; richmond car accident attorney),car accident attorney richmond va
+sacramento,гео: тёзка внутри Калифорнии,под вопросом,1,0,0,0,0,0,8,0,,,,,задевает «возможно»: остальные 664 8 (напр. auto accident lawyer in sacramento; auto accident lawyer sacramento),j and y law injury and accident attorneys sacramento reviews
+stockton,гео: тёзка внутри Калифорнии,под вопросом,1,1,0,0,0,0,2,0,,,,,задевает «возможно»: остальные 664 2 (напр. car accident lawyer stockton; car accident lawyer stockton ca),cali crash king stockton car accident lawyer reviews
+accident at fault,"другая сторона: виновник, защита",под вопросом,2,1,0,0,0,0,0,0,,,,,«not at fault» описывает пострадавшего: фразовый минус заденет «not at fault ...»,car accident at fault lawyer; lawyer car accident at fault
+for at fault,"другая сторона: виновник, защита",под вопросом,2,1,0,0,0,0,0,0,,,,,«not at fault» описывает пострадавшего: фразовый минус заденет «not at fault ...»,car accident lawyer for at fault; car accident lawyer for at fault driver
+at fault driver,"другая сторона: виновник, защита",под вопросом,1,0,0,0,0,0,0,0,,,,,«not at fault» описывает пострадавшего: фразовый минус заденет «not at fault ...»,car accident lawyer for at fault driver
+at fault lawyer,"другая сторона: виновник, защита",под вопросом,1,0,0,0,0,0,0,0,,,,,«not at fault» описывает пострадавшего: фразовый минус заденет «not at fault ...»,car accident at fault lawyer
+attorney at fault,"другая сторона: виновник, защита",под вопросом,1,1,0,0,0,0,0,0,,,,,«not at fault» описывает пострадавшего: фразовый минус заденет «not at fault ...»,car accident attorney at fault
+lawyer at fault,"другая сторона: виновник, защита",под вопросом,1,1,0,0,0,0,0,0,,,,,«not at fault» описывает пострадавшего: фразовый минус заденет «not at fault ...»,car accident lawyer at fault
+when you are at fault,"другая сторона: виновник, защита",под вопросом,1,1,0,0,0,0,0,0,,,,,«not at fault» описывает пострадавшего: фразовый минус заденет «not at fault ...»,car accident lawyer when you are at fault
+road accident,"другая страна: формулировка (road/motor accident, госсхема)",под вопросом,28,0,0,0,0,1,0,0,,,,,задевает «возможно»: тест3 дорожные 1 (напр. road accident lawyers near me),road accident claim amount; road accident claim bihar; road accident claim by government
+motor accident,"другая страна: формулировка (road/motor accident, госсхема)",под вопросом,24,1,0,0,0,1,0,0,,,,,задевает «возможно»: тест3 дорожные 1 (напр. motor accident lawyers near me),motor accident claim bihar; motor accident claim form; motor accident claim in hindi
+benefits,"другая страна: формулировка (road/motor accident, госсхема)",под вопросом,1,0,0,0,0,0,1,0,,,,,задевает «возможно»: остальные 664 1 (напр. auto accident claim benefits program) | «benefits» - компенсация и пособия: смысл широкий,does accident compensation affect benefits
+victim compensation,"другая страна: формулировка (road/motor accident, госсхема)",под вопросом,1,0,0,0,0,0,1,0,,,,,задевает «возможно»: остальные 664 1 (напр. car accident victim compensation),road accident victim compensation scheme 2018
+ptsd,"другая услуга, медицина, коды",под вопросом,3,0,0,5,0,0,0,0,,,,,задевает «возможно»: тест1 выплаты 5 (напр. car accident compensation for ptsd; car accident ptsd compensation),compensation for ptsd after car accident uk; ptsd car accident compensation canada; ptsd car accident compensation uk
+uber,другой транспорт / производственная травма,под вопросом,15,14,0,0,0,0,0,0,,,,,"rideshare-ДТП (Uber/Lyft): отдельная ниша, клиент мог бы брать; решает пользователь",car accident lawyer uber; los angeles uber accident attorney; uber accident lawyer in los angeles
+commercial,другой транспорт / производственная травма,под вопросом,7,2,0,0,0,0,0,0,,,,,"другой вид ДТП, у клиента есть truck-направление (кампания car+truck); для кампании по авто минус логичен, решает пользователь",ben abbott car wreck lawyer commercial; car crash lawyer commercial; commercial vehicle accident claim lawyer usa
+commercial vehicle,другой транспорт / производственная травма,под вопросом,5,0,0,0,0,0,0,0,,,,,"другой вид ДТП, у клиента есть truck-направление (кампания car+truck); для кампании по авто минус логичен, решает пользователь",commercial vehicle accident claim lawyer usa; commercial vehicle accident lawyer; dallas commercial vehicle accident lawyer
+bus,другой транспорт / производственная травма,под вопросом,1,1,0,0,0,0,0,0,,,,,"другой вид ДТП, у клиента есть truck-направление (кампания car+truck); для кампании по авто минус логичен, решает пользователь",bus accident attorney los angeles
+dui,другой транспорт / производственная травма,под вопросом,1,0,0,0,0,0,3,0,,,,,"задевает «возможно»: остальные 664 3 (напр. dui car accident lawyer; dui car accident settlement) | пешеход, сбитый машиной, и пьяный водитель - пострадавший, а не мусор; решает пользователь",8 car crash dui
+lyft,другой транспорт / производственная травма,под вопросом,1,0,0,0,0,0,0,0,,,,,"rideshare-ДТП (Uber/Lyft): отдельная ниша, клиент мог бы брать; решает пользователь",uber lyft car accident lawyer
+occupational,другой транспорт / производственная травма,под вопросом,1,1,0,0,0,0,0,0,,,,,слово может быть и в формулировке настоящего клиента (дело с работой/водителем-работником),occupational accident injury claim
+rental,другой транспорт / производственная травма,под вопросом,1,0,0,0,0,0,2,0,,,,,"задевает «возможно»: остальные 664 2 (напр. rental car accident attorney; rental car accident lawyer) | пешеход, сбитый машиной, и пьяный водитель - пострадавший, а не мусор; решает пользователь",rental car accident lawyer atlanta ga
+work accident,другой транспорт / производственная травма,под вопросом,1,1,0,0,0,0,0,0,,,,,слово может быть и в формулировке настоящего клиента (дело с работой/водителем-работником),work accident lawyer near me
+credit,"налоги, доход, публичность",под вопросом,2,0,0,0,0,0,0,0,,,,,"«credit/income/tax» в связке с выплатой - вопрос про деньги, может спрашивать настоящий клиент",car accident compensation and universal credit; will car accident affect my credit
+income,"налоги, доход, публичность",под вопросом,2,2,0,0,0,0,0,0,,,,,"«credit/income/tax» в связке с выплатой - вопрос про деньги, может спрашивать настоящий клиент",do car accident settlements count as income; does car accident settlement count as income
+tax,"налоги, доход, публичность",под вопросом,2,1,0,0,0,0,0,0,,,,,"«credit/income/tax» в связке с выплатой - вопрос про деньги, может спрашивать настоящий клиент",are car accident settlements tax free; car accident compensation tax
+claims,слишком общее слово (вместо него - конкретные сочетания),под вопросом,29,4,0,2,0,0,6,0,,,,,"задевает «возможно»: тест1 выплаты 2, остальные 664 6 (напр. car accident claims for whiplash; how long do car accident injury claims take) | слишком общее слово: в других значениях встречается и у настоящего клиента; взяты конкретные сочетания",2 car insurance claims in a month; 2 car insurance claims in one year; auto accident claims basildon
+road,слишком общее слово (вместо него - конкретные сочетания),под вопросом,29,0,0,0,0,1,0,0,,,,,задевает «возможно»: тест3 дорожные 1 (напр. road accident lawyers near me) | слишком общее слово: в других значениях встречается и у настоящего клиента; взяты конкретные сочетания,road accident claim amount; road accident claim bihar; road accident claim by government
+city,слишком общее слово (вместо него - конкретные сочетания),под вопросом,27,0,0,0,0,0,3,0,,,1 / 15.62,,задевает «возможно»: остальные 664 3 (напр. car accident lawyer union city; car accident lawyer yuba city) | слишком общее слово: в других значениях встречается и у настоящего клиента; взяты конкретные сочетания,auto accident injury lawyer in oklahoma city; auto accident lawyer kansas city; car accident attorney jersey city
+new,слишком общее слово (вместо него - конкретные сочетания),под вопросом,27,1,0,0,0,0,0,0,,,,,слишком общее слово: в других значениях встречается и у настоящего клиента; взяты конкретные сочетания,auto accident lawyer in new orleans; auto accident lawyer new jersey; auto accident lawyer new orleans
+county,слишком общее слово (вместо него - конкретные сочетания),под вопросом,7,0,0,0,0,0,8,0,,,,,задевает «возможно»: остальные 664 8 (напр. auto accident lawyer orange county; best car accident lawyers in los angeles county) | слишком общее слово: в других значениях встречается и у настоящего клиента; взяты конкретные сочетания,car accident lawyer essex county; car accident lawyer union county nj; dallas county car accident lawyer
+san,слишком общее слово (вместо него - конкретные сочетания),под вопросом,7,1,0,0,0,0,22,0,,5 / 285.41,3 / 8.95,,"задевает «возможно»: остальные 664 22 (напр. auto accident lawyer san diego; auto accident lawyer san jose) | запросы car+truck с кликами: 5 кл., расход 285.41, конверсий 0 (напр. car accident lawyer in san diego; san diego accident lawyer) | слишком общее слово: в других значениях встречается и у настоящего клиента; взяты конкретные сочетания",best auto accident lawyer in san antonio; car accident lawyer san antonio tx; car crash attorney san antonio tx
+geico,страховка: бренды,под вопросом,3,2,0,0,0,0,2,0,,,,,задевает «возможно»: остальные 664 2 (напр. car accident settlement geico; geico car accident settlement),car accident claim geico; geico car accident claim; geico car insurance accident claim
+insurance,страховка: общее слово,под вопросом,36,5,0,0,0,0,27,0,,1 / 30.98,,,"задевает «возможно»: остальные 664 27 (напр. accident lawyers in los angeles no insurance; auto accident insurance lawyer) | запросы car+truck с кликами: 1 кл., расход 30.98, конверсий 0 (напр. insurance payouts for car accidents)",1 car accident insurance; 2 car insurance claims in a month; 2 car insurance claims in one year
+cover,страховка: общее слово,под вопросом,8,0,0,0,0,0,0,0,,,,,"«cover/coverage» - вопрос о страховом покрытии, у пострадавшего тоже бывает",does auto insurance cover lawsuit; does car insurance cover accident; does car insurance cover accident injuries
+affect,страховка: общее слово,под вопросом,4,0,0,0,0,0,1,0,,,,,"задевает «возможно»: остальные 664 1 (напр. will a car accident settlement affect my ssi) | «cover/coverage» - вопрос о страховом покрытии, у пострадавшего тоже бывает",does accident compensation affect benefits; does car accident affect insurance; will car accident affect my credit
+coverage,страховка: общее слово,под вопросом,1,0,0,0,0,0,1,0,,,,,"задевает «возможно»: остальные 664 1 (напр. car accident claim exceeds policy coverage) | «cover/coverage» - вопрос о страховом покрытии, у пострадавшего тоже бывает",car accident without collision coverage
+deductible,страховка: общее слово,под вопросом,1,1,0,0,0,0,0,0,,,,,"«cover/coverage» - вопрос о страховом покрытии, у пострадавшего тоже бывает",are car accident deductible
+damage,только ущерб имуществу,под вопросом,16,0,0,1,0,0,1,0,,,1 / 0.88,,"задевает «возможно»: тест1 выплаты 1, остальные 664 1 (напр. car accident settlement with nerve damage; compensation for psychological damage after car accident) | фраза «damage/repair» бывает в запросе пострадавшего (ущерб + травма)",auto accident lawyer property damage; car accident attorney for property damage; car accident attorney property damage
+repair,только ущерб имуществу,под вопросом,2,0,0,0,0,0,0,0,,,,,фраза «damage/repair» бывает в запросе пострадавшего (ущерб + травма),car accident repair claim; motor claim repair car accident insurance injury claim reviews
+damaged,только ущерб имуществу,под вопросом,1,1,0,0,0,0,0,0,,,,,фраза «damage/repair» бывает в запросе пострадавшего (ущерб + травма),how to sell accident damaged cars
+j,шум: одиночные буквы (мусор инструмента подсказок),под вопросом,7,2,0,0,0,0,0,0,,,,,"одиночная буква: в живых запросах может быть сокращением (u = you, e = e-bike, k = 401k)",j and y law injury and accident attorneys sacramento reviews; j car accident; j car crash
+k,шум: одиночные буквы (мусор инструмента подсказок),под вопросом,5,4,0,0,0,0,0,0,,,,,"одиночная буква: в живых запросах может быть сокращением (u = you, e = e-bike, k = 401k)",k car accident; k car crash; k injury
+y,шум: одиночные буквы (мусор инструмента подсказок),под вопросом,4,0,0,0,0,0,0,0,,,,,"одиночная буква: в живых запросах может быть сокращением (u = you, e = e-bike, k = 401k)",j and y law injury and accident attorneys sacramento reviews; j&y law injury and accident attorneys los angeles; j&y law injury and accident attorneys los angeles ca
+e,шум: одиночные буквы (мусор инструмента подсказок),под вопросом,3,3,0,0,0,0,0,0,,,,,"одиночная буква: в живых запросах может быть сокращением (u = you, e = e-bike, k = 401k)",accident with e; e car accidents; e car crash
+u,шум: одиночные буквы (мусор инструмента подсказок),под вопросом,2,1,0,0,0,0,0,0,,,,,"одиночная буква: в живых запросах может быть сокращением (u = you, e = e-bike, k = 401k)",u accident; u turn car accident lawyer atlanta ga
+x,шум: одиночные буквы (мусор инструмента подсказок),под вопросом,2,2,0,0,0,0,0,0,,,,,"одиночная буква: в живых запросах может быть сокращением (u = you, e = e-bike, k = 401k)",x car accident; x car crash
+6 car,шум: счётчик машин / людей в ДТП (новости),под вопросом,19,12,0,0,0,0,0,0,,,,,авария с несколькими машинами может быть делом настоящего клиента,6 car accident; 6 car accident la; 6 car accident las vegas
+3 car,шум: счётчик машин / людей в ДТП (новости),под вопросом,17,9,0,0,0,0,2,0,,,,,задевает «возможно»: остальные 664 2 (напр. 3 car accident settlement; 3 car accident who pays) | авария с несколькими машинами может быть делом настоящего клиента,3 car accident; 3 car accident insurance; 3 car accident los angeles
+4 car,шум: счётчик машин / людей в ДТП (новости),под вопросом,11,4,0,0,0,0,1,0,,,,,задевает «возможно»: остальные 664 1 (напр. 4 car accident who pays) | авария с несколькими машинами может быть делом настоящего клиента,4 car accident last night; 4 car accident who is at fault; 4 car accident who's at fault
+2 car,шум: счётчик машин / людей в ДТП (новости),под вопросом,8,5,0,0,0,0,0,0,,,,,авария с несколькими машинами может быть делом настоящего клиента,2 car accidents in 2 days; 2 car accidents in 2 months; 2 car accidents in 6 months
+8 car,шум: счётчик машин / людей в ДТП (новости),под вопросом,8,5,0,0,0,0,0,0,,,,,авария с несколькими машинами может быть делом настоящего клиента,8 car accident; 8 car accident today; 8 car car crash
+9 car,шум: счётчик машин / людей в ДТП (новости),под вопросом,5,3,0,0,0,0,0,0,,,,,авария с несколькими машинами может быть делом настоящего клиента,9 car accident; 9 car accident today; 9 car accident wisconsin
+last night,шум: счётчик машин / людей в ДТП (новости),под вопросом,5,0,0,0,0,0,0,0,,,,,"человек, описывающий свежую аварию («was in a car accident yesterday»), - настоящий клиент",3 car crash last night; 4 car accident last night; 4 car crash last night
+lives,шум: счётчик машин / людей в ДТП (новости),под вопросом,5,0,0,0,0,0,0,0,,,,,"гибель в ДТП: возможное направление Wrongful death, не мусор",car accident claims 2 lives; car accident claims 3 lives; car accident claims 5 lives
+today,шум: счётчик машин / людей в ДТП (новости),под вопросом,5,0,0,0,0,0,0,0,,,,,"человек, описывающий свежую аварию («was in a car accident yesterday»), - настоящий клиент",3 car wreck today; 5 car wreck today; 6 car accident today
+fatal accident claims,шум: счётчик машин / людей в ДТП (новости),под вопросом,3,0,0,0,0,0,0,0,,,,,"гибель в ДТП: возможное направление Wrongful death, не мусор",fatal accident claims 3 lives; fatal accident claims 7 lives; fatal accident claims in malaysia
+killed,шум: счётчик машин / людей в ДТП (новости),под вопросом,2,1,0,0,0,0,0,0,,,,,"гибель в ДТП: возможное направление Wrongful death, не мусор",dallas attorney killed in car accident; lawyer killed in car crash
+yesterday,шум: счётчик машин / людей в ДТП (новости),под вопросом,2,0,0,0,0,0,0,0,,,,,"человек, описывающий свежую аварию («was in a car accident yesterday»), - настоящий клиент",6 car accident yesterday; 7 car accident yesterday
+crashed,шум: счётчик машин / людей в ДТП (новости),под вопросом,1,0,0,0,0,0,0,0,,,,,"человек, описывающий свежую аварию («was in a car accident yesterday»), - настоящий клиент",z crashed
+freeway,шум: счётчик машин / людей в ДТП (новости),под вопросом,1,1,0,0,0,0,0,0,,,,,LA-фривеи: клиент может написать «on the 405 freeway»,los angeles car accident 5 freeway
+friday,шум: счётчик машин / людей в ДТП (новости),под вопросом,1,0,0,0,0,0,0,0,,,,,"человек, описывающий свежую аварию («was in a car accident yesterday»), - настоящий клиент",7 car accident friday
+kills,шум: счётчик машин / людей в ДТП (новости),под вопросом,1,0,0,0,0,0,0,0,,,,,"гибель в ДТП: возможное направление Wrongful death, не мусор",2 car crash kills
+no injury,без травм,уже закрыт,19,19,0,0,0,0,0,0,,,,кампания: no injury (PHRASE) | общий список «gen / init»: no injury (PHRASE),,attorney car accident no injury; auto accident lawyer no injury; auto accident lawyer no injury near me
+without injury,без травм,уже закрыт,8,7,0,0,0,0,0,0,,,,общий список «gen / init»: without (BROAD) | общий список «gen / init»: without injury (BROAD),,auto accident attorney without injury; car accident attorney without injury; car accident lawyer without injury
+non injury,без травм,уже закрыт,7,6,0,0,0,0,0,0,,,,кампания: non (BROAD),,average settlement for non injury car accident; lawyer for non injury car accident; non injury auto accident lawyer
+no injuries,без травм,уже закрыт,4,4,0,0,0,0,0,0,,,,кампания: no injuries (PHRASE),,car accident attorney no injuries; car accident lawyer with no injuries; car accident settlement no injuries
+meaning,"бланки, номера, служебные запросы",уже закрыт,5,1,0,0,0,0,0,0,,,,общий список «gen / init»: meaning (BROAD),,car accident claim meaning; injury claim car accident meaning; k injury meaning
+claim letter,"бланки, номера, служебные запросы",уже закрыт,2,0,0,0,0,0,0,0,,,,кампания: letter (BROAD),,car accident claim letter format; car accident claim letter to insurance
+claim meaning,"бланки, номера, служебные запросы",уже закрыт,1,0,0,0,0,0,0,0,,,,общий список «gen / init»: meaning (BROAD),,car accident claim meaning
+insurance companies,вопрос об условиях страховки,уже закрыт,2,0,0,0,0,0,1,0,,,,кампания: insurance companies (BROAD),,which car insurance companies have accident forgiveness; which car insurance companies offer accident forgiveness
+vegas,гео: город другого штата,уже закрыт,27,18,0,0,0,0,0,0,,,,кампания: vegas (BROAD),,4 car crash las vegas; 6 car accident las vegas; 6 car crash las vegas
+houston,гео: город другого штата,уже закрыт,18,11,0,0,0,0,0,0,,,,кампания: houston (BROAD),,auto accident lawyer houston tx; auto accident lawyer in houston; best auto accident lawyer houston tx
+atlanta,гео: город другого штата,уже закрыт,17,12,0,0,0,0,0,0,,,,кампания: atlanta (BROAD),,atlanta auto accident lawyer; atlanta car accident attorney; atlanta car accident lawyer
+phoenix,гео: город другого штата,уже закрыт,16,7,0,0,0,0,0,0,,,,кампания: phoenix (BROAD),,auto accident lawyer phoenix dimopoulos; car accident attorney in phoenix; car accident attorney phoenix
+york,гео: город другого штата,уже закрыт,15,1,0,0,0,0,0,0,,,,кампания: york (BROAD),,auto accident lawyer new york; auto accident lawyer york pa; car accident attorney in new york
+philadelphia,гео: город другого штата,уже закрыт,12,7,0,0,0,0,0,0,,,,кампания: philadelphia (BROAD),,auto accident lawyer philadelphia; auto accident lawyers in philadelphia; car accident attorney philadelphia
+brooklyn,гео: город другого штата,уже закрыт,7,4,0,0,0,0,0,0,,,,кампания: brooklyn (BROAD),,auto accident injury attorney in brooklyn; brooklyn car accident lawyer kucher; brooklyn car accidents lawyers rosenberg and rodriguez reviews
+jackson,гео: город другого штата,уже закрыт,7,2,0,0,0,0,0,0,,,,кампания: jackson (BROAD),,car accident attorney jackson ms; car accident lawyer jackson mi; car accident lawyer jackson ms
+baton,гео: город другого штата,уже закрыт,5,0,0,0,0,0,0,0,,,,кампания: baton (BROAD),,baton rouge car accident attorney; baton rouge car wreck lawyer; car accident attorney baton rouge
+omaha,гео: город другого штата,уже закрыт,5,4,0,0,0,0,0,0,,,,кампания: omaha (BROAD),,car accident attorney omaha; car accident attorney omaha ne; car accident lawyer omaha
+san antonio,гео: город другого штата,уже закрыт,4,0,0,0,0,0,0,0,,,,кампания: antonio (BROAD),,best auto accident lawyer in san antonio; car accident lawyer san antonio tx; car crash attorney san antonio tx
+salt lake,гео: город другого штата,уже закрыт,3,0,0,0,0,0,0,0,,,,кампания: lake (BROAD),,car accident lawyer salt lake city; salt lake city car accident attorney; salt lake city car accident lawyer
+elizabeth,гео: город другого штата,уже закрыт,2,0,0,0,0,0,0,0,,,,общий список «names»: Elizabeth (BROAD),,car accident lawyer elizabeth nj; car crash lawyer elizabeth nj
+lake worth,гео: город другого штата,уже закрыт,2,1,0,0,0,0,0,0,,,,кампания: lake (BROAD),,car accident lawyer lake worth fl; lake worth car accident lawyer
+griffin,гео: город другого штата,уже закрыт,1,1,0,0,0,0,0,0,,,,кампания: griffin (BROAD),,griffin car accident lawyer
+lake county,гео: город другого штата,уже закрыт,1,0,0,0,0,0,0,0,,,,кампания: lake (BROAD),,lake county car accident lawyer
+uk,гео: другая страна,уже закрыт,21,18,0,0,0,0,0,0,,,,кампания: uk (BROAD),,adjustment disorder after car accident compensation uk; average personal injury settlement car accident uk; car accident claim going to court uk
+nyc,гео: другой штат (код),уже закрыт,6,6,0,0,0,0,0,0,,,,кампания: nyc (BROAD),,auto accident lawyer nyc; best car accident lawyer nyc 2026; car accident lawyer nyc
+texas,гео: другой штат (название),уже закрыт,19,10,0,0,0,0,0,0,,,,кампания: texas (BROAD),,5 car accident texas; auto accident attorney fort worth texas; auto accident lawyer texas
+florida,гео: другой штат (название),уже закрыт,13,11,0,0,0,0,0,0,,,2 / 1.75,кампания: florida (BROAD),,auto accident lawyer florida; car accident attorney florida; car accident attorney in florida
+new york,гео: другой штат (название),уже закрыт,12,0,0,0,0,0,0,0,,,,кампания: york (BROAD),,auto accident lawyer new york; car accident attorney in new york; car accident attorney new york
+georgia,гео: другой штат (название),уже закрыт,8,8,0,0,0,0,0,0,,,,кампания: georgia (BROAD),,car accident attorney georgia; car accident lawyer georgia; car accident lawyer in georgia
+jersey,гео: другой штат (название),уже закрыт,8,0,0,0,0,0,0,0,,,,кампания: jersey (BROAD),,auto accident lawyer new jersey; car accident attorney jersey city; car accident lawyer jersey city nj
+arizona,гео: другой штат (название),уже закрыт,7,6,0,0,0,0,0,0,,,,кампания: arizona (BROAD),,arizona auto accident lawyer; arizona car accident attorney; arizona car accident lawyer
+colorado,гео: другой штат (название),уже закрыт,6,6,0,0,0,0,0,0,,,,кампания: colorado (BROAD),,auto accident lawyer colorado springs; car accident attorney colorado springs; car accident lawyer colorado
+oregon,гео: другой штат (название),уже закрыт,5,2,0,0,0,0,0,0,,,,кампания: oregon (BROAD),,auto accident lawyer oregon; car accident attorney eugene oregon; car accident attorney salem oregon
+defense,"другая сторона: виновник, защита",уже закрыт,10,6,0,0,0,0,0,0,,,,кампания: defense (BROAD),,auto accident defense lawyer; best defense lawyer for auto accident; car accident defense attorney los angeles
+accident defense,"другая сторона: виновник, защита",уже закрыт,4,0,0,0,0,0,0,0,,,,кампания: defense (BROAD),,auto accident defense lawyer; car accident defense attorney los angeles; car accident defense attorney near me
+malpractice,"другая услуга, медицина, коды",уже закрыт,6,0,0,0,0,0,0,0,,,,кампания: malpractice (BROAD),,medical malpractice attorney los angeles ca; medical malpractice attorney los angeles county; medical malpractice attorney los angeles reddit
+medical,"другая услуга, медицина, коды",уже закрыт,6,0,0,0,0,0,2,0,,,,кампания: medical (BROAD),,medical malpractice attorney los angeles ca; medical malpractice attorney los angeles county; medical malpractice attorney los angeles reddit
+medical malpractice,"другая услуга, медицина, коды",уже закрыт,6,0,0,0,0,0,0,0,,,,кампания: malpractice (BROAD) | кампания: medical (BROAD),,medical malpractice attorney los angeles ca; medical malpractice attorney los angeles county; medical malpractice attorney los angeles reddit
+class 1 injury,"другая услуга, медицина, коды",уже закрыт,1,1,0,0,0,0,0,0,,,,кампания: class (BROAD),,what is a class 1 injury car accident
+truck,другой транспорт / производственная травма,уже закрыт,14,1,0,0,0,0,0,0,,4 / 185.64,38 / 39.33,кампания: truck (PHRASE),,truck accident injury lawyer for commercial vehicle crashes; truck accident injury lawyer for commercial vehicle crashes us; truck accident lawyer dallas 2026
+pedestrian,другой транспорт / производственная травма,уже закрыт,1,0,0,0,0,0,0,0,,1 / 143.49,1 / 14.69,кампания: pedestrian (PHRASE),,pedestrian accident by car san francisco los angeles attorney
+workers,другой транспорт / производственная травма,уже закрыт,1,0,0,0,0,0,3,0,,,,кампания: workers (BROAD),,stewart law offices workers compensation & car accident lawyers
+workers compensation,другой транспорт / производственная травма,уже закрыт,1,0,0,0,0,0,3,0,,,,кампания: workers (BROAD),,stewart law offices workers compensation & car accident lawyers
+court,"законы и суды, общая информация",уже закрыт,8,0,0,1,0,0,3,0,,,,кампания: court (BROAD),,can car accidents go to court; car accident claim going to court uk; do car accidents go to court
+go to court,"законы и суды, общая информация",уже закрыт,4,0,0,0,0,0,2,0,,,,кампания: court (BROAD),,can car accidents go to court; do car accidents go to court; do car crashes go to court
+civil case,"законы и суды, общая информация",уже закрыт,2,2,0,0,0,0,0,0,,,,кампания: civil (BROAD),,would a car accident be a civil case; would a car crash be a civil case
+which court,"законы и суды, общая информация",уже закрыт,2,0,0,0,0,0,0,0,,,,кампания: court (BROAD),,which court for car accident; which court handles car accidents
+going to court,"законы и суды, общая информация",уже закрыт,1,0,0,1,0,0,1,0,,,,кампания: court (BROAD),,car accident claim going to court uk
+supreme court,"законы и суды, общая информация",уже закрыт,1,0,0,0,0,0,0,0,,,,кампания: court (BROAD),,motor accident claim judgment supreme court
+who is at fault,кто виноват (общая информация),уже закрыт,3,0,0,0,0,0,0,0,,,,кампания: who (BROAD),,3 car wreck who is at fault; 4 car accident who is at fault; 4 car crash who is at fault
+who at fault,кто виноват (общая информация),уже закрыт,1,0,0,0,0,0,0,0,,,,кампания: who (BROAD),,3 car accident who at fault
+who is responsible,кто виноват (общая информация),уже закрыт,1,0,0,0,0,0,0,0,,,,кампания: who (BROAD),,3 car crash who is responsible
+settlements public,"налоги, доход, публичность",уже закрыт,2,1,0,0,0,0,0,0,,,,кампания: public (BROAD),,are car accident settlements public; are car accident settlements public record
+public record,"налоги, доход, публичность",уже закрыт,1,0,0,0,0,0,0,0,,,,кампания: public (BROAD),,are car accident settlements public record
+progressive,страховка: бренды,уже закрыт,1,1,0,0,0,0,0,0,,,,кампания: progressive (BROAD),,car accident claim progressive
+property damage,только ущерб имуществу,уже закрыт,12,0,0,0,0,0,0,0,,,,кампания: property (BROAD) | кампания: property damage (PHRASE),,auto accident lawyer property damage; car accident attorney for property damage; car accident attorney property damage
+without collision,только ущерб имуществу,уже закрыт,3,1,0,0,0,0,0,0,,,,общий список «gen / init»: without (BROAD),,car accident without collision; car accident without collision coverage; car accident without collision insurance
+car damage,только ущерб имуществу,уже закрыт,2,0,0,0,0,0,0,0,,,,кампания: car damage (PHRASE),,car accident lawyer for car damage; car damage lawyers near me
+vehicle damage,только ущерб имуществу,уже закрыт,2,0,0,0,0,0,0,0,,,1 / 0.88,кампания: vehicle damage (PHRASE),,car accident vehicle damage lawyer; lawyer vehicle damage
+law group,чужая фирма / имя / правовая форма,уже закрыт,6,1,0,0,0,0,1,0,,,1 / 7.44,кампания: law group (BROAD),,car accident lawyer qlw law group pc; car accident lawyer qlw law group pc brooklyn; car accident lawyer qlw law group pc brooklyn reviews
+aminpour,чужая фирма / имя / правовая форма,уже закрыт,3,2,0,0,0,0,0,0,,,,кампания: aminpour (BROAD),,king aminpour car accident lawyer; king aminpour car accident lawyer photos; king aminpour car accident lawyer reviews
+j&y,чужая фирма / имя / правовая форма,уже закрыт,3,0,0,0,0,0,0,0,,,,кампания: j&y (BROAD),,j&y law injury and accident attorneys los angeles; j&y law injury and accident attorneys los angeles ca; j&y law injury and accident attorneys los angeles reviews
+jalilvand,чужая фирма / имя / правовая форма,уже закрыт,3,0,0,0,0,0,0,0,,,1 / 6.82,кампания: jalilvand (BROAD),,car accident attorney jalilvand law corporation; car accident lawyer in beverly hills jalilvand law corporation; car accident lawyer near me jalilvand law corporation
+braff,чужая фирма / имя / правовая форма,уже закрыт,2,2,0,0,0,0,0,0,,,,кампания: braff (BROAD),,braff law car accident personal injury lawyers los angeles; braff law car accident personal injury lawyers los angeles reviews
+j and y,чужая фирма / имя / правовая форма,уже закрыт,1,0,0,0,0,0,0,0,,,,кампания: j&y (BROAD),,j and y law injury and accident attorneys sacramento reviews
+the jlf,чужая фирма / имя / правовая форма,уже закрыт,1,1,0,0,0,0,0,0,,,,кампания: jlf (BROAD),,the jlf firm car accident lawyer
+photos,шум: счётчик машин / людей в ДТП (новости),уже закрыт,9,4,0,0,0,0,0,0,,,,кампания: photos (BROAD),,blakeley car accident & personal injury lawyers fort lauderdale photos; brian boyer injury & car accident lawyer las vegas photos; car accident attorneys parke injury law firm photos
+billboard,шум: счётчик машин / людей в ДТП (новости),уже закрыт,1,1,0,0,0,0,0,0,,,,кампания: billboard (BROAD),,car crash lawyer billboard
+g class,шум: счётчик машин / людей в ДТП (новости),уже закрыт,1,1,0,0,0,0,0,0,,,,кампания: class (BROAD) | кампания: g (BROAD),,g class car crash
+claim,"проверено, не берём",не брать,97,0,8,68,0,0,68,0,,1 / 23.47,7 / 21.64,,есть в «наш»: car accident claim attorney; car accident claim lawyer; car accident claim lawyer near me,accident car ka claim kaise kare; alberta car accident injury claim; car accident claim allstate
+motor,"проверено, не берём",не брать,35,0,11,1,0,1,1,0,,,2 / 1.42,,есть в «наш»: best lawyer for motor vehicle accident; best motor vehicle accident lawyer; lawyer for motor vehicle accident,motor accident claim bihar; motor accident claim form; motor accident claim in hindi
+no,"проверено, не берём",не брать,25,0,1,3,0,0,10,0,,,,,есть в «наш»: car accident lawyer no fee until you win,attorney car accident no injury; auto accident lawyer no injury; auto accident lawyer no injury near me
+fault,"проверено, не берём",не брать,19,0,1,3,0,0,4,0,,1 / 24.55,,,есть в «наш»: car accident lawyer not at fault,3 car accident who at fault; 3 car accident who's at fault; 3 car wreck who is at fault
+at fault,"проверено, не берём",не брать,18,0,1,0,0,0,0,0,,,,,есть в «наш»: car accident lawyer not at fault,3 car accident who at fault; 3 car accident who's at fault; 3 car wreck who is at fault
+who,"проверено, не берём",не брать,8,0,8,0,0,0,13,0,,,,кампания: who (BROAD),есть в «наш»: who are the best car accident lawyers; who is a good lawyer for car accident; who is the best auto accident lawyer,3 car accident who at fault; 3 car crash who is responsible; 3 car wreck who is at fault
+la,"проверено, не берём",не брать,7,0,4,0,0,0,0,0,,,6 / 76.28,,есть в «наш»: car accident attorney la; car accident lawyer la; la car accident attorney,6 car accident la; 6 car crash in la; 6 car crash la
+west,"проверено, не берём",не брать,7,0,2,0,0,0,0,0,,,,,есть в «наш»: car accident attorney in west los angeles ca; west los angeles car accident attorney,blakeley car accident & personal injury lawyers west palm beach; car accident attorney west columbia; car accident attorney west palm beach
+ca,"проверено, не берём",не брать,3,0,10,0,0,0,31,0,,4 / 68.20,40 / 138.39,,есть в «наш»: auto accident attorney los angeles ca; best car accident attorney in encino ca; car accident attorney encino ca,j&y law injury and accident attorneys los angeles ca; medical malpractice attorney los angeles ca; medical malpractice lawyer los angeles ca
+5 car,шум: счётчик машин / людей в ДТП (новости),не брать,6,3,1,0,0,0,0,0,,,,,есть в «наш»: top 5 car accident lawyers,5 car accident los angeles; 5 car accident texas; 5 car accidents
+7 car,шум: счётчик машин / людей в ДТП (новости),не брать,6,4,1,0,0,0,0,0,,,,,есть в «наш»: 24/7 car accident lawyer,7 car accident; 7 car accident friday; 7 car accident yesterday

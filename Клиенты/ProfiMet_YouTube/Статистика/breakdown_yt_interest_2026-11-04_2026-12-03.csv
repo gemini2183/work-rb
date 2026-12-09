@@ -1,0 +1,20 @@
+﻿campaign_id,campaign,kind,type,detail,count_or_impressions
+24427037270,yt_warm,criterion,AGE_RANGE,таргет,7
+24427037270,yt_warm,criterion,AUDIENCE,таргет,1
+24427037270,yt_warm,criterion,GENDER,таргет,3
+24427037270,yt_warm,criterion,INCOME_RANGE,таргет,7
+24427037270,yt_warm,criterion,PARENTAL_STATUS,таргет,3
+24427037270,yt_warm,criterion,USER_LIST,исключение,2
+24427037270,yt_warm,criterion,USER_LIST,таргет,4
+24468615055,yt_cold,criterion,AGE_RANGE,таргет,7
+24468615055,yt_cold,criterion,AUDIENCE,таргет,1
+24468615055,yt_cold,criterion,GENDER,таргет,3
+24468615055,yt_cold,criterion,INCOME_RANGE,таргет,7
+24468615055,yt_cold,criterion,PARENTAL_STATUS,таргет,3
+24468615055,yt_cold,criterion,USER_LIST,исключение,6
+24468615055,yt_cold,criterion,USER_LIST,таргет,1
+24427037270,yt_warm,audience_dimension,user_list,yt_warm тёплые списки без покупателей и лидов 20261103_184620,4
+24468615055,yt_cold,audience_dimension,user_list,"yt_cold look-alike 2.5% CRM без покупателей, лидов и тёплых 20261113_135941",1
+,,report,topic_view,темы,0
+,,report,display_keyword_view,ключевые слова,0
+,,report,ad_group_audience_view,интересы и пользовательские сегменты в аудиторном отчёте,0

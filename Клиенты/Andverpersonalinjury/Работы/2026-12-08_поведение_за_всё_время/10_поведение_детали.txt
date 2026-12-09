@@ -1,0 +1,309 @@
+GA4 549802233 | 2026-10-15 → 2026-12-07 | страны: только ['United States'], исключены ['Spain']; города исключены: —
+Снято 2026-12-08 15:39 (локальное время машины). Только чтение.
+Число «N с.» = сеансы с событием, «M соб.» = срабатывания. Блоки: увидели (block_view) | сеансы с block_time | секунд всего (block_time) | секунд на увидевший сеанс. Разрезы по параметрам — за весь период строки.
+У блока «—» вместо «увидели»: block_view по нему не приходил ни от кого за всю историю — это не «не дошли»; секунды такого блока разделены на сеансы с block_time (помечено *).
+
+=================== СЕГМЕНТ: google / cpc
+--- google / cpc | ВСЕ СТРАНИЦЫ
+  сеансы 122, вовлечённые 64, пользователи 100, вовлечение 6886 с
+  воронка, сеансы с событием / база:
+    stay_10s 53/122 (59 соб.); engaged_30s 27/122 (29 соб.); engaged_90s 7/122 (7 соб.); scroll_depth 42/98 (102 соб.)
+    block_view 93/122 (383 соб.); faq_open 3/122 (17 соб.); cta_click 3/98 (3 соб.); click_tel 1/122 (1 соб.)
+    form_popup_open 3/98 (3 соб.); quiz_start 5/98 (5 соб.); quiz_step 5/98 (20 соб.); quiz_complete 3/98 (3 соб.)
+    quiz_cta 0/98 (0 соб.); lead_form_start 1/98 (1 соб.); form_start 0/122 (0 соб.); form_submit 0/122 (0 соб.)
+    block_time 93/122 (679 соб.)
+  прокрутка, сеансы по порогам: 25% 42, 50% 32, 75% 26
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 54 | 40 | 368 | 7; form_a 28 | 13 | 42 | 2; ai_hero 24 | 23 | 210 | 9; insurers 24 | 16 | 86 | 4
+    how 20 | 15 | 44 | 2; team 19 | 13 | 72 | 4; faq 16 | 14 | 114 | 7; fee 16 | 14 | 47 | 3
+    reviews 16 | 13 | 31 | 2; attorney 16 | 10 | 48 | 3; situations 15 | 11 | 26 | 2; quiz 14 | 10 | 114 | 8
+    your_crash 12 | 9 | 106 | 9; final 12 | 4 | 13 | 1; footer 10 | 9 | 69 | 7; truck_cases 7 | 5 | 11 | 2
+    crash_scenarios 5 | 7 | 50 | 10; abogado_de_accidentes_de_auto 5 | 5 | 25 | 5; case_examples 5 | 5 | 26 | 5; evidence 5 | 5 | 18 | 4
+    public_library 5 | 5 | 26 | 5; injuries 5 | 4 | 20 | 4; cuntenos_qu_pas_le_llamamos 5 | 2 | 2 | 0; mid_review 2 | 3 | 3 | 2
+    early_offer 2 | 2 | 4 | 2; prefer_we_call_you_leave 2 | 2 | 15 | 8; situaciones_comunes_de_accidentes_que 2 | 2 | 2 | 1; a_dedicated_team_behind_your 1 | 5 | 872 | 872
+    what_happens_when_you_call 1 | 4 | 18 | 18; why_is_the_first_review 1 | 3 | 27 | 27; final_review 1 | 2 | 2 | 2; un_equipo_dedicado_a_su 1 | 2 | 48 | 48
+    why_landver 1 | 2 | 3 | 3; acuerdos_y_veredictos_recientes 1 | 1 | 1 | 1; after_a_head_injury_what 1 | 1 | 8 | 8; california_brain_injury_lawyer_free 1 | 1 | 169 | 169
+    california_wrongful_death_lawyer_free 1 | 1 | 3 | 3; common_brain_injury_situations_landver 1 | 1 | 32 | 32; lo_que_dicen_los_clientes 1 | 1 | 1 | 1; su_abogada_de_accidentes_en 1 | 1 | 7 | 7
+    what_insurance_companies_often_say 1 | 1 | 11 | 11; what_families_often_worry_about 1 | 0 | 0 | 0; why 1 | 0 | 0 | 0; tell_us_what_happened_well — | 9 | 516 | 57*
+    header — | 7 | 161 | 23*; california_pedestrian__bicycle_accident — | 6 | 174 | 29*; california_motorcycle_accident_lawyer_free — | 5 | 124 | 25*; after_a_motorcycle_crash_what — | 3 | 18 | 6*
+    questions_about_motorcycle_accidents_and — | 3 | 13 | 4*; were_you_hurt_in_the — | 3 | 16 | 5*; what_insurance_companies_often_tell 0 | 3 | 12 | —; case_process 0 | 2 | 2 | —
+    case_value 0 | 2 | 2 | —; common_motorcycle_accident_situations_landver — | 2 | 10 | 5*; get_your_free_motorcycle_accident — | 2 | 14 | 7*; lo_que_las_aseguradoras_suelen 0 | 2 | 2 | —
+    recent_settlements_and_verdicts 0 | 2 | 12 | —; what_people_say_after_working 0 | 2 | 11 | —; your_california_motorcycle_accident_attorney — | 2 | 6 | 3*; preguntas_sobre_accidentes_y_cmo 0 | 1 | 1 | —
+    qu_sucede_cuando_llama_a 0 | 1 | 1 | —; solicite_su_consulta_gratuita_sobre 0 | 1 | 10 | —
+  FAQ (вопрос):
+    How long do I have to bring a pedestrian or bicycle injury claim in California? 1 с. / 1 соб.
+    How much does a pedestrian or bicycle accident lawyer cost? 1 с. / 2 соб.
+    How much does it cost to hire Landver Law? 1 с. / 1 соб.
+    How much is my car accident settlement worth? 1 с. / 1 соб.
+    How much is my pedestrian or bicycle accident case worth? 1 с. / 2 соб.
+    I already received a settlement offer. Can I still have the case reviewed? 1 с. / 1 соб.
+    I wasn't driving. Whose insurance pays for my care? 1 с. / 2 соб.
+    The driver left the scene. What can I do? 1 с. / 2 соб.
+    The insurer says I was riding in the wrong place. Can I still have a claim? 1 с. / 1 соб.
+    The other driver's insurance company called me. What should I do? 1 с. / 2 соб.
+    What if I may have been partly responsible for the accident? 1 с. / 1 соб.
+    What is the average car accident settlement in California? 1 с. / 1 соб.
+  Квиз: вопрос=ответ:
+    fault=other 3 с. / 3 соб.; injury_type=spine 3 с. / 3 соб.; injury_type=head 2 с. / 2 соб.; insurer_status=statement 2 с. / 2 соб.
+    treatment_status=diagnosing 2 с. / 2 соб.; work_missed=weeks 2 с. / 2 соб.; injury_type=fracture 1 с. / 1 соб.; injury_type=soft 1 с. / 1 соб.
+    insurer_status=none 1 с. / 1 соб.; treatment_status=hospital 1 с. / 1 соб.; treatment_status=ongoing 1 с. / 1 соб.; work_missed=days 1 с. / 1 соб.
+  Квиз: результат:
+    serious 2 с. / 2 соб.; developing 1 с. / 1 соб.
+  CTA по месту:
+    cases_form 1 с. / 1 соб.; fee_call 1 с. / 1 соб.; hero_fee 1 с. / 1 соб.
+  Клик по номеру по месту:
+    fee_call 1 с. / 1 соб.
+
+--- google / cpc | /california-car-truck-accident
+  сеансы 45, вовлечённые 23, пользователи 39, вовлечение 618 с
+  воронка, сеансы с событием / база:
+    stay_10s 15/45 (16 соб.); engaged_30s 6/45 (6 соб.); engaged_90s 0/45 (0 соб.); scroll_depth 9/24 (17 соб.)
+    block_view 31/45 (87 соб.); faq_open 0/45 (0 соб.); click_tel 0/45 (0 соб.); form_popup_open 3/24 (3 соб.)
+    form_start 0/45 (0 соб.); block_time 27/45 (123 соб.)
+  прокрутка, сеансы по порогам: 25% 9, 50% 4, 75% 3
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    ai_hero 24 | 23 | 210 | 9; your_crash 12 | 9 | 106 | 9; truck_cases 7 | 5 | 11 | 2; crash_scenarios 5 | 7 | 50 | 10
+    case_examples 5 | 5 | 26 | 5; evidence 5 | 5 | 18 | 4; public_library 5 | 5 | 26 | 5; injuries 5 | 4 | 20 | 4
+    footer 3 | 3 | 45 | 15; mid_review 2 | 3 | 3 | 2; early_offer 2 | 2 | 4 | 2; faq 1 | 2 | 23 | 23
+    final_review 1 | 2 | 2 | 2; why_landver 1 | 2 | 3 | 3; reviews 1 | 1 | 2 | 2; case_process 0 | 2 | 2 | —
+    case_value 0 | 2 | 2 | —
+
+--- google / cpc | /california-car-accident-lawyer
+  сеансы 43, вовлечённые 24, пользователи 29, вовлечение 2123 с
+  воронка, сеансы с событием / база:
+    stay_10s 21/43 (22 соб.); engaged_30s 10/43 (10 соб.); engaged_90s 3/43 (3 соб.); scroll_depth 21/43 (53 соб.)
+    block_view 38/43 (178 соб.); faq_open 1/43 (2 соб.); cta_click 1/43 (1 соб.); click_tel 0/43 (0 соб.)
+    quiz_start 2/43 (2 соб.); quiz_step 2/43 (8 соб.); quiz_complete 1/43 (1 соб.); quiz_cta 0/43 (0 соб.)
+    lead_form_start 0/43 (0 соб.); form_start 0/43 (0 соб.); form_submit 0/43 (0 соб.); block_time 40/43 (318 соб.)
+  прокрутка, сеансы по порогам: 25% 21, 50% 17, 75% 15
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 38 | 40 | 368 | 10; form_a 21 | 13 | 42 | 2; insurers 17 | 16 | 86 | 5; how 16 | 15 | 44 | 3
+    team 12 | 13 | 72 | 6; fee 11 | 14 | 47 | 4; attorney 11 | 10 | 48 | 4; quiz 10 | 10 | 114 | 11
+    faq 9 | 11 | 78 | 9; reviews 9 | 11 | 25 | 3; situations 9 | 11 | 26 | 3; final 7 | 4 | 13 | 2
+    footer 6 | 6 | 24 | 4
+  FAQ (вопрос):
+    I already received a settlement offer. Can I still have the case reviewed? 1 с. / 1 соб.
+    What if I may have been partly responsible for the accident? 1 с. / 1 соб.
+  Квиз: вопрос=ответ:
+    injury_type=head 2 с. / 2 соб.; treatment_status=diagnosing 2 с. / 2 соб.; fault=other 1 с. / 1 соб.; injury_type=spine 1 с. / 1 соб.
+    insurer_status=none 1 с. / 1 соб.; work_missed=weeks 1 с. / 1 соб.
+  Квиз: результат:
+    developing 1 с. / 1 соб.
+  CTA по месту:
+    hero_fee 1 с. / 1 соб.
+
+--- google / cpc | /abogado-accidentes-auto-lawyer-california
+  сеансы 9, вовлечённые 3, пользователи 9, вовлечение 80 с
+  воронка, сеансы с событием / база:
+    stay_10s 2/9 (2 соб.); engaged_30s 1/9 (1 соб.); engaged_90s 0/9 (0 соб.); scroll_depth 2/9 (5 соб.)
+    block_view 5/9 (29 соб.); cta_click 0/9 (0 соб.); click_tel 0/9 (0 соб.); lead_form_start 0/9 (0 соб.)
+    form_start 0/9 (0 соб.); form_submit 0/9 (0 соб.); block_time 5/9 (24 соб.)
+  прокрутка, сеансы по порогам: 25% 2, 50% 2, 75% 1
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    abogado_de_accidentes_de_auto 5 | 5 | 25 | 5; cuntenos_qu_pas_le_llamamos 5 | 2 | 2 | 0; situaciones_comunes_de_accidentes_que 2 | 2 | 2 | 1; situations 2 | 0 | 0 | 0
+    team 2 | 0 | 0 | 0; un_equipo_dedicado_a_su 1 | 2 | 48 | 48; acuerdos_y_veredictos_recientes 1 | 1 | 1 | 1; lo_que_dicen_los_clientes 1 | 1 | 1 | 1
+    su_abogada_de_accidentes_en 1 | 1 | 7 | 7; attorney 1 | 0 | 0 | 0; faq 1 | 0 | 0 | 0; fee 1 | 0 | 0 | 0
+    final 1 | 0 | 0 | 0; footer 1 | 0 | 0 | 0; insurers 1 | 0 | 0 | 0; reviews 1 | 0 | 0 | 0
+    lo_que_las_aseguradoras_suelen 0 | 2 | 2 | —; preguntas_sobre_accidentes_y_cmo 0 | 1 | 1 | —; qu_sucede_cuando_llama_a 0 | 1 | 1 | —; solicite_su_consulta_gratuita_sobre 0 | 1 | 10 | —
+
+--- google / cpc | /motorcycle-accident-lawyer-california
+  сеансы 8, вовлечённые 4, пользователи 7, вовлечение 389 с
+  воронка, сеансы с событием / база:
+    stay_10s 4/8 (5 соб.); engaged_30s 3/8 (4 соб.); engaged_90s 1/8 (1 соб.); scroll_depth 3/8 (9 соб.)
+    block_view 6/8 (34 соб.); cta_click 1/8 (1 соб.); click_tel 1/8 (1 соб.); lead_form_start 0/8 (0 соб.)
+    form_start 0/8 (0 соб.); form_submit 0/8 (0 соб.); block_time 5/8 (66 соб.)
+  прокрутка, сеансы по порогам: 25% 3, 50% 3, 75% 3
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 6 | 0 | 0 | 0; form_a 4 | 0 | 0 | 0; faq 3 | 0 | 0 | 0; insurers 3 | 0 | 0 | 0
+    team 3 | 0 | 0 | 0; attorney 2 | 0 | 0 | 0; fee 2 | 0 | 0 | 0; final 2 | 0 | 0 | 0
+    how 2 | 0 | 0 | 0; reviews 2 | 0 | 0 | 0; situations 2 | 0 | 0 | 0; california_motorcycle_accident_lawyer_free — | 5 | 124 | 25*
+    tell_us_what_happened_well — | 4 | 15 | 4*; after_a_motorcycle_crash_what — | 3 | 18 | 6*; questions_about_motorcycle_accidents_and — | 3 | 13 | 4*; were_you_hurt_in_the — | 3 | 16 | 5*
+    what_happens_when_you_call — | 3 | 15 | 5*; what_insurance_companies_often_tell — | 3 | 12 | 4*; a_dedicated_team_behind_your — | 2 | 19 | 10*; common_motorcycle_accident_situations_landver — | 2 | 10 | 5*
+    get_your_free_motorcycle_accident — | 2 | 14 | 7*; recent_settlements_and_verdicts — | 2 | 12 | 6*; what_people_say_after_working — | 2 | 11 | 6*; why_is_the_first_review — | 2 | 25 | 12*
+    your_california_motorcycle_accident_attorney — | 2 | 6 | 3*
+  CTA по месту:
+    fee_call 1 с. / 1 соб.
+  Клик по номеру по месту:
+    fee_call 1 с. / 1 соб.
+
+--- google / cpc | /california-car-accident-settlement
+  сеансы 7, вовлечённые 5, пользователи 7, вовлечение 152 с
+  воронка, сеансы с событием / база:
+    stay_10s 5/7 (5 соб.); engaged_30s 3/7 (3 соб.); engaged_90s 0/7 (0 соб.); scroll_depth 3/7 (8 соб.)
+    block_view 6/7 (14 соб.); faq_open 1/7 (3 соб.); cta_click 0/7 (0 соб.); quiz_start 3/7 (3 соб.)
+    quiz_step 3/7 (12 соб.); quiz_complete 2/7 (2 соб.); quiz_cta 0/7 (0 соб.); lead_form_start 0/7 (0 соб.)
+    form_start 0/7 (0 соб.); form_submit 0/7 (0 соб.); block_time 7/7 (11 соб.)
+  прокрутка, сеансы по порогам: 25% 3, 50% 3, 75% 2
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 4 | 0 | 0 | 0; quiz 4 | 0 | 0 | 0; form_a 3 | 0 | 0 | 0; faq 1 | 1 | 13 | 13
+    reviews 1 | 1 | 4 | 4; why 1 | 0 | 0 | 0; header — | 5 | 152 | 30*
+  FAQ (вопрос):
+    How much does it cost to hire Landver Law? 1 с. / 1 соб.
+    How much is my car accident settlement worth? 1 с. / 1 соб.
+    What is the average car accident settlement in California? 1 с. / 1 соб.
+  Квиз: вопрос=ответ:
+    fault=other 2 с. / 2 соб.; injury_type=spine 2 с. / 2 соб.; insurer_status=statement 2 с. / 2 соб.; injury_type=fracture 1 с. / 1 соб.
+    injury_type=soft 1 с. / 1 соб.; treatment_status=hospital 1 с. / 1 соб.; treatment_status=ongoing 1 с. / 1 соб.; work_missed=days 1 с. / 1 соб.
+    work_missed=weeks 1 с. / 1 соб.
+  Квиз: результат:
+    serious 2 с. / 2 соб.
+
+--- google / cpc | /pedestrian-bicycle-accident-lawyer-california
+  сеансы 6, вовлечённые 5, пользователи 6, вовлечение 2211 с
+  воронка, сеансы с событием / база:
+    stay_10s 5/6 (8 соб.); engaged_30s 3/6 (4 соб.); engaged_90s 2/6 (2 соб.); scroll_depth 3/6 (8 соб.)
+    block_view 6/6 (30 соб.); faq_open 1/6 (12 соб.); cta_click 0/6 (0 соб.); lead_form_start 0/6 (0 соб.)
+    form_start 0/6 (0 соб.); form_submit 0/6 (0 соб.); block_time 6/6 (103 соб.)
+  прокрутка, сеансы по порогам: 25% 3, 50% 2, 75% 2
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 6 | 0 | 0 | 0; insurers 3 | 0 | 0 | 0; attorney 2 | 0 | 0 | 0; fee 2 | 0 | 0 | 0
+    final 2 | 0 | 0 | 0; how 2 | 0 | 0 | 0; reviews 2 | 0 | 0 | 0; situations 2 | 0 | 0 | 0
+    team 2 | 0 | 0 | 0; faq 1 | 0 | 0 | 0; california_pedestrian__bicycle_accident — | 6 | 174 | 29*; tell_us_what_happened_well — | 5 | 501 | 100*
+    a_dedicated_team_behind_your — | 2 | 798 | 399*
+  FAQ (вопрос):
+    How long do I have to bring a pedestrian or bicycle injury claim in California? 1 с. / 1 соб.
+    How much does a pedestrian or bicycle accident lawyer cost? 1 с. / 2 соб.
+    How much is my pedestrian or bicycle accident case worth? 1 с. / 2 соб.
+    I wasn't driving. Whose insurance pays for my care? 1 с. / 2 соб.
+    The driver left the scene. What can I do? 1 с. / 2 соб.
+    The insurer says I was riding in the wrong place. Can I still have a claim? 1 с. / 1 соб.
+    The other driver's insurance company called me. What should I do? 1 с. / 2 соб.
+
+Без подробностей (меньше 5 сеансов): / 2, /brain-injury-lawyer-california 1, /dog-bite 1, /wrongful-death-lawyer-california 1
+
+=================== СЕГМЕНТ: chatgpt.com / cpc
+--- chatgpt.com / cpc | ВСЕ СТРАНИЦЫ
+  сеансы 88, вовлечённые 16, пользователи 86, вовлечение 337 с
+  воронка, сеансы с событием / база:
+    stay_10s 8/88 (8 соб.); engaged_30s 2/88 (2 соб.); engaged_90s 1/88 (1 соб.); scroll_depth 3/81 (6 соб.)
+    block_view 41/88 (76 соб.); faq_open 0/88 (0 соб.); cta_click 1/81 (1 соб.); click_tel 0/88 (0 соб.)
+    form_popup_open 0/81 (0 соб.); quiz_start 0/81 (0 соб.); quiz_step 0/81 (0 соб.); quiz_complete 0/81 (0 соб.)
+    quiz_cta 0/81 (0 соб.); lead_form_start 1/81 (1 соб.); form_start 1/88 (1 соб.); form_submit 0/88 (0 соб.)
+    block_time 38/88 (107 соб.)
+  прокрутка, сеансы по порогам: 25% 3, 50% 2, 75% 1
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    ai_hero 17 | 19 | 97 | 6; california_uber_and_lyft_accident 10 | 9 | 66 | 7; hero 8 | 0 | 0 | 0; prefer_we_call_you_leave 5 | 5 | 57 | 11
+    after_an_uber_or_lyft 3 | 3 | 7 | 2; what_uber_lyft_and_their 3 | 3 | 12 | 4; your_crash 3 | 3 | 10 | 3; abogado_de_accidentes_de_auto 3 | 2 | 3 | 1
+    why_is_the_first_review 3 | 2 | 3 | 1; cuntenos_qu_pas_le_llamamos 3 | 0 | 0 | 0; fee 3 | 0 | 0 | 0; what_happens_when_you_call 2 | 3 | 20 | 10
+    common_uber_and_lyft_accident 2 | 2 | 5 | 2; get_your_free_uber_and 2 | 2 | 3 | 2; recent_settlements_and_verdicts 2 | 2 | 3 | 2; california_bicycle_accident_lawyer_free 2 | 1 | 10 | 5
+    a_dedicated_team_behind_your 1 | 2 | 3 | 3; what_insurance_companies_often_tell 1 | 1 | 24 | 24; after_a_bicycle_crash_what 1 | 0 | 0 | 0; form_a 1 | 0 | 0 | 0
+    insurers 1 | 0 | 0 | 0; california_motorcycle_accident_lawyer_free — | 3 | 17 | 6*; california_pedestrian__bicycle_accident — | 2 | 13 | 6*; questions_about_uber_and_lyft 0 | 2 | 3 | —
+    tell_us_what_happened_well — | 2 | 9 | 4*; what_people_say_after_working 0 | 2 | 2 | —; your_california_uber_and_lyft — | 2 | 6 | 3*; california_pedestrian_accident_lawyer_free — | 1 | 2 | 2*
+  CTA по месту:
+    c9r_form 1 с. / 1 соб.
+
+--- chatgpt.com / cpc | /california-car-truck-accident
+  сеансы 33, вовлечённые 3, пользователи 33, вовлечение 64 с
+  воронка, сеансы с событием / база:
+    stay_10s 2/33 (2 соб.); engaged_30s 0/33 (0 соб.); engaged_90s 0/33 (0 соб.); scroll_depth 0/26 (0 соб.)
+    block_view 17/33 (20 соб.); faq_open 0/33 (0 соб.); click_tel 0/33 (0 соб.); form_popup_open 0/26 (0 соб.)
+    form_start 0/33 (0 соб.); block_time 19/33 (30 соб.)
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    ai_hero 17 | 19 | 97 | 6; your_crash 3 | 3 | 10 | 3
+
+--- chatgpt.com / cpc | /uber-lyft-accident-lawyer-california
+  сеансы 25, вовлечённые 5, пользователи 24, вовлечение 180 с
+  воронка, сеансы с событием / база:
+    stay_10s 4/25 (4 соб.); engaged_30s 1/25 (1 соб.); engaged_90s 1/25 (1 соб.); scroll_depth 3/25 (6 соб.)
+    block_view 10/25 (35 соб.); cta_click 1/25 (1 соб.); lead_form_start 1/25 (1 соб.); form_start 1/25 (1 соб.)
+    block_time 9/25 (62 соб.)
+  прокрутка, сеансы по порогам: 25% 3, 50% 2, 75% 1
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    california_uber_and_lyft_accident 10 | 9 | 66 | 7; prefer_we_call_you_leave 4 | 5 | 57 | 14; after_an_uber_or_lyft 3 | 3 | 7 | 2; what_uber_lyft_and_their 3 | 3 | 12 | 4
+    why_is_the_first_review 3 | 2 | 3 | 1; fee 3 | 0 | 0 | 0; what_happens_when_you_call 2 | 3 | 20 | 10; common_uber_and_lyft_accident 2 | 2 | 5 | 2
+    get_your_free_uber_and 2 | 2 | 3 | 2; recent_settlements_and_verdicts 2 | 2 | 3 | 2; a_dedicated_team_behind_your 1 | 2 | 3 | 3; questions_about_uber_and_lyft 0 | 2 | 3 | —
+    what_people_say_after_working 0 | 2 | 2 | —; your_california_uber_and_lyft — | 2 | 6 | 3*
+  CTA по месту:
+    c9r_form 1 с. / 1 соб.
+
+--- chatgpt.com / cpc | /pedestrian-bicycle-accident-lawyer-california
+  сеансы 11, вовлечённые 2, пользователи 10, вовлечение 26 с
+  воронка, сеансы с событием / база:
+    stay_10s 1/11 (1 соб.); engaged_30s 0/11 (0 соб.); engaged_90s 0/11 (0 соб.); scroll_depth 0/11 (0 соб.)
+    block_view 5/11 (5 соб.); faq_open 0/11 (0 соб.); cta_click 0/11 (0 соб.); lead_form_start 0/11 (0 соб.)
+    form_start 0/11 (0 соб.); form_submit 0/11 (0 соб.); block_time 3/11 (5 соб.)
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 4 | 0 | 0 | 0; insurers 1 | 0 | 0 | 0; california_pedestrian__bicycle_accident — | 2 | 13 | 6*; tell_us_what_happened_well — | 2 | 9 | 4*
+
+--- chatgpt.com / cpc | /abogado-accidentes-auto-lawyer-california
+  сеансы 9, вовлечённые 1, пользователи 9, вовлечение 0 с
+  воронка, сеансы с событием / база:
+    stay_10s 0/9 (0 соб.); engaged_30s 0/9 (0 соб.); engaged_90s 0/9 (0 соб.); scroll_depth 0/9 (0 соб.)
+    block_view 3/9 (6 соб.); cta_click 0/9 (0 соб.); click_tel 0/9 (0 соб.); lead_form_start 0/9 (0 соб.)
+    form_start 0/9 (0 соб.); form_submit 0/9 (0 соб.); block_time 2/9 (2 соб.)
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    abogado_de_accidentes_de_auto 3 | 2 | 3 | 1; cuntenos_qu_pas_le_llamamos 3 | 0 | 0 | 0
+
+--- chatgpt.com / cpc | /motorcycle-accident-lawyer-california
+  сеансы 5, вовлечённые 4, пользователи 5, вовлечение 11 с
+  воронка, сеансы с событием / база:
+    stay_10s 0/5 (0 соб.); engaged_30s 0/5 (0 соб.); engaged_90s 0/5 (0 соб.); scroll_depth 0/5 (0 соб.)
+    block_view 4/5 (5 соб.); cta_click 0/5 (0 соб.); click_tel 0/5 (0 соб.); lead_form_start 0/5 (0 соб.)
+    form_start 0/5 (0 соб.); form_submit 0/5 (0 соб.); block_time 3/5 (4 соб.)
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 4 | 0 | 0 | 0; form_a 1 | 0 | 0 | 0; california_motorcycle_accident_lawyer_free — | 3 | 17 | 6*
+
+Без подробностей (меньше 5 сеансов): /pedestrian-accident-lawyer-california 3, /bicycle-accident-lawyer-california 2
+
+=================== СЕГМЕНТ: остальные источники
+--- остальные источники | ВСЕ СТРАНИЦЫ
+  сеансы 39, вовлечённые 11, пользователи 34, вовлечение 249 с
+  воронка, сеансы с событием / база:
+    stay_10s 9/39 (10 соб.); engaged_30s 5/39 (5 соб.); engaged_90s 0/39 (0 соб.); scroll_depth 3/24 (9 соб.)
+    block_view 21/39 (59 соб.); faq_open 0/39 (0 соб.); cta_click 2/24 (2 соб.); click_tel 0/39 (0 соб.)
+    form_popup_open 0/24 (0 соб.); quiz_start 1/24 (2 соб.); quiz_step 1/24 (10 соб.); quiz_complete 1/24 (2 соб.)
+    quiz_cta 0/24 (0 соб.); lead_form_start 0/24 (0 соб.); form_start 0/39 (0 соб.); form_submit 0/39 (0 соб.)
+    block_time 20/39 (109 соб.)
+  прокрутка, сеансы по порогам: 25% 3, 50% 3, 75% 3
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 14 | 5 | 105 | 8; form_a 7 | 3 | 23 | 3; ai_hero 4 | 6 | 57 | 14; faq 4 | 2 | 11 | 3
+    how 3 | 1 | 4 | 1; quiz 3 | 1 | 1 | 0; footer 2 | 3 | 16 | 8; crash_scenarios 2 | 1 | 9 | 4
+    injuries 2 | 1 | 1 | 0; insurers 2 | 1 | 2 | 1; final 1 | 2 | 4 | 4; reviews 1 | 2 | 8 | 8
+    your_crash 1 | 2 | 3 | 3; attorney 1 | 1 | 2 | 2; fee 1 | 1 | 1 | 1; situations 1 | 1 | 3 | 3
+    team 1 | 1 | 8 | 8; header — | 8 | 131 | 16*; after_a_motorcycle_crash_what — | 1 | 5 | 5*; california_motorcycle_accident_lawyer_free — | 1 | 12 | 12*
+    case_examples 0 | 1 | 1 | —; public_library 0 | 1 | 1 | —; questions_about_motorcycle_accidents_and — | 1 | 5 | 5*; tell_us_what_happened_well — | 1 | 11 | 11*
+    truck_cases 0 | 1 | 1 | —; what_happens_when_you_call 0 | 1 | 6 | —
+  Квиз: вопрос=ответ:
+    fault=other 1 с. / 2 соб.; injury_type=head 1 с. / 2 соб.; insurer_status=none 1 с. / 2 соб.; treatment_status=hospital 1 с. / 1 соб.
+    treatment_status=ongoing 1 с. / 1 соб.; work_missed=none 1 с. / 2 соб.
+  Квиз: результат:
+    serious 1 с. / 2 соб.
+  CTA по месту:
+    cases_form 1 с. / 1 соб.; how_form 1 с. / 1 соб.
+
+--- остальные источники | /california-car-accident-lawyer
+  сеансы 14, вовлечённые 3, пользователи 11, вовлечение 90 с
+  воронка, сеансы с событием / база:
+    stay_10s 3/14 (3 соб.); engaged_30s 1/14 (1 соб.); engaged_90s 0/14 (0 соб.); scroll_depth 2/14 (6 соб.)
+    block_view 10/14 (32 соб.); faq_open 0/14 (0 соб.); cta_click 1/14 (1 соб.); click_tel 0/14 (0 соб.)
+    quiz_start 0/14 (0 соб.); quiz_step 0/14 (0 соб.); quiz_complete 0/14 (0 соб.); quiz_cta 0/14 (0 соб.)
+    lead_form_start 0/14 (0 соб.); form_start 0/14 (0 соб.); form_submit 0/14 (0 соб.); block_time 7/14 (50 соб.)
+  прокрутка, сеансы по порогам: 25% 2, 50% 2, 75% 2
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    hero 10 | 5 | 105 | 10; form_a 4 | 3 | 23 | 6; how 2 | 1 | 4 | 2; insurers 2 | 1 | 2 | 1
+    final 1 | 2 | 4 | 4; footer 1 | 2 | 11 | 11; attorney 1 | 1 | 2 | 2; faq 1 | 1 | 1 | 1
+    fee 1 | 1 | 1 | 1; quiz 1 | 1 | 1 | 1; reviews 1 | 1 | 7 | 7; situations 1 | 1 | 3 | 3
+    team 1 | 1 | 8 | 8; header — | 1 | 1 | 1*
+  CTA по месту:
+    cases_form 1 с. / 1 соб.
+
+--- остальные источники | /california-car-truck-accident
+  сеансы 13, вовлечённые 5, пользователи 13, вовлечение 17 с
+  воронка, сеансы с событием / база:
+    stay_10s 3/13 (3 соб.); engaged_30s 1/13 (1 соб.); engaged_90s 0/13 (0 соб.); scroll_depth 0/0 (0 соб.)
+    block_view 7/13 (14 соб.); faq_open 0/13 (0 соб.); click_tel 0/13 (0 соб.); form_popup_open 0/0 (0 соб.)
+    form_start 0/13 (0 соб.); block_time 6/13 (35 соб.)
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    ai_hero 4 | 6 | 57 | 14; crash_scenarios 2 | 1 | 9 | 4; faq 2 | 1 | 10 | 5; injuries 2 | 1 | 1 | 0
+    your_crash 1 | 2 | 3 | 3; footer 1 | 1 | 5 | 5; case_examples 0 | 1 | 1 | —; public_library 0 | 1 | 1 | —
+    reviews 0 | 1 | 1 | —; truck_cases 0 | 1 | 1 | —
+
+--- остальные источники | /
+  сеансы 5, вовлечённые 1, пользователи 4, вовлечение 15 с
+  воронка, сеансы с событием / база:
+    stay_10s 0/5 (0 соб.); engaged_30s 0/5 (0 соб.); engaged_90s 0/5 (0 соб.); scroll_depth 0/2 (0 соб.)
+    block_time 4/5 (4 соб.)
+  блоки (увидели: сеансы с block_view | сеансы с block_time | секунд всего | секунд на увидевший сеанс):
+    header — | 4 | 18 | 4*
+
+Без подробностей (меньше 5 сеансов): /california-car-accident-settlement 4, /pedestrian-bicycle-accident-lawyer-california 2, /dog-bite 1, /motorcycle-accident-lawyer-california 1

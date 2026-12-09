@@ -1,0 +1,29 @@
+Клиент: EkspertAgro
+Сохранено: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\gads_campaigns_list.csv (25 кампаний)
+
+                             Campaign  Status    Channel_type     Bidding_strategy  Daily_budget
+                general_pmax / themes ENABLED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS         80.00
+            shop_pmax / garden_plants ENABLED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS        100.00
+               general_search / brand ENABLED          SEARCH         TARGET_SPEND        100.00
+        general_demand_gen / inmarket  PAUSED      DEMAND_GEN           TARGET_CPA        300.00
+         general_demand_gen / lal25_a  PAUSED      DEMAND_GEN           TARGET_CPA        240.00
+         general_demand_gen / lal25_b  PAUSED      DEMAND_GEN           TARGET_CPA         19.00
+         general_demand_gen / lal25_c  PAUSED      DEMAND_GEN           TARGET_CPA        130.00
+         general_demand_gen / lal25_d  PAUSED      DEMAND_GEN           TARGET_CPA         45.00
+          general_demand_gen / lal5_a  PAUSED      DEMAND_GEN           TARGET_CPA        150.00
+          general_demand_gen / themes  PAUSED      DEMAND_GEN           TARGET_CPA        150.00
+                    Performance Max-1  PAUSED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS        500.00
+                         general_pmax  PAUSED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS        292.93
+           general_pmax / competitors  PAUSED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS         80.00
+             general_pmax / in_market  PAUSED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS         80.00
+                general_pmax_rozmiary  PAUSED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS        120.00
+                            shop / pm  PAUSED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS        100.00
+                            shop_pmax  PAUSED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS         50.00
+        general / search / poliweglan  PAUSED          SEARCH           MANUAL_CPC        120.00
+general / search / rozmiary / katalog  PAUSED          SEARCH           MANUAL_CPC        150.00
+   general / search / szklarnia/tunel  PAUSED          SEARCH         TARGET_SPEND        300.00
+                        shop1 /search  PAUSED        SHOPPING         TARGET_SPEND       1000.00
+                       shop2 / search  PAUSED        SHOPPING           MANUAL_CPC       1000.00
+               shop_search / rozmiary  PAUSED        SHOPPING           MANUAL_CPC        300.00
+                            shop_tail  PAUSED        SHOPPING           MANUAL_CPC        300.00
+                          shop / pmax REMOVED PERFORMANCE_MAX MAXIMIZE_CONVERSIONS        200.00

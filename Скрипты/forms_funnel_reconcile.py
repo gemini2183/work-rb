@@ -14,6 +14,12 @@
 Часовой пояс времени `sent` в Tilda оценивается автоматически по паре Tilda↔Supabase (медиана разницы, округление до часа).
 Использование (из папки Скрипты): PYTHONUTF8=1 python forms_funnel_reconcile.py --client ProfiMet [--from 2026-10-01] [--to 2026-10-27]
 Пишет CSV построчно в `Клиенты/<Имя>/Статистика/forms_funnel_<с>_<по>.csv`.
+
+Режим `--completeness` (2026-12-03, код в `forms_completeness.py`): где данные по формам полнее. Эталон - объединение отправок
+Tilda ∪ CRM ∪ Supabase (пара один к одному по номеру И времени), GA4 по минуте с отделением дублей, полнота полей, gclid,
+история по месяцам; читает и старую раскладку строк Tilda. Вывод markdown, CSV `forms_completeness_<с>_<по>.csv` (номера замаскированы).
+    PYTHONUTF8=1 python forms_funnel_reconcile.py --client ExpertAgro --completeness --window 2026-10-17:2026-12-02 \
+        --window 2026-11-12:2026-12-02 --to 2026-12-02 --check-clicks [--tilda-sheet ID] [--compare-tilda-sheet ID]
 """
 import argparse
 import re
@@ -34,9 +40,10 @@ GA4_KEY = r"E:/PythonProjects/RedBird/google-cloud-jobs/adwhite/func/ga4_profime
 MON_CFG = "E:/PythonProjects/RedBird/monitoring scripts/monitoring/config/"
 CLIENTS = {
     "ProfiMet": dict(folder="ProfiMet", tilda="12n6ErzFGsKT5-zaUkNu7j0-UQiHIep46KL62YMZx4_Q", tab="Лист1", crm_tab="mocnaszklarnia.pl",
-                     ga4="349001266", cfg="profimet.yaml"),
-    "ExpertAgro": dict(folder="EkspertAgro", tilda="1dszemEoBXkVvjh2mHLMuEeLufROgrf8mmF5dYquXW3g", tab="Заявки", crm_tab="Ekspertagro.pl",
-                       ga4="514863743", cfg="experagro.yaml"),
+                     ga4="349001266", cfg="profimet.yaml", ads="7552781705"),
+    # Tilda ExpertAgro: живая таблица (ссылку дал пользователь 03.12). Прежняя 1dszemEo... - копия от 27.10, не пополняется
+    "ExpertAgro": dict(folder="EkspertAgro", tilda="1zXhnPGcQ77SyYknjk46Uvl9pQGRcyM7pu43lEYu-Nkw", tab="Заявки", crm_tab="Ekspertagro.pl",
+                       ga4="514863743", cfg="experagro.yaml", ads="8826134558"),
 }
 TEST_P9 = {"111111111", "123456789", "222222222", "444444444", "445454444", "123123123", "333333333", "111113691"}
 ISO = re.compile(r"\d{4}-\d\d-\d\d \d\d:\d\d:\d\d")
@@ -85,13 +92,13 @@ def load_tilda(c):
     return out.sort_values("sent").reset_index(drop=True)
 
 
-def load_supabase(c, d0, d1):
+def load_supabase(c, d0, d1, select=None):
     cfg = yaml.safe_load(open(MON_CFG + c["cfg"], encoding="utf-8"))["supabase"]
     h = {"apikey": cfg["secret_key"], "Authorization": f"Bearer {cfg['secret_key']}"}
     rows, off = [], 0
     while True:
         r = requests.get(f"{cfg['url']}/rest/v1/{cfg['table']}", headers=h, timeout=60, params={
-            "select": "id,phone,utm_source,utm_medium,utm_campaign,created_at", "order": "created_at.asc",
+            "select": select or "id,phone,utm_source,utm_medium,utm_campaign,created_at", "order": "created_at.asc",
             "created_at": f"gte.{pd.Timestamp(d0) - pd.Timedelta(days=1):%Y-%m-%d}T00:00:00", "limit": 1000, "offset": off})
         r.raise_for_status()
         b = r.json()
@@ -114,16 +121,17 @@ def load_supabase(c, d0, d1):
     return df
 
 
-def ga4_minutes(c, d0, d1):
+def ga4_minutes(c, d0, d1, dims=()):
     s = AuthorizedSession(Credentials.from_service_account_file(GA4_KEY, scopes=["https://www.googleapis.com/auth/analytics.readonly"]))
-    body = {"dateRanges": [{"startDate": d0, "endDate": d1}], "dimensions": [{"name": "dateHourMinute"}, {"name": "sessionSourceMedium"}],
+    names = ["dateHourMinute", "sessionSourceMedium", *dims]
+    body = {"dateRanges": [{"startDate": d0, "endDate": d1}], "dimensions": [{"name": n} for n in names],
             "metrics": [{"name": "eventCount"}], "limit": 100000,
             "dimensionFilter": {"filter": {"fieldName": "eventName", "stringFilter": {"value": "form_submit"}}}}
     r = s.post(f"https://analyticsdata.googleapis.com/v1beta/properties/{c['ga4']}:runReport", json=body, timeout=180)
     r.raise_for_status()
-    rows = [(x["dimensionValues"][0]["value"], x["dimensionValues"][1]["value"], int(float(x["metricValues"][0]["value"])))
+    rows = [(*[v["value"] for v in x["dimensionValues"]], int(float(x["metricValues"][0]["value"])))
             for x in r.json().get("rows", [])]
-    g = pd.DataFrame(rows, columns=["dhm", "sm", "n"])
+    g = pd.DataFrame(rows, columns=["dhm", "sm", *dims, "n"])
     g = g[~g["sm"].str.contains("test|tagassistant", case=False)]
     g["w"] = pd.to_datetime(g["dhm"], format="%Y%m%d%H%M").dt.tz_localize(W, ambiguous="NaT", nonexistent="shift_forward")
     ev = g.loc[g.index.repeat(g["n"])].reset_index(drop=True)
@@ -135,11 +143,32 @@ def ga4_minutes(c, d0, d1):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--client", required=True, choices=list(CLIENTS))
-    ap.add_argument("--from", dest="d0", default=date.today().replace(day=1).isoformat())
-    ap.add_argument("--to", dest="d1", default=date.today().isoformat())
-    ap.add_argument("--tol-min", type=float, default=3, help="допуск сопоставления с GA4, минут")
+    ap.add_argument("--from", dest="d0", help="начало периода (по умолчанию 1-е число месяца)")
+    ap.add_argument("--to", dest="d1", help="конец периода (по умолчанию сегодня; с --completeness - вчера)")
+    ap.add_argument("--tol-min", type=float, default=3, help="допуск сопоставления с GA4 и строк без телефона, минут")
+    g = ap.add_argument_group("режим --completeness (полнота данных по формам; только чтение)")
+    g.add_argument("--completeness", action="store_true", help="объединение Tilda/CRM/Supabase, GA4, полнота полей, история по месяцам")
+    g.add_argument("--window", action="append", metavar="С:ПО", help="окно сравнения ГГГГ-ММ-ДД:ГГГГ-ММ-ДД, можно несколько (иначе --from/--to)")
+    g.add_argument("--history-from", default="2025-01-01", help="с какой даты читать источники (2025-01-01)")
+    g.add_argument("--pair-min", type=float, default=3, help="допуск пары по номеру между источниками, минут (3)")
+    g.add_argument("--tilda-sheet", help="id таблицы Tilda вместо записанной в CLIENTS")
+    g.add_argument("--tilda-tab", help="лист таблицы Tilda")
+    g.add_argument("--tilda-offset", type=int, help="пояс `sent` Tilda, часов от UTC (по умолчанию оценивается по парам номера)")
+    g.add_argument("--compare-tilda-sheet", help="id второй выгрузки Tilda: сравнить строки по requestid")
+    g.add_argument("--crm-sheet", help="id таблицы CRM клиента")
+    g.add_argument("--crm-tab", help="лист CRM")
+    g.add_argument("--ga4-per-submit", type=int, help="событий GA4 на одну отправку (по умолчанию мода группы по месяцам)")
+    g.add_argument("--check-clicks", action="store_true", help="проверить gclid по click_view Google Ads (только чтение, до 90 дней)")
+    g.add_argument("--customer-id", help="аккаунт Google Ads для --check-clicks (по умолчанию из CLIENTS)")
+    g.add_argument("--no-csv", action="store_true", help="не писать CSV")
+    g.add_argument("--csv-suffix", default="", help="добавка к имени CSV")
     a = ap.parse_args()
     c = CLIENTS[a.client]
+    if a.completeness:
+        import forms_completeness
+        return forms_completeness.run(a, c)
+    a.d0 = a.d0 or date.today().replace(day=1).isoformat()
+    a.d1 = a.d1 or date.today().isoformat()
 
     t = load_tilda(c)
     sb = load_supabase(c, a.d0, a.d1)

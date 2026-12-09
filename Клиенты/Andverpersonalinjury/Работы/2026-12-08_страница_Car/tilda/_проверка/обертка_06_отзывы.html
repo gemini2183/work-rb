@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка блоков Tilda (обёртка, не часть поставки)</title>
+<link rel="stylesheet" href="tilda_css/tilda-grid-3.0.min.css"><link rel="stylesheet" href="tilda_css/tilda-forms-1.0.min.css"><link rel="stylesheet" href="tilda_css/blocks_page.css">
+<style>
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 800;src:url(montserrat_test.woff2) format('woff2')}
+html,body{margin:0;padding:0;font-family:Arial,sans-serif}
+.mock{display:flex;align-items:center;justify-content:center;color:#555;background:#e8e8e8;font-size:13px}
+.popup{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:9999999}
+.popup.on{display:flex}
+.popup .box{background:#fff;padding:24px;border-radius:8px;width:320px}
+</style></head><body>
+<div id="recmock15" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 06_отзывы.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-eyebrow{margin:0 0 8px;font-size:12px;font-weight:800;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-cream{background:var(--lv-cream)}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-score{display:flex;align-items:center;gap:14px;margin:0 0 20px}
+.lv-root .lv-score b{font-size:46px;line-height:1;font-weight:800}
+.lv-root .lv-stars{color:var(--lv-gold-mid);font-size:17px;letter-spacing:2px}
+.lv-root .lv-score p{margin-top:4px;font-size:14px;color:var(--lv-muted)}
+.lv-root .lv-reviews{display:grid;gap:12px}
+.lv-root .lv-review{padding:20px 18px;border-radius:14px;background:#fff;border:1px solid var(--lv-line);box-shadow:0 5px 22px rgba(69,50,22,.04)}
+.lv-root .lv-review p{margin:12px 0 16px;font-size:15px;font-weight:600;line-height:1.6}
+.lv-root .lv-review footer{font-size:13px;line-height:1.5;color:var(--lv-muted2);font-weight:600}
+.lv-root .lv-all-reviews{margin-top:8px;font-size:14.5px;font-weight:700}
+.lv-root .lv-all-reviews a{display:inline-block;padding:10px 0}
+.lv-root .lv-reviews-cta{display:grid;margin-top:18px}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+  .lv-root .lv-reviews{grid-template-columns:repeat(3,1fr)}
+  .lv-root .lv-reviews-cta{justify-content:start}
+}
+
+</style>
+<div class="lv-root" id="lv-b06">
+<section class="lv-sec lv-sec-cream" id="lv-reviews"><div class="lv-in">
+<p class="lv-eyebrow">Client reviews</p>
+<h2>What people say after working with Landver Law</h2>
+<div class="lv-score"><b>4.8</b><div><div class="lv-stars">★★★★★</div><p>out of 5 · 45 Google reviews</p></div></div>
+<div class="lv-reviews"><figure class="lv-review"><div class="lv-stars">★★★★★</div><p>“They walked me through every step of my case and took care of virtually everything, which made my life easier. Everyone on the team was so helpful and knowledgeable, always available when I needed help with any question I may have had.”</p><footer><a href="https://www.google.com/maps/contrib/106434070416505315970/reviews" target="_blank" rel="noopener nofollow">Francis Padilla</a> · Google Review · September 2025</footer></figure><figure class="lv-review"><div class="lv-stars">★★★★★</div><p>“The attorney treated my case with great seriousness from the start. They were very clear in communication, answered all my questions, and fought relentlessly for me.”</p><footer><a href="https://www.google.com/maps/contrib/106611924844132641706/reviews" target="_blank" rel="noopener nofollow">Elsy Castellanos</a> · Google Review · October 2025</footer></figure><figure class="lv-review"><div class="lv-stars">★★★★★</div><p>“Landver Law Personnel, and especially Alina Landver came to my, and my family rescue several times in the past 10 years. No matter if the case is big or small, we always felt we are treated with the best advise. Always ready to listen and act on our behalf.”</p><footer><a href="https://www.google.com/maps/contrib/100250608118481741255/reviews" target="_blank" rel="noopener nofollow">Nureet Cohen</a> · Google Review · August 2025</footer></figure></div>
+<p class="lv-all-reviews"><a href="https://maps.google.com/?cid=14462387040831338871" target="_blank" rel="noopener nofollow">Read all reviews on Google</a></p>
+
+<div class="lv-reviews-cta"><a class="lv-btn lv-btn-primary" href="#accident-case-review" data-ldv-cta="reviews_form">Get my free case review</a></div>
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b06"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+  bindPopupLinks(root, null);
+
+})();
+</script>
+</div>
+<div class="mock" id="mock-final" style="height:300px">(блок 8: нынешняя финальная форма, заглушка)</div>
+<div class="mock" id="mock-footer" style="height:260px;background:#302d28;color:#bbb">(подвал страницы: заглушка)</div>
+<div class="popup" id="popup" data-tooltip-hook="#accident-case-review"><div class="box"><b>Prefer we call you? Leave your number.</b><br><br>
+<input name="name" placeholder="Your name"><br><br><input name="phone" placeholder="Phone"><input type="hidden" name="situation" value="" id="sit-field"><br><br><a href="#" id="pop-close">закрыть</a></div></div>
+<script>
+document.addEventListener('click',function(e){var pu=document.getElementById('popup'); if(!pu) return; var a=e.target.closest&&e.target.closest('a[href="#accident-case-review"]'); if(a){e.preventDefault();pu.classList.add('on');}
+ if(e.target.id==='pop-close'){e.preventDefault();pu.classList.remove('on');}});
+</script>
+</body></html>

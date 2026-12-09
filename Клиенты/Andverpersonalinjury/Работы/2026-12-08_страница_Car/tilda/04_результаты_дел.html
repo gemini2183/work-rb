@@ -1,0 +1,44 @@
+<!-- Блок Tilda "HTML-код" (T123). Файл: 04_результаты_дел.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-cream{background:var(--lv-cream)}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-fine{margin-top:14px;font-size:12.5px;line-height:1.6;color:var(--lv-muted2)}
+.lv-root .lv-cases{display:grid;gap:12px}
+.lv-root .lv-case{padding:20px;border-radius:14px;background:#fff;border:1px solid var(--lv-line);border-top:4px solid var(--lv-gold-light)}
+.lv-root .lv-case h3{margin:0 0 8px;font-size:15px;line-height:1.35;font-weight:800}
+.lv-root .lv-case h3 b{display:block;font-size:32px;line-height:1.15;color:var(--lv-gold);letter-spacing:-.02em}
+.lv-root .lv-case h3 .lv-dot{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.lv-root .lv-case p{font-size:14px;line-height:1.6;color:var(--lv-muted)}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+  .lv-root .lv-cases{grid-template-columns:repeat(3,1fr)}
+}
+
+</style>
+<div class="lv-root" id="lv-b04">
+<section class="lv-sec lv-sec-cream" id="lv-results"><div class="lv-in">
+<h2>Case results</h2>
+<div class="lv-cases"><article class="lv-case"><h3><b>$38.5M</b><span class="lv-dot"> · </span><span>Motor vehicle accident</span></h3><p>A highway rear-end collision caused severe spinal injuries and a prolonged recovery. The firm built a comprehensive evidentiary record and secured a top verdict.</p></article><article class="lv-case"><h3><b>$35.2M</b><span class="lv-dot"> · </span><span>Truck accident</span></h3><p>One of the firm's most contested cases. The result was a top verdict for the client.</p></article><article class="lv-case"><h3><b>$18.5M</b><span class="lv-dot"> · </span><span>Motorcycle accident</span></h3><p>A driver's failure to yield resulted in severe fractures and an extensive recovery.</p></article></div><p class="lv-fine">Past results do not guarantee a similar outcome.</p>
+
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b04"); if(!root) return;
+
+})();
+</script>

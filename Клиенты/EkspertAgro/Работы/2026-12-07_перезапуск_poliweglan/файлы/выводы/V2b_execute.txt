@@ -1,0 +1,48 @@
+Кампания: 23337339547 «general / search / poliweglan» (PAUSED); тип CALLOUT
+
+БЫЛО: привязок CALLOUT у кампании: 9
+  315426059831 [ENABLED] Trwałość 15+ lat 
+  315426059834 [ENABLED] Ochrona przed UV 
+  315426059840 [ENABLED] Wytrzymuje grad i śnieg 
+  446566233575 [ENABLED] Instrukcja po polsku 
+  446566234598 [ENABLED] Doskonała termoizolacja 
+  446668707703 [ENABLED] Rabat na 2 szklarnie 
+  446739854097 [ENABLED] Darmowa dostawa w 3–7 dni 
+  446739860739 [ENABLED] Bez przedpłaty 
+  446739882474 [ENABLED] Bezpłatna konsultacja 
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_campaign_asset_link_23337339547_CALLOUT_20261207_121401.csv
+
+ПЛАН: привязать 5 (ассеты существуют, не создаются):
+  442204659379 [CALLOUT] 4 prezenty gratis: НЕ привязан -> привязан
+  429850194446 [CALLOUT] Producent od 2008 roku: НЕ привязан -> привязан
+  429850187288 [CALLOUT] Płatność przy odbiorze: НЕ привязан -> привязан
+  430036308144 [CALLOUT] Poliwęglan 4 i 6 mm: НЕ привязан -> привязан
+  429951863842 [CALLOUT] Faktura VAT: НЕ привязан -> привязан
+
+ПРЕДУПРЕЖДЕНИЕ: эти ассеты привязаны ещё и в других местах (их привязки скрипт не трогает):
+  ассет 429850187288: кампания 24353873699 «general / search / rozmiary / katalog»
+  ассет 429850194446: кампания 24353873699 «general / search / rozmiary / katalog»
+  ассет 429951863842: кампания 24353873699 «general / search / rozmiary / katalog»
+  ассет 430036308144: кампания 24353873699 «general / search / rozmiary / katalog»
+  ассет 442204659379: кампания 24479597485 «general_pmax / in_market»
+  ассет 442204659379: кампания 24544208764 «general_pmax / competitors»
+  ассет 442204659379: кампания 24610529446 «general_pmax / themes»
+
+Операций: 5
+
+СТАЛО (чтение обратно): привязок CALLOUT: 14
+  315426059831 [ENABLED] Trwałość 15+ lat 
+  315426059834 [ENABLED] Ochrona przed UV 
+  315426059840 [ENABLED] Wytrzymuje grad i śnieg 
+  429850187288 [ENABLED] Płatność przy odbiorze 
+  429850194446 [ENABLED] Producent od 2008 roku 
+  429951863842 [ENABLED] Faktura VAT 
+  430036308144 [ENABLED] Poliwęglan 4 i 6 mm 
+  442204659379 [ENABLED] 4 prezenty gratis 
+  446566233575 [ENABLED] Instrukcja po polsku 
+  446566234598 [ENABLED] Doskonała termoizolacja 
+  446668707703 [ENABLED] Rabat na 2 szklarnie 
+  446739854097 [ENABLED] Darmowa dostawa w 3–7 dni 
+  446739860739 [ENABLED] Bez przedpłaty 
+  446739882474 [ENABLED] Bezpłatna konsultacja 
+Результат совпадает с планом.

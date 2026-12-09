@@ -1,0 +1,126 @@
+GA4 549802233 | 2026-10-15 → 2026-12-07 | страны: только ['United States'], исключены ['Spain']; города исключены: —
+Снято 2026-12-08 15:39 (локальное время машины). Только чтение.
+Подробности (блоки, секунды, FAQ, квиз, CTA, телефон): D:\GitHub\work-rb\Клиенты\Andverpersonalinjury\Работы\2026-12-08_поведение_за_всё_время\10_поведение_детали.txt
+Тестовые utm (кампания и источник): claude_ | envybox_ | widget_ | ^test (как в dashboard).
+Разрез страницы: pagePath (страница, где произошло событие; сеанс с двумя страницами есть в обеих строках)
+Число в колонке события = СЕАНСЫ с событием. «n/база» = событие впервые пришло позже начала периода, база = сеансы строки с этой даты (разд. «Даты измерения»). «—» = с этой страницы событие не приходило ни от кого.
+
+== 0. Что вошло и что отброшено
+Страны ресурса ДО фильтров (сеансы): Spain 358, United States 249, (not set) 84, Albania 23, India 20, Ukraine 18, United Arab Emirates 15, Armenia 11; ещё 11 стран
+Отброшено как тесты (после фильтра стран): 0 сеансов
+В выборке сеансов с неподставленным шаблоном «{...}» в кампании: 0
+Сегмент «google / cpc»: 122 сеансов. Источник / кампания: google / cpc · search / car+truck injuries / s / lp - tilda 75; google / cpc · search / car accident / la+bh / lp - tilda 26; google / cpc · 24331208797_search 8; google / cpc · search / car accident / es ca / lp - tilda 7; google / cpc · (not set) 3; google / cpc · 24460857016_search 2; google / cpc · search / dog bite 1
+    города (топ-6): Los Angeles 47, New York 7, Beverly Hills 6, Chicago 4, Victorville 4, Perris 3; всего городов 53
+Сегмент «chatgpt.com / cpc»: 88 сеансов. Источник / кампания: chatgpt.com / cpc · topics_tilda 55; chatgpt.com / cpc · cartruck_tilda 33
+    города (топ-6): Los Angeles 15, (not set) 5, San Jose 4, Ceres 3, Anza 2, Colusa 2; всего городов 66
+Сегмент «остальные источники»: 39 сеансов. Источник / кампания: (direct) / (none) · (direct) 24; google / organic · (organic) 6; (data not available) · (cross-network) 5; chatgpt.com / ai-assistant · (ai-assistant) 4
+    города (топ-6): New York 10, Los Angeles 7, (not set) 5, Chicago 2, Ashburn 1, Bloomfield 1; всего городов 20
+Все источники после фильтров: 249 сеансов.
+
+== 1. Сводка «сегмент × страница»
+| сегмент | страница | сеансы | вовлеч. | с вовлеч./сеанс | 10с | 30с | 90с | ск25 | ск50 | ск75 | FAQ | квиз старт | квиз финиш | квиз CTA | CTA | lead_form_start | form_start | form_submit | tel | callback |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| google / cpc | ВСЕ СТРАНИЦЫ | 122 | 64 | 56 | 53 | 27 | 7 | 42/98 | 32/98 | 26/98 | 3 | 5/98 | 3/98 | 0/98 | 3/98 | 1/98 | 0 | 0 | 1 | — |
+| google / cpc | /california-car-truck-accident | 45 | 23 | 14 | 15 | 6 | 0 | 9/24 | 4/24 | 3/24 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| google / cpc | /california-car-accident-lawyer | 43 | 24 | 49 | 21 | 10 | 3 | 21 | 17 | 15 | 1 | 2 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | — |
+| google / cpc | /abogado-accidentes-auto-lawyer-california | 9 | 3 | 9 | 2 | 1 | 0 | 2 | 2 | 1 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| google / cpc | /motorcycle-accident-lawyer-california | 8 | 4 | 49 | 4 | 3 | 1 | 3 | 3 | 3 | — | — | — | — | 1 | 0 | 0 | 0 | 1 | — |
+| google / cpc | /california-car-accident-settlement | 7 | 5 | 22 | 5 | 3 | 0 | 3 | 3 | 2 | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | — | — |
+| google / cpc | /pedestrian-bicycle-accident-lawyer-california | 6 | 5 | 368 | 5 | 3 | 2 | 3 | 2 | 2 | 1 | — | — | — | 0 | 0 | 0 | 0 | — | — |
+| google / cpc | / | 2 | 0 | 4 | 0 | 0 | 0 | 0/0 | 0/0 | 0/0 | — | — | — | — | — | — | — | — | — | — |
+| google / cpc | /brain-injury-lawyer-california | 1 | 1 | 1304 | 1 | 1 | 1 | 1 | 1 | 0 | — | — | — | — | 1 | — | — | — | 0 | — |
+| google / cpc | /dog-bite | 1 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| google / cpc | /wrongful-death-lawyer-california | 1 | 0 | 2 | 0 | 0 | — | 0 | 0 | 0 | — | — | — | — | — | 1 | — | — | — | — |
+| chatgpt.com / cpc | ВСЕ СТРАНИЦЫ | 88 | 16 | 4 | 8 | 2 | 1 | 3/81 | 2/81 | 1/81 | 0 | 0/81 | 0/81 | 0/81 | 1/81 | 1/81 | 1 | 0 | 0 | — |
+| chatgpt.com / cpc | /california-car-truck-accident | 33 | 3 | 2 | 2 | 0 | 0 | 0/26 | 0/26 | 0/26 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| chatgpt.com / cpc | /uber-lyft-accident-lawyer-california | 25 | 5 | 7 | 4 | 1 | 1 | 3 | 2 | 1 | — | — | — | — | 1 | 1 | 1 | — | — | — |
+| chatgpt.com / cpc | /pedestrian-bicycle-accident-lawyer-california | 11 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | 0 | 0 | 0 | 0 | — | — |
+| chatgpt.com / cpc | /abogado-accidentes-auto-lawyer-california | 9 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| chatgpt.com / cpc | /motorcycle-accident-lawyer-california | 5 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| chatgpt.com / cpc | /pedestrian-accident-lawyer-california | 3 | 0 | 0 | 0 | 0 | — | 0 | 0 | 0 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| chatgpt.com / cpc | /bicycle-accident-lawyer-california | 2 | 1 | 28 | 1 | 1 | — | 0 | 0 | 0 | — | — | — | — | — | — | — | — | — | — |
+| остальные источники | ВСЕ СТРАНИЦЫ | 39 | 11 | 6 | 9 | 5 | 0 | 3/24 | 3/24 | 3/24 | 0 | 1/24 | 1/24 | 0/24 | 2/24 | 0/24 | 0 | 0 | 0 | — |
+| остальные источники | /california-car-accident-lawyer | 14 | 3 | 6 | 3 | 1 | 0 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | — |
+| остальные источники | /california-car-truck-accident | 13 | 5 | 1 | 3 | 1 | 0 | 0/0 | 0/0 | 0/0 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| остальные источники | / | 5 | 1 | 3 | 0 | 0 | 0 | 0/2 | 0/2 | 0/2 | — | — | — | — | — | — | — | — | — | — |
+| остальные источники | /california-car-accident-settlement | 4 | 2 | 18 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | — | — |
+| остальные источники | /pedestrian-bicycle-accident-lawyer-california | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | 0 | 0 | 0 | 0 | — | — |
+| остальные источники | /dog-bite | 1 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| остальные источники | /motorcycle-accident-lawyer-california | 1 | 1 | 54 | 1 | 1 | 0 | 1 | 1 | 1 | — | — | — | — | 1 | 0 | 0 | 0 | 0 | — |
+
+== 2. Сводка «сегмент × устройство» (все страницы)
+| сегмент | устройство | сеансы | вовлеч. | с вовлеч./сеанс | 10с | 30с | 90с | ск25 | ск50 | ск75 | FAQ | квиз старт | квиз финиш | квиз CTA | CTA | lead_form_start | form_start | form_submit | tel | callback |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| google / cpc | desktop | 72 | 43 | 89 | 36 | 19 | 7 | 35/64 | 27/64 | 24/64 | 2 | 3/64 | 1/64 | 0/64 | 3/64 | 0/64 | 0 | 0 | 1 | — |
+| google / cpc | mobile | 51 | 23 | 9 | 17 | 8 | 0 | 7/35 | 5/35 | 2/35 | 1 | 2/35 | 2/35 | 0/35 | 0/35 | 1/35 | 0 | 0 | 0 | — |
+| google / cpc | tablet | 1 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| chatgpt.com / cpc | mobile | 85 | 16 | 4 | 8 | 2 | 1 | 3/80 | 2/80 | 1/80 | 0 | 0/80 | 0/80 | 0/80 | 1/80 | 1/80 | 1 | 0 | 0 | — |
+| chatgpt.com / cpc | desktop | 3 | 0 | 0 | 0 | 0 | 0 | 0/1 | 0/1 | 0/1 | 0 | 0/1 | 0/1 | 0/1 | 0/1 | 0/1 | 0 | 0 | 0 | — |
+| остальные источники | desktop | 23 | 8 | 7 | 5 | 4 | 0 | 2/15 | 2/15 | 2/15 | 0 | 0/15 | 0/15 | 0/15 | 2/15 | 0/15 | 0 | 0 | 0 | — |
+| остальные источники | mobile | 17 | 4 | 5 | 4 | 1 | 0 | 1/10 | 1/10 | 1/10 | 0 | 1/10 | 1/10 | 0/10 | 0/10 | 0/10 | 0 | 0 | 0 | — |
+
+== 3. «Сегмент × страница × устройство» (страницы с 5+ сеансами в сегменте)
+| сегмент | страница | устройство | сеансы | вовлеч. | с вовлеч./сеанс | 10с | 30с | 90с | ск25 | ск50 | ск75 | FAQ | квиз старт | квиз финиш | квиз CTA | CTA | lead_form_start | form_start | form_submit | tel | callback |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| google / cpc | /california-car-truck-accident | mobile | 24 | 11 | 9 | 8 | 3 | 0 | 0/10 | 0/10 | 0/10 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| google / cpc | /california-car-truck-accident | desktop | 22 | 13 | 18 | 7 | 3 | 0 | 9/15 | 4/15 | 3/15 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| google / cpc | /california-car-accident-lawyer | desktop | 36 | 20 | 58 | 19 | 9 | 3 | 19 | 16 | 15 | 1 | 2 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | — |
+| google / cpc | /california-car-accident-lawyer | mobile | 8 | 5 | 6 | 2 | 1 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| google / cpc | /abogado-accidentes-auto-lawyer-california | mobile | 6 | 2 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| google / cpc | /abogado-accidentes-auto-lawyer-california | desktop | 3 | 1 | 24 | 1 | 1 | 0 | 1 | 1 | 1 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| google / cpc | /motorcycle-accident-lawyer-california | desktop | 5 | 4 | 77 | 4 | 3 | 1 | 3 | 3 | 3 | — | — | — | — | 1 | 0 | 0 | 0 | 1 | — |
+| google / cpc | /motorcycle-accident-lawyer-california | mobile | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| google / cpc | /california-car-accident-settlement | mobile | 6 | 4 | 24 | 4 | 3 | 0 | 3 | 3 | 2 | 1 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | — | — |
+| google / cpc | /california-car-accident-settlement | desktop | 1 | 1 | 9 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | — | — |
+| google / cpc | /pedestrian-bicycle-accident-lawyer-california | desktop | 3 | 3 | 724 | 3 | 2 | 2 | 2 | 2 | 2 | 1 | — | — | — | 0 | 0 | 0 | 0 | — | — |
+| google / cpc | /pedestrian-bicycle-accident-lawyer-california | mobile | 2 | 2 | 18 | 2 | 1 | 0 | 1 | 0 | 0 | 0 | — | — | — | 0 | 0 | 0 | 0 | — | — |
+| google / cpc | /pedestrian-bicycle-accident-lawyer-california | tablet | 1 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | 0 | 0 | 0 | 0 | — | — |
+| chatgpt.com / cpc | /california-car-truck-accident | mobile | 30 | 3 | 2 | 2 | 0 | 0 | 0/25 | 0/25 | 0/25 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| chatgpt.com / cpc | /california-car-truck-accident | desktop | 3 | 0 | 0 | 0 | 0 | 0 | 0/1 | 0/1 | 0/1 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| chatgpt.com / cpc | /uber-lyft-accident-lawyer-california | mobile | 25 | 5 | 7 | 4 | 1 | 1 | 3 | 2 | 1 | — | — | — | — | 1 | 1 | 1 | — | — | — |
+| chatgpt.com / cpc | /pedestrian-bicycle-accident-lawyer-california | mobile | 11 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | 0 | 0 | 0 | 0 | — | — |
+| chatgpt.com / cpc | /abogado-accidentes-auto-lawyer-california | mobile | 9 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| chatgpt.com / cpc | /motorcycle-accident-lawyer-california | mobile | 5 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | 0 | 0 | 0 | 0 | 0 | — |
+| остальные источники | /california-car-accident-lawyer | desktop | 10 | 2 | 8 | 2 | 1 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | — |
+| остальные источники | /california-car-accident-lawyer | mobile | 4 | 1 | 2 | 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| остальные источники | /california-car-truck-accident | desktop | 8 | 4 | 1 | 2 | 1 | 0 | 0/0 | 0/0 | 0/0 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| остальные источники | /california-car-truck-accident | mobile | 5 | 1 | 1 | 1 | 0 | 0 | 0/0 | 0/0 | 0/0 | 0 | — | — | — | — | — | 0 | — | 0 | — |
+| остальные источники | / | mobile | 3 | 1 | 2 | 0 | 0 | 0 | 0/0 | 0/0 | 0/0 | — | — | — | — | — | — | — | — | — | — |
+| остальные источники | / | desktop | 2 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — | — | — | — |
+
+== 4. Даты измерения (ВЕСЬ трафик ресурса, включая тесты): первая–последняя дата, дд.мм
+Первая дата = самое раннее из первого пришедшего события (вся история) и заданного --event-start; без него это не дата публикации тега. «0» раньше первой даты не означает «не дошли».
+Таблица по страницам — только внутри периода отчёта. Заданные даты (--event-start): stay_10s 15.10; engaged_30s 15.10; engaged_90s 15.10; block_view 15.10; block_time 15.10; faq_open 15.10; email_click 15.10; scroll_depth 24.10; cta_click 24.10; form_popup_open 24.10; lead_form_start 24.10; quiz_start 24.10; quiz_step 24.10; quiz_complete 24.10; quiz_cta 24.10; quiz_restart 24.10; callback_request 27.10
+Весь ресурс: stay_10s 15.10–07.12; engaged_30s 15.10–05.12; engaged_90s 15.10–25.11; scroll_depth 24.10–07.12; block_view 15.10–07.12; faq_open 15.10–24.11; cta_click 24.10–05.12; click_tel 14.08–05.12; form_popup_open 24.10–29.11; quiz_start 24.10–19.11; quiz_step 24.10–19.11; quiz_complete 24.10–18.11; quiz_cta 24.10–26.10; lead_form_start 24.10–01.12; form_start 13.08–01.12; form_submit 13.08–01.12; block_time 15.10–07.12
+Не приходили за период ни разу: email_click, quiz_restart, callback_request
+| страница | любое событие | block_view | block_time | stay_10s | scroll_depth | faq_open | cta_click | quiz_start | lead_form_start | form_submit | click_tel | callback_request |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| /california-car-truck-accident | 15.10–07.12 | 15.10–07.12 | 15.10–07.12 | 15.10–07.12 | 25.10–07.12 | 15.10–15.10 | — | — | — | — | 15.10–15.10 | — |
+| /california-car-accident-lawyer | 24.10–05.12 | 24.10–05.12 | 24.10–05.12 | 24.10–04.12 | 24.10–05.12 | 24.11–24.11 | 24.10–20.11 | 26.10–19.11 | 24.10–11.11 | 10.11–10.11 | 24.10–24.10 | — |
+| /abogado-accidentes-auto-lawyer-california | 10.11–02.12 | 10.11–02.12 | 10.11–02.12 | 10.11–01.12 | 10.11–21.11 | — | 10.11–11.11 | — | 10.11–01.12 | 10.11–01.12 | 10.11–10.11 | — |
+| /motorcycle-accident-lawyer-california | 29.10–07.12 | 29.10–07.12 | 29.10–05.12 | 10.11–05.12 | 10.11–05.12 | — | 10.11–05.12 | — | 12.11–12.11 | 12.11–12.11 | 10.11–05.12 | — |
+| /california-car-accident-settlement | 26.10–06.11 | 26.10–06.11 | 26.10–05.11 | 26.10–04.11 | 26.10–05.11 | 28.10–04.11 | 26.10–26.10 | 26.10–30.10 | 26.10–26.10 | 26.10–26.10 | — | — |
+| /pedestrian-bicycle-accident-lawyer-california | 10.11–05.12 | 10.11–04.12 | 10.11–04.12 | 10.11–04.12 | 10.11–01.12 | 20.11–20.11 | 10.11–12.11 | — | 11.11–01.12 | 10.11–01.12 | — | — |
+| / | 15.10–01.12 | — | 15.10–01.12 | 21.10–11.11 | 26.10–11.11 | — | — | — | — | — | — | — |
+| /brain-injury-lawyer-california | 28.10–13.11 | 28.10–13.11 | 28.10–05.11 | 28.10–05.11 | 28.10–13.11 | — | 28.10–05.11 | — | — | — | 28.10–28.10 | — |
+| /dog-bite | 18.10–22.11 | — | 21.10–23.10 | 21.10–23.10 | — | — | — | — | — | — | — | — |
+| /wrongful-death-lawyer-california | 28.10–06.11 | 28.10–06.11 | 28.10–29.10 | 28.10–29.10 | 28.10–28.10 | — | — | — | 29.10–29.10 | — | — | — |
+| /uber-lyft-accident-lawyer-california | 28.10–28.11 | 28.10–27.11 | 28.10–27.11 | 28.10–27.11 | 10.11–27.11 | — | 21.11–21.11 | — | 21.11–21.11 | — | — | — |
+| /pedestrian-accident-lawyer-california | 29.10–14.11 | 29.10–13.11 | 29.10–13.11 | 29.10–13.11 | 29.10–13.11 | — | 29.10–29.10 | — | 29.10–29.10 | 29.10–29.10 | 29.10–29.10 | — |
+| /bicycle-accident-lawyer-california | 29.10–13.11 | 29.10–13.11 | 29.10–05.11 | 29.10–05.11 | 10.11–13.11 | — | — | — | — | — | — | — |
+
+== 5. Действия по датам (после фильтров): quiz_cta, lead_form_start, form_submit, click_tel, callback_request
+| дата | событие | источник / канал | страница | устройство | город | событий |
+|---|---|---|---|---|---|---|
+| 29.10 | lead_form_start | google / cpc | /wrongful-death-lawyer-california | mobile | (not set) | 1 |
+| 21.11 | lead_form_start | chatgpt.com / cpc | /uber-lyft-accident-lawyer-california | mobile | Berkeley | 1 |
+| 05.12 | click_tel | google / cpc | /motorcycle-accident-lawyer-california | desktop | Santa Clara | 1 |
+
+== 6. Сверки и ограничения
+Сумма сегментов 249 против всех источников 249.
+google / cpc: сеансов всего 122; сумма по устройствам 124; сумма по pagePath 123 (сеанс с несколькими страницами считается в каждой); расхождение по устройствам, причина по данным не установлена
+chatgpt.com / cpc: сеансов всего 88; сумма по устройствам 88; сумма по pagePath 88
+остальные источники: сеансов всего 39; сумма по устройствам 40; сумма по pagePath 40 (сеанс с несколькими страницами считается в каждой); расхождение по устройствам, причина по данным не установлена
+GA4 не сообщил о порогах (thresholding), строке «(other)», выборке или обрезке ни в одном запросе.
+Параметр события попадает в разрез только с даты регистрации пользовательского определения в GA4 (раньше — «(not set)»). Время вовлечения — среднее/сумма, один долгий сеанс может задавать всю цифру.
+Запросов к GA4: 110, израсходовано токенов квоты: 188.

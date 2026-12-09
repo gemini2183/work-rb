@@ -75,6 +75,46 @@ def read_links(client, ga, cid, campaign_id, fields):
     return rows
 
 
+def price_asset_op(client, resource_name, type_name, qualifier_name, language, offerings):
+    """Операция создания PRICE-ассета. offerings: словари header, description, price, currency, unit, final_url
+    (необязательно final_mobile_url). Лимиты вызывающий проверяет сам; здесь только сборка. Берёт и gads_price_asset_swap.py."""
+    E = client.enums
+    op = client.get_type("MutateOperation")
+    a = op.asset_operation.create
+    a.resource_name = resource_name
+    a.price_asset.type_ = getattr(E.PriceExtensionTypeEnum, type_name)
+    a.price_asset.price_qualifier = getattr(E.PriceExtensionPriceQualifierEnum, qualifier_name)
+    a.price_asset.language_code = language
+    for item in offerings:
+        o = a.price_asset.price_offerings.add()
+        o.header = item["header"]
+        o.description = item["description"]
+        o.price.amount_micros = int(round(item["price"] * 1_000_000))
+        o.price.currency_code = item["currency"]
+        o.unit = getattr(E.PriceExtensionPriceUnitEnum, item["unit"])
+        o.final_url = item["final_url"]
+        if item.get("final_mobile_url"):
+            o.final_mobile_url = item["final_mobile_url"]
+    return op
+
+
+def unlink_op(client, link_resource_name):
+    """Снять привязку ассета к кампании (сам ассет остаётся)."""
+    op = client.get_type("MutateOperation")
+    op.campaign_asset_operation.remove = link_resource_name
+    return op
+
+
+def link_op(client, cid, campaign_id, asset_resource_name, field):
+    """Привязать ассет к кампании с типом field (имя AssetFieldType)."""
+    op = client.get_type("MutateOperation")
+    ca = op.campaign_asset_operation.create
+    ca.campaign = f"customers/{cid}/campaigns/{campaign_id}"
+    ca.asset = asset_resource_name
+    ca.field_type = getattr(client.enums.AssetFieldTypeEnum, field)
+    return op
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--customer-id", required=True)
@@ -88,7 +128,6 @@ def main():
     cid = args.customer_id.replace("-", "").strip()
     client = GoogleAdsClient.load_from_storage(GOOGLE_ADS_YAML)
     ga = client.get_service("GoogleAdsService")
-    E = client.enums
 
     std = {}
     for r in read_links(client, ga, cid, SOURCE_CAMPAIGN, [f for f in FIELDS["SEARCH"] if f != "PRICE"]):
@@ -108,23 +147,13 @@ def main():
     price_rn = f"customers/{cid}/assets/-900"
     if args.price_asset_id:
         price_rn = f"customers/{cid}/assets/{args.price_asset_id}"
-    op = client.get_type("MutateOperation")
-    a = op.asset_operation.create
-    a.resource_name = price_rn
-    a.price_asset.type_ = E.PriceExtensionTypeEnum.PRODUCT_TIERS
-    a.price_asset.price_qualifier = E.PriceExtensionPriceQualifierEnum.FROM
-    a.price_asset.language_code = "pl"
+    offerings = []
     for header, desc, price, anchor in PRICE_OFFERINGS:
         assert len(header) <= 25 and len(desc) <= 25, (header, len(header), desc, len(desc))
-        o = a.price_asset.price_offerings.add()
-        o.header = header
-        o.description = desc
-        o.price.amount_micros = price * 1_000_000
-        o.price.currency_code = "PLN"
-        o.unit = E.PriceExtensionPriceUnitEnum.UNSPECIFIED
-        o.final_url = BASE + anchor
+        offerings.append({"header": header, "description": desc, "price": price, "currency": "PLN",
+                          "unit": "UNSPECIFIED", "final_url": BASE + anchor})
     if not args.price_asset_id:
-        ops.append(op)
+        ops.append(price_asset_op(client, price_rn, "PRODUCT_TIERS", "FROM", "pl", offerings))
 
     snapshot = []
     summary = []
@@ -142,17 +171,10 @@ def main():
             for aid in sorted(std[field] - have):
                 add.append((field, f"customers/{cid}/assets/{aid}"))
         for r in remove:
-            op = client.get_type("MutateOperation")
-            op.campaign_asset_operation.remove = r["link"]
-            ops.append(op)
+            ops.append(unlink_op(client, r["link"]))
             snapshot.append({**r, "campaign": name})
         for field, rn in add:
-            op = client.get_type("MutateOperation")
-            ca = op.campaign_asset_operation.create
-            ca.campaign = f"customers/{cid}/campaigns/{camp_id}"
-            ca.asset = rn
-            ca.field_type = getattr(E.AssetFieldTypeEnum, field)
-            ops.append(op)
+            ops.append(link_op(client, cid, camp_id, rn, field))
         summary.append((name, len(remove), len(add)))
 
     print("\nПлан (снять привязок / подключить):")

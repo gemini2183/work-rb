@@ -1,0 +1,45 @@
+<!-- Блок Tilda "HTML-код" (T123). Файл: 07_faq.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root [hidden]{display:none!important}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-white{background:#fff}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-faq{border-top:1px solid var(--lv-line)}
+.lv-root details{border-bottom:1px solid var(--lv-line)}
+.lv-root summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 2px;list-style:none;cursor:pointer;font-size:16px;font-weight:800;line-height:1.4}
+.lv-root summary::-webkit-details-marker{display:none}
+.lv-root summary::after{content:"+";display:flex;align-items:center;justify-content:center;flex:0 0 30px;height:30px;border-radius:50%;background:var(--lv-cream);color:var(--lv-gold);font-size:22px;font-weight:600;line-height:1}
+.lv-root details[open] summary::after{content:"−";background:var(--lv-gold);color:#fff}
+.lv-root details div{padding:0 2px 20px}
+.lv-root details p{font-size:15px;line-height:1.7;color:var(--lv-muted)}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+}
+
+</style>
+<div class="lv-root" id="lv-b07">
+<section class="lv-sec lv-sec-white" id="lv-faq"><div class="lv-in">
+<h2>Questions about car accidents and hiring a lawyer</h2>
+<div class="lv-faq"><details><summary>What should I avoid after a car accident?</summary><div><p>Don't guess about facts you don't know, don't downplay injuries that are still being checked, and don't sign a release you don't understand. The important starting point is understanding what happened, what treatment you have had so far and what evidence may need to be preserved. You don't need documents to ask for a free case review.</p></div></details><details><summary>How long do I have to bring an injury claim in California?</summary><div><p>For many California personal-injury lawsuits, the general deadline is two years from the date of injury. But that is not a universal rule. Different facts can create different deadlines, and claims involving a California government agency can require an administrative claim much earlier. For many injury claims against a California government agency, the administrative claim deadline is generally six months from the injury. Do not use the general two-year period to assume your own deadline.</p></div></details><details><summary>What if I may have been partly responsible for the accident?</summary><div><p>Partial responsibility does not automatically mean there is no claim. California uses comparative fault. If an injured person's own negligence contributed to the harm, damages can be reduced according to that person's percentage of responsibility. Do not assume the insurance company's initial fault assessment is necessarily the final allocation of responsibility.</p></div></details><details><summary>How much does a car accident lawyer cost?</summary><div><p>The initial case review is free, and there is no fee unless we win. Landver Law handles personal-injury matters on a contingency basis, advances litigation costs and collects its legal fee when a recovery is obtained. Exact financial terms are confirmed in the written attorney-client agreement before representation begins.</p></div></details><details><summary>My medical treatment is still ongoing. Is it too early to contact a lawyer?</summary><div><p>No. You do not have to wait until treatment is finished before asking for a case review. In a serious injury case, the eventual medical outcome may still be uncertain. The important starting point is understanding what happened, what treatment has occurred so far and what evidence may need to be preserved.</p></div></details><details><summary>Do I need a lawyer after a car accident in California?</summary><div><p>If you were injured, a free case review can tell you whether a lawyer can help. You do not have to decide alone or know the legal terms. Landver Law reviews your situation at no cost, and there is no fee unless we win.</p></div></details><details><summary>What if the other driver has no insurance or drove away?</summary><div><p>That does not necessarily end a claim. Other coverage may apply, such as the uninsured motorist coverage in your own auto policy. If the driver drove away, police reports, witnesses and camera footage can sometimes help identify them. Report the crash to the police as soon as you can: policies and the law can set short deadlines.</p></div></details><details><summary>What happens to my medical bills if I hire the firm?</summary><div><p>You can ask for a free case review now, even with bills unpaid. Once a settlement is finalized or a verdict is entered, we handle lien resolution with medical providers, confirm the distribution figures and walk through the final breakdown before any funds are disbursed.</p></div></details></div>
+
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b07"); if(!root) return;
+
+})();
+</script>

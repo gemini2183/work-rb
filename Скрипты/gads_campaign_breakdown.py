@@ -10,11 +10,19 @@
 
 Разрезы (--by, через запятую; по умолчанию все, что поддерживает тип):
   day               кампания по дням + итого: расход, показы, клики, CTR, CPC, просмотры видео, конв., all_конв.; бюджет, ставки
-  hour              расход по часу суток (segments.hour)
-  dow               расход по дню недели (segments.day_of_week) и матрица день x час в CSV
-  device            по устройствам (segments.device)
+  hour              по часу суток (segments.hour)
+  dow               по дню недели (segments.day_of_week) и матрица день x час в CSV
+  device            по устройствам, включая телевизоры (segments.device)
   network           по сетям (segments.ad_network_type)
+  format            формат показа in-stream / in-feed / Shorts (segments.ad_format_type), ролик (video), формат x ролик,
+                    формат x устройство
+  age, gender       возраст (age_range_view), пол (gender_view)
+  income, parental  доход домохозяйства (income_range_view), родительский статус (parental_status_view)
+  geo               регионы с названиями (geographic_view + geo_target_constant); уровень --geo-level
   audience          аудитории/сегменты таргета: ad_group_audience_view и campaign_audience_view (не PMax)
+  interest          интересы / темы / ключи: что задано в таргетинге (критерии и состав объектов Audience) и что отдают
+                    topic_view, display_keyword_view, аудиторные представления по интересам
+  reach             охват (уникальные пользователи) и средняя частота за период (API: период не длиннее 92 дней)
   ad_group          группы объявлений (ad_group) или, для PMax, группы ассетов (asset_group)
   asset             ассеты/ролики: ad_group_ad_asset_view (не PMax); для PMax - asset_group_asset (только список, без метрик)
   placement         площадки: group_placement_view + detail_placement_view (Video/Demand Gen/Display),
@@ -22,12 +30,21 @@
   conversion_action конверсии по действиям (segments.conversion_action_name)
   change_history    change_event по кампании: кто, когда, что менял (API отдаёт не глубже 30 дней)
 
+Разрезы hour, dow, device, network, format, age, gender, income, parental, geo, audience, placement считаются ПО КАЖДОЙ
+кампании отдельно и печатают: долю расхода, CTR и долю просмотров с интервалом Уилсона 95 %, цену клика и 1000 показов,
+квартили досмотра p25/p100 (где API отдаёт), конверсии кабинета (интервал цены конверсии по Гарвуду - в CSV), покрытие
+(сумма строк против итога кампании) и пометку «выше / ниже остальных» - только при непересекающихся интервалах и не менее
+--min-impr показов и у сегмента, и у остатка. Это наблюдение, а не тест: сегменты откручивает алгоритм неслучайно,
+сравнений много (часть пометок возможна случайно). Файл breakdown_<метка>_coverage_*.csv - покрытие этих разрезов.
+
 Использование (из папки Скрипты):
-    PYTHONUTF8=1 python gads_campaign_breakdown.py --customer-id 7552781705 --campaign-name yt_cold \
-        --since 2026-11-01 --until 2026-11-17 [--by hour,dow,placement] [--csv-dir ..\\Клиенты\\ProfiMet\\Статистика] [--top 30]
-    (вместо --campaign-name можно --campaign-id 123,456)
-Дата создания: 2026-11-18. Общее с другими скриптами: gads_stats.GOOGLE_ADS_YAML. Остальные (gads_pmax_channel_split,
-gads_pmax_placements, state_digest.change_events) печатают внутри функций и привязаны к одной кампании/типу - не импортируются.
+    PYTHONUTF8=1 python gads_campaign_breakdown.py --customer-id <ID> --campaign-id <id[,id]> --since <дата> --until <дата>
+        [--by format,age,gender,geo] [--csv-dir <папка>] [--tag метка] [--top 30] [--min-impr 1000] [--geo-level region]
+    (вместо --campaign-id можно --campaign-name <подстрока>)
+Дата создания: 2026-11-18; срезы демографии, географии, формата, интересов, охвата и интервалы - 2026-12-04.
+Общее с другими скриптами: gads_stats.GOOGLE_ADS_YAML, campaign_window_breakdown.wilson, campaign_slices.cpa_interval.
+Остальные (gads_pmax_channel_split, gads_pmax_placements, state_digest.change_events) печатают внутри функций и
+привязаны к одной кампании/типу - не импортируются.
 """
 import argparse
 import csv
@@ -38,11 +55,15 @@ from pathlib import Path
 
 from google.ads.googleads.client import GoogleAdsClient
 
+from campaign_slices import cpa_interval
+from campaign_window_breakdown import wilson
 from gads_stats import GOOGLE_ADS_YAML
 
 _CLIENT = None
-ALL_CUTS = ["day", "hour", "dow", "device", "network", "audience", "ad_group", "asset", "placement",
-            "conversion_action", "change_history"]
+ALL_CUTS = ["day", "hour", "dow", "device", "network", "format", "age", "gender", "income", "parental", "geo",
+            "audience", "interest", "reach", "ad_group", "asset", "placement", "conversion_action", "change_history"]
+GEO_LEVELS = ["region", "province", "county", "district", "city", "postal_code", "most_specific_location"]
+QUARTILES = ("video_quartile_p25_rate", "video_quartile_p50_rate", "video_quartile_p75_rate", "video_quartile_p100_rate")
 
 
 class Unsupported(Exception):
@@ -128,9 +149,155 @@ def table(title_key, agg, top, csv_dir, fname, keynames):
     print(f"  строк: {len(rows)}, расход {tot:.2f}" + (f"; показаны топ-{top}" if len(rows) > top else ""))
     print(f"  {HEAD}  {title_key}")
     for k, a in rows[:top]:
-        print(f"  {fmt_row(a)}  {' | '.join(str(x) for x in (k if isinstance(k, tuple) else (k,)))}")
-    save(csv_dir, fname, keynames + CSV_HEAD,
-         [((*k,) if isinstance(k, tuple) else (k,)) + tuple(csv_vals(a)) for k, a in rows])
+        print(f"  {fmt_row(a)}  {' | '.join(str(x) for x in (k if isinstance(k, tuple) else (k,)))}"
+              f"  (доля просм. {pct(a[5], a[1])})")
+    save(csv_dir, fname, keynames + CSV_HEAD + ["view_rate"],
+         [((*k,) if isinstance(k, tuple) else (k,)) + tuple(csv_vals(a)) + (round(a[5] / a[1], 5) if a[1] else "",)
+          for k, a in rows])
+
+
+# ---------- общий сегментный отчёт: по каждой кампании, интервалы, покрытие ----------
+
+def empty_acc():
+    return {"cost": 0.0, "imp": 0, "clk": 0, "views": 0, "conv": 0.0, "all": 0.0, "q": [0.0] * 4, "qimp": 0}
+
+
+def add_acc(a, b):
+    for k in ("cost", "imp", "clk", "views", "conv", "all", "qimp"):
+        a[k] += b[k]
+    a["q"] = [x + y for x, y in zip(a["q"], b["q"])]
+    return a
+
+
+def seg_fetch(c, from_, fields, keyfn, quartiles=True, where_extra=""):
+    """{(campaign_id, ключ-кортеж): накопитель}. segments.date только в WHERE - API сам суммирует за период.
+    Квартили досмотра при слиянии строк взвешиваются по показам; если ресурс их не отдаёт - повтор без них."""
+    def go(with_q):
+        sel = ["campaign.id"] + list(fields) + ["metrics.cost_micros", "metrics.impressions", "metrics.clicks",
+                                               "metrics.video_trueview_views", "metrics.conversions",
+                                               "metrics.all_conversions"]
+        if with_q:
+            sel += ["metrics." + x for x in QUARTILES]
+        q = f"SELECT {', '.join(sel)} FROM {from_} WHERE {flt(c)} {where_extra}"
+        out = defaultdict(empty_acc)
+        for r in run(c["ga"], c["cid"], q):
+            m = r.metrics
+            if not (m.impressions or m.cost_micros or m.conversions or m.all_conversions):
+                continue
+            k = keyfn(r)
+            rec = {"cost": m.cost_micros / 1e6, "imp": m.impressions, "clk": m.clicks, "views": m.video_trueview_views,
+                   "conv": m.conversions, "all": m.all_conversions, "q": [0.0] * 4, "qimp": 0}
+            if with_q:
+                rec["q"] = [getattr(m, x) * m.impressions for x in QUARTILES]
+                rec["qimp"] = m.impressions
+            add_acc(out[(r.campaign.id, k if isinstance(k, tuple) else (k,))], rec)
+        return out
+    if quartiles:
+        try:
+            return go(True)
+        except Exception as e:
+            print(f"  (квартили досмотра для {from_} API не отдал: {err_text(e)[:200]}; повтор без них)")
+    return go(False)
+
+
+def campaign_totals(c):
+    if "totals" not in c:
+        t = {i: empty_acc() for i in c["ids"]}
+        for (i, _), a in seg_fetch(c, "campaign", [], lambda r: (), quartiles=False).items():
+            add_acc(t[i], a)
+        c["totals"] = t
+    return c["totals"]
+
+
+def vs_rest(k, n, kr, nr, min_impr):
+    """Сегмент против остатка: различие называем только при непересекающихся интервалах Уилсона 95 % и объёме."""
+    if n < min_impr or nr < min_impr:
+        return "мало показов"
+    lo, hi = wilson(min(k, n), n, 0.95)
+    rlo, rhi = wilson(min(kr, nr), nr, 0.95)
+    if lo > rhi:
+        return "выше"
+    if hi < rlo:
+        return "ниже"
+    return "не отличается"
+
+
+def ci(k, n):
+    if not n:
+        return "-"
+    lo, hi = wilson(min(k, n), n, 0.95)
+    return f"{k / n:.2%} [{lo:.2%}-{hi:.2%}]"
+
+
+def num(v):
+    return "" if v is None or v != v or v == float("inf") else round(float(v), 6)
+
+
+def seg_report(c, name, keynames, data, group_idx=None, top=100):
+    """data - из seg_fetch. group_idx: сравнивать сегмент с остатком внутри того же значения ключа (формат x ролик)."""
+    totals = campaign_totals(c)
+    csv_rows = []
+    for i in c["ids"]:
+        rows = sorted(((k, a) for (camp_id, k), a in data.items() if camp_id == i), key=lambda kv: -kv[1]["cost"])
+        camp, cname = totals[i], c["camps"][i]["name"]
+        print(f"\n  -- {cname} ({i}), {name}:")
+        tot = empty_acc()
+        for _, a in rows:
+            add_acc(tot, a)
+        c["coverage"].append((name, i, cname, round(tot["cost"], 2), round(camp["cost"], 2), tot["imp"], camp["imp"],
+                              tot["clk"], camp["clk"], tot["views"], camp["views"]))
+        if not rows:
+            print("  строк нет")
+            continue
+        print(f"  покрытие: расход {tot['cost']:.2f} из {camp['cost']:.2f} ({pct(tot['cost'], camp['cost'])}), показы "
+              f"{tot['imp']} из {camp['imp']} ({pct(tot['imp'], camp['imp'])}), клики {tot['clk']} из {camp['clk']}, "
+              f"просмотры {tot['views']} из {camp['views']}")
+        if tot["imp"] < 0.9 * camp["imp"] and camp["clk"] and tot["clk"] / camp["clk"] - tot["imp"] / camp["imp"] > 0.15:
+            print("  ВНИМАНИЕ: строки содержат почти все клики, но не все показы - CTR и доли просмотров этого разреза"
+                  " смещены вверх, с кампанией их не сравнивать; пометки «выше/ниже» здесь ненадёжны.")
+        if len(rows) > top:
+            top10 = sum(a["cost"] for _, a in rows[:10])
+            print(f"  строк {len(rows)}; крупнейшая - {pct(rows[0][1]['cost'], camp['cost'])} расхода кампании, "
+                  f"топ-10 - {pct(top10, camp['cost'])}; показаны топ-{top}")
+        print(f"  {'расход':>8} {'доля':>6} {'показы':>7} {'клики':>6} {'CTR [95%]':>22} {'CPC':>6} {'CPM':>6} "
+              f"{'просм.':>6} {'доля просм. [95%]':>24} {'p25':>4} {'p100':>4} {'конв.':>5} {'all':>6}  "
+              f"CTR к ост. / просм. к ост. | {' | '.join(keynames)}")
+        for n, (k, a) in enumerate(rows):
+            base = tot
+            if group_idx is not None:
+                base = empty_acc()
+                for k2, a2 in rows:
+                    if k2[group_idx] == k[group_idx]:
+                        add_acc(base, a2)
+            m_ctr = vs_rest(a["clk"], a["imp"], base["clk"] - a["clk"], base["imp"] - a["imp"], c["min_impr"])
+            m_vr = vs_rest(a["views"], a["imp"], base["views"] - a["views"], base["imp"] - a["imp"], c["min_impr"])
+            qq = [x / a["qimp"] for x in a["q"]] if a["qimp"] else [None] * 4
+            cpm = a["cost"] / a["imp"] * 1000 if a["imp"] else None
+            if n < top:
+                p25 = f"{qq[0]:.0%}" if qq[0] is not None else "-"
+                p100 = f"{qq[3]:.0%}" if qq[3] is not None else "-"
+                print(f"  {a['cost']:8.2f} {pct(a['cost'], tot['cost']):>6} {a['imp']:7d} {a['clk']:6d} "
+                      f"{ci(a['clk'], a['imp']):>22} {div(a['cost'], a['clk']):>6} "
+                      f"{('%.2f' % cpm) if cpm is not None else '-':>6} {a['views']:6d} {ci(a['views'], a['imp']):>24} "
+                      f"{p25:>4} {p100:>4} {a['conv']:5.1f} {a['all']:6.1f}  {m_ctr} / {m_vr} | "
+                      f"{' | '.join(str(x) for x in k)}")
+            ctr_i = wilson(min(a["clk"], a["imp"]), a["imp"], 0.95) if a["imp"] else (None, None)
+            vr_i = wilson(min(a["views"], a["imp"]), a["imp"], 0.95) if a["imp"] else (None, None)
+            cpa_i = cpa_interval(a["cost"], a["conv"], 0.95) if a["cost"] else (None, None)
+            csv_rows.append((i, cname, *k, round(a["cost"], 2), num(a["cost"] / tot["cost"] if tot["cost"] else None),
+                             a["imp"], a["clk"], num(a["clk"] / a["imp"] if a["imp"] else None), num(ctr_i[0]),
+                             num(ctr_i[1]), num(a["cost"] / a["clk"] if a["clk"] else None), num(cpm), a["views"],
+                             num(a["views"] / a["imp"] if a["imp"] else None), num(vr_i[0]), num(vr_i[1]),
+                             *[num(x) for x in qq], round(a["conv"], 2), round(a["all"], 2), num(cpa_i[0]),
+                             num(cpa_i[1]), m_ctr, m_vr))
+        print(f"  итого: расход {tot['cost']:.2f}, показы {tot['imp']}, клики {tot['clk']}, CTR {pct(tot['clk'], tot['imp'])}, "
+              f"просмотры {tot['views']}, доля просмотров {pct(tot['views'], tot['imp'])}, конв. {tot['conv']:.1f}, "
+              f"all_конв. {tot['all']:.1f}")
+    save(c["csv"], f"breakdown_{c['tag']}_{name}_{c['since']}_{c['until']}.csv",
+         ["campaign_id", "campaign"] + keynames + ["cost", "cost_share", "impressions", "clicks", "ctr", "ctr_lo95",
+          "ctr_hi95", "cpc", "cpm", "video_views", "view_rate", "view_rate_lo95", "view_rate_hi95", "p25", "p50", "p75",
+          "p100", "conversions", "all_conversions", "cost_per_conv_lo95", "cost_per_conv_hi95", "ctr_vs_rest",
+          "view_rate_vs_rest"], csv_rows)
 
 
 # ---------- кампании ----------
@@ -202,64 +369,180 @@ def cut_day(c):
 
 
 def simple_seg(c, seg, kind, label, fname):
-    q = f"SELECT {seg}, metrics.cost_micros, metrics.impressions, metrics.clicks, metrics.video_trueview_views, " \
-        f"metrics.conversions, metrics.all_conversions FROM campaign WHERE {flt(c)}"
     path = seg.split(".")[1]
-    agg = agg_metrics(c["ga"], c["cid"], q, lambda r: (en(getattr(r.segments, path), kind) if kind else getattr(r.segments, path),))
-    table(label, agg, 100, c["csv"], f"breakdown_{c['tag']}_{fname}_{c['since']}_{c['until']}.csv", [label])
+    data = seg_fetch(c, "campaign", [seg],
+                     lambda r: en(getattr(r.segments, path), kind) if kind else getattr(r.segments, path))
+    seg_report(c, fname, [label], data)
 
 
 def cut_hour(c):
-    simple_seg(c, "segments.hour", None, "час", "hour")
+    simple_seg(c, "segments.hour", None, "hour", "hour")
 
 
 def cut_dow(c):
-    simple_seg(c, "segments.day_of_week", "DayOfWeek", "день недели", "dow")
-    q = f"SELECT segments.day_of_week, segments.hour, metrics.cost_micros FROM campaign WHERE {flt(c)}"
+    simple_seg(c, "segments.day_of_week", "DayOfWeek", "day_of_week", "dow")
+    q = f"SELECT campaign.id, segments.day_of_week, segments.hour, metrics.cost_micros FROM campaign WHERE {flt(c)}"
     hd = defaultdict(float)
     for r in run(c["ga"], c["cid"], q):
-        hd[(en(r.segments.day_of_week, "DayOfWeek"), r.segments.hour)] += r.metrics.cost_micros / 1e6
-    save(c["csv"], f"breakdown_{c['tag']}_dow_x_hour_{c['since']}_{c['until']}.csv", ["day_of_week", "hour", "cost"],
-         [(d, h, round(v, 2)) for (d, h), v in sorted(hd.items())])
+        hd[(r.campaign.id, en(r.segments.day_of_week, "DayOfWeek"), r.segments.hour)] += r.metrics.cost_micros / 1e6
+    save(c["csv"], f"breakdown_{c['tag']}_dow_x_hour_{c['since']}_{c['until']}.csv",
+         ["campaign_id", "day_of_week", "hour", "cost"], [(i, d, h, round(v, 2)) for (i, d, h), v in sorted(hd.items())])
 
 
 def cut_device(c):
-    simple_seg(c, "segments.device", "Device", "устройство", "device")
+    simple_seg(c, "segments.device", "Device", "device", "device")
 
 
 def cut_network(c):
-    simple_seg(c, "segments.ad_network_type", "AdNetworkType", "сеть", "network")
+    simple_seg(c, "segments.ad_network_type", "AdNetworkType", "network", "network")
+
+
+def cut_format(c):
+    def fmt(r):
+        return en(r.segments.ad_format_type, "AdFormatType")
+    seg_report(c, "format", ["format"], seg_fetch(c, "campaign", ["segments.ad_format_type"], fmt))
+    print("\n  Внимание: клик и «просмотр» в разных форматах возникают по-разному (в in-feed доля просмотров и квартили"
+          " считаются на другой базе) - форматы между собой сравнивать с этой оговоркой.")
+    vid = ["video.id", "video.title"]
+    seg_report(c, "video", ["video_id", "video_title"], seg_fetch(c, "video", vid, lambda r: (r.video.id, r.video.title)))
+    seg_report(c, "format_x_video", ["format", "video_id", "video_title"],
+               seg_fetch(c, "video", vid + ["segments.ad_format_type"], lambda r: (fmt(r), r.video.id, r.video.title)),
+               group_idx=0)
+    seg_report(c, "format_x_device", ["format", "device"],
+               seg_fetch(c, "campaign", ["segments.ad_format_type", "segments.device"],
+                         lambda r: (fmt(r), en(r.segments.device, "Device"))), group_idx=0)
+
+
+def demo_cut(c, view, field, kind, label):
+    data = seg_fetch(c, view, [f"ad_group_criterion.{field}.type"],
+                     lambda r: en(getattr(r.ad_group_criterion, field).type_, kind))
+    seg_report(c, label, [label], data)
+
+
+def cut_age(c):
+    demo_cut(c, "age_range_view", "age_range", "AgeRangeType", "age")
+
+
+def cut_gender(c):
+    demo_cut(c, "gender_view", "gender", "GenderType", "gender")
+
+
+def cut_income(c):
+    demo_cut(c, "income_range_view", "income_range", "IncomeRangeType", "income")
+
+
+def cut_parental(c):
+    demo_cut(c, "parental_status_view", "parental_status", "ParentalStatusType", "parental")
+
+
+def geo_names(c, resources):
+    names = {}
+    res = sorted(r for r in resources if r)
+    for j in range(0, len(res), 200):
+        lst = ",".join(f"'{x}'" for x in res[j:j + 200])
+        q = f"SELECT geo_target_constant.resource_name, geo_target_constant.name, geo_target_constant.country_code " \
+            f"FROM geo_target_constant WHERE geo_target_constant.resource_name IN ({lst})"
+        for r in run(c["ga"], c["cid"], q):
+            g = r.geo_target_constant
+            names[g.resource_name] = f"{g.name} ({g.country_code})"
+    return names
+
+
+def cut_geo(c):
+    level = c["geo_level"]
+    data = seg_fetch(c, "geographic_view", ["geographic_view.location_type", f"segments.geo_target_{level}"],
+                     lambda r: (getattr(r.segments, f"geo_target_{level}"),
+                                en(r.geographic_view.location_type, "GeoTargetingType")), quartiles=False)
+    names = geo_names(c, {k[0] for _, k in data})
+    named = {(i, (names.get(k[0], k[0] or "(не определено)"), k[1])): a for (i, k), a in data.items()}
+    seg_report(c, f"geo_{level}", [level, "location_type"], named, top=c["top"])
 
 
 def cut_audience(c):
     if c["ctype"] == "PERFORMANCE_MAX":
         raise Unsupported("в PMax сигналы аудиторий (asset_group_signal) не имеют метрик, показы/расход по аудиториям API не отдаёт")
-    any_rows = False
-    for view in ("ad_group_audience_view", "campaign_audience_view"):
-        grp = "ad_group.name, " if view == "ad_group_audience_view" else ""
-        q = f"""SELECT {grp}{view}.resource_name, {('ad_group_criterion' if view == 'ad_group_audience_view' else 'campaign_criterion')}.type,
-                       {('ad_group_criterion' if view == 'ad_group_audience_view' else 'campaign_criterion')}.display_name,
-                       metrics.cost_micros, metrics.impressions, metrics.clicks, metrics.video_trueview_views,
-                       metrics.conversions, metrics.all_conversions
-                FROM {view} WHERE {flt(c)}"""
-        crit = "ad_group_criterion" if view == "ad_group_audience_view" else "campaign_criterion"
+    for view, crit in (("ad_group_audience_view", "ad_group_criterion"), ("campaign_audience_view", "campaign_criterion")):
+        fields = [f"{crit}.type", f"{crit}.display_name", f"{view}.resource_name"]
+        if view == "ad_group_audience_view":
+            fields.append("ad_group.name")
         try:
-            agg = agg_metrics(c["ga"], c["cid"], q, lambda r: (
+            data = seg_fetch(c, view, fields, lambda r: (
                 r.ad_group.name if view == "ad_group_audience_view" else "(кампания)",
-                en(getattr(r, crit).type_, "CriterionType"), getattr(r, crit).display_name or
-                getattr(r, view).resource_name.split("~")[-1]))
+                en(getattr(r, crit).type_, "CriterionType"),
+                getattr(r, crit).display_name or getattr(r, view).resource_name.split("~")[-1]))
         except Exception as e:
             print(f"  {view}: ошибка API: {err_text(e)}")
             continue
-        print(f"  {view}:")
-        if agg:
-            any_rows = True
-            table("группа | тип | сегмент", agg, c["top"], c["csv"],
-                  f"breakdown_{c['tag']}_{view}_{c['since']}_{c['until']}.csv", ["ad_group", "type", "segment"])
+        if data:
+            seg_report(c, view, ["ad_group", "type", "segment"], data, top=c["top"])
         else:
-            print("  строк нет")
-    if not any_rows:
-        print("  по обоим представлениям данных нет (таргет по аудиториям может быть выключен/«наблюдение» без показов)")
+            print(f"  {view}: строк нет")
+
+
+def cut_interest(c):
+    """Что в таргетинге про интересы и отдаёт ли API по ним метрики."""
+    ids = ",".join(str(i) for i in c["ids"])
+    crit = defaultdict(int)
+    audiences = defaultdict(set)
+    q = f"""SELECT campaign.id, ad_group_criterion.type, ad_group_criterion.negative, ad_group_criterion.audience.audience
+            FROM ad_group_criterion WHERE campaign.id IN ({ids}) AND ad_group_criterion.status != 'REMOVED'"""
+    for r in run(c["ga"], c["cid"], q):
+        t = en(r.ad_group_criterion.type_, "CriterionType")
+        crit[(r.campaign.id, t, "исключение" if r.ad_group_criterion.negative else "таргет")] += 1
+        if r.ad_group_criterion.audience.audience:
+            audiences[r.ad_group_criterion.audience.audience].add(r.campaign.id)
+    print("  критерии групп объявлений (кампания | тип | роль | штук):")
+    for (i, t, role), n in sorted(crit.items()):
+        print(f"    {c['camps'][i]['name']} | {t} | {role} | {n}")
+    rows = [(i, c["camps"][i]["name"], "criterion", t, role, n) for (i, t, role), n in sorted(crit.items())]
+    for res, camps in audiences.items():
+        q = f"SELECT audience.name, audience.dimensions FROM audience WHERE audience.resource_name = '{res}'"
+        try:
+            for r in run(c["ga"], c["cid"], q):
+                kinds = defaultdict(int)
+                for d in r.audience.dimensions:
+                    kind = getattr(d, "_pb", d).WhichOneof("dimension")
+                    if kind == "audience_segments":
+                        for sg in d.audience_segments.segments:
+                            kinds[getattr(sg, "_pb", sg).WhichOneof("segment")] += 1
+                    else:
+                        kinds[kind] += 1
+                print(f"  объект Audience «{r.audience.name}», состав: {dict(kinds)}")
+                for i in camps:
+                    rows += [(i, c["camps"][i]["name"], "audience_dimension", k, r.audience.name, n)
+                             for k, n in kinds.items()]
+        except Exception as e:
+            print(f"  audience {res}: ошибка API: {err_text(e)}")
+    checks = [("topic_view", "", "темы"), ("display_keyword_view", "", "ключевые слова"),
+              ("ad_group_audience_view",
+               "AND ad_group_criterion.type IN ('USER_INTEREST','CUSTOM_AUDIENCE','CUSTOM_AFFINITY')",
+               "интересы и пользовательские сегменты в аудиторном отчёте")]
+    for view, extra, label in checks:
+        try:
+            data = seg_fetch(c, view, [], lambda r: (), quartiles=False, where_extra=extra)
+            n = sum(a["imp"] for a in data.values())
+            print(f"  {view} ({label}): " + (f"показы {n}" if data else "строк с показами нет"))
+            rows.append(("", "", "report", view, label, n))
+        except Exception as e:
+            print(f"  {view} ({label}): ошибка API: {err_text(e)}")
+    save(c["csv"], f"breakdown_{c['tag']}_interest_{c['since']}_{c['until']}.csv",
+         ["campaign_id", "campaign", "kind", "type", "detail", "count_or_impressions"], rows)
+
+
+def cut_reach(c):
+    q = f"SELECT campaign.id, metrics.unique_users, metrics.average_impression_frequency_per_user, metrics.impressions " \
+        f"FROM campaign WHERE {flt(c)}"
+    rows = []
+    for r in run(c["ga"], c["cid"], q):
+        m = r.metrics
+        name = c["camps"][r.campaign.id]["name"]
+        rows.append((r.campaign.id, name, m.unique_users, round(m.average_impression_frequency_per_user, 2), m.impressions))
+        print(f"  {name}: охват (уникальные пользователи, оценка Google) {m.unique_users}, "
+              f"средняя частота {m.average_impression_frequency_per_user:.2f}, показы {m.impressions}")
+    if not rows:
+        print("  строк нет")
+    save(c["csv"], f"breakdown_{c['tag']}_reach_{c['since']}_{c['until']}.csv",
+         ["campaign_id", "campaign", "unique_users", "avg_frequency", "impressions"], rows)
 
 
 def cut_ad_group(c):
@@ -293,14 +576,14 @@ def cut_asset(c):
         save(c["csv"], f"breakdown_{c['tag']}_asset_labels_{c['since']}_{c['until']}.csv",
              ["asset_group", "field", "status", "asset"], rows)
         return
-    q = f"""SELECT ad_group.name, ad_group_ad_asset_view.field_type, asset.id, asset.name, asset.type,
+    q = f"""SELECT ad_group.name, ad_group_ad_asset_view.field_type, asset.id, asset.name, asset.type, asset.text_asset.text,
                    asset.youtube_video_asset.youtube_video_id, asset.youtube_video_asset.youtube_video_title,
                    metrics.cost_micros, metrics.impressions, metrics.clicks, metrics.video_trueview_views,
                    metrics.conversions, metrics.all_conversions
             FROM ad_group_ad_asset_view WHERE {flt(c)}"""
     agg = agg_metrics(c["ga"], c["cid"], q, lambda r: (
         r.asset.id, en(r.asset.type_, "AssetType"), en(r.ad_group_ad_asset_view.field_type, "AssetFieldType"),
-        r.asset.youtube_video_asset.youtube_video_id, r.asset.youtube_video_asset.youtube_video_title or r.asset.name))
+        r.asset.youtube_video_asset.youtube_video_id, r.asset.youtube_video_asset.youtube_video_title or r.asset.text_asset.text or r.asset.name))
     table("asset.id | тип | поле | youtube id | название", agg, c["top"], c["csv"],
           f"breakdown_{c['tag']}_assets_{c['since']}_{c['until']}.csv",
           ["asset_id", "asset_type", "field_type", "youtube_video_id", "title"])
@@ -325,37 +608,26 @@ def cut_placement(c):
         save(c["csv"], f"breakdown_{c['tag']}_pmax_placements_{c['since']}_{c['until']}.csv",
              ["type", "placement", "name", "impressions"], [(*k, a[1]) for k, a in rows])
         return
-    got = False
     for view in ("group_placement_view", "detail_placement_view"):
-        q = f"""SELECT {view}.placement, {view}.display_name, {view}.placement_type, metrics.cost_micros, metrics.impressions,
-                       metrics.clicks, metrics.video_trueview_views, metrics.conversions, metrics.all_conversions
-                FROM {view} WHERE {flt(c)}"""
         try:
-            agg = agg_metrics(c["ga"], c["cid"], q, lambda r: (
-                en(getattr(r, view).placement_type, "PlacementType"), getattr(r, view).placement, getattr(r, view).display_name))
+            data = seg_fetch(c, view, [f"{view}.placement_type", f"{view}.placement", f"{view}.display_name"],
+                             lambda r: (en(getattr(r, view).placement_type, "PlacementType"), getattr(r, view).placement,
+                                        getattr(r, view).display_name), quartiles=False)
         except Exception as e:
             print(f"  {view}: ошибка API: {err_text(e)}")
             continue
-        print(f"  {view} (суммарно расход {sum(a[0] for a in agg.values()):.2f}, клики {sum(a[2] for a in agg.values())}, "
-              f"показы {sum(a[1] for a in agg.values())}; расход < расхода кампании = API отдаёт не весь инвентарь):")
-        if agg:
-            got = True
-            table("тип | площадка | название", agg, c["top"], c["csv"],
-                  f"breakdown_{c['tag']}_{view}_{c['since']}_{c['until']}.csv", ["type", "placement", "name"])
-        else:
-            print("  строк нет")
-    if not got:
-        print("  ни одно представление не вернуло строк")
+        print(f"  {view} (покрытие ниже 100 % = API отдаёт площадки не по всему инвентарю):")
+        seg_report(c, view, ["type", "placement", "name"], data, top=c["top"])
 
 
 def cut_conversion_action(c):
-    q = f"""SELECT segments.conversion_action_name, segments.conversion_action_category, metrics.conversions,
+    q = f"""SELECT campaign.name, segments.conversion_action_name, segments.conversion_action_category, metrics.conversions,
                    metrics.all_conversions, metrics.view_through_conversions
             FROM campaign WHERE {flt(c)}"""
     agg = defaultdict(lambda: [0.0, 0.0, 0])
     for r in run(c["ga"], c["cid"], q):
         m = r.metrics
-        a = agg[(r.segments.conversion_action_name, en(r.segments.conversion_action_category, "ConversionActionCategory"))]
+        a = agg[(r.campaign.name, r.segments.conversion_action_name, en(r.segments.conversion_action_category, "ConversionActionCategory"))]
         a[0] += m.conversions
         a[1] += m.all_conversions
         a[2] += m.view_through_conversions
@@ -363,12 +635,12 @@ def cut_conversion_action(c):
     if not rows:
         print("  конверсий нет ни по одному действию (conversions, all_conversions, view-through = 0)")
         return
-    print(f"  {'конв.':>7} {'all_конв.':>9} {'view-thr.':>9}  действие | категория")
-    for (n, cat), a in sorted(rows, key=lambda kv: -kv[1][1]):
-        print(f"  {a[0]:7.1f} {a[1]:9.1f} {a[2]:9d}  {n} | {cat}")
+    print(f"  {'конв.':>7} {'all_конв.':>9} {'view-thr.':>9}  кампания | действие | категория")
+    for (cn, n, cat), a in sorted(rows, key=lambda kv: (kv[0][0], -kv[1][1])):
+        print(f"  {a[0]:7.1f} {a[1]:9.1f} {a[2]:9d}  {cn} | {n} | {cat}")
     save(c["csv"], f"breakdown_{c['tag']}_conversion_action_{c['since']}_{c['until']}.csv",
-         ["action", "category", "conversions", "all_conversions", "view_through"],
-         [(n, cat, round(a[0], 2), round(a[1], 2), a[2]) for (n, cat), a in rows])
+         ["campaign", "action", "category", "conversions", "all_conversions", "view_through"],
+         [(cn, n, cat, round(a[0], 2), round(a[1], 2), a[2]) for (cn, n, cat), a in rows])
 
 
 def cut_change_history(c):
@@ -405,7 +677,11 @@ def cut_change_history(c):
 
 CUTS = {"day": ("Кампания по дням и итого", cut_day), "hour": ("По часам суток", cut_hour),
         "dow": ("По дням недели", cut_dow), "device": ("По устройствам", cut_device), "network": ("По сетям", cut_network),
-        "audience": ("Аудитории / сегменты таргета", cut_audience), "ad_group": ("Группы объявлений / ассетов", cut_ad_group),
+        "format": ("Формат показа и ролики", cut_format), "age": ("Возраст", cut_age), "gender": ("Пол", cut_gender),
+        "income": ("Доход домохозяйства", cut_income), "parental": ("Родительский статус", cut_parental),
+        "geo": ("География", cut_geo), "audience": ("Аудитории / сегменты таргета", cut_audience),
+        "interest": ("Интересы / темы / ключи", cut_interest), "reach": ("Охват и частота", cut_reach),
+        "ad_group": ("Группы объявлений / ассетов", cut_ad_group),
         "asset": ("Ассеты / ролики", cut_asset), "placement": ("Площадки", cut_placement),
         "conversion_action": ("Конверсии по действиям", cut_conversion_action),
         "change_history": ("История изменений", cut_change_history)}
@@ -422,6 +698,10 @@ def main():
     ap.add_argument("--by", default=",".join(ALL_CUTS), help="разрезы через запятую: " + ", ".join(ALL_CUTS))
     ap.add_argument("--csv-dir", default=None)
     ap.add_argument("--top", type=int, default=30)
+    ap.add_argument("--tag", default=None, help="метка в именах CSV (по умолчанию подстрока имени или id кампаний)")
+    ap.add_argument("--min-impr", type=int, default=1000,
+                    help="минимум показов у сегмента и у остатка, чтобы называть различие (по умолчанию 1000)")
+    ap.add_argument("--geo-level", default="region", choices=GEO_LEVELS, help="уровень географии для разреза geo")
     a = ap.parse_args()
     if not a.campaign_name and not a.campaign_id:
         ap.error("нужен --campaign-name или --campaign-id")
@@ -446,10 +726,13 @@ def main():
     print(f"=== разрез: аккаунт {cid}, {a.since} - {a.until}; кампаний {len(camps)}, типы: "
           f"{', '.join(f'{t} x{len(v)}' for t, v in by_type.items())} ===")
     status = []
+    coverage = []
+    base_tag = a.tag or a.campaign_name or "id" + "-".join(str(i) for i in sorted(camps))
+    base_tag = base_tag.replace(" ", "_").replace("|", "")[:64]
     for ctype, ids in by_type.items():
-        tag = (a.campaign_name or "ids").replace(" ", "_")[:30] + ("" if len(by_type) == 1 else "_" + ctype)
+        tag = base_tag + ("" if len(by_type) == 1 else "_" + ctype)
         ctx = dict(ga=ga, cid=cid, ids=ids, since=a.since, until=a.until, top=a.top, csv=a.csv_dir,
-                   ctype=ctype, tag=tag, camps=camps)
+                   ctype=ctype, tag=tag, camps=camps, coverage=coverage, min_impr=a.min_impr, geo_level=a.geo_level)
         for key in by:
             title, fn = CUTS[key]
             print(f"\n[{key}] {title} ({ctype}):")
@@ -463,6 +746,10 @@ def main():
                 msg = err_text(e)
                 print(f"  ОШИБКА API (разрез пропущен): {msg}")
                 status.append((key, ctype, "ошибка: " + msg[:200]))
+    if coverage:
+        save(a.csv_dir, f"breakdown_{base_tag}_coverage_{a.since}_{a.until}.csv",
+             ["cut", "campaign_id", "campaign", "cost_rows", "cost_campaign", "impressions_rows", "impressions_campaign",
+              "clicks_rows", "clicks_campaign", "views_rows", "views_campaign"], coverage)
     print("\n=== Итог по разрезам ===")
     for k, t, s in status:
         print(f"  {k} ({t}): {s}")

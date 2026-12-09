@@ -55,7 +55,8 @@ def last9(phone):
     return d[-9:] if len(d) >= 9 else d
 
 
-def load_sheet(sheet_id):
+def load_sheet(sheet_id, with_row=False):
+    """with_row=True добавляет колонку row - номер строки на листе (нужен sales_reconcile_report.py)."""
     creds = Credentials.from_service_account_file(str(SERVICE_ACCOUNT_FILE), scopes=SCOPES)
     sh = gspread.authorize(creds).open_by_key(sheet_id)
     frames = []
@@ -66,6 +67,8 @@ def load_sheet(sheet_id):
         rows = [(r + [""] * len(SHEET_COLS))[:len(SHEET_COLS)] for r in values[1:]]  # устойчиво к добавлению/удалению хвостовой колонки
         df = pd.DataFrame(rows, columns=SHEET_COLS)
         df["site"] = ws.title
+        if with_row:
+            df["row"] = range(2, len(df) + 2)
         frames.append(df)
     df = pd.concat(frames, ignore_index=True).replace("—", "")
     df["ts"] = pd.to_datetime(df["ts_raw"], utc=True)

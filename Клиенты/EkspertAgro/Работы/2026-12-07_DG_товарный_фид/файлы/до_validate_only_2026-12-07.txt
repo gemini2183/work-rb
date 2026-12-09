@@ -1,0 +1,38 @@
+=== План (аккаунт 8826134558): было - кампании нет -> станет ===
+кампания: general_demand_gen / feed | Demand Gen | ПАУЗА | бюджет в день 50 (валюта аккаунта)
+стратегия: TARGET_CPA 100
+Merchant Center: 5690794627 | feed_label: не задан (все фиды)
+группа: feed_g1 (ENABLED) | опт.таргетинг выкл
+каналы вкл: ['youtube_in_feed', 'youtube_shorts', 'discover']; выкл: ['youtube_in_stream', 'gmail', 'display']; Maps через API не задаётся - проверить в интерфейсе
+аудитория: включить {'user_lists': [9509955865]}; исключить {'user_lists': [9475706784]}
+гео: [2616] (PRESENCE); исключить []; языки [1030, 1000]
+расписание: MONDAY 9:00-17:00; TUESDAY 9:00-17:00; WEDNESDAY 9:00-17:00; THURSDAY 9:00-17:00; FRIDAY 9:00-17:00
+объявление headline: «Szklarnie – płacisz przy odbiorze» (33/40)
+объявление description: «Darmowa dostawa w 3–7 dni. Bez przedpłat. 4 prezenty przy zamówieniu szklarni.» (78/90)
+объявление business_name: «Ekspert Agro» (12/25)
+объявление path1: «szklarnie» (9/15)
+логотип: ассет 315822292116 | URL: https://ekspertagro.pl/ | кнопка: SHOP_NOW
+шаблон отслеживания: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_feed&utm_content=prod_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}
+цели (шаг 2, после создания): вкл ['SUBMIT_LEAD_FORM:WEBSITE', 'PHONE_CALL_LEAD:WEBSITE', 'PHONE_CALL_LEAD:CALL_FROM_ADS']; выкл ['PURCHASE:WEBSITE', 'ADD_TO_CART:WEBSITE', 'CONTACT:WEBSITE']
+
+Было: кампании «general_demand_gen / feed» нет (проверено по аккаунту)
+
+отбор по правилу: статусы ['ELIGIBLE'], любое из условий:
+  условие 1: {'product_type_level1': 'szklarnie'} -> товаров 66
+  условие 2: {'product_type_level1': '', 'title_starts_with': 'Szklarni'} -> товаров 53
+  против прошлой выгрузки: добавилось 0 [], ушло 0 []
+  список товаров фильтра: D:\GitHub\work-rb\Клиенты\EkspertAgro\Работы\2026-12-07_DG_товарный_фид\файлы\товары_фильтра.csv
+
+фильтр: product_item_id, значений 119; всё остальное исключено
+товары (shopping_product, merchant кампании): всего строк 164, допущенных 120
+  под фильтром: 119 строк, из них допущенных 119; типы: {'szklarnie': 66, '(без типа)': 53}
+  вне фильтра: 45 строк, из них допущенных 1; типы допущенных вне: {'(без типа)': 1}
+  типы всех вне фильтра: {'(без типа)': 28, 'fundamenty': 8, 'akcesoria': 9}
+  примеры допущенных ВНЕ фильтра (первые 5): Fundament ze stali ocynkowanej pod szklarnię 2,1×6 m
+  первое слово названия у допущенных вне фильтра: {'Fundament': 1}
+логотип 315822292116: 500x500
+существующих ассетов кнопки SHOP_NOW: 0 - будет создан новый
+
+атомарный запрос: 136 операций {'campaign_budget': 1, 'campaign': 1, 'campaign_criterion': 8, 'ad_group': 1, 'ad_group_criterion': 122, 'audience': 1, 'asset': 1, 'ad_group_ad': 1}
+Проверка пройдена. НИЧЕГО не создано (validate_only).
+Не проверяется в этом режиме: шаг 2 (цели) - кампании ещё нет; модерация; показ.

@@ -1,0 +1,217 @@
+<!-- Блок Tilda "HTML-код" (T123). Файл: 01_первый_экран.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root img{max-width:100%}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root ul, .lv-root ol{list-style:none}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-only-d{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root .lv-btn-secondary{background:#fff;color:var(--lv-gold)}
+.lv-root .lv-btn-secondary:hover{background:var(--lv-cream)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-hero{background:linear-gradient(125deg,var(--lv-cream) 0%,#fff 75%);padding:13px 16px 20px}
+.lv-root .lv-hero-wrap{max-width:560px;margin:0 auto}
+.lv-root .lv-eyebrow{margin:0 0 8px;font-size:12px;font-weight:800;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-hero .lv-eyebrow{margin-bottom:4px;font-size:10.5px;letter-spacing:.1em}
+.lv-root h1{font-size:clamp(27px,7.7vw,40px);line-height:1.08;font-weight:800;letter-spacing:-.035em}
+.lv-root .lv-who{display:flex;align-items:center;gap:12px;margin:10px 0}
+.lv-root .lv-who img{flex:0 0 62px;width:62px;height:62px;border-radius:50%;border:2px solid var(--lv-gold-light);object-fit:cover}
+.lv-root .lv-who b{display:block;font-size:15.5px;line-height:1.3;font-weight:700}
+.lv-root .lv-who span{display:block;margin-top:2px;font-size:10.5px;line-height:1.35;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-why li{position:relative;margin:0 0 5px;padding-left:22px;font-size:14px;line-height:1.36;font-weight:500;color:#38332e}
+.lv-root .lv-why li::before{content:"✓";position:absolute;left:0;top:0;color:var(--lv-gold-mid);font-weight:800}
+.lv-root .lv-why a{display:inline-block;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.lv-root .lv-why-main{display:block;font-weight:700}
+.lv-root .lv-why-sub{display:block;margin-top:1px;font-size:12px;line-height:1.3;font-weight:500;color:var(--lv-muted2)}
+.lv-root .lv-result{margin-top:9px;padding:8px 12px 8px 12px;border-left:4px solid var(--lv-gold-light);border-radius:0 10px 10px 0;background:#fff;box-shadow:0 4px 18px rgba(69,50,22,.07)}
+.lv-root .lv-result-main{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.25;font-weight:700}
+.lv-root .lv-result-main b{font-size:27px;line-height:1.05;font-weight:800;color:var(--lv-gold);letter-spacing:-.02em;white-space:nowrap}
+.lv-root .lv-rating{margin:9px 0;font-size:13.5px;line-height:1.3;font-weight:700;color:var(--lv-text2);text-align:center}
+.lv-root .lv-rating i{font-style:normal;color:var(--lv-gold-mid);font-size:15px}
+.lv-root .lv-hero-btns{display:grid;gap:8px}
+.lv-root .lv-hero-btns .lv-btn{min-height:48px}
+.lv-root .lv-micro{margin-top:7px;font-size:12.5px;line-height:1.35;font-weight:700;color:var(--lv-muted2);text-align:center}
+.lv-root .lv-hero-awards, .lv-root .lv-hero-formcol{display:none}
+.lv-root .lv-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lv-root .lv-badges li{display:flex;justify-content:center;align-items:center;background:#fff;border:1px solid var(--lv-line);border-radius:10px;padding:6px}
+.lv-root .lv-badges img{display:block;width:76px;height:76px;object-fit:contain}
+.lv-root .lv-form-title{margin:0 0 14px;font-size:20px;line-height:1.28;font-weight:800;color:var(--lv-text)}
+@media(max-width:899px) and (min-height:760px){
+  .lv-root .lv-hero{padding-top:20px}
+  .lv-root .lv-hero .lv-eyebrow{margin-bottom:8px}
+  .lv-root .lv-who{margin:14px 0}
+  .lv-root .lv-who img{flex-basis:72px;width:72px;height:72px}
+  .lv-root .lv-why li{margin-bottom:8px;font-size:14.5px;line-height:1.42}
+  .lv-root .lv-result{margin-top:12px;padding-top:10px;padding-bottom:10px}
+  .lv-root .lv-rating{margin:13px 0}
+  .lv-root .lv-hero-btns .lv-btn{min-height:52px}
+  .lv-root .lv-hero-btns{gap:10px}
+  .lv-root .lv-micro{margin-top:10px}
+}
+@media(max-width:374px){
+  .lv-root .lv-result-main{font-size:12.5px;gap:8px}
+  .lv-root .lv-result-main b{font-size:24px}
+}
+@media(min-width:700px){
+  .lv-root .lv-badges{grid-template-columns:repeat(6,1fr)}
+}
+@media(min-width:900px){
+  .lv-root .lv-only-m{display:none!important}
+  .lv-root span.lv-only-d{display:inline!important}
+  .lv-root div.lv-only-d, .lv-root button.lv-only-d{display:block!important}
+  .lv-root .lv-hero{padding:24px 24px 28px}
+  .lv-root .lv-hero-wrap{max-width:1100px;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:56px;align-items:start}
+  .lv-root .lv-hero .lv-eyebrow{font-size:12px;letter-spacing:.12em;margin-bottom:6px}
+  .lv-root h1{font-size:46px;white-space:normal}
+  .lv-root .lv-who{margin:14px 0 14px;gap:14px}
+  .lv-root .lv-who img{flex-basis:84px;width:84px;height:84px}
+  .lv-root .lv-who b{font-size:18px}
+  .lv-root .lv-who span{font-size:12px}
+  .lv-root .lv-why li{margin-bottom:5px;font-size:15.5px;line-height:1.4;padding-left:28px}
+  .lv-root .lv-result{margin-top:12px;max-width:600px;padding:9px 16px}
+  .lv-root .lv-result-main{font-size:16px;gap:14px}
+  .lv-root .lv-result-main b{font-size:34px}
+  .lv-root .lv-rating{margin:11px 0;text-align:left;font-size:14.5px}
+  .lv-root .lv-hero-btns{max-width:600px}
+  .lv-root .lv-hero-btns .lv-btn{min-height:54px;font-size:17px}
+  .lv-root .lv-hero-btns .lv-btn.lv-only-m{display:none!important}
+  .lv-root .lv-micro{text-align:left;max-width:600px}
+  .lv-root .lv-hero-awards{display:block;margin-top:14px;max-width:600px}
+  .lv-root .lv-hero-awards .lv-badges{gap:8px}
+  .lv-root .lv-hero-awards .lv-badges li{padding:4px;aspect-ratio:1}
+  .lv-root .lv-hero-awards .lv-badges img{width:100%;height:100%}
+  .lv-root .lv-hero-awards p{margin-top:6px;font-size:11.5px;line-height:1.4;color:var(--lv-muted2)}
+  .lv-root .lv-hero-formcol{display:block;margin-top:30px}
+  .lv-root .lv-hero-formcol .lv-formbox{padding:30px 28px;border-radius:18px;background:#fff;border:1px solid var(--lv-line);border-top:4px solid var(--lv-gold);box-shadow:0 18px 45px rgba(69,50,22,.13)}
+  .lv-root .lv-hero-formcol .lv-formbox .lv-form-title{font-size:25px;margin-bottom:20px}
+}
+
+.lv-root .lv-formslot .t-rec{padding:0!important;margin:0!important;background:none!important;display:block}
+.lv-root .lv-formslot .t-container{display:block;margin:0;padding:0;max-width:none;width:auto}
+.lv-root .lv-formslot .t-col{float:none;display:block;width:100%!important;max-width:none;margin:0!important;padding:0!important}
+.lv-root .lv-formslot .t-input-group{margin:0 0 12px}
+.lv-root .lv-formslot .t-input-title{display:block;margin:0 0 5px;padding:0;font:700 12.5px/1.3 var(--lv-font)!important;color:var(--lv-text2)!important}
+.lv-root .lv-formslot .t-input-block{margin:0}
+.lv-root .lv-formslot .t-input{display:block;width:100%;height:48px;padding:0 14px;border:1px solid var(--lv-line2)!important;border-radius:10px!important;background:#fff!important;color:var(--lv-text)!important;font:500 16px/1.2 var(--lv-font)!important;box-shadow:none}
+.lv-root .lv-formslot .t-input::placeholder{color:var(--lv-muted)!important;opacity:1!important}
+.lv-root .lv-formslot .t-form__submit{margin:14px 0 0}
+.lv-root .lv-formslot .t-submit{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;height:auto;padding:12px 20px;border-radius:10px!important;background:var(--lv-gold)!important;color:#fff!important;font:800 16px/1.25 var(--lv-font)!important;cursor:pointer}
+.lv-root .lv-formslot .t-submit:hover{background:var(--lv-gold-dark)!important}
+.lv-root .lv-formslot .t-input-error{margin:4px 0 0;color:#c0392b;font:600 12.5px/1.3 var(--lv-font)}
+.lv-root .lv-formslot .t-form__successbox{padding:18px;border-radius:10px;background:#e3eee5;color:#17242b;font:600 15px/1.55 var(--lv-font)}
+.lv-root .lv-formslot .t-form__errorbox-wrapper{margin:8px 0 0;font:600 13px/1.4 var(--lv-font);color:#c0392b}
+
+</style>
+<div class="lv-root" id="lv-b01">
+<section class="lv-hero" id="lv-first-screen"><div class="lv-hero-wrap">
+<div class="lv-hero-text">
+<p class="lv-eyebrow">FREE CASE REVIEW · ANSWERED 24/7</p>
+<h1>California Car Accident Lawyer</h1>
+<div class="lv-who"><img src="https://static.tildacdn.one/tila3839-6434-4464-a436-383733353433/lawyer_photo_round.webp" alt="Alina Landver, Esq., MBA" width="72" height="72"><div><b>Alina Landver, Esq., MBA</b><span>Managing Partner · Trial Attorney</span></div></div>
+<ul class="lv-why">
+<li><span class="lv-why-main">Knows how insurers undervalue claims, and how to push back</span><span class="lv-why-sub">She started on the defense side</span></li>
+<li>20+ years in California personal injury law</li>
+<li>No fee unless we win. We cover case costs <a href="#lv-how-it-works">See how it works</a></li>
+</ul>
+<div class="lv-result">
+<p class="lv-result-main"><b>$38.5M</b> <span>motor vehicle accident result</span></p>
+
+</div>
+<p class="lv-rating"><i>★</i> 4.8 · 45 Google reviews</p>
+<div class="lv-hero-btns">
+<a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="hero_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a>
+<a class="lv-btn lv-btn-secondary lv-only-m" href="#accident-case-review" data-ldv-cta="hero_form">Call me back</a>
+</div>
+<p class="lv-micro">Free review. No obligation to hire us.</p>
+<div class="lv-hero-awards"><ul class="lv-badges"><li><img src="https://static.tildacdn.one/tila6664-3137-4133-a233-666565336263/badge_litigator_awar.png" alt="Litigator Awards, ranked top 1% lawyers" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila3062-6439-4162-a133-316161626266/badge_super_lawyers.png" alt="Super Lawyers" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila6534-3236-4063-a338-366165313961/badge_aitl_litigator.png" alt="American Institute of Trial Lawyers, Litigator of the Year 2021" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila6164-6435-4133-b232-653735653831/badge_naa_attorney_2.png" alt="National Alliance of Attorneys, Member, Attorney of the Year 2021" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila3766-6365-4461-b763-323965336533/badge_million_dollar.png" alt="Million Dollar Advocates Forum" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila3734-3434-4466-b539-393966633830/badge_lacba.png" alt="Los Angeles County Bar Association (LACBA)" width="72" height="72"></li></ul></div>
+</div>
+<div class="lv-hero-formcol"><div class="lv-formbox" id="lv-hero-form"><p class="lv-form-title">Prefer we call you? Leave your number.</p><div class="lv-formslot"></div></div></div>
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b01"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+  bindPopupLinks(root, null);
+
+  /* Событие ldv_cta: то же, что делал слушатель старого блока 1 (rec5114754003). Он удаляется вместе со старым блоком, поэтому дублируем здесь. */
+  if (!window.__lvCtaBound) {
+    window.__lvCtaBound = true;
+    document.addEventListener('click', function(e){
+      var a = e.target.closest ? e.target.closest('[data-ldv-cta]') : null;
+      if (a) { (window.dataLayer = window.dataLayer || []).push({event:'ldv_cta', cta_place: a.getAttribute('data-ldv-cta')}); }
+    });
+  }
+
+  /* Форма на первом экране компьютера: нативная форма Tilda (T678), стоящая СРАЗУ ПОСЛЕ этого блока, переносится в правую колонку.
+     На смартфоне колонка скрыта, запись с формой прячется (там форма в окне). */
+  function initForm(){
+  var box = root.querySelector('.lv-formbox');
+  var slot = root.querySelector('.lv-formslot');
+  var rec0 = root.closest ? (root.closest('.t-rec') || root.closest('[id^="rec"]')) : null;
+  var formRec = null, marker = null;
+  var n = rec0 ? rec0.nextElementSibling : null;
+  if (n && n.querySelector && n.querySelector('form.t-form')) { formRec = n; }
+  if (!formRec) {
+    if (box) { box.style.display = 'none'; }
+    if (window.console) { console.warn('lv: native form (T678) must be the record right after block 01; not found'); }
+  } else {
+    marker = document.createElement('span');
+    marker.style.display = 'none';
+    formRec.parentNode.insertBefore(marker, formRec);
+    /* texts from TEXT 1 (the Tilda editor can hold the same texts; this makes them right either way) */
+    try {
+      var lbls = formRec.querySelectorAll('.t-input-title');
+      if (lbls[0]) lbls[0].textContent = 'Your name';
+      if (lbls[1]) lbls[1].textContent = 'Phone number';
+      var nm = formRec.querySelector('input[name="name"]'); if (nm) nm.setAttribute('placeholder','Enter your name');
+      var bt = formRec.querySelector('.t-btnflex__text, .t-submit'); if (bt) bt.textContent = 'Get My Free Case Review';
+    } catch(e) {}
+    var mq = window.matchMedia ? window.matchMedia('(min-width: 900px)') : null;
+    function place(){
+      var desktop = mq ? mq.matches : true;
+      if (desktop) {
+        if (slot && formRec.parentNode !== slot) { slot.appendChild(formRec); }
+        formRec.style.display = '';
+      } else {
+        if (marker.parentNode && formRec.parentNode === slot) { marker.parentNode.insertBefore(formRec, marker.nextSibling); }
+        formRec.style.display = 'none';
+      }
+    }
+    place();
+    if (mq) { if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place); }
+  }
+  }
+  /* the following record does not exist yet while this script runs: wait for the page */
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initForm); } else { initForm(); }
+
+})();
+</script>

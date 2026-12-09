@@ -1,0 +1,98 @@
+GA4 549802233 | 2026-11-24 → 2026-11-25 | исключено: страны ['Spain'], города —
+
+== 1. Состав сеансов по стране и городу (БЕЗ исключений) — тестовый трафик виден здесь
+страна | город | сеансы | вовлечённые
+United States | Los Angeles | 5 | 3
+(not set) | (not set) | 4 | 3
+India | Hyderabad | 2 | 2
+India | Secunderabad | 2 | 2
+United States | Beverly Hills | 2 | 2
+India | (not set) | 1 | 1
+India | Gurugram | 1 | 1
+India | Kodad | 1 | 1
+United Arab Emirates | Dubai | 1 | 0
+United States | Lakeport | 1 | 0
+United States | Los Altos | 1 | 1
+United States | Silver Springs | 1 | 0
+
+== 2. Источник/канал и устройство (после исключений)
+источник / канал | устройство | сеансы | вовлечённые | ср. время вовлечения, с
+(direct) / (none) | desktop | 10 | 9 | 201
+google / cpc | desktop | 8 | 6 | 687
+google / cpc | mobile | 3 | 2 | 29
+chatgpt.com / cpc | mobile | 2 | 0 | 4
+
+== 3. События (после исключений): число событий и сеансов с событием
+событие | событий | пользователей
+block_time | 233 | 11
+block_view | 100 | 16
+scroll_depth | 32 | 11
+page_view | 27 | 17
+session_start | 22 | 17
+first_visit | 14 | 14
+stay_10s | 10 | 9
+scroll | 8 | 7
+engaged_30s | 6 | 5
+engaged_90s | 4 | 3
+user_engagement | 3 | 3
+faq_open | 2 | 1
+click | 1 | 1
+
+== 4. Блоки: показ блока (block_view) и секунды (block_time)
+блок | block_view событий | block_view пользователей
+hero | 22 | 13
+insurers | 10 | 9
+fee | 8 | 7
+how | 8 | 7
+team | 8 | 7
+attorney | 7 | 7
+final | 7 | 6
+reviews | 7 | 7
+faq | 6 | 5
+situations | 6 | 6
+form_a | 5 | 4
+footer | 2 | 2
+ai_hero | 1 | 1
+california_uber_and_lyft_accident | 1 | 1
+early_offer | 1 | 1
+quiz | 1 | 1
+
+== 4b. Секунды по блокам (block_time)
+блок | событий | секунд всего
+hero | 26 | 109
+california_motorcycle_accident_lawyer_free | 22 | 79
+a_dedicated_team_behind_your | 20 | 123
+tell_us_what_happened_well | 18 | 128
+california_pedestrian__bicycle_accident | 17 | 84
+fee | 13 | 42
+team | 12 | 31
+how | 10 | 23
+what_happens_when_you_call | 10 | 26
+what_people_say_after_working | 10 | 10
+get_your_free_motorcycle_accident | 9 | 15
+insurers | 7 | 29
+were_you_hurt_in_the | 7 | 7
+faq | 6 | 26
+what_insurance_companies_often_tell | 6 | 12
+why_is_the_first_review | 6 | 19
+final | 4 | 15
+form_a | 4 | 5
+reviews | 4 | 5
+your_california_motorcycle_accident_attorney | 4 | 6
+questions_about_motorcycle_accidents_and | 3 | 3
+quiz | 3 | 3
+situations | 3 | 4
+after_a_motorcycle_crash_what | 2 | 2
+attorney | 2 | 16
+common_motorcycle_accident_situations_landver | 2 | 2
+recent_settlements_and_verdicts | 2 | 2
+california_uber_and_lyft_accident | 1 | 6
+
+== 5. Клики по телефону по местам
+место | кликов | пользователей
+(нет данных)
+
+== 5b. Вопросы FAQ, которые открывали
+вопрос | раз | пользователей
+I already received a settlement offer. Can I still have the case reviewed? | 1 | 1
+What if I may have been partly responsible for the accident? | 1 | 1

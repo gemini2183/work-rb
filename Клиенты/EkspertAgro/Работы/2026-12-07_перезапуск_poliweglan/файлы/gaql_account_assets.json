@@ -1,0 +1,5542 @@
+{
+ "pmax_assets": [
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496979",
+    "text_asset": {
+     "text": "Szklarnie TIG z poliwęglanu"
+    },
+    "id": "315699496979"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699496979~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496979",
+    "text_asset": {
+     "text": "Szklarnie TIG z poliwęglanu"
+    },
+    "id": "315699496979"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699496979~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496982",
+    "text_asset": {
+     "text": "Szklarnie od producenta"
+    },
+    "id": "315699496982"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699496982~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496982",
+    "text_asset": {
+     "text": "Szklarnie od producenta"
+    },
+    "id": "315699496982"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699496982~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496985",
+    "text_asset": {
+     "text": "Szklarnie TIG — od 2008 roku"
+    },
+    "id": "315699496985"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699496985~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496985",
+    "text_asset": {
+     "text": "Szklarnie TIG — od 2008 roku"
+    },
+    "id": "315699496985"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699496985~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496988",
+    "text_asset": {
+     "text": "Wytrzymałe szklarnie TIG"
+    },
+    "id": "315699496988"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699496988~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496988",
+    "text_asset": {
+     "text": "Wytrzymałe szklarnie TIG"
+    },
+    "id": "315699496988"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699496988~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496991",
+    "text_asset": {
+     "text": "Szklarnie dla Twojej działki"
+    },
+    "id": "315699496991"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699496991~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496991",
+    "text_asset": {
+     "text": "Szklarnie dla Twojej działki"
+    },
+    "id": "315699496991"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699496991~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496994",
+    "text_asset": {
+     "text": "Rabat od 100 zł za 2 szt"
+    },
+    "id": "315699496994"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699496994~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699496994",
+    "text_asset": {
+     "text": "Rabat od 100 zł za 2 szt"
+    },
+    "id": "315699496994"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699496994~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699497000",
+    "text_asset": {
+     "text": "Płatność przy odbiorze"
+    },
+    "id": "315699497000"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699497000~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699497000",
+    "text_asset": {
+     "text": "Płatność przy odbiorze"
+    },
+    "id": "315699497000"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699497000~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699497006",
+    "text_asset": {
+     "text": "Plony w każdą pogodę"
+    },
+    "id": "315699497006"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699497006~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699497006",
+    "text_asset": {
+     "text": "Plony w każdą pogodę"
+    },
+    "id": "315699497006"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699497006~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699497009",
+    "text_asset": {
+     "text": "Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń!"
+    },
+    "id": "315699497009"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315699497009~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315699497009",
+    "text_asset": {
+     "text": "Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń!"
+    },
+    "id": "315699497009"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315699497009~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315965185549",
+    "text_asset": {
+     "text": "Szklarnie ogrodowe poliwęglan"
+    },
+    "id": "315965185549"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315965185549~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315965185549",
+    "text_asset": {
+     "text": "Szklarnie ogrodowe poliwęglan"
+    },
+    "id": "315965185549"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315965185549~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315965185552",
+    "text_asset": {
+     "text": "Szklarnie TIG. Własna produkcja. Sprawdzona jakość. Ceny od producenta. Darmowa dostawa!"
+    },
+    "id": "315965185552"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~315965185552~LONG_HEADLINE",
+    "field_type": "LONG_HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315965185552",
+    "text_asset": {
+     "text": "Szklarnie TIG. Własna produkcja. Sprawdzona jakość. Ceny od producenta. Darmowa dostawa!"
+    },
+    "id": "315965185552"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~315965185552~LONG_HEADLINE",
+    "field_type": "LONG_HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/334869311645",
+    "text_asset": {
+     "text": "Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa."
+    },
+    "id": "334869311645"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~334869311645~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/334869311645",
+    "text_asset": {
+     "text": "Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa."
+    },
+    "id": "334869311645"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~334869311645~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442100129255",
+    "text_asset": {
+     "text": "Sprzedaż w 7 krajach Europy"
+    },
+    "id": "442100129255"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~442100129255~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442100129255",
+    "text_asset": {
+     "text": "Sprzedaż w 7 krajach Europy"
+    },
+    "id": "442100129255"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~442100129255~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442100131721",
+    "text_asset": {
+     "text": "Darmowa dostawa w 3–7 dni"
+    },
+    "id": "442100131721"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~442100131721~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442100131721",
+    "text_asset": {
+     "text": "Darmowa dostawa w 3–7 dni"
+    },
+    "id": "442100131721"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~442100131721~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442100131886",
+    "text_asset": {
+     "text": "Szklarnie TIG. 4 prezenty gratis przy zamówieniu szklarni. Darmowa dostawa w 3–7 dni!"
+    },
+    "id": "442100131886"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~442100131886~LONG_HEADLINE",
+    "field_type": "LONG_HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442100131886",
+    "text_asset": {
+     "text": "Szklarnie TIG. 4 prezenty gratis przy zamówieniu szklarni. Darmowa dostawa w 3–7 dni!"
+    },
+    "id": "442100131886"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~442100131886~LONG_HEADLINE",
+    "field_type": "LONG_HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442100447471",
+    "text_asset": {
+     "text": "Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Sprzedaż w 7 krajach Europy. Dzwoń!"
+    },
+    "id": "442100447471"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~442100447471~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442100447471",
+    "text_asset": {
+     "text": "Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Sprzedaż w 7 krajach Europy. Dzwoń!"
+    },
+    "id": "442100447471"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~442100447471~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204251388",
+    "text_asset": {
+     "text": "4 prezenty przy zamówieniu"
+    },
+    "id": "442204251388"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~442204251388~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204525735",
+    "text_asset": {
+     "text": "Darmowa dostawa w 3–7 dni po Polsce. 4 prezenty gratis przy zamówieniu szklarni. Dzwoń!"
+    },
+    "id": "442204525735"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6774334868",
+    "name": "Заинтересованные покупатели",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6774334868"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6774334868~442204525735~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204525735",
+    "text_asset": {
+     "text": "Darmowa dostawa w 3–7 dni po Polsce. 4 prezenty gratis przy zamówieniu szklarni. Dzwoń!"
+    },
+    "id": "442204525735"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~442204525735~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442273101903",
+    "text_asset": {
+     "text": "Prezenty o wartości 249 zł"
+    },
+    "id": "442273101903"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~442273101903~HEADLINE",
+    "field_type": "HEADLINE",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442279099641",
+    "text_asset": {
+     "text": "Przy zamówieniu szklarni 4 prezenty: okno boczne, taśma, dysza do wkrętarki, profil U."
+    },
+    "id": "442279099641"
+   },
+   "asset_group": {
+    "resource_name": "customers/8826134558/assetGroups/6782366637",
+    "name": "Themes",
+    "final_urls": [
+     "https://ekspertagro.pl/"
+    ],
+    "status": "ENABLED",
+    "id": "6782366637"
+   },
+   "asset_group_asset": {
+    "resource_name": "customers/8826134558/assetGroupAssets/6782366637~442279099641~DESCRIPTION",
+    "field_type": "DESCRIPTION",
+    "status": "ENABLED",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    }
+   }
+  }
+ ],
+ "campaign_links": [
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23568766230",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "shop / pm",
+    "id": "23568766230"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23568766230~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24230255260",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "shop_pmax",
+    "id": "24230255260"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24230255260~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24360520273",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax_rozmiary",
+    "id": "24360520273"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24360520273~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24468399750",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "shop_pmax / garden_plants",
+    "id": "24468399750"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24468399750~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315822292116~LOGO",
+    "field_type": "LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie 3x4 m",
+      "Szklarnie 3x6 m",
+      "Mini-szklarnie",
+      "Wzmocniona konstrukcja"
+     ]
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315776994688~STRUCTURED_SNIPPET",
+    "field_type": "STRUCTURED_SNIPPET",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie 3x4 m",
+      "Szklarnie 3x6 m",
+      "Mini-szklarnie",
+      "Wzmocniona konstrukcja"
+     ]
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315776994688~STRUCTURED_SNIPPET",
+    "field_type": "STRUCTURED_SNIPPET",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie 3x4 m",
+      "Szklarnie 3x6 m",
+      "Mini-szklarnie",
+      "Wzmocniona konstrukcja"
+     ]
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315776994688~STRUCTURED_SNIPPET",
+    "field_type": "STRUCTURED_SNIPPET",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie 3x4 m",
+      "Szklarnie 3x6 m",
+      "Mini-szklarnie",
+      "Wzmocniona konstrukcja"
+     ]
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315776994688~STRUCTURED_SNIPPET",
+    "field_type": "STRUCTURED_SNIPPET",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie 3x4 m",
+      "Szklarnie 3x6 m",
+      "Mini-szklarnie",
+      "Wzmocniona konstrukcja"
+     ]
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315776994688~STRUCTURED_SNIPPET",
+    "field_type": "STRUCTURED_SNIPPET",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie 3x4 m",
+      "Szklarnie 3x6 m",
+      "Mini-szklarnie",
+      "Wzmocniona konstrukcja"
+     ]
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315776994688~STRUCTURED_SNIPPET",
+    "field_type": "STRUCTURED_SNIPPET",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie 3x4 m",
+      "Szklarnie 3x6 m",
+      "Mini-szklarnie",
+      "Wzmocniona konstrukcja"
+     ]
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315776994688~STRUCTURED_SNIPPET",
+    "field_type": "STRUCTURED_SNIPPET",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie rozmiary",
+     "description1": "Od kompaktowych do profesjonalnych",
+     "description2": "Szybka wysyłka z magazynu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297514~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie rozmiary",
+     "description1": "Od kompaktowych do profesjonalnych",
+     "description2": "Szybka wysyłka z magazynu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315545297514~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie rozmiary",
+     "description1": "Od kompaktowych do profesjonalnych",
+     "description2": "Szybka wysyłka z magazynu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315545297514~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie rozmiary",
+     "description1": "Od kompaktowych do profesjonalnych",
+     "description2": "Szybka wysyłka z magazynu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315545297514~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie rozmiary",
+     "description1": "Od kompaktowych do profesjonalnych",
+     "description2": "Szybka wysyłka z magazynu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315545297514~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie rozmiary",
+     "description1": "Od kompaktowych do profesjonalnych",
+     "description2": "Szybka wysyłka z magazynu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315545297514~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie rozmiary",
+     "description1": "Od kompaktowych do profesjonalnych",
+     "description2": "Szybka wysyłka z magazynu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315545297514~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297517",
+    "type_": "SITELINK",
+    "id": "315545297517",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "Montaż z rabatem 20%"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297517~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297517",
+    "type_": "SITELINK",
+    "id": "315545297517",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "Montaż z rabatem 20%"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315545297517~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297517",
+    "type_": "SITELINK",
+    "id": "315545297517",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "Montaż z rabatem 20%"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315545297517~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297517",
+    "type_": "SITELINK",
+    "id": "315545297517",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "Montaż z rabatem 20%"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315545297517~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "sitelink_asset": {
+     "link_text": "Pomoc w wyborze szklarni",
+     "description1": "Ekspert-ogrodnik odpowie na pytania",
+     "description2": "Pomożemy wybrać idealny rozmiar"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297520~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "sitelink_asset": {
+     "link_text": "Pomoc w wyborze szklarni",
+     "description1": "Ekspert-ogrodnik odpowie na pytania",
+     "description2": "Pomożemy wybrać idealny rozmiar"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315545297520~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "sitelink_asset": {
+     "link_text": "Pomoc w wyborze szklarni",
+     "description1": "Ekspert-ogrodnik odpowie na pytania",
+     "description2": "Pomożemy wybrać idealny rozmiar"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315545297520~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "sitelink_asset": {
+     "link_text": "Pomoc w wyborze szklarni",
+     "description1": "Ekspert-ogrodnik odpowie na pytania",
+     "description2": "Pomożemy wybrać idealny rozmiar"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315545297520~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "sitelink_asset": {
+     "link_text": "Pomoc w wyborze szklarni",
+     "description1": "Ekspert-ogrodnik odpowie na pytania",
+     "description2": "Pomożemy wybrać idealny rozmiar"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315545297520~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "sitelink_asset": {
+     "link_text": "Pomoc w wyborze szklarni",
+     "description1": "Ekspert-ogrodnik odpowie na pytania",
+     "description2": "Pomożemy wybrać idealny rozmiar"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315545297520~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "sitelink_asset": {
+     "link_text": "Pomoc w wyborze szklarni",
+     "description1": "Ekspert-ogrodnik odpowie na pytania",
+     "description2": "Pomożemy wybrać idealny rozmiar"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315545297520~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297523",
+    "type_": "SITELINK",
+    "id": "315545297523",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa za 5-10 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297523~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297523",
+    "type_": "SITELINK",
+    "id": "315545297523",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa za 5-10 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315545297523~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297523",
+    "type_": "SITELINK",
+    "id": "315545297523",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa za 5-10 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315545297523~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297523",
+    "type_": "SITELINK",
+    "id": "315545297523",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa za 5-10 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315545297523~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "sitelink_asset": {
+     "link_text": "Sprawdzony producent",
+     "description1": "Własna produkcja od 2008 roku",
+     "description2": "Eksport do 7 krajów Europy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297526~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "sitelink_asset": {
+     "link_text": "Sprawdzony producent",
+     "description1": "Własna produkcja od 2008 roku",
+     "description2": "Eksport do 7 krajów Europy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315545297526~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "sitelink_asset": {
+     "link_text": "Sprawdzony producent",
+     "description1": "Własna produkcja od 2008 roku",
+     "description2": "Eksport do 7 krajów Europy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315545297526~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "sitelink_asset": {
+     "link_text": "Sprawdzony producent",
+     "description1": "Własna produkcja od 2008 roku",
+     "description2": "Eksport do 7 krajów Europy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315545297526~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "sitelink_asset": {
+     "link_text": "Sprawdzony producent",
+     "description1": "Własna produkcja od 2008 roku",
+     "description2": "Eksport do 7 krajów Europy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315545297526~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "sitelink_asset": {
+     "link_text": "Sprawdzony producent",
+     "description1": "Własna produkcja od 2008 roku",
+     "description2": "Eksport do 7 krajów Europy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315545297526~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "sitelink_asset": {
+     "link_text": "Sprawdzony producent",
+     "description1": "Własna produkcja od 2008 roku",
+     "description2": "Eksport do 7 krajów Europy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315545297526~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wygodna płatność",
+     "description1": "Płatność za pobraniem towaru",
+     "description2": "Bez wymaganej przedpłaty"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297529~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wygodna płatność",
+     "description1": "Płatność za pobraniem towaru",
+     "description2": "Bez wymaganej przedpłaty"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315545297529~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wygodna płatność",
+     "description1": "Płatność za pobraniem towaru",
+     "description2": "Bez wymaganej przedpłaty"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315545297529~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wygodna płatność",
+     "description1": "Płatność za pobraniem towaru",
+     "description2": "Bez wymaganej przedpłaty"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315545297529~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wygodna płatność",
+     "description1": "Płatność za pobraniem towaru",
+     "description2": "Bez wymaganej przedpłaty"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315545297529~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wygodna płatność",
+     "description1": "Płatność za pobraniem towaru",
+     "description2": "Bez wymaganej przedpłaty"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315545297529~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wygodna płatność",
+     "description1": "Płatność za pobraniem towaru",
+     "description2": "Bez wymaganej przedpłaty"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315545297529~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850155956",
+    "type_": "SITELINK",
+    "id": "429850155956",
+    "final_urls": [
+     "https://ekspertagro.pl/szklarni?tfc_charact:9246142%5B1500649011%5D=3m&tfc_charact:9246152%5B1500649011%5D=4m&tfc_div=:::"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szklarnie 3x4 – katalog",
+     "description1": "Poliwęglan 4 i 6 mm, profil 40x20",
+     "description2": "Zobacz modele i ceny"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850155956~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850158164",
+    "type_": "SITELINK",
+    "id": "429850158164",
+    "final_urls": [
+     "https://ekspertagro.pl/szklarni?tfc_charact:9246142%5B1500649011%5D=3m&tfc_charact:9246152%5B1500649011%5D=6m&tfc_div=:::"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szklarnie 3x6 – katalog",
+     "description1": "Poliwęglan 4 i 6 mm, profil 40x20",
+     "description2": "Zobacz modele i ceny"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850158164~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850158236",
+    "type_": "SITELINK",
+    "id": "429850158236",
+    "final_urls": [
+     "https://ekspertagro.pl/fundament-do-szklarni"
+    ],
+    "sitelink_asset": {
+     "link_text": "Fundament do szklarni",
+     "description1": "Dopasowany do wymiarów",
+     "description2": "Zobacz ofertę"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850158236~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850193945",
+    "type_": "SITELINK",
+    "id": "429850193945",
+    "final_urls": [
+     "https://ekspertagro.pl/wysylka-i-platnosc"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wysyłka i płatność",
+     "description1": "Darmowa wysyłka po Polsce",
+     "description2": "Płatność przy odbiorze"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850193945~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850194056",
+    "type_": "SITELINK",
+    "id": "429850194056",
+    "final_urls": [
+     "https://ekspertagro.pl/szklarni"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie szklarnie",
+     "description1": "12 modeli od producenta",
+     "description2": "Wybierz rozmiar i poliwęglan"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850194056~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850194164",
+    "type_": "SITELINK",
+    "id": "429850194164",
+    "final_urls": [
+     "https://ekspertagro.pl/akcesoria-do-szklarni"
+    ],
+    "sitelink_asset": {
+     "link_text": "Akcesoria do szklarni",
+     "description1": "Dodatki do szklarni",
+     "description2": "Zobacz ofertę"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850194164~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204663075",
+    "type_": "SITELINK",
+    "id": "442204663075",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa w 3–7 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~442204663075~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204663075",
+    "type_": "SITELINK",
+    "id": "442204663075",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa w 3–7 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~442204663075~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204663075",
+    "type_": "SITELINK",
+    "id": "442204663075",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa w 3–7 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~442204663075~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204682812",
+    "type_": "SITELINK",
+    "id": "442204682812",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "4 prezenty gratis przy zamówieniu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~442204682812~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204682812",
+    "type_": "SITELINK",
+    "id": "442204682812",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "4 prezenty gratis przy zamówieniu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~442204682812~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204682812",
+    "type_": "SITELINK",
+    "id": "442204682812",
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "4 prezenty gratis przy zamówieniu"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~442204682812~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "callout_asset": {
+     "callout_text": "Trwałość 15+ lat"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059831~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "callout_asset": {
+     "callout_text": "Trwałość 15+ lat"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315426059831~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "callout_asset": {
+     "callout_text": "Trwałość 15+ lat"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315426059831~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "callout_asset": {
+     "callout_text": "Trwałość 15+ lat"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315426059831~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "callout_asset": {
+     "callout_text": "Trwałość 15+ lat"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315426059831~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "callout_asset": {
+     "callout_text": "Trwałość 15+ lat"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315426059831~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "callout_asset": {
+     "callout_text": "Trwałość 15+ lat"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315426059831~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "callout_asset": {
+     "callout_text": "Ochrona przed UV"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059834~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "callout_asset": {
+     "callout_text": "Ochrona przed UV"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315426059834~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "callout_asset": {
+     "callout_text": "Ochrona przed UV"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315426059834~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "callout_asset": {
+     "callout_text": "Ochrona przed UV"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315426059834~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "callout_asset": {
+     "callout_text": "Ochrona przed UV"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315426059834~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "callout_asset": {
+     "callout_text": "Ochrona przed UV"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315426059834~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "callout_asset": {
+     "callout_text": "Ochrona przed UV"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315426059834~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "callout_asset": {
+     "callout_text": "Najlepsza termoizolacja"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059837~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "callout_asset": {
+     "callout_text": "Najlepsza termoizolacja"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315426059837~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "callout_asset": {
+     "callout_text": "Najlepsza termoizolacja"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315426059837~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "callout_asset": {
+     "callout_text": "Najlepsza termoizolacja"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315426059837~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "callout_asset": {
+     "callout_text": "Najlepsza termoizolacja"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315426059837~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "callout_asset": {
+     "callout_text": "Najlepsza termoizolacja"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315426059837~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "callout_asset": {
+     "callout_text": "Najlepsza termoizolacja"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315426059837~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059840",
+    "type_": "CALLOUT",
+    "id": "315426059840",
+    "callout_asset": {
+     "callout_text": "Wytrzymuje grad i śnieg"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059840~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059840",
+    "type_": "CALLOUT",
+    "id": "315426059840",
+    "callout_asset": {
+     "callout_text": "Wytrzymuje grad i śnieg"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315426059840~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059840",
+    "type_": "CALLOUT",
+    "id": "315426059840",
+    "callout_asset": {
+     "callout_text": "Wytrzymuje grad i śnieg"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315426059840~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059840",
+    "type_": "CALLOUT",
+    "id": "315426059840",
+    "callout_asset": {
+     "callout_text": "Wytrzymuje grad i śnieg"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315426059840~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059843",
+    "type_": "CALLOUT",
+    "id": "315426059843",
+    "callout_asset": {
+     "callout_text": "Pełny zestaw montażowy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059843~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059843",
+    "type_": "CALLOUT",
+    "id": "315426059843",
+    "callout_asset": {
+     "callout_text": "Pełny zestaw montażowy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315426059843~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059843",
+    "type_": "CALLOUT",
+    "id": "315426059843",
+    "callout_asset": {
+     "callout_text": "Pełny zestaw montażowy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315426059843~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059843",
+    "type_": "CALLOUT",
+    "id": "315426059843",
+    "callout_asset": {
+     "callout_text": "Pełny zestaw montażowy"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315426059843~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850158458",
+    "type_": "CALLOUT",
+    "id": "429850158458",
+    "callout_asset": {
+     "callout_text": "12 modeli szklarni"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850158458~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850187288",
+    "type_": "CALLOUT",
+    "id": "429850187288",
+    "callout_asset": {
+     "callout_text": "Płatność przy odbiorze"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850187288~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850187342",
+    "type_": "CALLOUT",
+    "id": "429850187342",
+    "callout_asset": {
+     "callout_text": "Darmowa dostawa"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850187342~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850194446",
+    "type_": "CALLOUT",
+    "id": "429850194446",
+    "callout_asset": {
+     "callout_text": "Producent od 2008 roku"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429850194446~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429951863842",
+    "type_": "CALLOUT",
+    "id": "429951863842",
+    "callout_asset": {
+     "callout_text": "Faktura VAT"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~429951863842~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24353873699",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / rozmiary / katalog",
+    "id": "24353873699"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/430036308144",
+    "type_": "CALLOUT",
+    "id": "430036308144",
+    "callout_asset": {
+     "callout_text": "Poliwęglan 4 i 6 mm"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24353873699~430036308144~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204659379",
+    "type_": "CALLOUT",
+    "id": "442204659379",
+    "callout_asset": {
+     "callout_text": "4 prezenty gratis"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~442204659379~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204659379",
+    "type_": "CALLOUT",
+    "id": "442204659379",
+    "callout_asset": {
+     "callout_text": "4 prezenty gratis"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~442204659379~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204659379",
+    "type_": "CALLOUT",
+    "id": "442204659379",
+    "callout_asset": {
+     "callout_text": "4 prezenty gratis"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~442204659379~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442279464942",
+    "type_": "CALLOUT",
+    "id": "442279464942",
+    "callout_asset": {
+     "callout_text": "Poliwęglan 6 mm na zimę"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~442279464942~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442279464942",
+    "type_": "CALLOUT",
+    "id": "442279464942",
+    "callout_asset": {
+     "callout_text": "Poliwęglan 6 mm na zimę"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~442279464942~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442279464942",
+    "type_": "CALLOUT",
+    "id": "442279464942",
+    "callout_asset": {
+     "callout_text": "Poliwęglan 6 mm na zimę"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~442279464942~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23568766230",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "shop / pm",
+    "id": "23568766230"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23568766230~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24230255260",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "shop_pmax",
+    "id": "24230255260"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24230255260~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24360520273",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax_rozmiary",
+    "id": "24360520273"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24360520273~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24468399750",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "shop_pmax / garden_plants",
+    "id": "24468399750"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24468399750~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314556660604",
+    "type_": "TEXT",
+    "id": "314556660604"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~314556660604~BUSINESS_NAME",
+    "field_type": "BUSINESS_NAME",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315700577477",
+    "type_": "CALL",
+    "id": "315700577477",
+    "call_asset": {
+     "phone_number": "+48-225-987-224"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315700577477~CALL",
+    "field_type": "CALL",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315700577477",
+    "type_": "CALL",
+    "id": "315700577477",
+    "call_asset": {
+     "phone_number": "+48-225-987-224"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315700577477~CALL",
+    "field_type": "CALL",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/334977666765",
+    "type_": "CALL",
+    "id": "334977666765",
+    "call_asset": {
+     "phone_number": "+48-222-927-145"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~334977666765~CALL",
+    "field_type": "CALL",
+    "status": "PAUSED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24230255260",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "shop_pmax",
+    "id": "24230255260"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/423963891625",
+    "type_": "CALL",
+    "id": "423963891625",
+    "call_asset": {
+     "phone_number": "+48 172 508 694"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24230255260~423963891625~CALL",
+    "field_type": "CALL",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24468399750",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "shop_pmax / garden_plants",
+    "id": "24468399750"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/423963891625",
+    "type_": "CALL",
+    "id": "423963891625",
+    "call_asset": {
+     "phone_number": "+48 172 508 694"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24468399750~423963891625~CALL",
+    "field_type": "CALL",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/426265129071",
+    "type_": "CALL",
+    "id": "426265129071",
+    "call_asset": {
+     "phone_number": "+48-739-109-802"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~426265129071~CALL",
+    "field_type": "CALL",
+    "status": "PAUSED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24360520273",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax_rozmiary",
+    "id": "24360520273"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/426265129071",
+    "type_": "CALL",
+    "id": "426265129071",
+    "call_asset": {
+     "phone_number": "+48-739-109-802"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24360520273~426265129071~CALL",
+    "field_type": "CALL",
+    "status": "PAUSED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/426265129071",
+    "type_": "CALL",
+    "id": "426265129071",
+    "call_asset": {
+     "phone_number": "+48-739-109-802"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~426265129071~CALL",
+    "field_type": "CALL",
+    "status": "PAUSED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/426265129071",
+    "type_": "CALL",
+    "id": "426265129071",
+    "call_asset": {
+     "phone_number": "+48-739-109-802"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~426265129071~CALL",
+    "field_type": "CALL",
+    "status": "PAUSED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/426265129071",
+    "type_": "CALL",
+    "id": "426265129071",
+    "call_asset": {
+     "phone_number": "+48-739-109-802"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~426265129071~CALL",
+    "field_type": "CALL",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/440002089836",
+    "type_": "CALL",
+    "id": "440002089836",
+    "call_asset": {
+     "phone_number": "+48-222-572-372"
+    }
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~440002089836~CALL",
+    "field_type": "CALL",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315701787953",
+    "type_": "PRICE",
+    "id": "315701787953"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315701787953~PRICE",
+    "field_type": "PRICE",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23357721241",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "Performance Max-1",
+    "id": "23357721241"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315701787953",
+    "type_": "PRICE",
+    "id": "315701787953"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23357721241~315701787953~PRICE",
+    "field_type": "PRICE",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23593683252",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax",
+    "id": "23593683252"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315701787953",
+    "type_": "PRICE",
+    "id": "315701787953"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23593683252~315701787953~PRICE",
+    "field_type": "PRICE",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24479597485",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / in_market",
+    "id": "24479597485"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315701787953",
+    "type_": "PRICE",
+    "id": "315701787953"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24479597485~315701787953~PRICE",
+    "field_type": "PRICE",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24544208764",
+    "status": "PAUSED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / competitors",
+    "id": "24544208764"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315701787953",
+    "type_": "PRICE",
+    "id": "315701787953"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24544208764~315701787953~PRICE",
+    "field_type": "PRICE",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24610529446",
+    "status": "ENABLED",
+    "advertising_channel_type": "PERFORMANCE_MAX",
+    "name": "general_pmax / themes",
+    "id": "24610529446"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315701787953",
+    "type_": "PRICE",
+    "id": "315701787953"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24610529446~315701787953~PRICE",
+    "field_type": "PRICE",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / poliweglan",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315822292116~BUSINESS_LOGO",
+    "field_type": "BUSINESS_LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23353591877",
+    "status": "PAUSED",
+    "advertising_channel_type": "SEARCH",
+    "name": "general / search / szklarnia/tunel",
+    "id": "23353591877"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23353591877~315822292116~BUSINESS_LOGO",
+    "field_type": "BUSINESS_LOGO",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/24210390946",
+    "status": "ENABLED",
+    "advertising_channel_type": "SHOPPING",
+    "name": "shop_search / rozmiary",
+    "id": "24210390946"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/24210390946~315822292116~BUSINESS_LOGO",
+    "field_type": "BUSINESS_LOGO",
+    "status": "ENABLED"
+   }
+  }
+ ],
+ "adgroup_links": {
+  "error": "etails = \"Request contains an invalid argument.\"\n\tdebug_error_string = \"INVALID_ARGUMENT:Request contains an invalid argument.\"\n>, <_SingleThreadedRendezvous of RPC that terminated with:\n\tstatus = StatusCode.INVALID_ARGUMENT\n\tdetails = \"Request contains an invalid argument.\"\n\tdebug_error_string = \"INVALID_ARGUMENT:Request contains an invalid argument.\"\n>, errors {\n  error_code {\n    query_error: EXPECTED_REFERENCED_FIELD_IN_SELECT_CLAUSE\n  }\n  message: \"The following field must be present in SELECT clause: \\'campaign.status\\'.\"\n}\nrequest_id: \"vJehCUt1MZtoMLzxe30Tpw\"\n, 'vJehCUt1MZtoMLzxe30Tpw')"
+ },
+ "assets_all": [
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314480117075",
+    "type_": "PROMOTION",
+    "id": "314480117075",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://mocnaszklarnia.pl/?utm_source=google&utm_medium=cpc&utm_campaign=cid|{campaignid}|{ifsearch:search}{ifcontent:context}&utm_content=rb|cid|{campaignid}|{ifsearch:search}{ifcontent:context}|gid|{adgroupid}|aid|{creative}|position|{adposition}|placement|{placement}|device|{device}|placement|{placement}|region_id|{loc_physical_ms}|targetid|{targetid}|gclid|{gclid}&utm_term={keyword}#akcija"
+    ],
+    "promotion_asset": {
+     "promotion_target": "szklarnie + prezent"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314480117261",
+    "type_": "PRICE",
+    "id": "314480117261",
+    "price_asset": {
+     "type_": "BRANDS"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314554726729",
+    "type_": "SITELINK",
+    "id": "314554726729",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://mocnaszklarnia.pl/#prezent"
+    ],
+    "sitelink_asset": {
+     "link_text": "Odbierz 3 Prezenty",
+     "description1": "Profile, taśma, okienko gratis",
+     "description2": "Oferta ograniczona czasowo"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314554726732",
+    "type_": "SITELINK",
+    "id": "314554726732",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://mocnaszklarnia.pl/#katalog"
+    ],
+    "sitelink_asset": {
+     "link_text": "Produkty",
+     "description1": "Wybierz szklarnię",
+     "description2": "w naszym katalogu"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314554726735",
+    "type_": "SITELINK",
+    "id": "314554726735",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://mocnaszklarnia.pl/#main"
+    ],
+    "sitelink_asset": {
+     "link_text": "Doskonałe ceny i warunki",
+     "description1": "Niskie ceny, darmowa dostawa,",
+     "description2": "płatność przy odbiorzeb"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314554726738",
+    "type_": "SITELINK",
+    "id": "314554726738",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://mocnaszklarnia.pl/#produkty"
+    ],
+    "sitelink_asset": {
+     "link_text": "Top - 8 modeli szklarni",
+     "description1": "Top - 8 modeli szklarni, które",
+     "description2": "cenione są za jakość i praktyczność"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314554726741",
+    "type_": "SITELINK",
+    "id": "314554726741",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://mocnaszklarnia.pl/#gwarancja"
+    ],
+    "sitelink_asset": {
+     "link_text": "Gwarancja Zadowolenia",
+     "description1": "14 lat doświadczenia",
+     "description2": "Osobista gwarancja dyrektora"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314554726744",
+    "type_": "SITELINK",
+    "id": "314554726744",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://mocnaszklarnia.pl/#result"
+    ],
+    "sitelink_asset": {
+     "link_text": "Zwiększ Plony 3x",
+     "description1": "Uprawa przez cały rok możliwa",
+     "description2": "Świeże warzywa zawsze pod ręką"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314554726915",
+    "type_": "CALL",
+    "id": "314554726915",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "call_asset": {
+     "phone_number": "+48-799-350-956"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314554726918",
+    "type_": "CALL",
+    "id": "314554726918",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "call_asset": {
+     "phone_number": "+48 732-08-06-98"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595622737",
+    "type_": "CALLOUT",
+    "id": "314595622737",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Żywotność ponad 10 lat"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595622740",
+    "type_": "CALLOUT",
+    "id": "314595622740",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Bez nadpłaty"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595622743",
+    "type_": "CALLOUT",
+    "id": "314595622743",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Darmowa dostawa"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595622746",
+    "type_": "CALLOUT",
+    "id": "314595622746",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Płatność przy odbiorze"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595622749",
+    "type_": "CALLOUT",
+    "id": "314595622749",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Ochrona UV"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595622752",
+    "type_": "CALLOUT",
+    "id": "314595622752",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Gwarancja Jakości"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595622755",
+    "type_": "CALLOUT",
+    "id": "314595622755",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "14 Lat Doświadczenia"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595632667",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "314595632667",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie z poliwęglanu",
+      "Szklarnia DOMEK",
+      "Szklarnia MOCNA SZEROKA",
+      "Szklarnia KOMPAKT"
+     ]
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/314595632670",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "314595632670",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "structured_snippet_asset": {
+     "header": "Udogodnienia",
+     "values": [
+      "Spacer w pełnym wzroście",
+      "Montaż w 3 godziny",
+      "Wytrzyma 10+ zim",
+      "Łatwe przesuwanie",
+      "Wszystko w komplecie"
+     ]
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Trwałość 15+ lat"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Ochrona przed UV"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Najlepsza termoizolacja"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059840",
+    "type_": "CALLOUT",
+    "id": "315426059840",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Wytrzymuje grad i śnieg"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059843",
+    "type_": "CALLOUT",
+    "id": "315426059843",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Pełny zestaw montażowy"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie rozmiary",
+     "description1": "Od kompaktowych do profesjonalnych",
+     "description2": "Szybka wysyłka z magazynu"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297517",
+    "type_": "SITELINK",
+    "id": "315545297517",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "Montaż z rabatem 20%"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "sitelink_asset": {
+     "link_text": "Pomoc w wyborze szklarni",
+     "description1": "Ekspert-ogrodnik odpowie na pytania",
+     "description2": "Pomożemy wybrać idealny rozmiar"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297523",
+    "type_": "SITELINK",
+    "id": "315545297523",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa za 5-10 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "sitelink_asset": {
+     "link_text": "Sprawdzony producent",
+     "description1": "Własna produkcja od 2008 roku",
+     "description2": "Eksport do 7 krajów Europy"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wygodna płatność",
+     "description1": "Płatność za pobraniem towaru",
+     "description2": "Bez wymaganej przedpłaty"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315547243524",
+    "type_": "PROMOTION",
+    "id": "315547243524",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#promo"
+    ],
+    "promotion_asset": {
+     "promotion_target": "montaż szklarni"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315700577477",
+    "type_": "CALL",
+    "id": "315700577477",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "call_asset": {
+     "phone_number": "+48-225-987-224"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315701787953",
+    "type_": "PRICE",
+    "id": "315701787953",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "price_asset": {
+     "type_": "BRANDS"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "structured_snippet_asset": {
+     "header": "Typy",
+     "values": [
+      "Szklarnie 3x4 m",
+      "Szklarnie 3x6 m",
+      "Mini-szklarnie",
+      "Wzmocniona konstrukcja"
+     ]
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/334977666765",
+    "type_": "CALL",
+    "id": "334977666765",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "call_asset": {
+     "phone_number": "+48-222-927-145"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/423963891625",
+    "type_": "CALL",
+    "id": "423963891625",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "call_asset": {
+     "phone_number": "+48 172 508 694"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/426265129071",
+    "type_": "CALL",
+    "id": "426265129071",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "call_asset": {
+     "phone_number": "+48-739-109-802"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850155956",
+    "type_": "SITELINK",
+    "id": "429850155956",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/szklarni?tfc_charact:9246142%5B1500649011%5D=3m&tfc_charact:9246152%5B1500649011%5D=4m&tfc_div=:::"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szklarnie 3x4 – katalog",
+     "description1": "Poliwęglan 4 i 6 mm, profil 40x20",
+     "description2": "Zobacz modele i ceny"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850158164",
+    "type_": "SITELINK",
+    "id": "429850158164",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/szklarni?tfc_charact:9246142%5B1500649011%5D=3m&tfc_charact:9246152%5B1500649011%5D=6m&tfc_div=:::"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szklarnie 3x6 – katalog",
+     "description1": "Poliwęglan 4 i 6 mm, profil 40x20",
+     "description2": "Zobacz modele i ceny"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850158236",
+    "type_": "SITELINK",
+    "id": "429850158236",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/fundament-do-szklarni"
+    ],
+    "sitelink_asset": {
+     "link_text": "Fundament do szklarni",
+     "description1": "Dopasowany do wymiarów",
+     "description2": "Zobacz ofertę"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850158458",
+    "type_": "CALLOUT",
+    "id": "429850158458",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "12 modeli szklarni"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850187288",
+    "type_": "CALLOUT",
+    "id": "429850187288",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Płatność przy odbiorze"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850187342",
+    "type_": "CALLOUT",
+    "id": "429850187342",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Darmowa dostawa"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850193945",
+    "type_": "SITELINK",
+    "id": "429850193945",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/wysylka-i-platnosc"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wysyłka i płatność",
+     "description1": "Darmowa wysyłka po Polsce",
+     "description2": "Płatność przy odbiorze"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850194056",
+    "type_": "SITELINK",
+    "id": "429850194056",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/szklarni"
+    ],
+    "sitelink_asset": {
+     "link_text": "Wszystkie szklarnie",
+     "description1": "12 modeli od producenta",
+     "description2": "Wybierz rozmiar i poliwęglan"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850194164",
+    "type_": "SITELINK",
+    "id": "429850194164",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/akcesoria-do-szklarni"
+    ],
+    "sitelink_asset": {
+     "link_text": "Akcesoria do szklarni",
+     "description1": "Dodatki do szklarni",
+     "description2": "Zobacz ofertę"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429850194446",
+    "type_": "CALLOUT",
+    "id": "429850194446",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Producent od 2008 roku"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/429951863842",
+    "type_": "CALLOUT",
+    "id": "429951863842",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Faktura VAT"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/430036308144",
+    "type_": "CALLOUT",
+    "id": "430036308144",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Poliwęglan 4 i 6 mm"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/440002089836",
+    "type_": "CALL",
+    "id": "440002089836",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "call_asset": {
+     "phone_number": "+48-222-572-372"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204659379",
+    "type_": "CALLOUT",
+    "id": "442204659379",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "4 prezenty gratis"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204663075",
+    "type_": "SITELINK",
+    "id": "442204663075",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "sitelink_asset": {
+     "link_text": "Szybka dostawa",
+     "description1": "Darmowa dostawa w 3–7 dni",
+     "description2": "Wysyłka w całej Polsce"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442204682812",
+    "type_": "SITELINK",
+    "id": "442204682812",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "sitelink_asset": {
+     "link_text": "Oszczędność przy zakupie",
+     "description1": "Rabat od 100 zł na 2+ sztuki",
+     "description2": "4 prezenty gratis przy zamówieniu"
+    }
+   }
+  },
+  {
+   "asset": {
+    "resource_name": "customers/8826134558/assets/442279464942",
+    "type_": "CALLOUT",
+    "id": "442279464942",
+    "policy_summary": {
+     "approval_status": "APPROVED"
+    },
+    "callout_asset": {
+     "callout_text": "Poliwęglan 6 mm na zimę"
+    }
+   }
+  }
+ ],
+ "account_goals": [
+  {
+   "customer_conversion_goal": {
+    "resource_name": "customers/8826134558/customerConversionGoals/PURCHASE~WEBSITE",
+    "category": "PURCHASE",
+    "origin": "WEBSITE",
+    "biddable": true
+   }
+  },
+  {
+   "customer_conversion_goal": {
+    "resource_name": "customers/8826134558/customerConversionGoals/ADD_TO_CART~WEBSITE",
+    "category": "ADD_TO_CART",
+    "origin": "WEBSITE",
+    "biddable": true
+   }
+  },
+  {
+   "customer_conversion_goal": {
+    "resource_name": "customers/8826134558/customerConversionGoals/PHONE_CALL_LEAD~WEBSITE",
+    "category": "PHONE_CALL_LEAD",
+    "origin": "WEBSITE",
+    "biddable": true
+   }
+  },
+  {
+   "customer_conversion_goal": {
+    "resource_name": "customers/8826134558/customerConversionGoals/PHONE_CALL_LEAD~CALL_FROM_ADS",
+    "category": "PHONE_CALL_LEAD",
+    "origin": "CALL_FROM_ADS",
+    "biddable": true
+   }
+  },
+  {
+   "customer_conversion_goal": {
+    "resource_name": "customers/8826134558/customerConversionGoals/SUBMIT_LEAD_FORM~WEBSITE",
+    "category": "SUBMIT_LEAD_FORM",
+    "origin": "WEBSITE",
+    "biddable": true
+   }
+  },
+  {
+   "customer_conversion_goal": {
+    "resource_name": "customers/8826134558/customerConversionGoals/CONTACT~WEBSITE",
+    "category": "CONTACT",
+    "origin": "WEBSITE",
+    "biddable": true
+   }
+  }
+ ],
+ "call_conv_179": [
+  {
+   "conversion_action": {
+    "resource_name": "customers/8826134558/conversionActions/7406963665",
+    "status": "ENABLED",
+    "type_": "WEBPAGE",
+    "id": "7406963665",
+    "name": "form_submit_web",
+    "phone_call_duration_seconds": "60",
+    "primary_for_goal": true
+   }
+  },
+  {
+   "conversion_action": {
+    "resource_name": "customers/8826134558/conversionActions/7407240462",
+    "status": "ENABLED",
+    "type_": "WEBPAGE",
+    "id": "7407240462",
+    "name": "addToCart_web",
+    "phone_call_duration_seconds": "60",
+    "primary_for_goal": true
+   }
+  },
+  {
+   "conversion_action": {
+    "resource_name": "customers/8826134558/conversionActions/7412458214",
+    "status": "ENABLED",
+    "type_": "GOOGLE_ANALYTICS_4_CUSTOM",
+    "id": "7412458214",
+    "name": "Ringostat_calls",
+    "phone_call_duration_seconds": "60",
+    "primary_for_goal": true
+   }
+  },
+  {
+   "conversion_action": {
+    "resource_name": "customers/8826134558/conversionActions/7448690615",
+    "status": "ENABLED",
+    "type_": "WEBPAGE",
+    "id": "7448690615",
+    "name": "Клик по номеру",
+    "phone_call_duration_seconds": "60",
+    "primary_for_goal": true
+   }
+  },
+  {
+   "conversion_action": {
+    "resource_name": "customers/8826134558/conversionActions/7461371247",
+    "status": "ENABLED",
+    "type_": "AD_CALL",
+    "id": "7461371247",
+    "name": "Calls from ads",
+    "phone_call_duration_seconds": "0",
+    "primary_for_goal": true
+   }
+  },
+  {
+   "conversion_action": {
+    "resource_name": "customers/8826134558/conversionActions/7789557786",
+    "status": "ENABLED",
+    "type_": "UPLOAD_CLICKS",
+    "id": "7789557786",
+    "name": "PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid)",
+    "phone_call_duration_seconds": "60",
+    "primary_for_goal": true
+   }
+  },
+  {
+   "conversion_action": {
+    "resource_name": "customers/8826134558/conversionActions/7928309887",
+    "status": "ENABLED",
+    "type_": "UPLOAD_CLICKS",
+    "id": "7928309887",
+    "name": "Ringostat Static Matched",
+    "phone_call_duration_seconds": "60",
+    "primary_for_goal": false
+   }
+  },
+  {
+   "conversion_action": {
+    "resource_name": "customers/8826134558/conversionActions/7928309962",
+    "status": "ENABLED",
+    "type_": "UPLOAD_CLICKS",
+    "id": "7928309962",
+    "name": "Ringostat — уникальный звонок (офлайн, gclid)",
+    "phone_call_duration_seconds": "60",
+    "primary_for_goal": false
+   }
+  }
+ ],
+ "aud_names": [
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80237",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80237",
+    "name": "Home & Garden"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80240",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80240",
+    "name": "Home Furnishings"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80241",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80241",
+    "name": "Home Improvement"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80253",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80253",
+    "name": "Garden & Outdoor Furniture"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80268",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80268",
+    "name": "Flooring"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80287",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80287",
+    "name": "Travel"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80438",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80438",
+    "name": "Outerwear"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80483",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80483",
+    "name": "Home & Garden Services"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80486",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80486",
+    "name": "Door & Window Installation"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80494",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80494",
+    "name": "Landscape Design"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80495",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80495",
+    "name": "Lawn & Garden Maintenance"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80501",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80501",
+    "name": "Outdoor Items"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80502",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80502",
+    "name": "Home Storage & Shelving"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80605",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80605",
+    "name": "Trips by Destination"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80607",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80607",
+    "name": "Trips to Europe"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80896",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80896",
+    "name": "Lawn Care & Gardening Supplies"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80926",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80926",
+    "name": "Outdoor Furniture Sets"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/80927",
+    "taxonomy_type": "IN_MARKET",
+    "user_interest_id": "80927",
+    "name": "Garden Sheds & Outdoor Structures"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/90700",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "90700",
+    "name": "Do-It-Yourselfers"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/90800",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "90800",
+    "name": "Cooking Enthusiasts"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/91601",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "91601",
+    "name": "Hardcore Gamers"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/91602",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "91602",
+    "name": "Casual & Social Gamers"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/91910",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "91910",
+    "name": "Metalheads"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/92507",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "92507",
+    "name": "Technophiles"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/92508",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "92508",
+    "name": "Home Decor Enthusiasts"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/92913",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "92913",
+    "name": "Business Professionals"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/92926",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "92926",
+    "name": "Home Automation Enthusiasts"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/92946",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "92946",
+    "name": "Home & Garden"
+   }
+  },
+  {
+   "user_interest": {
+    "resource_name": "customers/8826134558/userInterests/93003",
+    "taxonomy_type": "AFFINITY",
+    "user_interest_id": "93003",
+    "name": "Frequently Dines Out"
+   }
+  }
+ ]
+}

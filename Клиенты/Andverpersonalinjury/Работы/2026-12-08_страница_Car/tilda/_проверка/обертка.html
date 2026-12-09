@@ -1,0 +1,968 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка блоков Tilda (обёртка, не часть поставки)</title>
+<link rel="stylesheet" href="tilda_css/tilda-grid-3.0.min.css"><link rel="stylesheet" href="tilda_css/tilda-forms-1.0.min.css"><link rel="stylesheet" href="tilda_css/blocks_page.css">
+<style>
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 800;src:url(montserrat_test.woff2) format('woff2')}
+html,body{margin:0;padding:0;font-family:Arial,sans-serif}
+.mock{display:flex;align-items:center;justify-content:center;color:#555;background:#e8e8e8;font-size:13px}
+.popup{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:9999999}
+.popup.on{display:flex}
+.popup .box{background:#fff;padding:24px;border-radius:8px;width:320px}
+</style></head><body>
+<div id="allrecords" class="t-records"><div id="recmock1" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 00_шапка.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-hdr{background:#fff;border-bottom:1px solid var(--lv-line)}
+.lv-root .lv-hdr-in{max-width:1200px;margin:0 auto;min-height:60px;padding:7px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lv-root .lv-logo{display:flex;flex-direction:column;text-decoration:none;color:var(--lv-eyebrow);line-height:1.1}
+.lv-root .lv-logo b{font-size:19px;font-weight:600;letter-spacing:-.045em}
+.lv-root .lv-logo span{margin-top:3px;font-size:7.5px;font-weight:800;letter-spacing:.14em}
+.lv-root .lv-hdr-tel{display:none;flex-direction:column;text-align:right;text-decoration:none;color:var(--lv-text);font-size:16px;font-weight:800;line-height:1.15}
+.lv-root .lv-hdr-tel small{font-size:9.5px;letter-spacing:.12em;color:var(--lv-eyebrow);text-transform:uppercase}
+.lv-root .lv-hdr-cta{display:inline-flex;align-items:center;min-height:44px;padding:9px 13px;border:0;border-radius:40px;background:var(--lv-gold);color:#fff;font:700 11px/1.2 var(--lv-font);text-transform:uppercase;cursor:pointer;white-space:nowrap}
+@media(max-width:899px) and (min-height:760px){
+  .lv-root .lv-hdr-in{min-height:66px}
+}
+@media(max-width:374px){
+  .lv-root .lv-hdr-cta{font-size:10px;padding:8px 10px}
+}
+@media(min-width:900px){
+  .lv-root .lv-hdr-in{min-height:78px;padding:12px 24px;max-width:1160px}
+  .lv-root .lv-logo b{font-size:23px}
+  .lv-root .lv-logo span{font-size:9px}
+  .lv-root .lv-hdr-tel{display:flex}
+  .lv-root .lv-hdr-cta{font-size:13.5px;padding:10px 16px}
+}
+
+</style>
+<div class="lv-root" id="lv-b00">
+<header class="lv-hdr" id="lv-top"><div class="lv-hdr-in">
+<a class="lv-logo" href="#lv-top"><b>LANDVER LAW</b><span>PERSONAL INJURY ATTORNEYS</span></a>
+<a class="lv-hdr-tel" href="tel:+18444529465" data-ldv-cta="header_call"><small>Free consultation · 24/7</small>(844) 452-9465</a>
+<a class="lv-hdr-cta" href="#accident-case-review" data-ldv-cta="header_form">Free case review</a>
+</div></header>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b00"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+  bindPopupLinks(root, null);
+
+})();
+</script>
+</div><div id="recmock2" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 01_первый_экран.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root img{max-width:100%}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root ul, .lv-root ol{list-style:none}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-only-d{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root .lv-btn-secondary{background:#fff;color:var(--lv-gold)}
+.lv-root .lv-btn-secondary:hover{background:var(--lv-cream)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-hero{background:linear-gradient(125deg,var(--lv-cream) 0%,#fff 75%);padding:13px 16px 20px}
+.lv-root .lv-hero-wrap{max-width:560px;margin:0 auto}
+.lv-root .lv-eyebrow{margin:0 0 8px;font-size:12px;font-weight:800;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-hero .lv-eyebrow{margin-bottom:4px;font-size:10.5px;letter-spacing:.1em}
+.lv-root h1{font-size:clamp(27px,7.7vw,40px);line-height:1.08;font-weight:800;letter-spacing:-.035em}
+.lv-root .lv-who{display:flex;align-items:center;gap:12px;margin:10px 0}
+.lv-root .lv-who img{flex:0 0 62px;width:62px;height:62px;border-radius:50%;border:2px solid var(--lv-gold-light);object-fit:cover}
+.lv-root .lv-who b{display:block;font-size:15.5px;line-height:1.3;font-weight:700}
+.lv-root .lv-who span{display:block;margin-top:2px;font-size:10.5px;line-height:1.35;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-why li{position:relative;margin:0 0 5px;padding-left:22px;font-size:14px;line-height:1.36;font-weight:500;color:#38332e}
+.lv-root .lv-why li::before{content:"✓";position:absolute;left:0;top:0;color:var(--lv-gold-mid);font-weight:800}
+.lv-root .lv-why a{display:inline-block;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.lv-root .lv-why-main{display:block;font-weight:700}
+.lv-root .lv-why-sub{display:block;margin-top:1px;font-size:12px;line-height:1.3;font-weight:500;color:var(--lv-muted2)}
+.lv-root .lv-result{margin-top:9px;padding:8px 12px 8px 12px;border-left:4px solid var(--lv-gold-light);border-radius:0 10px 10px 0;background:#fff;box-shadow:0 4px 18px rgba(69,50,22,.07)}
+.lv-root .lv-result-main{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.25;font-weight:700}
+.lv-root .lv-result-main b{font-size:27px;line-height:1.05;font-weight:800;color:var(--lv-gold);letter-spacing:-.02em;white-space:nowrap}
+.lv-root .lv-rating{margin:9px 0;font-size:13.5px;line-height:1.3;font-weight:700;color:var(--lv-text2);text-align:center}
+.lv-root .lv-rating i{font-style:normal;color:var(--lv-gold-mid);font-size:15px}
+.lv-root .lv-hero-btns{display:grid;gap:8px}
+.lv-root .lv-hero-btns .lv-btn{min-height:48px}
+.lv-root .lv-micro{margin-top:7px;font-size:12.5px;line-height:1.35;font-weight:700;color:var(--lv-muted2);text-align:center}
+.lv-root .lv-hero-awards, .lv-root .lv-hero-formcol{display:none}
+.lv-root .lv-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lv-root .lv-badges li{display:flex;justify-content:center;align-items:center;background:#fff;border:1px solid var(--lv-line);border-radius:10px;padding:6px}
+.lv-root .lv-badges img{display:block;width:76px;height:76px;object-fit:contain}
+.lv-root .lv-form-title{margin:0 0 14px;font-size:20px;line-height:1.28;font-weight:800;color:var(--lv-text)}
+@media(max-width:899px) and (min-height:760px){
+  .lv-root .lv-hero{padding-top:20px}
+  .lv-root .lv-hero .lv-eyebrow{margin-bottom:8px}
+  .lv-root .lv-who{margin:14px 0}
+  .lv-root .lv-who img{flex-basis:72px;width:72px;height:72px}
+  .lv-root .lv-why li{margin-bottom:8px;font-size:14.5px;line-height:1.42}
+  .lv-root .lv-result{margin-top:12px;padding-top:10px;padding-bottom:10px}
+  .lv-root .lv-rating{margin:13px 0}
+  .lv-root .lv-hero-btns .lv-btn{min-height:52px}
+  .lv-root .lv-hero-btns{gap:10px}
+  .lv-root .lv-micro{margin-top:10px}
+}
+@media(max-width:374px){
+  .lv-root .lv-result-main{font-size:12.5px;gap:8px}
+  .lv-root .lv-result-main b{font-size:24px}
+}
+@media(min-width:700px){
+  .lv-root .lv-badges{grid-template-columns:repeat(6,1fr)}
+}
+@media(min-width:900px){
+  .lv-root .lv-only-m{display:none!important}
+  .lv-root span.lv-only-d{display:inline!important}
+  .lv-root div.lv-only-d, .lv-root button.lv-only-d{display:block!important}
+  .lv-root .lv-hero{padding:24px 24px 28px}
+  .lv-root .lv-hero-wrap{max-width:1100px;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:56px;align-items:start}
+  .lv-root .lv-hero .lv-eyebrow{font-size:12px;letter-spacing:.12em;margin-bottom:6px}
+  .lv-root h1{font-size:46px;white-space:normal}
+  .lv-root .lv-who{margin:14px 0 14px;gap:14px}
+  .lv-root .lv-who img{flex-basis:84px;width:84px;height:84px}
+  .lv-root .lv-who b{font-size:18px}
+  .lv-root .lv-who span{font-size:12px}
+  .lv-root .lv-why li{margin-bottom:5px;font-size:15.5px;line-height:1.4;padding-left:28px}
+  .lv-root .lv-result{margin-top:12px;max-width:600px;padding:9px 16px}
+  .lv-root .lv-result-main{font-size:16px;gap:14px}
+  .lv-root .lv-result-main b{font-size:34px}
+  .lv-root .lv-rating{margin:11px 0;text-align:left;font-size:14.5px}
+  .lv-root .lv-hero-btns{max-width:600px}
+  .lv-root .lv-hero-btns .lv-btn{min-height:54px;font-size:17px}
+  .lv-root .lv-hero-btns .lv-btn.lv-only-m{display:none!important}
+  .lv-root .lv-micro{text-align:left;max-width:600px}
+  .lv-root .lv-hero-awards{display:block;margin-top:14px;max-width:600px}
+  .lv-root .lv-hero-awards .lv-badges{gap:8px}
+  .lv-root .lv-hero-awards .lv-badges li{padding:4px;aspect-ratio:1}
+  .lv-root .lv-hero-awards .lv-badges img{width:100%;height:100%}
+  .lv-root .lv-hero-awards p{margin-top:6px;font-size:11.5px;line-height:1.4;color:var(--lv-muted2)}
+  .lv-root .lv-hero-formcol{display:block;margin-top:30px}
+  .lv-root .lv-hero-formcol .lv-formbox{padding:30px 28px;border-radius:18px;background:#fff;border:1px solid var(--lv-line);border-top:4px solid var(--lv-gold);box-shadow:0 18px 45px rgba(69,50,22,.13)}
+  .lv-root .lv-hero-formcol .lv-formbox .lv-form-title{font-size:25px;margin-bottom:20px}
+}
+
+.lv-root .lv-formslot .t-rec{padding:0!important;margin:0!important;background:none!important;display:block}
+.lv-root .lv-formslot .t-container{display:block;margin:0;padding:0;max-width:none;width:auto}
+.lv-root .lv-formslot .t-col{float:none;display:block;width:100%!important;max-width:none;margin:0!important;padding:0!important}
+.lv-root .lv-formslot .t-input-group{margin:0 0 12px}
+.lv-root .lv-formslot .t-input-title{display:block;margin:0 0 5px;padding:0;font:700 12.5px/1.3 var(--lv-font)!important;color:var(--lv-text2)!important}
+.lv-root .lv-formslot .t-input-block{margin:0}
+.lv-root .lv-formslot .t-input{display:block;width:100%;height:48px;padding:0 14px;border:1px solid var(--lv-line2)!important;border-radius:10px!important;background:#fff!important;color:var(--lv-text)!important;font:500 16px/1.2 var(--lv-font)!important;box-shadow:none}
+.lv-root .lv-formslot .t-input::placeholder{color:var(--lv-muted)!important;opacity:1!important}
+.lv-root .lv-formslot .t-form__submit{margin:14px 0 0}
+.lv-root .lv-formslot .t-submit{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;height:auto;padding:12px 20px;border-radius:10px!important;background:var(--lv-gold)!important;color:#fff!important;font:800 16px/1.25 var(--lv-font)!important;cursor:pointer}
+.lv-root .lv-formslot .t-submit:hover{background:var(--lv-gold-dark)!important}
+.lv-root .lv-formslot .t-input-error{margin:4px 0 0;color:#c0392b;font:600 12.5px/1.3 var(--lv-font)}
+.lv-root .lv-formslot .t-form__successbox{padding:18px;border-radius:10px;background:#e3eee5;color:#17242b;font:600 15px/1.55 var(--lv-font)}
+.lv-root .lv-formslot .t-form__errorbox-wrapper{margin:8px 0 0;font:600 13px/1.4 var(--lv-font);color:#c0392b}
+
+</style>
+<div class="lv-root" id="lv-b01">
+<section class="lv-hero" id="lv-first-screen"><div class="lv-hero-wrap">
+<div class="lv-hero-text">
+<p class="lv-eyebrow">FREE CASE REVIEW · ANSWERED 24/7</p>
+<h1>California Car Accident Lawyer</h1>
+<div class="lv-who"><img src="../картинки/lawyer_photo_round.webp" alt="Alina Landver, Esq., MBA" width="72" height="72"><div><b>Alina Landver, Esq., MBA</b><span>Managing Partner · Trial Attorney</span></div></div>
+<ul class="lv-why">
+<li><span class="lv-why-main">Knows how insurers undervalue claims, and how to push back</span><span class="lv-why-sub">She started on the defense side</span></li>
+<li>20+ years in California personal injury law</li>
+<li>No fee unless we win. We cover case costs <a href="#lv-how-it-works">See how it works</a></li>
+</ul>
+<div class="lv-result">
+<p class="lv-result-main"><b>$38.5M</b> <span>motor vehicle accident result</span></p>
+
+</div>
+<p class="lv-rating"><i>★</i> 4.8 · 45 Google reviews</p>
+<div class="lv-hero-btns">
+<a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="hero_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a>
+<a class="lv-btn lv-btn-secondary lv-only-m" href="#accident-case-review" data-ldv-cta="hero_form">Call me back</a>
+</div>
+<p class="lv-micro">Free review. No obligation to hire us.</p>
+<div class="lv-hero-awards"><ul class="lv-badges"><li><img src="../картинки/badge_litigator_awards.png" alt="Litigator Awards, ranked top 1% lawyers" width="72" height="72"></li><li><img src="../картинки/badge_super_lawyers.png" alt="Super Lawyers" width="72" height="72"></li><li><img src="../картинки/badge_aitl_litigator_2021.png" alt="American Institute of Trial Lawyers, Litigator of the Year 2021" width="72" height="72"></li><li><img src="../картинки/badge_naa_attorney_2021.png" alt="National Alliance of Attorneys, Member, Attorney of the Year 2021" width="72" height="72"></li><li><img src="../картинки/badge_million_dollar_advocates.png" alt="Million Dollar Advocates Forum" width="72" height="72"></li><li><img src="../картинки/badge_lacba.png" alt="Los Angeles County Bar Association (LACBA)" width="72" height="72"></li></ul></div>
+</div>
+<div class="lv-hero-formcol"><div class="lv-formbox" id="lv-hero-form"><p class="lv-form-title">Prefer we call you? Leave your number.</p><div class="lv-formslot"></div></div></div>
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b01"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+  bindPopupLinks(root, null);
+
+  /* Событие ldv_cta: то же, что делал слушатель старого блока 1 (rec5114754003). Он удаляется вместе со старым блоком, поэтому дублируем здесь. */
+  if (!window.__lvCtaBound) {
+    window.__lvCtaBound = true;
+    document.addEventListener('click', function(e){
+      var a = e.target.closest ? e.target.closest('[data-ldv-cta]') : null;
+      if (a) { (window.dataLayer = window.dataLayer || []).push({event:'ldv_cta', cta_place: a.getAttribute('data-ldv-cta')}); }
+    });
+  }
+
+  /* Форма на первом экране компьютера: нативная форма Tilda (T678), стоящая СРАЗУ ПОСЛЕ этого блока, переносится в правую колонку.
+     На смартфоне колонка скрыта, запись с формой прячется (там форма в окне). */
+  function initForm(){
+  var box = root.querySelector('.lv-formbox');
+  var slot = root.querySelector('.lv-formslot');
+  var rec0 = root.closest ? (root.closest('.t-rec') || root.closest('[id^="rec"]')) : null;
+  var formRec = null, marker = null;
+  var n = rec0 ? rec0.nextElementSibling : null;
+  if (n && n.querySelector && n.querySelector('form.t-form')) { formRec = n; }
+  if (!formRec) {
+    if (box) { box.style.display = 'none'; }
+    if (window.console) { console.warn('lv: native form (T678) must be the record right after block 01; not found'); }
+  } else {
+    marker = document.createElement('span');
+    marker.style.display = 'none';
+    formRec.parentNode.insertBefore(marker, formRec);
+    /* texts from TEXT 1 (the Tilda editor can hold the same texts; this makes them right either way) */
+    try {
+      var lbls = formRec.querySelectorAll('.t-input-title');
+      if (lbls[0]) lbls[0].textContent = 'Your name';
+      if (lbls[1]) lbls[1].textContent = 'Phone number';
+      var nm = formRec.querySelector('input[name="name"]'); if (nm) nm.setAttribute('placeholder','Enter your name');
+      var bt = formRec.querySelector('.t-btnflex__text, .t-submit'); if (bt) bt.textContent = 'Get My Free Case Review';
+    } catch(e) {}
+    var mq = window.matchMedia ? window.matchMedia('(min-width: 900px)') : null;
+    function place(){
+      var desktop = mq ? mq.matches : true;
+      if (desktop) {
+        if (slot && formRec.parentNode !== slot) { slot.appendChild(formRec); }
+        formRec.style.display = '';
+      } else {
+        if (marker.parentNode && formRec.parentNode === slot) { marker.parentNode.insertBefore(formRec, marker.nextSibling); }
+        formRec.style.display = 'none';
+      }
+    }
+    place();
+    if (mq) { if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place); }
+  }
+  }
+  /* the following record does not exist yet while this script runs: wait for the page */
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initForm); } else { initForm(); }
+
+})();
+</script>
+</div><div id="rec5114761803" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-animationappear="off" data-record-type="678"> <!-- t678 --> <div class="t678 "> <div class="t-container"> <div class="t-col t-col_8 t-prefix_2"> <div> <form
+id="form5114761803" name='form5114761803' role="form" action='' method='POST' data-formactiontype="2" data-inputbox=".t-input-group" class="t-form js-form-proccess t-form_inputs-total_2 " data-success-callback="t678_onSuccess"> <input type="hidden" name="formservices[]" value="5140db53375475bc0a3491ee38d7432e" class="js-formaction-services"> <input type="hidden" name="formservices[]" value="86ac289a755ce3e22b3aaefc6d219ac2" class="js-formaction-services"> <input type="hidden" name="formservices[]" value="84f8812e9c38cf05c64d72245ef845c6" class="js-formaction-services"> <!-- @classes t-title t-text t-btn --> <div class="js-successbox t-form__successbox t-text t-text_md"
+aria-live="polite"
+style="display:none;"></div> <div
+class="t-form__inputsbox
+t-form__inputsbox_vertical-form t-form__inputsbox_inrow
+"> <div
+class="t-input-group t-input-group_nm " data-input-lid="1344832746030" data-field-type="nm" data-field-name="name"> <label
+for='input_1344832746030'
+class="t-input-title t-descr t-descr_md"
+id="field-title_1344832746030" data-redactor-toolbar="no"
+field="li_title__1344832746030"
+style="color:;">First Name</label> <div class="t-input-block "> <input
+type="text"
+autocomplete="name"
+name="name"
+id="input_1344832746030"
+class="t-input js-tilda-rule"
+value="" data-tilda-rule="name"
+aria-describedby="error_1344832746030"
+style="color:#000000;border:1px solid #000000;"> </div> <div class="t-input-error" aria-live="polite" id="error_1344832746030"></div> </div> <div
+class="t-input-group t-input-group_ph " data-input-lid="1344832746031" data-field-async="true" data-field-type="ph" data-field-name="phone"> <label
+for='input_1344832746031'
+class="t-input-title t-descr t-descr_md"
+id="field-title_1344832746031" data-redactor-toolbar="no"
+field="li_title__1344832746031"
+style="color:;">Phone</label> <div class="t-input-block "> <input
+type="tel"
+autocomplete="tel"
+name="phone"
+id="input_1344832746031" data-phonemask-init="no" data-phonemask-id="5114761803" data-phonemask-lid="1344832746031" data-phonemask-maskcountry="US" class="t-input js-phonemask-input js-tilda-rule"
+value=""
+placeholder="+1(000)000-0000" data-tilda-req="1" aria-required="true" aria-describedby="error_1344832746031"
+style="color:#000000;border:1px solid #000000;">  </div> <div class="t-input-error" aria-live="polite" id="error_1344832746031"></div> </div> <input type="hidden" name="accident_type" tabindex="-1" value=""> <input type="hidden" name="vehicle_type" tabindex="-1" value=""> <input type="hidden" name="treatment_status" tabindex="-1" value=""> <input type="hidden" name="crash_scenario" tabindex="-1" value=""> <input type="hidden" name="cta_source" tabindex="-1" value=""> <input type="hidden" name="injury_type" tabindex="-1" value=""> <div class="t-form__errorbox-middle"> <!--noindex--> <div
+class="js-errorbox-all t-form__errorbox-wrapper"
+style="display:none;" data-nosnippet
+tabindex="-1"
+aria-label="Ошибки при заполнении формы"> <ul
+role="list"
+class="t-form__errorbox-text t-text t-text_md"> <li class="t-form__errorbox-item js-rule-error js-rule-error-all"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-req"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-email"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-name"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-phone"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-minlength"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-string"></li> </ul> </div> <!--/noindex--> </div> <div class="t-form__submit"> <button
+class="t-submit t-btnflex t-btnflex_type_submit t-btnflex_md"
+type="submit"><span class="t-btnflex__text">Send</span> <style>#rec5114761803 .t-btnflex.t-btnflex_type_submit{color:#ffffff;background-color:#000000;--border-width:0px;--border-width-top:0px;--border-width-right:0px;--border-width-bottom:0px;--border-width-left:0px;border-style:none !important;box-shadow:none !important;transition-duration:0.2s;transition-property:background-color,color,border-color,box-shadow,opacity,transform,gap;transition-timing-function:ease-in-out;}</style></button> </div> </div> <div class="t-form__errorbox-bottom"> <!--noindex--> <div
+class="js-errorbox-all t-form__errorbox-wrapper"
+style="display:none;" data-nosnippet
+tabindex="-1"
+aria-label="Ошибки при заполнении формы"> <ul
+role="list"
+class="t-form__errorbox-text t-text t-text_md"> <li class="t-form__errorbox-item js-rule-error js-rule-error-all"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-req"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-email"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-name"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-phone"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-minlength"></li> <li class="t-form__errorbox-item js-rule-error js-rule-error-string"></li> </ul> </div> <!--/noindex--> </div> </form> <style>#rec5114761803 input::-webkit-input-placeholder{color:#000000;opacity:0.5;}#rec5114761803 input::-moz-placeholder{color:#000000;opacity:0.5;}#rec5114761803 input:-moz-placeholder{color:#000000;opacity:0.5;}#rec5114761803 input:-ms-input-placeholder{color:#000000;opacity:0.5;}#rec5114761803 textarea::-webkit-input-placeholder{color:#000000;opacity:0.5;}#rec5114761803 textarea::-moz-placeholder{color:#000000;opacity:0.5;}#rec5114761803 textarea:-moz-placeholder{color:#000000;opacity:0.5;}#rec5114761803 textarea:-ms-input-placeholder{color:#000000;opacity:0.5;}</style> </div> </div> </div> </div> </div> <div id="recmock3" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 02_выбор_ситуации.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root ul, .lv-root ol{list-style:none}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-only-d{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root .lv-btn-secondary{background:#fff;color:var(--lv-gold)}
+.lv-root .lv-btn-secondary:hover{background:var(--lv-cream)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-cream{background:var(--lv-cream)}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root .lv-narrow{max-width:720px}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-sub{margin:-10px 0 20px;font-size:15.5px;line-height:1.5;color:var(--lv-muted);font-weight:500}
+.lv-root .lv-cards{display:grid;gap:12px}
+.lv-root .lv-card{position:relative;border:1.5px solid #e1d6c2;border-left:6px solid var(--lv-gold-light);border-radius:14px;background:#fff;box-shadow:0 6px 18px rgba(69,50,22,.08);overflow:hidden;transition:box-shadow .2s,border-color .2s}
+.lv-root .lv-card.lv-open{border-color:var(--lv-gold);border-left-color:var(--lv-gold);box-shadow:0 14px 34px rgba(69,50,22,.16)}
+.lv-root .lv-card-btn{-webkit-tap-highlight-color:transparent;display:flex;align-items:center;gap:14px;width:100%;min-height:66px;padding:12px 14px 12px 16px;border:0;background:transparent;color:var(--lv-text);font:800 16.5px/1.3 var(--lv-font);text-align:left;cursor:pointer}
+.lv-root .lv-card-btn span{flex:1}
+.lv-root .lv-card-btn .lv-arr{flex:0 0 38px;height:38px;border-radius:50%;background:var(--lv-gold);color:#fff;display:flex;align-items:center;justify-content:center;transition:transform .2s,background-color .2s}
+@media(hover:hover){
+  .lv-root .lv-card:not(.lv-open) .lv-card-btn:hover{background:#fbf8f2}
+  .lv-root .lv-card:not(.lv-open) .lv-card-btn:hover .lv-arr{background:var(--lv-gold-dark)}
+}
+.lv-root .lv-card.lv-open .lv-card-btn{padding-bottom:8px}
+.lv-root .lv-card.lv-open .lv-arr{transform:rotate(90deg)}
+.lv-root .lv-cards.lv-has-open{gap:8px}
+.lv-root .lv-cards.lv-has-open .lv-card:not(.lv-open){box-shadow:none;border-left-width:4px;background:#fcfaf6}
+.lv-root .lv-cards.lv-has-open .lv-card:not(.lv-open) .lv-card-btn{min-height:46px;padding:7px 12px 7px 14px;font-size:13.5px;font-weight:600;color:var(--lv-muted)}
+.lv-root .lv-cards.lv-has-open .lv-card:not(.lv-open) .lv-arr{flex-basis:26px;height:26px;background:#d9cdb6;color:#fff}
+.lv-root .lv-cards.lv-has-open .lv-card:not(.lv-open) .lv-arr svg{width:14px;height:14px}
+.lv-root .lv-card-panel{padding:0 18px 20px}
+.lv-root .lv-ans-title{margin:6px 0 8px;font-size:20px;line-height:1.28;font-weight:800;color:var(--lv-text)}
+.lv-root .lv-ans-text{font-size:15px;line-height:1.6;color:var(--lv-text2)}
+.lv-root .lv-ans-lead{margin:14px 0 8px;font-size:12.5px;line-height:1.4;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-ans-list li{position:relative;margin:0 0 7px;padding-left:26px;font-size:15px;line-height:1.5;color:#38332e}
+.lv-root .lv-ans-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--lv-gold-mid);font-weight:800;font-size:16px}
+.lv-root .lv-ans-actions{display:grid;gap:10px;margin-top:18px}
+.lv-root .lv-noinj{margin-top:18px}
+.lv-root .lv-noinj-btn{display:block;width:100%;min-height:52px;padding:12px 16px;border:1px solid var(--lv-line3);border-radius:12px;background:transparent;color:#4a443d;font:600 15px/1.4 var(--lv-font);text-align:center;cursor:pointer}
+.lv-root .lv-noinj-btn:hover{background:#fbf8f2}
+.lv-root .lv-noinj-text{margin-top:6px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--lv-line);text-align:left;font-size:14.5px;line-height:1.65;color:var(--lv-text2)}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+}
+@media(min-width:900px){
+  .lv-root .lv-only-m{display:none!important}
+  .lv-root span.lv-only-d{display:inline!important}
+  .lv-root div.lv-only-d, .lv-root button.lv-only-d{display:block!important}
+  .lv-root .lv-ans-actions{grid-template-columns:repeat(2,max-content)}
+  .lv-root .lv-ans-actions .lv-btn{padding-left:26px;padding-right:26px}
+  .lv-root .lv-card-panel{padding:0 24px 24px}
+}
+
+</style>
+<div class="lv-root" id="lv-b02">
+<section class="lv-sec lv-sec-cream" id="lv-situation"><div class="lv-in lv-narrow">
+<h2>Not ready to call yet?</h2>
+<p class="lv-sub">Pick what's closest to your situation. See what a free review can tell you.</p>
+<div class="lv-cards" id="lv-cards">
+<div class="lv-card" data-situation="offer">
+<button type="button" class="lv-card-btn" aria-expanded="false" aria-controls="lv-a-offer"><span>I got a settlement offer</span><i class="lv-arr" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+<div class="lv-card-panel" id="lv-a-offer" hidden>
+<h3 class="lv-ans-title">Don't sign a release you don't understand.</h3>
+<p class="lv-ans-text">Once you sign, the claim may be closed before the full medical picture is known.</p>
+<p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
+<ul class="lv-ans-list"><li>what an early offer may leave out: future treatment, lost income, lasting limitations</li><li>what to avoid before you answer the insurer</li><li>whether a lawyer can help you. Hiring one is your choice.</li></ul>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+
+</div></div>
+<div class="lv-card" data-situation="insurer">
+<button type="button" class="lv-card-btn" aria-expanded="false" aria-controls="lv-a-insurer"><span>The insurance company called me</span><i class="lv-arr" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+<div class="lv-card-panel" id="lv-a-insurer" hidden>
+<h3 class="lv-ans-title">Don't guess. Don't downplay your injuries.</h3>
+<p class="lv-ans-text">First check who is calling and which insurer they represent: what you must do can differ for your own insurer and the other side's. Asked for a recorded statement and unsure? Call us before you agree.</p>
+<p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
+<ul class="lv-ans-list"><li>what applies to you with this insurer</li><li>what not to do, so you don't lose compensation</li><li>your next steps, in plain language</li></ul>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+
+</div></div>
+<div class="lv-card" data-situation="need_lawyer">
+<button type="button" class="lv-card-btn" aria-expanded="false" aria-controls="lv-a-need_lawyer"><span>I'm not sure I need a lawyer</span><i class="lv-arr" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+<div class="lv-card-panel" id="lv-a-need_lawyer" hidden>
+<h3 class="lv-ans-title">Asking costs you nothing.</h3>
+<p class="lv-ans-text">The first review is free, with no obligation to hire the firm. If you do hire, there are no upfront costs, and the attorney fee is paid out of what is recovered. If nothing is recovered, you owe no attorney fee. We cover case costs and collect only when we win.</p>
+<p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
+<ul class="lv-ans-list"><li>what applies to your case, not general advice</li><li>how the fee works, before you sign anything</li><li>your next steps. Hire now, later, or not at all.</li></ul>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+
+</div></div>
+<div class="lv-card" data-situation="case_worth">
+<button type="button" class="lv-card-btn" aria-expanded="false" aria-controls="lv-a-case_worth"><span>I want to know what my case is worth</span><i class="lv-arr" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+<div class="lv-card-panel" id="lv-a-case_worth" hidden>
+<h3 class="lv-ans-title">What your case is worth depends on your facts.</h3>
+<p class="lv-ans-text">The value depends on the facts, your injuries, the evidence, who was at fault and the insurance coverage.</p>
+<p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
+<ul class="lv-ans-list"><li>which facts move the value of a case like yours</li><li>where your case stands, based on what you tell us</li><li>what not to do, so you don't lose compensation</li></ul>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+
+</div></div>
+<div class="lv-card" data-situation="have_case">
+<button type="button" class="lv-card-btn" aria-expanded="false" aria-controls="lv-a-have_case"><span>I'm not sure I have a case</span><i class="lv-arr" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+<div class="lv-card-panel" id="lv-a-have_case" hidden>
+<h3 class="lv-ans-title">You don't need to know that before you call.</h3>
+<p class="lv-ans-text">If you were injured, a free case review can tell you whether a lawyer can help. Partial responsibility does not automatically mean there is no claim, though compensation can be reduced by your share of fault.</p>
+<p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
+<ul class="lv-ans-list"><li>whether a lawyer can help you</li><li>how shared fault can affect a claim</li><li>your next steps, in plain language</li></ul>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+
+</div></div>
+<div class="lv-card" data-situation="other">
+<button type="button" class="lv-card-btn" aria-expanded="false" aria-controls="lv-a-other"><span>Something else</span><i class="lv-arr" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+<div class="lv-card-panel" id="lv-a-other" hidden>
+<h3 class="lv-ans-title">Tell us what happened.</h3>
+<p class="lv-ans-text">Rear-end or intersection crash, multi-vehicle collision, DUI or wrong-way driver, rideshare or work vehicle, or you were hit while walking or cycling. You don't need documents yet.</p>
+<p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
+<ul class="lv-ans-list"><li>what applies to your kind of crash, not general advice</li><li>what not to do, so you don't lose compensation</li><li>your next steps, in plain language</li></ul>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+
+</div></div>
+</div>
+<div class="lv-noinj">
+<button type="button" class="lv-noinj-btn" id="lv-noinj-btn" aria-expanded="false" aria-controls="lv-noinj-text">No one was hurt, only the car was damaged</button>
+<p class="lv-noinj-text" id="lv-noinj-text" hidden>Landver Law handles personal injury cases, where someone was hurt. If you find out later that you were injured, you can ask for a free case review. Different facts can create different deadlines.</p>
+</div>
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b02"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+
+  window.dataLayer = window.dataLayer || [];
+  var cardsBox = root.querySelector('.lv-cards');
+  var cards = Array.prototype.slice.call(root.querySelectorAll('.lv-card'));
+  var noBtn = root.querySelector('.lv-noinj-btn');
+  var noText = root.querySelector('.lv-noinj-text');
+  var current = '';
+  function closeAll(){
+    cards.forEach(function(o){
+      o.classList.remove('lv-open');
+      o.querySelector('.lv-card-btn').setAttribute('aria-expanded','false');
+      o.querySelector('.lv-card-panel').hidden = true;
+    });
+    cardsBox.classList.remove('lv-has-open');
+    noText.hidden = true; noBtn.setAttribute('aria-expanded','false');
+    current = '';
+  }
+  function keepInPlace(el, change){
+    var before = el.getBoundingClientRect().top;
+    change();
+    var delta = el.getBoundingClientRect().top - before;
+    if (delta) window.scrollBy(0, delta);
+  }
+  cards.forEach(function(o){
+    var b = o.querySelector('.lv-card-btn');
+    b.addEventListener('click', function(){
+      var wasOpen = o.classList.contains('lv-open');
+      keepInPlace(b, function(){
+        closeAll();
+        if (wasOpen) return;
+        o.classList.add('lv-open');
+        cardsBox.classList.add('lv-has-open');
+        b.setAttribute('aria-expanded','true');
+        o.querySelector('.lv-card-panel').hidden = false;
+        current = o.getAttribute('data-situation');
+        window.dataLayer.push({event:'situation_select', situation: current});
+        setSit(current);
+      });
+    });
+  });
+  noBtn.addEventListener('click', function(){
+    var wasOpen = !noText.hidden;
+    keepInPlace(noBtn, function(){
+      closeAll();
+      if (!wasOpen) {
+        noText.hidden = false; noBtn.setAttribute('aria-expanded','true');
+        current = 'no_injury';
+        window.dataLayer.push({event:'situation_select', situation:'no_injury'});
+      }
+    });
+  });
+  /* "Call me back" inside an answer: the form gets the chosen situation; call buttons need nothing */
+  bindPopupLinks(root, function(a){
+    var card = a.closest ? a.closest('.lv-card') : null;
+    return card ? card.getAttribute('data-situation') : '';
+  });
+
+})();
+</script>
+</div><div id="recmock4" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 03_после_звонка_и_оплата.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root img{max-width:100%}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root ul, .lv-root ol{list-style:none}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-only-d{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root .lv-btn-secondary{background:#fff;color:var(--lv-gold)}
+.lv-root .lv-btn-secondary:hover{background:var(--lv-cream)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-white{background:#fff}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-how-grid{display:grid;gap:24px}
+.lv-root .lv-how-photo img{display:block;width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;box-shadow:0 12px 35px rgba(69,50,22,.1)}
+.lv-root .lv-steps{counter-reset:s;display:grid;gap:20px;align-content:center}
+.lv-root .lv-steps li{position:relative;counter-increment:s;padding-left:52px;min-height:38px}
+.lv-root .lv-steps li::before{content:counter(s);position:absolute;left:0;top:0;display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--lv-gold);color:#fff;font-size:16px;font-weight:800}
+.lv-root .lv-steps h3{margin:0 0 5px;font-size:17px;line-height:1.35;font-weight:800}
+.lv-root .lv-steps p{font-size:15px;line-height:1.55;color:var(--lv-muted)}
+.lv-root .lv-fee{margin-top:32px;padding:22px 18px;border-radius:14px;background:var(--lv-cream);border-left:4px solid var(--lv-gold-light)}
+.lv-root .lv-fee h3{margin:0 0 14px;font-size:21px;line-height:1.3;font-weight:800}
+.lv-root .lv-fee li{position:relative;margin:0 0 10px;padding-left:26px;font-size:15px;line-height:1.55}
+.lv-root .lv-fee li::before{content:"✓";position:absolute;left:0;top:0;color:var(--lv-gold-mid);font-weight:800;font-size:17px}
+.lv-root .lv-pair{display:grid;gap:10px;margin-top:22px}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+  .lv-root .lv-pair{grid-template-columns:repeat(2,max-content)}
+  .lv-root .lv-fee{padding:28px 30px}
+}
+@media(min-width:900px){
+  .lv-root .lv-only-m{display:none!important}
+  .lv-root span.lv-only-d{display:inline!important}
+  .lv-root div.lv-only-d, .lv-root button.lv-only-d{display:block!important}
+  .lv-root .lv-how-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px}
+  .lv-root .lv-how-photo img{aspect-ratio:auto;min-height:300px}
+}
+
+</style>
+<div class="lv-root" id="lv-b03">
+<section class="lv-sec lv-sec-white" id="lv-how-it-works"><div class="lv-in">
+<h2>What happens when you call</h2>
+<div class="lv-how-grid">
+<ol class="lv-steps"><li><h3>Tell us what happened</h3><p>The crash, your injuries, your treatment so far. You don't need documents yet.</p></li><li><h3>Free review with an attorney</h3><p>The attorney explains what applies to you and what to avoid.</p></li><li><h3>You decide</h3><p>Hire the firm now, later, or not at all. No pressure.</p></li></ol>
+<figure class="lv-how-photo"><img src="../картинки/how_it_works_office.webp" alt="Professional California law office with legal documents and scales of justice"></figure>
+</div>
+<div class="lv-fee">
+<h3>How the fee works</h3>
+<ul><li>The first review is free, with no obligation to hire the firm.</li><li>If you hire the firm, you sign a written agreement first. It states the fee, and you can read it before you sign.</li><li>The attorney fee is paid out of what is recovered. If nothing is recovered, you owe no attorney fee.</li><li>There are no upfront costs.</li><li>We cover case costs and collect only when we win.</li></ul>
+
+<div class="lv-pair"><a class="lv-btn lv-btn-primary" href="#accident-case-review" data-ldv-cta="how_form">Get my free case review</a><a class="lv-btn lv-btn-secondary" href="tel:+18444529465" data-ldv-cta="how_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a></div>
+</div>
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b03"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+  bindPopupLinks(root, null);
+
+})();
+</script>
+</div><div id="recmock5" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 04_результаты_дел.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-cream{background:var(--lv-cream)}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-fine{margin-top:14px;font-size:12.5px;line-height:1.6;color:var(--lv-muted2)}
+.lv-root .lv-cases{display:grid;gap:12px}
+.lv-root .lv-case{padding:20px;border-radius:14px;background:#fff;border:1px solid var(--lv-line);border-top:4px solid var(--lv-gold-light)}
+.lv-root .lv-case h3{margin:0 0 8px;font-size:15px;line-height:1.35;font-weight:800}
+.lv-root .lv-case h3 b{display:block;font-size:32px;line-height:1.15;color:var(--lv-gold);letter-spacing:-.02em}
+.lv-root .lv-case h3 .lv-dot{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.lv-root .lv-case p{font-size:14px;line-height:1.6;color:var(--lv-muted)}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+  .lv-root .lv-cases{grid-template-columns:repeat(3,1fr)}
+}
+
+</style>
+<div class="lv-root" id="lv-b04">
+<section class="lv-sec lv-sec-cream" id="lv-results"><div class="lv-in">
+<h2>Case results</h2>
+<div class="lv-cases"><article class="lv-case"><h3><b>$38.5M</b><span class="lv-dot"> · </span><span>Motor vehicle accident</span></h3><p>A highway rear-end collision caused severe spinal injuries and a prolonged recovery. The firm built a comprehensive evidentiary record and secured a top verdict.</p></article><article class="lv-case"><h3><b>$35.2M</b><span class="lv-dot"> · </span><span>Truck accident</span></h3><p>One of the firm's most contested cases. The result was a top verdict for the client.</p></article><article class="lv-case"><h3><b>$18.5M</b><span class="lv-dot"> · </span><span>Motorcycle accident</span></h3><p>A driver's failure to yield resulted in severe fractures and an extensive recovery.</p></article></div><p class="lv-fine">Past results do not guarantee a similar outcome.</p>
+
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b04"); if(!root) return;
+
+})();
+</script>
+</div><div id="recmock6" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 05_юрист_награды.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root img{max-width:100%}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root ul, .lv-root ol{list-style:none}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-eyebrow{margin:0 0 8px;font-size:12px;font-weight:800;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lv-root .lv-badges li{display:flex;justify-content:center;align-items:center;background:#fff;border:1px solid var(--lv-line);border-radius:10px;padding:6px}
+.lv-root .lv-badges img{display:block;width:76px;height:76px;object-fit:contain}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-dark{background:var(--lv-dark);color:#fff}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-att{display:grid;gap:24px;align-items:center}
+.lv-root .lv-att-photo{width:100%;max-width:240px;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid rgba(210,177,109,.3)}
+.lv-root .lv-att-photo img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover}
+.lv-root .lv-sec-dark .lv-eyebrow{color:var(--lv-gold-light)}
+.lv-root .lv-att h2{font-size:clamp(23px,4.6vw,32px);margin-bottom:16px}
+.lv-root .lv-creds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.lv-root .lv-creds li{padding:8px 12px;border-radius:999px;background:#41392e;border:1px solid #947b4d;font-size:12.5px;font-weight:700;line-height:1.35}
+.lv-root .lv-att-text{font-size:15.5px;line-height:1.65;color:#ded8ce}
+.lv-root .lv-team{margin:30px auto 0;max-width:620px}
+.lv-root .lv-team img{display:block;width:100%;height:auto;border-radius:16px}
+.lv-root .lv-team figcaption{margin-top:10px;text-align:center;font-size:13px;color:#cfc7b9}
+.lv-root .lv-att-badges{margin-top:28px}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+  .lv-root .lv-badges{grid-template-columns:repeat(6,1fr)}
+  .lv-root .lv-att{grid-template-columns:240px minmax(0,1fr);gap:36px}
+  .lv-root .lv-att-photo{margin:0}
+}
+@media(min-width:900px){
+  .lv-root .lv-team{max-width:500px}
+  .lv-root .lv-att-badges .lv-badges li{padding:8px}
+  .lv-root .lv-att-badges .lv-badges img{width:100%;height:auto;aspect-ratio:1}
+}
+
+</style>
+<div class="lv-root" id="lv-b05">
+<section class="lv-sec lv-sec-dark" id="lv-attorney"><div class="lv-in">
+<div class="lv-att">
+<figure class="lv-att-photo"><img src="../картинки/lawyer_photo.webp" alt="Alina Landver, California personal injury attorney"></figure>
+<div>
+<p class="lv-eyebrow">Your attorney</p>
+<h2>Your California car accident attorney: Alina Landver, Esq., MBA</h2>
+<ul class="lv-creds"><li>Managing Partner · Trial Attorney</li><li>California Bar 231077</li><li>Admitted June 2004</li></ul>
+<p class="lv-att-text">Alina Landver has practiced personal injury law for over 20 years in State and Federal Court throughout California. She began her career on the defense side, representing corporate clients, which gives her direct insight into how insurers undervalue claims.</p>
+</div>
+</div>
+<figure class="lv-team"><img src="../картинки/team_photo.webp" alt="The Landver Law legal team"><figcaption>The Landver Law Team</figcaption></figure>
+<div class="lv-att-badges"><ul class="lv-badges"><li><img src="../картинки/badge_litigator_awards.png" alt="Litigator Awards, ranked top 1% lawyers" width="72" height="72"></li><li><img src="../картинки/badge_super_lawyers.png" alt="Super Lawyers" width="72" height="72"></li><li><img src="../картинки/badge_aitl_litigator_2021.png" alt="American Institute of Trial Lawyers, Litigator of the Year 2021" width="72" height="72"></li><li><img src="../картинки/badge_naa_attorney_2021.png" alt="National Alliance of Attorneys, Member, Attorney of the Year 2021" width="72" height="72"></li><li><img src="../картинки/badge_million_dollar_advocates.png" alt="Million Dollar Advocates Forum" width="72" height="72"></li><li><img src="../картинки/badge_lacba.png" alt="Los Angeles County Bar Association (LACBA)" width="72" height="72"></li></ul></div>
+
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b05"); if(!root) return;
+
+})();
+</script>
+</div><div id="recmock7" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 06_отзывы.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-eyebrow{margin:0 0 8px;font-size:12px;font-weight:800;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-cream{background:var(--lv-cream)}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-score{display:flex;align-items:center;gap:14px;margin:0 0 20px}
+.lv-root .lv-score b{font-size:46px;line-height:1;font-weight:800}
+.lv-root .lv-stars{color:var(--lv-gold-mid);font-size:17px;letter-spacing:2px}
+.lv-root .lv-score p{margin-top:4px;font-size:14px;color:var(--lv-muted)}
+.lv-root .lv-reviews{display:grid;gap:12px}
+.lv-root .lv-review{padding:20px 18px;border-radius:14px;background:#fff;border:1px solid var(--lv-line);box-shadow:0 5px 22px rgba(69,50,22,.04)}
+.lv-root .lv-review p{margin:12px 0 16px;font-size:15px;font-weight:600;line-height:1.6}
+.lv-root .lv-review footer{font-size:13px;line-height:1.5;color:var(--lv-muted2);font-weight:600}
+.lv-root .lv-all-reviews{margin-top:8px;font-size:14.5px;font-weight:700}
+.lv-root .lv-all-reviews a{display:inline-block;padding:10px 0}
+.lv-root .lv-reviews-cta{display:grid;margin-top:18px}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+  .lv-root .lv-reviews{grid-template-columns:repeat(3,1fr)}
+  .lv-root .lv-reviews-cta{justify-content:start}
+}
+
+</style>
+<div class="lv-root" id="lv-b06">
+<section class="lv-sec lv-sec-cream" id="lv-reviews"><div class="lv-in">
+<p class="lv-eyebrow">Client reviews</p>
+<h2>What people say after working with Landver Law</h2>
+<div class="lv-score"><b>4.8</b><div><div class="lv-stars">★★★★★</div><p>out of 5 · 45 Google reviews</p></div></div>
+<div class="lv-reviews"><figure class="lv-review"><div class="lv-stars">★★★★★</div><p>“They walked me through every step of my case and took care of virtually everything, which made my life easier. Everyone on the team was so helpful and knowledgeable, always available when I needed help with any question I may have had.”</p><footer><a href="https://www.google.com/maps/contrib/106434070416505315970/reviews" target="_blank" rel="noopener nofollow">Francis Padilla</a> · Google Review · September 2025</footer></figure><figure class="lv-review"><div class="lv-stars">★★★★★</div><p>“The attorney treated my case with great seriousness from the start. They were very clear in communication, answered all my questions, and fought relentlessly for me.”</p><footer><a href="https://www.google.com/maps/contrib/106611924844132641706/reviews" target="_blank" rel="noopener nofollow">Elsy Castellanos</a> · Google Review · October 2025</footer></figure><figure class="lv-review"><div class="lv-stars">★★★★★</div><p>“Landver Law Personnel, and especially Alina Landver came to my, and my family rescue several times in the past 10 years. No matter if the case is big or small, we always felt we are treated with the best advise. Always ready to listen and act on our behalf.”</p><footer><a href="https://www.google.com/maps/contrib/100250608118481741255/reviews" target="_blank" rel="noopener nofollow">Nureet Cohen</a> · Google Review · August 2025</footer></figure></div>
+<p class="lv-all-reviews"><a href="https://maps.google.com/?cid=14462387040831338871" target="_blank" rel="noopener nofollow">Read all reviews on Google</a></p>
+
+<div class="lv-reviews-cta"><a class="lv-btn lv-btn-primary" href="#accident-case-review" data-ldv-cta="reviews_form">Get my free case review</a></div>
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b06"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+  bindPopupLinks(root, null);
+
+})();
+</script>
+</div><div id="recmock8" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 07_faq.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root [hidden]{display:none!important}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-white{background:#fff}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-faq{border-top:1px solid var(--lv-line)}
+.lv-root details{border-bottom:1px solid var(--lv-line)}
+.lv-root summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 2px;list-style:none;cursor:pointer;font-size:16px;font-weight:800;line-height:1.4}
+.lv-root summary::-webkit-details-marker{display:none}
+.lv-root summary::after{content:"+";display:flex;align-items:center;justify-content:center;flex:0 0 30px;height:30px;border-radius:50%;background:var(--lv-cream);color:var(--lv-gold);font-size:22px;font-weight:600;line-height:1}
+.lv-root details[open] summary::after{content:"−";background:var(--lv-gold);color:#fff}
+.lv-root details div{padding:0 2px 20px}
+.lv-root details p{font-size:15px;line-height:1.7;color:var(--lv-muted)}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+}
+
+</style>
+<div class="lv-root" id="lv-b07">
+<section class="lv-sec lv-sec-white" id="lv-faq"><div class="lv-in">
+<h2>Questions about car accidents and hiring a lawyer</h2>
+<div class="lv-faq"><details><summary>What should I avoid after a car accident?</summary><div><p>Don't guess about facts you don't know, don't downplay injuries that are still being checked, and don't sign a release you don't understand. The important starting point is understanding what happened, what treatment you have had so far and what evidence may need to be preserved. You don't need documents to ask for a free case review.</p></div></details><details><summary>How long do I have to bring an injury claim in California?</summary><div><p>For many California personal-injury lawsuits, the general deadline is two years from the date of injury. But that is not a universal rule. Different facts can create different deadlines, and claims involving a California government agency can require an administrative claim much earlier. For many injury claims against a California government agency, the administrative claim deadline is generally six months from the injury. Do not use the general two-year period to assume your own deadline.</p></div></details><details><summary>What if I may have been partly responsible for the accident?</summary><div><p>Partial responsibility does not automatically mean there is no claim. California uses comparative fault. If an injured person's own negligence contributed to the harm, damages can be reduced according to that person's percentage of responsibility. Do not assume the insurance company's initial fault assessment is necessarily the final allocation of responsibility.</p></div></details><details><summary>How much does a car accident lawyer cost?</summary><div><p>The initial case review is free, and there is no fee unless we win. Landver Law handles personal-injury matters on a contingency basis, advances litigation costs and collects its legal fee when a recovery is obtained. Exact financial terms are confirmed in the written attorney-client agreement before representation begins.</p></div></details><details><summary>My medical treatment is still ongoing. Is it too early to contact a lawyer?</summary><div><p>No. You do not have to wait until treatment is finished before asking for a case review. In a serious injury case, the eventual medical outcome may still be uncertain. The important starting point is understanding what happened, what treatment has occurred so far and what evidence may need to be preserved.</p></div></details><details><summary>Do I need a lawyer after a car accident in California?</summary><div><p>If you were injured, a free case review can tell you whether a lawyer can help. You do not have to decide alone or know the legal terms. Landver Law reviews your situation at no cost, and there is no fee unless we win.</p></div></details><details><summary>What if the other driver has no insurance or drove away?</summary><div><p>That does not necessarily end a claim. Other coverage may apply, such as the uninsured motorist coverage in your own auto policy. If the driver drove away, police reports, witnesses and camera footage can sometimes help identify them. Report the crash to the police as soon as you can: policies and the law can set short deadlines.</p></div></details><details><summary>What happens to my medical bills if I hire the firm?</summary><div><p>You can ask for a free case review now, even with bills unpaid. Once a settlement is finalized or a verdict is entered, we handle lien resolution with medical providers, confirm the distribution figures and walk through the final breakdown before any funds are disbursed.</p></div></details></div>
+
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b07"); if(!root) return;
+
+})();
+</script>
+</div></div><!-- Блок Tilda "HTML-код" (T123). Файл: 09_нижняя_панель_смартфон.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root .lv-btn-secondary{background:#fff;color:var(--lv-gold)}
+.lv-root .lv-btn-secondary:hover{background:var(--lv-cream)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-bar{position:fixed;left:0;right:0;bottom:0;z-index:999;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--lv-line);box-shadow:0 -6px 20px rgba(0,0,0,.08);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility 0s .25s}
+.lv-root .lv-bar.lv-show{transform:none;visibility:visible;transition:transform .25s}
+.lv-root .lv-bar .lv-btn{flex:1;min-height:50px;padding:8px 10px;font-size:14.5px}
+@media(min-width:900px){
+  .lv-root .lv-bar{display:none}
+}
+
+</style>
+<div class="lv-root" id="lv-b09">
+<nav class="lv-bar" id="lv-bar">
+<a class="lv-btn lv-btn-secondary" href="tel:+18444529465" data-ldv-cta="sticky_call">Call now · 24/7</a>
+<a class="lv-btn lv-btn-primary" href="#accident-case-review" data-ldv-cta="sticky_form">Call me back</a>
+</nav>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b09"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+
+  var bar = root.querySelector('.lv-bar');
+  var hero = document.getElementById('lv-first-screen');
+  function update(){
+    var past = hero ? (hero.getBoundingClientRect().bottom <= 0) : (window.pageYOffset > window.innerHeight * 0.8);
+    if (past) bar.classList.add('lv-show'); else bar.classList.remove('lv-show');
+  }
+  window.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update);
+  bindPopupLinks(root, null);
+  update();
+
+})();
+</script>
+
+<div class="mock" id="mock-final" style="height:300px">(блок 8: нынешняя финальная форма, заглушка)</div>
+<div class="mock" id="mock-footer" style="height:260px;background:#302d28;color:#bbb">(подвал страницы: заглушка)</div>
+<div class="popup" id="popup" data-tooltip-hook="#accident-case-review"><div class="box"><b>Prefer we call you? Leave your number.</b><br><br>
+<input name="name" placeholder="Your name"><br><br><input name="phone" placeholder="Phone"><input type="hidden" name="situation" value="" id="sit-field"><br><br><a href="#" id="pop-close">закрыть</a></div></div>
+<script>
+document.addEventListener('click',function(e){var pu=document.getElementById('popup'); if(!pu) return; var a=e.target.closest&&e.target.closest('a[href="#accident-case-review"]'); if(a){e.preventDefault();pu.classList.add('on');}
+ if(e.target.id==='pop-close'){e.preventDefault();pu.classList.remove('on');}});
+</script>
+</body></html>

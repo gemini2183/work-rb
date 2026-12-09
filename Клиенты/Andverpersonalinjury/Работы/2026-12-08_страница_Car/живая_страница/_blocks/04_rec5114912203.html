@@ -1,0 +1,241 @@
+<div id="rec5114912203" class="r t-rec" style=" " data-animationappear="off" data-record-type="131"> <!-- T123 --> <div class="t123"> <div class="t-container_100 "> <div class="t-width t-width_100 "> <!-- nominify begin --> <!-- LANDVER LAW — PREMIUM TILDA FORM STYLE --> <!-- Applies to the first native form after Stage 2 --> <style>
+/* Form container */
+.ldv2-native {
+  background:#f7f2ea !important;
+  font-family:Montserrat,Arial,sans-serif !important;
+}
+
+.ldv2-native .t-form {
+  max-width:520px !important;
+  margin:0 auto !important;
+}
+
+/* Field groups */
+.ldv2-native .t-input-group {
+  margin-bottom:18px !important;
+}
+
+/* Labels */
+.ldv2-native .t-input-title,
+.ldv2-native .t-input__title,
+.ldv2-native .t-descr {
+  font-family:Montserrat,Arial,sans-serif !important;
+}
+
+.ldv2-native .t-input-title {
+  display:block;
+  margin-bottom:9px !important;
+  padding:0 !important;
+  color:#62594c !important;
+  font-size:12px !important;
+  font-weight:700 !important;
+  line-height:1.5 !important;
+  letter-spacing:.035em !important;
+}
+
+/* Inputs */
+.ldv2-native .t-input {
+  width:100% !important;
+  min-height:56px !important;
+  padding:0 17px !important;
+  background:#fff !important;
+  color:#292929 !important;
+  border:1px solid #ded5c7 !important;
+  border-radius:10px !important;
+  font:500 16px Montserrat,Arial,sans-serif !important;
+  box-shadow:none !important;
+  transition:border-color .2s,box-shadow .2s;
+}
+
+.ldv2-native .t-input:focus {
+  border-color:#a88a48 !important;
+  outline:none !important;
+  box-shadow:0 0 0 3px rgba(168,138,72,.12) !important;
+}
+
+.ldv2-native .t-input::placeholder {
+  color:#aaa49b !important;
+  opacity:1 !important;
+}
+
+/* Phone mask compatibility */
+.ldv2-native .t-input-phonemask,
+.ldv2-native .t-input-group_ph .t-input-block {
+  max-width:100% !important;
+  box-sizing:border-box !important;
+}
+
+.ldv2-native .t-input-group_ph .t-input {
+  font-size:16px !important;
+}
+
+/* Submit button */
+.ldv2-native .t-submit {
+  position:relative;
+  display:flex !important;
+  align-items:center;
+  justify-content:center;
+  width:100% !important;
+  min-height:58px !important;
+  padding:15px 22px !important;
+  background:#826510 !important;
+  color:#fff !important;
+  border:1px solid #826510 !important;
+  border-radius:10px !important;
+  font:700 15px/1.35 Montserrat,Arial,sans-serif !important;
+  letter-spacing:.01em;
+  text-align:center;
+  white-space:normal !important;
+  cursor:pointer;
+  transition:background .2s,box-shadow .2s;
+}
+
+.ldv2-native .t-submit:hover {
+  background:#6e530d !important;
+  border-color:#6e530d !important;
+  box-shadow:0 6px 18px rgba(130,101,16,.18);
+}
+
+.ldv2-native .t-submit:focus-visible {
+  outline:3px solid #d2b16d;
+  outline-offset:3px;
+}
+
+/* Validation and success */
+.ldv2-native .t-input-error {
+  font-family:Montserrat,Arial,sans-serif !important;
+  font-size:12px !important;
+}
+
+.ldv2-native .t-form__successbox {
+  border-radius:12px !important;
+  background:#f1ebdd !important;
+  color:#292929 !important;
+  font-family:Montserrat,Arial,sans-serif !important;
+  line-height:1.6;
+}
+
+/* Legal text */
+.ldv2-native .ldv2__legal {
+  max-width:520px;
+  margin:0 auto;
+  padding:4px 0 22px;
+  color:#8c857a;
+  font:400 11px/1.65 Montserrat,Arial,sans-serif;
+}
+
+/* Mobile */
+@media(max-width:699px) {
+  .ldv2-native .t-form {
+    width:100% !important;
+  }
+
+  .ldv2-native .t-input {
+    min-height:54px !important;
+    font-size:16px !important;
+  }
+
+  .ldv2-native .t-submit {
+    min-height:58px !important;
+    font-size:14px !important;
+    padding:14px 12px !important;
+  }
+
+  .ldv2-native .t-input-group {
+    margin-bottom:15px !important;
+  }
+}
+</style> <script>
+(function(){
+  "use strict";
+
+  function updateLandverForm() {
+    var section = document.getElementById(
+      "ldv-form-section"
+    );
+
+    if (!section) return;
+
+    var headingRec = section.closest(
+      '.r, [id^="rec"]'
+    );
+
+    if (!headingRec) return;
+
+    var formRec = headingRec.nextElementSibling;
+
+    if (!formRec || !formRec.querySelector('form.t-form')) {
+      return;
+    }
+
+    formRec.classList.add("ldv2-native");
+
+    var form = formRec.querySelector('form.t-form');
+
+    if (!form) return;
+
+    /* Update visible field labels */
+    var groups = form.querySelectorAll(
+      '.t-input-group'
+    );
+
+    groups.forEach(function(group) {
+      var input = group.querySelector(
+        'input:not([type="hidden"])'
+      );
+
+      if (!input) return;
+
+      var name = (input.getAttribute('name') || '')
+        .toLowerCase();
+
+      var type = (input.getAttribute('type') || '')
+        .toLowerCase();
+
+      var label = group.querySelector(
+        '.t-input-title'
+      );
+
+      if (
+        name === 'name' ||
+        name === 'firstname' ||
+        name === 'first_name'
+      ) {
+        if(label) label.textContent = 'Your name';
+        input.placeholder = 'Enter your name';
+      }
+
+      if (
+        type === 'tel' ||
+        name === 'phone' ||
+        name === 'tel'
+      ) {
+        if(label) label.textContent = 'Phone number';
+        input.setAttribute(
+          'aria-label',
+          'Phone number'
+        );
+        /* Keep the Tilda phone mask intact */
+      }
+    });
+
+    /* Change button label */
+    var button = form.querySelector('.t-submit');
+
+    if (button) {
+      button.textContent = 'Get My Free Case Review';
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener(
+      'DOMContentLoaded',
+      updateLandverForm
+    );
+  } else {
+    updateLandverForm();
+  }
+
+  window.addEventListener('load',updateLandverForm);
+})();
+</script> <!-- nominify end --> </div> </div> </div> </div> 

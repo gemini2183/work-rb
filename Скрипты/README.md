@@ -981,6 +981,16 @@ python gads_audience_insights.py --customer-id 8826134558 --client-folder Eksper
 - Переиспользует из `gads_dg_yt_builder.py`: `load_config`, `schedule_rows`, `is_todo`, `find_campaign`, `TRACK_TAIL`. Пример плана: `Клиенты/ProfiMet/Работы/2026-11-24_dg_montaz/файлы/dg_montaz_config.yaml`.
 Проверено 24.11 на ProfiMet (7552781705): validate_only без картинок и с `--validate-images` - «Проверка пройдена (31 операций)», IMAGE-ассетов 444 до и после; негативные проверки (кнопка-мусор, несуществующее гео) Google отклоняет. `--execute` не запускался и не проверен.
 
+## gads_dg_product_builder.py - Demand Gen «только товары из Merchant Center» (ЗАПИСЬ только с `--execute`, с 2026-12-07)
+`python gads_dg_product_builder.py --config <config.yaml> [--execute | --read-back <campaign_id>]` (из папки `Скрипты`, `PYTHONUTF8=1`). Всё клиентское в YAML (ключи - в шапке): `customer_id`, имя, бюджет, стратегия и tCPA, `merchant_id`, `feed_label`, `product_filter` (product_type level 1 / item_id / brand / custom_attribute / condition + значения), группа, каналы, Audience, гео и режим, языки, расписание, тексты `demand_gen_product_ad`, логотип, URL, path, кнопка, `tracking_url_template`, `goals`, `snapshot_dir`.
+- **Отбор товаров по правилу** (вместо `values`): `dimension: product_item_id` + `select: {statuses, any_of: [{product_type_level1: …}, {product_type_level1: "", title_starts_with: …}]}`; item_id берутся из фида при каждом запуске, `export_csv` сохраняет список и показывает отличия от прошлой выгрузки. В кампанию попадает снимок: новые товары сами не добавятся, расхождение показывает `--read-back`.
+- **Одной атомарной операцией:** бюджет, кампания (всегда PAUSED, `shopping_setting`), критерии, группа, дерево listing group (выбранное включено, «всё остальное» исключено), Audience, кнопка, товарное объявление. Нет фильтра или под значение нет допущенных товаров - отказ; кампания с таким именем уже есть - отказ.
+- **Вторым шагом** (только при `--execute`): цели через `gads_set_campaign_goals.py`; при сбое кампания на паузе, команда повтора печатается.
+- **`--read-back <id>`:** статус, бюджет, стратегия, merchant, каналы, дерево товаров, объявление и модерация, Audience, гео, языки, расписание, цели, шаблон, счёт `shopping_product` под деревом (и типы вне); сверка фильтра и целей с конфигом.
+- **Ограничения:** Maps через API не задаётся (П-051); вложенные уровни product_type (2-5) и категории Google не строятся; общий лимит расхода и сторож не настраивает; ассет кнопки Google может заменить старым с тем же содержимым (П-055, скрипт предупреждает). Док: developers.google.com/google-ads/api/docs/demand-gen/product-ads.
+- Конфиг-пример: `Клиенты/EkspertAgro/Работы/2026-12-07_DG_товарный_фид/config.yaml`.
+Проверено 07.12 на EkspertAgro (8826134558): validate_only с отбором по правилу (119 товаров, 136 операций) пройден; дерево без «всё остальное» и чужой merchant_id Google отклоняет; `--read-back` прогнан на чужих по типу кампаниях (DG видео и Shopping). `--execute` не запускался и не проверен.
+
 ## gads_audience_geo_size.py - размер списков аудитории в гео (ТОЛЬКО ЧТЕНИЕ, с 2026-11-24)
 `python gads_audience_geo_size.py --customer-id <ID> --user-list-id <id…> --geo-id <id региона…> [--per-geo] [--product DEMAND_GEN] [--client-folder <Имя>]`. Печатает размер каждого списка целиком (Display/Search, округление Google) и пробует оценку в регионах через `ReachPlanService.GenerateReachForecast` (`on_target_audience_metrics.youtube_audience_size` - референсная аудитория YouTube под таргетинг, не размер Display). Статус: на ProfiMet 24.11 ReachPlanService отказал - `This request is not authorized to call ReachPlanningService. Developer Token not enabled.`: скрипт печатает «Пробел», размеры целиком и пути (интерфейс Ads или заявка на доступ для токена). Ветка прогноза (DEMAND_GEN, список + регионы) в живом вызове не проверена. AudienceInsights для Польши отказывает (см. `gads_audience_insights.py`).
 
@@ -1055,7 +1065,7 @@ python gads_set_campaign_goals.py --customer-id 8826134558 --campaign-id <id> --
 - Цепочка и «одна конверсия на номер за окно» общие (номер - последние 9 цифр): засчитывается первое обращение, звонок или форма. `--chain-key config|number` (проект+номер / только номер); отчёт печатает оба варианта. С потоками forms/static звонки из объявлений узнаются ещё и по `call_view` (`--no-ad-call-view` - выключить).
 - Действие, категория и реестр свои на поток: `--action-name[-forms|-static]`, `--category[-forms|-static]`; умолчания «Ringostat — уникальный звонок (офлайн, gclid)» PHONE_CALL_LEAD, «Форма — уникальная (офлайн, gclid)» SUBMIT_LEAD_FORM, «Ringostat Static Matched» PHONE_CALL_LEAD; реестры `offline_unique_calls_uploaded.csv`, `offline_unique_forms_uploaded.csv`, `offline_unique_static_uploaded.csv` (защита от повтора читает все три). `--create-action` без `--execute` - validate_only, всегда вторичное, занятое имя (в том числе удалённое действие) - отказ.
 - Без `--execute` и без действия в аккаунте всё считается, проверка Data Manager пропускается; с `--execute` без действия - стоп до отправки. `--diagnose` без таблицы визитов или нажатий пишет «нет таблицы».
-- Обёртка `run_offline_calls.ps1` параметра `--streams` не передаёт (не менялась). Первое обращение «звонок или форма» соблюдается только когда forms есть в `--streams`.
+- Обёртка `run_offline_calls.ps1` (07.12) передаёт `--streams` параметром `-Streams calls,static` (значения `calls|forms|static` через запятую без пробелов; пустой - `--streams` в команду не добавляется, командная строка прежняя). Рассчитано на `powershell -File`, как в Планировщике; из интерактивной сессии PowerShell значение брать в кавычки. Первое обращение «звонок или форма» соблюдается только когда forms есть в `--streams`.
 
 ```
 python gads_offline_unique_calls.py --customer-id 8826134558 --client-folder EkspertAgro --upload --days 90 --unique-rule window --window-days 60 --streams calls,forms,static --repeat-fallback
@@ -1073,7 +1083,7 @@ python gads_offline_unique_calls.py --customer-id 8826134558 --client-folder Eks
 - `--diagnose` (только чтение): без gclid по пулам, возврат по источникам, контроль на звонках с известным gclid, варианты, старые клиенты. `--status`: статус обработки отправленных пачек.
 - Ключи — из конфига мониторинга по `guard_config.yaml` клиента; аккаунт `--customer-id` сверяется с конфигом. Реестр: новые колонки `click_source`, `click_type`, `unique_rule` (перед добавлением копия рядом).
 - Настройки звонков из объявлений (только чтение): `gads_conversion_goals_audit.py --customer-id … --call-setup [--date-from … --date-to …]` — учёт звонков аккаунта, порог длительности и «основное» у звонковых действий, call reporting у ассетов, call_view.
-- Ежедневный запуск: `run_offline_calls.ps1 -CustomerId … -ClientFolder … [-Recover visits] [-RepeatFallback [-FallbackAfterAdsCall]] [-Execute]`, лог `logs/offline_calls_<клиент>.log`; задача Планировщика на 03.12 НЕ зарегистрирована (команда — в `Клиенты/ProfiMet/Работы/2026-12-03_догрузка_звонков_и_static_конверсия/50_правило_уникальности_и_gclid.md`). `--loop-min` остался.
+- Ежедневный запуск: `run_offline_calls.ps1 -CustomerId … -ClientFolder … [-Recover visits] [-RepeatFallback [-FallbackAfterAdsCall]] [-Streams calls,static] [-Execute]`, лог `logs/offline_calls_<клиент>.log`. Задача Планировщика «Offline Calls Upload ProfiMet» - ежедневно 10:30 (без `-Streams`). EkspertAgro (07.12, обёртка проверена без `-Execute`; регистрацию задачи этот раздел не подтверждает - смотреть `schtasks`): `-CustomerId 8826134558 -ClientFolder EkspertAgro -UniqueRule window -WindowDays 60 -Streams calls,static -RepeatFallback -Execute`. `--loop-min` остался.
 
 ```
 python gads_offline_unique_calls.py --customer-id 7552781705 --client-folder ProfiMet --upload --days 90 --unique-rule window --window-days 60 --recover visits --diagnose
@@ -1084,6 +1094,7 @@ python gads_offline_unique_calls.py --customer-id 7552781705 --client-folder Pro
 Режимы: `exit --exit-code N` (задание упало: метка клиента, последняя строка лога, что сделать, путь к логу), `status --customer-id …` (только чтение: запускает `gads_offline_unique_calls.py --status`, сообщает о пачках за 7 дней: FAILED, причина отказа не из обычных, обычной `EXPIRED_CLICK` не меньше 10 и не меньше 20% пачки, статус не читается; каждая пачка один раз), `fresh [--max-age-hours 26]` (в логе нет удачного боевого запуска; не чаще раза в день), `test`. Без `--execute` печатает текст, проверяет наличие конфига Telegram и ничего не отправляет. Клиент - `--client-folder` (конфиг из `guard_config.yaml` → `monitoring_config`), задание - `--job` (словарь `JOBS`, сейчас `offline_calls`). Отправка - `load_monitoring` + `reports.telegram.send_text`, ключи не печатаются; весь скрипт ограничен `--timeout-sec 360`.
 
 - В `run_offline_calls.ps1` (03.12) оповещение включено по умолчанию: код выхода выгрузки не 0 → `exit`; 0 и `-Execute` → `status`. В Telegram уходит только при `-Execute`; ошибка оповещения код выхода не меняет. Новые параметры: `-NoAlert`, `-AlertDryRun`, `-LogPath` (тесты). Вывод - `logs/offline_calls_<клиент>_alert.log`, состояние - `…_alert_state.json`. Задача Планировщика «Offline Calls Upload ProfiMet» зарегистрирована (проверено `schtasks` 03.12), аргументы не менялись.
+- Потоки (проверено 07.12): `--status` читает реестры всех потоков и без `--streams` (calls всегда, forms и static - если в них есть строки), поэтому шаг `status` проверяет и `offline_unique_static_uploaded.csv`; `job_alert.py` не менялся. В тексте сообщения поток не называется. Для EkspertAgro конфиг Telegram находится (`experagro.yaml`).
 - `fresh` никем не вызывается: «задание не запускалось» обёртка не ловит. Варианты - `Клиенты/ProfiMet/Работы/2026-12-03_цель_poliweglan/20_оповещение.md`.
 
 ```
@@ -1120,7 +1131,7 @@ python gads_offline_forms_gclid.py --customer-id 7552781705 --client-folder Prof
 
 Создаёт `dg_search_segment` (Э-10): пользовательский сегмент типа `SEARCH` (`CustomAudienceTypeEnum.SEARCH`, ключи в `SEARCH_KEYWORDS`), загрузку картинок, бюджет, кампанию Demand Gen на паузе («Максимум кликов»), гео и язык копией критериев действующей Search (`SOURCE_CAMPAIGN_ID`), группу без канала Display и без оптимизированного таргетинга, два мультиассет-объявления. По умолчанию validate_only (сегмент и картинки подменяются существующими объектами аккаунта), запись с `--execute`, `--read-back-only` читает созданное. Выяснено проверкой 2026-10-26: потолок цены клика (`target_spend.cpc_bid_ceiling_micros`) при создании Demand Gen API отклоняет («operation is not allowed for the given context»), создание с `target_spend` без потолка проходит; потолок отдельным шагом `gads_set_campaign_bidding.py` на Demand Gen не проверялся. Для нового клиента копировать и менять константы.
 
-`gads_standardize_assets.py --price-only [--execute]` — заменяет только ценовой ассет (набор `PRICE_OFFERINGS` в начале файла) во всех целевых кампаниях, включая эталонную и кампании на паузе. Перед запуском сверять цены с главной; заголовок и подпись позиции ≤25 знаков (скрипт проверяет).
+`gads_standardize_assets.py --price-only [--execute]` — заменяет только ценовой ассет (набор `PRICE_OFFERINGS` в начале файла) во всех целевых кампаниях, включая эталонную и кампании на паузе. Перед запуском сверять цены с главной; заголовок и подпись позиции ≤25 знаков (скрипт проверяет). Для своих позиций и выбранных кампаний — `gads_price_asset_swap.py` (раздел ниже).
 
 ## Кампанийные минус-слова: `gads_add_campaign_negatives.py` и `gads_remove_campaign_negatives.py` (ЗАПИСЬ, по умолчанию validate_only)
 Добавляют/снимают кампанийные минус-слова по точному тексту и типу соответствия (`--texts "а;б" --match EXACT|PHRASE|BROAD`), только в одной кампании (`--campaign` — точное имя). Add пропускает уже существующие; remove пишет снимок «до» всех минусов кампании в `Статистика/`. Оба читают обратно. Пример (Landver, 2026-10-09): `python gads_remove_campaign_negatives.py --customer-id 213-621-6123 --client-folder Andverpersonalinjury --campaign "search / car+truck injuries / s / lp - tilda" --texts "near me" --match BROAD [--execute]`.
@@ -1187,6 +1198,16 @@ python gads_negatives_conflicts.py --customer-id 213-621-6123 --client-folder "A
     --campaign "search / car+truck injuries / s / lp - tilda" --candidates exact_candidates.csv --own-keywords
 ```
 Первый прогон (Landver, 2026-10-12): 1 657 минусов, 11 блокировок из 287 проверок; среди них широкие «costa», «mission», «viejo», режущие города из гео кампании.
+
+## Что из нашего списка уже есть в кабинете: `gads_keywords_overlap.py` (ТОЛЬКО ЧТЕНИЕ, с 2026-12-08)
+
+Общий, без привязки к клиенту. По CSV фраз (`keyword`, необязательная `group`): все позитивные ключи аккаунта из `ad_group_criterion` (кроме REMOVED, включая паузы) и поисковые запросы за `--days` (180, по вчера; `fetch_search_terms` из `gads_semantics.py`), точно совпадающие с фразой. Совпадение - без регистра, знаков и лишних пробелов; «те же слова в другом порядке» отдельно; «показывается сейчас» = кампания, группа и ключ ENABLED. Близкие варианты и охват широким / фразовым соответствием не вычисляются. Xlsx: «Сводка» по group, «Фразы», «Кампании» (все не удалённые; `Статус показа` = SERVING бывает и у паузных, смотреть `Статус`), «Ключи_совпадения», «Запросы», «О_данных». Существующий файл не перезаписывает; без `--out-xlsx` кладёт в `Статистика/` клиента. 5 операций API на запуск (журнал `gads_quota_ledger.py`). Запускать из папки `Скрипты`.
+
+```
+python gads_keywords_overlap.py --customer-id 213-621-6123 --client-folder "Andverpersonalinjury" \
+    --keywords-csv volumes_groups.csv --days 180 --out-xlsx пересечение.xlsx
+```
+Первый прогон (Andverpersonalinjury, 2026-12-08): 723 фразы против 3 797 ключей в 20 кампаниях; ключом есть 51, показывается сейчас 6.
 
 ## Объёмы по заданному списку: `gads_keyword_volumes.py` (ТОЛЬКО ЧТЕНИЕ)
 
@@ -1516,6 +1537,22 @@ python ga4_behavior.py --property 549802233 --client-folder Andverpersonalinjury
 ```
 Печатает и пишет в `Статистика/ga4_behavior_<с>_to_<по>.txt`: состав сеансов по стране и городу (виден тестовый трафик), источник и устройство, события по названиям, показ блоков (block_view), секунды (block_time), клики по телефону по местам и вопросы FAQ. Ключ — `GA4_KEY_FILE` или путь по умолчанию внутри скрипта (ключ сервисного аккаунта ga4-analytics, в вики не копировать). Контекст — `База_знаний/Паттерны/Поведение-на-сайте-диагностика-реклама-или-сайт.md`.
 
+**Режим сегментов (2026-12-08)** — включается любым из `--include-countries`, `--source-medium`, `--by-page`, `--by-device`, `--exclude-campaign-prefixes`; без них отчёт прежний, функция `run()` не менялась.
+
+```
+PYTHONUTF8=1 python ga4_behavior.py --property <id> --client-folder <Имя> --from <дата> --to <дата> \
+    --include-countries "United States" --source-medium "google / cpc" "chatgpt.com / cpc" other \
+    --by-page --by-device [--page-dim landingPage] [--min-sessions 5] [--out-dir <папка>] [--out-name 10_поведение]
+```
+- `--source-medium`: каждое значение — отдельный сегмент; `other` — всё, кроме названных; `all` — все источники.
+- Тесты по умолчанию (кампания и источник): `claude_|envybox_|widget_` в любом месте и `test` в начале, как в `ga4_goals_dashboard.py`; свой список — `--exclude-campaign-prefixes "a,b"`, пустая строка — не исключать. Прежний `--exclude-countries Spain` действует и здесь.
+- Два файла: `<имя>.txt` — сводки «сегмент × страница / устройство» по сеансам, даты, когда события вообще приходили по страницам, действия по датам, сверки сумм и сообщения GA4 о порогах и «(other)»; `<имя>_детали.txt` — блоки и секунды, FAQ, квиз с ответами, CTA и клик по номеру по местам.
+- «n/база» в таблицах — событие начали измерять позже начала периода, база = сеансы с этой даты. Дата = первое пришедшее событие за всю историю ресурса; известные даты публикации тегов задаются `--event-start event=ГГГГ-ММ-ДД ...` или `--event-start dashboard` (START из `ga4_goals_dashboard.py` — даты Landver). «—» — с этой страницы за период событие не приходило ни от кого.
+- Блок с «—» в колонке «увидели»: `block_view` по нему не приходил никогда (есть только секунды `block_time`), это не «не дошли».
+- Страница по умолчанию — `pagePath` (где произошло событие), поэтому сумма по страницам может быть больше числа сеансов.
+- Разрезы по параметрам требуют зарегистрированных пользовательских определений (`ga4_custom_definitions.py`); незарегистрированные скрипт называет и пропускает. Технический трафик внутри оставленной страны скрипт не распознаёт.
+- Прогон около 3–6 минут (много запросов к GA4).
+
 ## Сверка выгрузки продаж CRM ↔ Ringostat (ProfiMet): `profimet_sales_vs_ringostat.py` (только чтение)
 
 ```
@@ -1633,6 +1670,7 @@ python openai_ads.py copy-ads --campaign cmpn_… --ads ad_… --link "<url с u
 
 - `profimet_client_replica.py` — ProfiMet: таблица заказов «как у клиента» + расхождения с выгрузкой CRM по номерам заказов (2026-10-22). Вход: список продаж дашборда клиента (TSV: Дата, Заказ, Телефон, Товар, Кол-во, Источник, UTM, Площадка, Автор), `--from/--to`, `--window` (60), `--repeat-days` (7). Одна строка на заказ: «Где есть» (оба / только у клиента / только в выгрузке CRM), колонки клиента, из выгрузки CRM номер, дата первой строки, статус, продажа, отмена; варианты источника А/Б/В/Г, рекламное касание, повторная покупка, причина расхождения. Лист Ekspertagro.pl не используется. Только чтение; пишет `Клиенты/ProfiMet/Статистика/orders_replica_<с>_<по>.csv`. Не реализовано: дополнение Г по времени и телефону (нужен Ringostat), запись в Google Таблицу. Запускать без -I: `PYTHONIOENCODING=utf-8 PYTHONUTF8=1 python profimet_client_replica.py --client-list ПУТЬ.tsv`.
 
+- `profimet_sources_dashboard.py` (обновлено 2026-12-04): колонка P «Вспомогательные продажи (доля)» на «Дашборде», только режим «Наш»; считает `assist_sources`, данные в «Данные»!Z.
 - `profimet_sources_dashboard.py` (обновлено 2026-10-22): режим «Как у клиента» теперь считает ПРОДАЖИ по правилу клиента (есть форма → источник формы, иначе «Телефон»; заказ действует, если дата отмены раньше даты продажи; в схему входят заказы с формой или с первым обращением не «Телефон»/Google SEO; дата заказа = дата первой строки UTC; количество товара из списка клиента, если дан `--client-list`, иначе 1). В xlsx/Google Таблице: колонка K «Данные», листы «Заказы как у клиента» и «Расхождения» (с причинами). Новый параметр `--client-list ПУТЬ.tsv`. Обновление живой Google Таблицы со старой структурой формул требует `--rebuild-sheet` (сбрасывает выбор периода и режима).
 
 ## Откуда кликают: `gads_click_geo.py` (ТОЛЬКО ЧТЕНИЕ)
@@ -1730,6 +1768,8 @@ python gtm_landing_plan.py --spec "Клиенты/<Имя>/Трекинг/spec_<
 
 
 `forms_funnel_reconcile.py --client ProfiMet|ExpertAgro [--from 2026-10-01] [--to ...]` (2026-10-27, только чтение) — воронка форм сайта Tilda → Supabase → GA4 `form_submit` → CRM клиента: по каналам, названиям форм и дням; Tilda↔Supabase↔CRM по последним 9 цифрам телефона, Tilda↔GA4 по минуте (часовой пояс `sent` оценивается по паре Tilda↔Supabase; дубли `form_submit` в одну минуту считаются отдельно); канал заявки собирается по цепочке UTM Tilda → UTM Supabase → метка CRM → источник сеанса GA4. Выгрузки Tilda — Google-таблицы (id в `CLIENTS`); ключ Supabase читается из конфига мониторинга RedBird, не печатается. CSV построчно — `Клиенты/<Имя>/Статистика/forms_funnel_<с>_<по>.csv`. Запускать с `PYTHONIOENCODING=utf-8`. Результаты за октябрь 2026 — [[Потери-форм-Tilda-Supabase-GA4-CRM]].
+
+**Режим `--completeness`** (2026-12-03, только чтение; код в `forms_completeness.py`) — где данные по формам полнее: Tilda, CRM, Supabase, GA4. `PYTHONUTF8=1 python forms_funnel_reconcile.py --client ProfiMet|ExpertAgro --completeness --window 2026-10-17:2026-12-02 [--window ...] --to 2026-12-02`. Эталон — объединение отправок Tilda ∪ CRM ∪ Supabase: пара один к одному по 9 цифрам номера и времени (`--pair-min 3`), без телефона — по времени (`--tol-min 3`); GA4 по минуте с отделением дублей и разбором событий без пары; полнота полей (всего, Google Ads, Facebook), точный и строчный gclid; история по месяцам (`--history-from`); раскладка строк Tilda, включая старые (дата без времени, сдвиг колонок). Параметры: `--tilda-sheet`, `--tilda-tab`, `--compare-tilda-sheet` (две выгрузки по requestid), `--tilda-offset`, `--crm-sheet`, `--crm-tab`, `--ga4-per-submit`, `--check-clicks [--customer-id]` (click_view, до ~90 запросов к Google Ads API, квота П-001; берёт `click_lookup` из `gads_offline_forms_gclid.py`), `--no-csv`, `--csv-suffix`. Вывод — markdown в stdout, CSV `Клиенты/<Имя>/Статистика/forms_completeness_<с>_<по>.csv` (номера замаскированы). Ловушки: минутный отчёт GA4 с источником сеанса полон только за ~2 месяца; на длинном периоде GA4 отвечает по выборке (режим читает по кварталам); CRM до лета 2026 часто хранит только дату; Tilda `1dszemEo...` (EkspertAgro) и `186Wu...` (ProfiMet) — копии, новые строки не получают. Обычный режим (воронка) не изменён; `load_tilda` по-прежнему берёт только родную раскладку, а его CSV `forms_funnel_*` содержит полные телефоны. Первый прогон — `Клиенты/<Имя>/Работы/2026-12-03_полнота_данных_форм/10_данные.md`.
 
 ## Аудит Shopping-кампании одним запуском: `gads_shopping_audit.py` (ТОЛЬКО ЧТЕНИЕ, с 2026-10-27)
 
@@ -2043,6 +2083,8 @@ JSON-план (`customer_id`, `client_folder`, `campaign`, `unlink_assets`, `sit
 ## Универсальный разрез кампании: `gads_campaign_breakdown.py` (ТОЛЬКО ЧТЕНИЕ, с 2026-11-18)
 `PYTHONUTF8=1 python gads_campaign_breakdown.py --customer-id <ID> (--campaign-name <подстрока> | --campaign-id <id[,id]>) --since <дата> --until <дата> [--by hour,dow,day,device,network,audience,ad_group,asset,placement,conversion_action,change_history] [--csv-dir ..\Клиенты\<Имя>\Статистика] [--top 30]` - один скрипт для Search, PMax, Demand Gen, Display, Video. Тип кампании берётся из `advertising_channel_type`, для него выбирается ресурс GAQL: `campaign` (day/hour/dow/device/network/conversion_action), `ad_group_audience_view` + `campaign_audience_view`, `ad_group` (для PMax `asset_group`), `ad_group_ad_asset_view` (для PMax `asset_group_asset` - только список, метрик нет), `group_placement_view` + `detail_placement_view` (PMax: `performance_max_placement_view`, только показы), `change_event` (не глубже 30 дней; видно user_email, статус и бюджет было -> стало). Неподдерживаемый разрез печатает «не поддерживается для <тип>: <причина>» и идёт дальше; каждый разрез в своём try/except, ошибки API дословно. CSV: `breakdown_<метка>_<разрез>_<с>_<по>.csv`. Ограничения: час/день недели - по часовому поясу аккаунта; площадки Video/Demand Gen API отдаёт не весь расход (на yt_cold 31-48 из 90 за период) - сверять с итогом по кампании; для PMax аудитории и метрики по ассетам API не отдаёт; сумма по ассетам больше расхода (каждый показ считается по каждому ассету). Первый прогон: ProfiMet yt_cold 2026-11-01..17, `Клиенты/ProfiMet/Работы/2026-11-18_yt_cold/50_скрипт.md`.
 
+**Дополнено 2026-12-04 (сегменты):** новые разрезы `format` (in-stream / in-feed / Shorts, ролик, формат x ролик, формат x устройство; `segments.ad_format_type`), `age`, `gender`, `income`, `parental`, `geo` (регионы с названиями, `--geo-level region|province|county|district|city|postal_code|most_specific_location`), `interest` (какие критерии и сегменты Audience заданы, что отдают `topic_view` / `display_keyword_view` / аудиторный отчёт по интересам), `reach` (охват и частота, период не длиннее 92 дней). Разрезы hour, dow, device, network, format, демография, geo, audience, placement считаются по каждой кампании отдельно: доля расхода, CTR и доля просмотров с интервалом Уилсона 95%, CPC, CPM, p25/p100, конверсии с интервалом цены (Гарвуд, в CSV), покрытие против итога кампании (`breakdown_<метка>_coverage_*.csv`), пометка «выше/ниже остальных» только при непересекающихся интервалах и объёме `--min-impr` (1000). Новые параметры `--tag`, `--min-impr`; при `--campaign-id` метка файлов - id кампаний (раньше `ids`). В CSV этих разрезов колонок больше и добавлены `campaign_id`, `campaign`; в `conversion_action` добавлена колонка кампании. Ограничения: площадки Demand Gen отдают почти все клики, но 51-76% показов - доли по площадкам смещены вверх (скрипт предупреждает, П-081); у `age_range_view`/`gender_view` нет сегмента формата; клик и просмотр в разных форматах не равнозначны. Прогон: ProfiMet_YouTube, две Demand Gen кампании, 2026-11-04..12-03, `Клиенты/ProfiMet_YouTube/Работы/2026-12-04_отчет/50_скрипт.md`. На Search, PMax, Display новые разрезы не запускались; `change_history` после правки не запускался.
+
 
 ## Смена стратегии ставок кампании: `gads_set_campaign_bidding.py` (дополнено 2026-11-18)
 
@@ -2089,3 +2131,104 @@ python gads_set_campaign_bidding.py --customer-id 7552781705 --client-folder Pro
 - `luxebrokers_monthly_numbers.py` - LuxeBrokers: ежемесячный Excel со всеми уникальными номерами за месяц (только чтение). (запись: чтение)
 - `novotel_metrika_hours.py` - Novotel: визиты и обращения по часам и дням недели из Метрики (только чтение). (запись: чтение, пишет файлы)
 - `rsa_text_check.py` - Проверка черновиков текстов RSA (только чтение, к кабинету не обращается). (запись: чтение, пишет файлы)
+
+## PDF из markdown: `md_to_pdf.py` (локальные файлы, без сети; общий)
+
+```
+python Скрипты/md_to_pdf.py --in <файл.md> --out <файл.pdf>
+python Скрипты/md_to_pdf.py --in <файл.md> --out <файл.pdf> [--footer "текст"] [--accent "#1f5c61"] [--keep-html] [--keep-rows 18] [--preview-dir <папка PNG>] [--preview-dpi 96]
+```
+
+- Для отчётов клиенту и руководителю: A4 книжная, Segoe UI, один акцентный цвет, таблицы только с горизонтальными линиями, номера страниц. Без обложки и картинок. Frontmatter в PDF не попадает, буквы и цифры текста не меняются (неразрывность чисел - стилем).
+- Числовые колонки (по содержимому) - вправо, даты и текст - влево. Строки таблиц не рвутся, таблица до `--keep-rows` строк целиком на странице, заголовок держится со следующим блоком.
+- Режим один: локальная сборка, `--out` заменяется без вопроса. Сеть отключена (http/https отменяются, сырой HTML не исполняется).
+- После печати читает PDF обратно: страниц, сколько слов источника, каких не хватает (тогда код возврата 1). Это не проверка вёрстки: страницы смотреть глазами (`--preview-dir`, нужен `pypdfium2`).
+- Ограничения: `[[wiki-ссылки]]` и callout-ы Obsidian не преобразуются; одиночный перенос строки - тот же абзац; число вида `17.11` с точкой-десятичной может быть принято за дату; из ОС проверено только на Windows.
+- Проверено 2026-12-04: отчёт ProfiMet YouTube (5 страниц, все слова на месте) и синтетический файл (польские буквы, таблица 60 строк с повтором шапки, подвал, свой цвет, `--keep-html`).
+
+## Продажи из дашборда клиента (xlsx) против выгрузки CRM по источникам: `sales_client_xlsx_reconcile.py` (только чтение, 2026-12-07)
+
+```
+python -I sales_client_xlsx_reconcile.py --client ProfiMet --client-xlsx "D:/Загрузки/<файл>.xlsx" --from 2026-11-01 [--to ГГГГ-ММ-ДД] \
+    [--out "../Клиенты/ProfiMet/Работы/<папка>"] [--fresh-days 3] [--cache путь_вне_вики.pkl] \
+    [--extra-xlsx "МЕТКА=D:/Загрузки/<другой>.xlsx" ...] [--main-label основной] [--orders номер,начало_номера]
+```
+`--extra-xlsx` (повторяемый) - другие файлы того же дашборда клиента: заказы выгрузки CRM ищутся в них по номеру (или первым 8 знакам) и отдельно по телефону под другим номером. Добавляет две колонки в конец «Все заказы» и «Неучтённые», листы «Другие дашборды» (каждая строка этих файлов и наш источник по ней) и «Двойной учёт» (один заказ в нескольких файлах). Сводка и группы основного сравнения не меняются. `--orders` печатает, в каких файлах стоят перечисленные заказы. Колонки «Площадка», «UTM source», «UTM campaign» читаются, если есть.
+Читает все листы xlsx клиента (колонки «Дата», «Заказ», «Источник», «Телефон», «Кол-во») и все листы выгрузки CRM. Берёт заказы с «Датой продажи» в периоде и считает источник двумя вариантами: А - `sales_with_source` (60 дней до первой строки заказа), Б - 60 дней до конца дня продажи; формы без метки - `apply_sales_form_check`, вспомогательное участие - `assist_sources`. Боевую логику дашборда не меняет.
+Пишет в `--out`: `Сверка_продаж_<с>_<по>.xlsx` (сводка по источникам; неучтённые; все заказы; расхождения А и Б; есть у клиента нет у нас; определения) и CSV всех заказов.
+Группы: совпало по источнику / у клиента другой источник / на другом листе / нет у клиента нигде / вне периода по дате заказа (клиент относит продажу к дате заказа).
+Ограничения: настроены ProfiMet (отчёт выше) и EkspertAgro (отчёт ниже), настройки в `CLIENTS`; колонки «Дата», «Заказ», «Источник», «Телефон», «Кол-во» ищутся по этим названиям; штук в выгрузке CRM нет; TSV-списки читают другие скрипты (`profimet_client_list_reconcile.py`).
+
+**EkspertAgro, отчёт «две таблицы» (2026-12-07, модуль `sales_reconcile_report.py`, отдельно не запускается):**
+```
+python -I sales_client_xlsx_reconcile.py --client EkspertAgro --client-xlsx "D:/Загрузки/Продажи_Ekspertagro.xlsx" --from 2026-11-01 --to 2026-12-05 \
+    --extra-xlsx "ProfiMet=D:/Загрузки/Продажи_Ноябрь_декабрь.xlsx" --extra-xlsx "SEO=D:/Загрузки/Продажи_SEO.xlsx" \
+    [--orders 16a679b9,8851864004] [--out ../Клиенты/EkspertAgro/Работы/<папка>] [--cache свой_путь.pkl]
+```
+Только вариант Б (60 дней до даты продажи), история первого обращения - только лист `Ekspertagro.pl`; боевые функции дашборда ProfiMet не применяются. Свой аккаунт Ringostat (только для примечаний), формы без метки - `resolve_unlabeled` с Supabase, Tilda и GA4 514863743 EkspertAgro. Рекламой считаются Google Ads и Facebook cpc. Таблицы: (1) в дашборде заказа нет; (2) есть, но реклама не указана; отдельные списки (другая реклама, созданы до периода, отменённые, не реклама, совпало но раньше контакт в другом проекте, строки дашборда вне продаж CRM). В примечаниях дата и номер строки CRM, другие заказы телефона, все три дашборда, второй телефон заказа. Пишет `10_отчет.md`, `10_отчет.html`, Excel и CSV всех заказов. Метки `--extra-xlsx` используются как названия проектов. `--main-label` в этом режиме не действует. Кэш ProfiMet не подходит (скрипт останавливается).
+Новый клиент в этот режим: запись в `CLIENTS` с `report`, `project`, `projects`, `source_prefix`, `ads`, `ringo`, `traces`.
+
+## Новый ценовой ассет из файла и замена у указанных кампаний: `gads_price_asset_swap.py` (2026-12-07, ЗАПИСЬ, по умолчанию validate_only)
+
+```
+python gads_price_asset_swap.py --customer-id <ID> --client-folder <Имя> --campaign-id <id> [<id> ...] --price-file "Клиенты/<Имя>/Работы/<папка>/файлы/price.yaml" [--execute]
+python gads_price_asset_swap.py ... --campaign-id <id> --price-asset-id <готовый id> [--execute]     # без создания; это же откат
+```
+YAML: `type`, `language`, `qualifier` (по умолчанию UNSPECIFIED), `offerings` из 3-8 позиций (`header` и `description` <=25, `price` числом, `currency`, `unit`, `final_url`, необязательно `final_mobile_url`), необязательно `test: true` (тогда `--execute` откажет). Стоп при превышении лимитов, повторе `header`, неизвестном ключе; повтор адреса - предупреждение.
+Создаёт новый PRICE-ассет, привязывает к кампаниям из аргументов и снимает их прежние PRICE-привязки одной транзакцией; старые ассеты не меняет и не удаляет. Печатает «было → станет» по позициям, где ещё привязан старый ассет и есть ли PRICE у групп (перекрывает кампанийный, не трогается). Снимок «до» (пишется и без `--execute`) - `Статистика/snapshot_before_price_asset_<время>.csv`; после записи читает обратно и печатает команды отката. Функции сборки операций - общие с `gads_standardize_assets.py`.
+Проверено 07.12: validate_only на EkspertAgro 8826134558 (кампания 23337339547); запись с `--execute` и чтение обратно после неё не проверялись. Пример файла (тестовый): `Клиенты/EkspertAgro/Работы/2026-12-07_перезапуск_poliweglan/файлы/price_poliweglan_TEST.yaml`.
+
+## Посты Reddit по теме из архива Arctic Shift: `reddit_questions.py` (ТОЛЬКО ЧТЕНИЕ, с 2026-12-07)
+
+Собирает посты за окно дат из выбранных сабреддитов через публичный архив Arctic Shift (сам Reddit с нашей сети отвечает 403, П-088), отбирает по файлу темы и пишет `posts.csv` + `summary.md`. Зачем: слова, которыми люди описывают свой случай (FAQ, углы объявлений, минус-слова). Это не поисковые запросы и не объёмы спроса. Только stdlib, ключей нет, имена авторов не запрашиваются и не сохраняются, e-mail/телефоны/u-имена в тексте маскируются.
+
+```
+python reddit_questions.py --check --subreddits legaladvice Insurance AskLegal            # кто живой
+python reddit_questions.py --mock --topic reddit_topics/personal_injury_accident.json      # отбор на примерах, без сети
+python reddit_questions.py --subreddits <список> --from ГГГГ-ММ-ДД --to ГГГГ-ММ-ДД --max-posts 0 --topic reddit_topics/<тема>.json --out <папка> --cache <папка кэша>
+python reddit_questions.py ... те же аргументы ... --offline                               # пересобрать отбор из кэша
+```
+Файл темы (`reddit_topics/*.json`): `require` (группы регулярок, должны сработать все), `strip` (фразы, вырезаемые до поиска, например «no one was hurt»), `exclude` (`scope`, `unless`), `tags` (`patterns`, `weak_patterns`+`weak_unless`, `subreddits`), `max_distance` (необязательно), `mock_posts` (самопроверка). Прерванный сбор продолжается той же командой с тем же `--cache`; задавать `--from/--to`, а не `--days` (окно сдвинется на следующий день). `--rejected-sample N` кладёт N случайных отброшенных для проверки пропусков.
+Тема `personal_injury_accident` (07.12.2026): на неделе 14-20.09, не участвовавшей в настройке, ложных 10 из 35 (29%; чаще всего пострадала другая сторона или вопрос не про аварию); пропуски есть, их доля точно не измерена. Готовый набор живых сабреддитов: legaladvice Insurance CarAccidents AskLegal Ask_Lawyers legal AskLawyers.
+Грабли архива: 422 «Timeout. Maybe slow down a bit» - это притормаживание или тайм-аут запроса, а не ошибка параметров (скрипт повторяет с нарастающей задержкой); на узком или пустом отрезке `after`..`before` он повторяется до исчерпания повторов, поэтому скрипт листает только по `before` и отсекает начало окна сам; часть сабреддитов не обновляется годами (проверять `--check`); счётчик `/time_series` неточен (у r/uberdrivers показывает 0 при живом сабреддите); score и комментарии у постов моложе ~36 ч не обновлены.
+
+## Подсказки Google через keywordtool.io: `keywordtool_collect.js` (ТОЛЬКО ЧТЕНИЕ, с 2026-12-08)
+
+Общий JS для вкладки браузера (расширение Chrome, `javascript_tool`): список фраз и вкладки (подсказки / вопросы / предлоги)
+задаются в вызове, регион и язык берутся из формы сайта. Копит в localStorage, раскрывает «Load More», чистит прилипшие
+ставки `$...`, выгружает всё одним JSON. Метод разбора - `База_знаний/Агенты/Сбор_семантики_маркеры_лог.md`.
+
+```
+KT.start({ phrases: ['фраза 1', 'фраза 2'], types: [1, 3, 6] })   // 1 подсказки, 3 вопросы, 6 предлоги
+KT.status()                                                       // опрашивать; mismatch должен быть пуст
+KT.exportFile('kt_raw.json')
+```
+Первый прогон 08.12: 76 страниц из 80, на 77-й сайт показал проверку «не бот» - сбор остановлен, не обходили
+(П-090). Первая строка выдачи - сама стартовая фраза, она входит в счётчик. Скачанный из страницы файл остался
+в Downloads под временным именем `*.tmp` (размер совпал).
+
+## Маркеры и стартовые фразы для парсера: `semantics_markers_sheet.py` (без `--execute` только план, с 2026-12-08)
+
+Общий скрипт под любую нишу и клиента (этапы 1-2 метода `База_знаний/Агенты/Сбор_семантики_маркеры_лог.md`).
+Категории и слова задаются файлом spec (формат - в шапке скрипта), сам скрипт слов не придумывает.
+
+```
+PYTHONUTF8=1 python semantics_markers_sheet.py show --spreadsheet <ID|URL> [--worksheet <лист>]
+PYTHONUTF8=1 python semantics_markers_sheet.py freq --files <A.csv> <B.csv> [--column <имя>] [--match <regex>] [--min 2] [--top 100]
+PYTHONUTF8=1 python semantics_markers_sheet.py build --spreadsheet <ID|URL> --spec <spec.yaml> --markers-sheet <имя> --phrases-sheet <имя> [--json-phrases <файл.json>] [--execute]
+PYTHONUTF8=1 python semantics_markers_sheet.py upload --spreadsheet <ID|URL> --file <файл.csv> --sheet <имя> [--execute]
+```
+- `show` и `freq` - только чтение. `freq` считает, в скольких разных фразах встречается слово или пара соседних слов (это не объём спроса).
+- `build` без `--execute` печатает категории, все фразы, число по сериям и страницы парсера (фраз x 3), проверяет имена листов.
+  С `--execute` создаёт листы, пишет RAW, читает обратно и сравнивает значения прочих листов до и после.
+  Непустой лист с таким именем - отказ без записи; пустой существующий лист заполняется. Оформление листов не задаётся.
+- Слово слота, которого нет в категориях, - ошибка. Дубли фраз убираются, остаётся фраза из более ранней серии.
+- `--json-phrases`: `{"1": [...], "2": [...]}`, список серии передаётся в `KT.start({ phrases: [...] })`; файл не перезаписывается.
+- Первая строка листа в `show` считается шапкой: у листа без шапки первая фраза окажется в квадратных скобках.
+- `upload` - готовый CSV (например разметка подсказок парсера) новым листом: utf-8 с BOM или без, разделитель только запятая,
+  первая строка - шапка, колонки и порядок строк как в файле, всё пишется как текст (RAW, не формулы). Без `--execute` печатает
+  число строк, шапку, 3 первые строки и «было -> станет». С `--execute` создаёт лист, закрепляет шапку, читает обратно.
+  Непустой лист - отказ, пустой существующий заполняется. Отказ также: не utf-8, незакрытая кавычка, ячеек больше, чем в шапке,
+  только шапка, ячейка длиннее 50 000 знаков. Пустые строки в конце файла не пишутся, перевод строки CRLF в ячейке меняется на LF.
+  Данные уходят одним запросом (плюс создание листа и закрепление). Запись и сверка общие с `build`.
+- 08.12 проверено: чтение, `freq`, сухой прогон `build` и `upload`. `build --execute` и `upload --execute` 08.12 выполнены на живой таблице Keywords2 (173uDS_9aaME8es24p3JekTn0HXjYOIZvfaZdiqaWWEc); прочитано обратно: несовпавших ячеек 0, прежние листы не изменились.

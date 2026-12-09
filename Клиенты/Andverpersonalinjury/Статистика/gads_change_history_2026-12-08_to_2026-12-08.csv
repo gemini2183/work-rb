@@ -1,0 +1,30 @@
+Datetime,Campaign_resource,Resource_type,Operation,Client_type,User_email,Changed_fields,Relevant_fields,Is_relevant
+2026-12-08 08:15:36.932529,customers/2136216123/campaigns/24447075486,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 08:15:36.932529,customers/2136216123/campaigns/24447075486,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 08:15:36.932529,customers/2136216123/campaigns/24447075486,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 08:15:36.932529,customers/2136216123/campaigns/24447075486,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 08:15:36.932529,customers/2136216123/campaigns/24447075486,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 08:15:36.932529,customers/2136216123/campaigns/24447075486,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 08:15:36.932529,customers/2136216123/campaigns/24447075486,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 08:15:36.932529,customers/2136216123/campaigns/24447075486,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 08:14:47.824148,customers/2136216123/campaigns/24331208797,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,target_impression_share.cpc_bid_ceiling_micros,target_impression_share.cpc_bid_ceiling_micros,True
+2026-12-08 07:44:17.719711,customers/2136216123/campaigns/24460857016,CAMPAIGN_ASSET,CREATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-12-08 07:43:41.87643,customers/2136216123/campaigns/24460857016,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:43:07.391762,customers/2136216123/campaigns/24460857016,AD_GROUP_CRITERION,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,cpc_bid_micros,cpc_bid_micros,True
+2026-12-08 07:41:33.175967,customers/2136216123/campaigns/24447075486,CAMPAIGN_ASSET,CREATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-12-08 07:25:06.202018,customers/2136216123/campaigns/24447075486,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-12-08 07:21:46.112879,customers/2136216123/campaigns/24331208797,CAMPAIGN_ASSET,CREATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True
+2026-12-08 07:21:32.046431,,CUSTOMER_ASSET,REMOVE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,"asset, field_type, resource_name, status",status,True
+2026-12-08 07:21:32.046431,,CUSTOMER_ASSET,REMOVE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,"asset, field_type, resource_name, status",status,True
+2026-12-08 07:21:32.046431,customers/2136216123/campaigns/23912350964,CAMPAIGN_ASSET,REMOVE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,"asset, campaign, field_type, resource_name, source, status",status,True
+2026-12-08 07:21:12.136943,customers/2136216123/campaigns/24331208797,CAMPAIGN_ASSET,REMOVE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,"asset, campaign, field_type, resource_name, source, status",status,True
+2026-12-08 07:21:12.136943,customers/2136216123/campaigns/24447075486,CAMPAIGN_ASSET,REMOVE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,"asset, campaign, field_type, resource_name, source, status",status,True
+2026-12-08 07:21:12.136943,customers/2136216123/campaigns/24460857016,CAMPAIGN_ASSET,REMOVE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,"asset, campaign, field_type, resource_name, source, status",status,True

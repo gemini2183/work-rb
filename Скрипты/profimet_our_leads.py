@@ -64,11 +64,11 @@ def _fb_without_cpc(text):
     return ("fbclid=" in t or "facebook" in t) and "utm_medium=cpc" not in t
 
 
-def _load_supabase():
-    """Строки `profimet_leads` (Supabase из конфига мониторинга) — ТОЛЬКО ЧТЕНИЕ."""
+def _load_supabase(client="ProfiMet"):
+    """Строки таблицы заявок клиента (`<клиент>_leads`, Supabase из конфига мониторинга) — ТОЛЬКО ЧТЕНИЕ."""
     import gads_spend_guard_cpa as G
     from leads_standard import MON_DIR, _p9
-    gc = yaml.safe_load((Path(__file__).resolve().parent.parent / "Клиенты" / "ProfiMet" / "guard_config.yaml").read_text(encoding="utf-8"))
+    gc = yaml.safe_load((Path(__file__).resolve().parent.parent / "Клиенты" / client / "guard_config.yaml").read_text(encoding="utf-8"))
     _, _, _, cfg = G.load_monitoring(MON_DIR, str(Path(MON_DIR) / "config" / gc["monitoring_config"]))
     sb = cfg["supabase"]
     h = {"apikey": sb["secret_key"], "Authorization": f"Bearer {sb['secret_key']}"}
@@ -103,11 +103,12 @@ def _load_ga4_minutes(d0, d1, ga4_key, ga4_property):
     return ga, start
 
 
-def resolve_unlabeled(forms, ga4_key, ga4_property, d0, d1):
-    """forms: строки CRM (ts UTC, p9, gclid). Вердикт по каждой: Google Ads / Facebook / не реклама / не установлен + следы."""
+def resolve_unlabeled(forms, ga4_key, ga4_property, d0, d1, client="ProfiMet", tilda_client="ProfiMet"):
+    """forms: строки CRM (ts UTC, p9, gclid). Вердикт по каждой: Google Ads / Facebook / не реклама / не установлен + следы.
+    client - папка клиента (Supabase из его guard_config), tilda_client - ключ forms_funnel_reconcile.CLIENTS; по умолчанию ProfiMet."""
     import forms_funnel_reconcile as F
-    sup = _load_supabase()
-    til = F.load_tilda(F.CLIENTS["ProfiMet"])
+    sup = _load_supabase(client)
+    til = F.load_tilda(F.CLIENTS[tilda_client])
     til["ts"] = til["sent"].dt.tz_localize(W, ambiguous="NaT", nonexistent="NaT") if til["sent"].dt.tz is None else til["sent"]
     try:
         ga, ga_from = _load_ga4_minutes(d0, d1, ga4_key, ga4_property)

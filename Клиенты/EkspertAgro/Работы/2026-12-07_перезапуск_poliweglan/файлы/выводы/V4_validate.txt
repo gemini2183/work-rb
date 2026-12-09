@@ -1,0 +1,35 @@
+Файл цен: D:\GitHub\work-rb\Клиенты\EkspertAgro\Работы\2026-12-07_перезапуск_poliweglan\файлы\price_poliweglan.yaml
+
+Станет: НОВЫЙ ассет: BRANDS | язык pl | квалификатор UNSPECIFIED; позиций 4
+  Ekspert Tunel 3x2 m (19) | Profil 20x20, 4 mm (18) | 1199.00 PLN | https://ekspertagro.pl/szklarnia-ekspert-tunel-20-20/tproduct/2024415033-759704932172-szklarnia-ekspert-tunel-2020-3x2m-z-poli
+  Ekspert Tunel 3x4 m (19) | Profil 40x20, 4 mm (18) | 1799.00 PLN | https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli
+  Ekspert Tunel 3x6 m (19) | Profil 40x20, 4 mm (18) | 2199.00 PLN | https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-611456390152-szklarnia-ekspert-tunel-4020-3x6m-z-poli
+  Ekspert Tunel 3x8 m (19) | Profil 40x20, 4 mm (18) | 2549.00 PLN | https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-917018440262-szklarnia-ekspert-tunel-4020-3x8m-z-poli
+
+Кампания 23337339547 «general / search / poliweglan» (PAUSED, SEARCH); PRICE-привязок: 1
+  БЫЛО: ассет 315701787953 [ENABLED] BRANDS | язык pl | квалификатор UNSPECIFIED -> отвязать (сам ассет не меняется)
+    | Позиция | Было | Станет | Адрес |
+    |---|---|---|---|
+    | Ekspert Tunel 3x2 m | - | 1199.00 PLN, «Profil 20x20, 4 mm» | новый |
+    | Ekspert Tunel 3x4 m | - | 1799.00 PLN, «Profil 40x20, 4 mm» | новый |
+    | Ekspert Tunel 3x6 m | - | 2199.00 PLN, «Profil 40x20, 4 mm» | новый |
+    | Ekspert Tunel 3x8 m | - | 2549.00 PLN, «Profil 40x20, 4 mm» | новый |
+    | Szklarnia Ekspert 3x2m | 1299.00 PLN, «2 drzwi i 2 okna» | - (позиции не будет) | - |
+    | Szklarnia Ekspert 3x4m | 1929.00 PLN, «2 drzwi i 2 okna» | - (позиции не будет) | - |
+    | Szklarnia Ekspert 3x6m | 2329.00 PLN, «2 drzwi i 2 okna» | - (позиции не будет) | - |
+    | Szklarnia Ekspert 3x8m | 2679.00 PLN, «2 drzwi i 2 okna» | - (позиции не будет) | - |
+
+Старые ассеты привязаны ещё и здесь (эти привязки и сами ассеты не меняются):
+  ассет 315701787953: кампания 23357721241 «Performance Max-1»
+  ассет 315701787953: кампания 23593683252 «general_pmax»
+  ассет 315701787953: кампания 24219196935 «shop / pmax»
+  ассет 315701787953: кампания 24479597485 «general_pmax / in_market»
+  ассет 315701787953: кампания 24544208764 «general_pmax / competitors»
+  ассет 315701787953: кампания 24610529446 «general_pmax / themes»
+
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_price_asset_20261207_121510.csv
+Операций: 3 (создать ассет 1, отвязать 1, привязать 1)
+Проверка Google пройдена. НИЧЕГО не изменено (validate_only). Запись - с --execute.
+
+Откат (без --execute сначала покажет план):
+  python gads_price_asset_swap.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 23337339547 --price-asset-id 315701787953 --execute

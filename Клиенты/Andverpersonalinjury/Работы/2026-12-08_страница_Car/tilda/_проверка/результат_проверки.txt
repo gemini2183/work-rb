@@ -1,0 +1,44 @@
+390 scrollWidth/clientWidth [390, 390]
+bar visible at top: False
+hero bottom 676.78125 micro bottom 656.78125
+bar visible after scroll: True
+bar visible back at top: False
+390 T678 inside hero slot: False record display: none
+390 lv-b00 width 390 out-of-viewport: []
+390 lv-b01 width 390 out-of-viewport: []
+390 lv-b02 width 390 out-of-viewport: []
+390 lv-b03 width 390 out-of-viewport: []
+390 lv-b04 width 390 out-of-viewport: []
+390 lv-b05 width 390 out-of-viewport: []
+390 lv-b06 width 390 out-of-viewport: []
+390 lv-b07 width 390 out-of-viewport: []
+390 dataLayer [{"event": "situation_select", "situation": "offer"}] field offer
+390 popup open True field offer
+390 open cards 1 panels visible 1
+390 noinj text visible True cards open 0 dataLayer last {"event": "situation_select", "situation": "no_injury"}
+390 hero button -> popup True field after ''
+390 ldv_cta events [{"event": "ldv_cta", "cta_place": "situation_form"}, {"event": "ldv_cta", "cta_place": "hero_form"}]
+390 tel links ['tel:+18444529465']
+390 js errors []
+1440 scrollWidth/clientWidth [1440, 1440]
+1440 T678 inside hero slot: True record display: block
+1440 lv-b00 width 1440 out-of-viewport: []
+1440 lv-b01 width 1440 out-of-viewport: []
+1440 lv-b02 width 1440 out-of-viewport: []
+1440 lv-b03 width 1440 out-of-viewport: []
+1440 lv-b04 width 1440 out-of-viewport: []
+1440 lv-b05 width 1440 out-of-viewport: []
+1440 lv-b06 width 1440 out-of-viewport: []
+1440 lv-b07 width 1440 out-of-viewport: []
+1440 dataLayer [{"event": "situation_select", "situation": "offer"}] field offer
+1440 popup open True field offer
+1440 open cards 1 panels visible 1
+1440 noinj text visible True cards open 0 dataLayer last {"event": "situation_select", "situation": "no_injury"}
+1440 hero button -> popup True field after ''
+1440 ldv_cta events [{"event": "ldv_cta", "cta_place": "situation_form"}, {"event": "ldv_cta", "cta_place": "header_form"}]
+1440 tel links ['tel:+18444529465']
+1440 js errors []
+resize desktop [True, 'block']
+resize phone [False, 'none']
+resize desktop again [True, 'block']
+no-field case errors: []

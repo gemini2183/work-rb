@@ -1,0 +1,54 @@
+=== Состояние кампании «general / search / poliweglan» на 2026-12-07 12:08 (чтение) ===
+[1] id 23337339547; статус PAUSED; стратегия MANUAL_CPC; бюджет/день 120.00
+    сеть: Google Search=True, партнёры=False, контекст=False
+    шаблон отслеживания: —; суффикс: utm_source=google&utm_medium=cpc&utm_campaign=s_{campaignid}_{ifsearch:search}{ifcontent:context}&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}
+
+[2] Гео и расписание (критерии кампании):
+    LANGUAGE False
+    LANGUAGE False
+    УСТРОЙСТВО DESKTOP модификатор 0.0
+    УСТРОЙСТВО MOBILE модификатор 0.0
+    УСТРОЙСТВО TABLET модификатор 0.0
+    РАСПИСАНИЕ MONDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ TUESDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ WEDNESDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ THURSDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ FRIDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ SATURDAY 9-16 модификатор 0.0
+    РАСПИСАНИЕ SUNDAY 9-16 модификатор 0.0
+
+[3] Группы объявлений (статус, ставка):
+    szklarnie z poliwęglanu [exact]    ENABLED  ставка $2.50  (id 188429112143)
+    szklarnie z poliwęglanu [phrase]   ENABLED  ставка $2.00  (id 188429111903)
+    szklarnie z poliwęglanu producent  ENABLED  ставка $4.00  (id 188429111983)
+    tunele z poliwęglanu               ENABLED  ставка $4.00  (id 188429111943)
+    Динамика                           PAUSED   ставка $4.00  (id 193683752287)
+
+[4] Активы уровня КАМПАНИИ:
+    STRUCTURED_SNIPPET STRUCTURED_SNIPPET     ENABLED  asset 315776994688: Typy: ['Szklarnie 3x4 m', 'Szklarnie 3x6 m', 'Mini-szklarnie', 'Wzmocniona konstrukcja']
+    SITELINK           SITELINK               ENABLED  asset 315545297514: «Wszystkie rozmiary» | Od kompaktowych do profesjonalnych | Szybka wysyłka z magazynu -> ['https://ekspertagro.pl/#bs1']
+    SITELINK           SITELINK               ENABLED  asset 315545297517: «Oszczędność przy zakupie» | Rabat od 100 zł na 2+ sztuki | Montaż z rabatem 20% -> ['https://ekspertagro.pl/#bs2']
+    SITELINK           SITELINK               ENABLED  asset 315545297520: «Pomoc w wyborze szklarni» | Ekspert-ogrodnik odpowie na pytania | Pomożemy wybrać idealny rozmiar -> ['https://ekspertagro.pl/#bs3']
+    SITELINK           SITELINK               ENABLED  asset 315545297523: «Szybka dostawa» | Darmowa dostawa za 5-10 dni | Wysyłka w całej Polsce -> ['https://ekspertagro.pl/#bs4']
+    SITELINK           SITELINK               ENABLED  asset 315545297526: «Sprawdzony producent» | Własna produkcja od 2008 roku | Eksport do 7 krajów Europy -> ['https://ekspertagro.pl/#bs5']
+    SITELINK           SITELINK               ENABLED  asset 315545297529: «Wygodna płatność» | Płatność za pobraniem towaru | Bez wymaganej przedpłaty -> ['https://ekspertagro.pl/#bs6']
+    CALLOUT            CALLOUT                ENABLED  asset 315426059831: Trwałość 15+ lat
+    CALLOUT            CALLOUT                ENABLED  asset 315426059834: Ochrona przed UV
+    CALLOUT            CALLOUT                ENABLED  asset 315426059837: Najlepsza termoizolacja
+    CALLOUT            CALLOUT                ENABLED  asset 315426059840: Wytrzymuje grad i śnieg
+    CALLOUT            CALLOUT                ENABLED  asset 315426059843: Pełny zestaw montażowy
+    CALL               CALL                   ENABLED  asset 315700577477: PL +48-225-987-224
+    PRICE              PRICE                  ENABLED  asset 315701787953: тип=BRANDS | lang=pl | qualifier=UNSPECIFIED
+        - Szklarnia Ekspert 3x2m | 2 drzwi i 2 okna | 1299 PLN | UNSPECIFIED | https://ekspertagro.pl/szklarni/tproduct/1500649011-759704932172-szklarnia-ekspert-tunel-2020-3x2m-z-poli
+        - Szklarnia Ekspert 3x4m | 2 drzwi i 2 okna | 1929 PLN | UNSPECIFIED | https://ekspertagro.pl/szklarni/tproduct/1500649011-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli
+        - Szklarnia Ekspert 3x6m | 2 drzwi i 2 okna | 2329 PLN | UNSPECIFIED | https://ekspertagro.pl/szklarni/tproduct/1500649011-611456390152-szklarnia-ekspert-tunel-4020-3x6m-z-poli
+        - Szklarnia Ekspert 3x8m | 2 drzwi i 2 okna | 2679 PLN | UNSPECIFIED | https://ekspertagro.pl/szklarni/tproduct/1500649011-917018440262-szklarnia-ekspert-tunel-4020-3x8m-z-poli
+    IMAGE              BUSINESS_LOGO          ENABLED  asset 315822292116: logo-1.png
+
+[5] Активы уровня ГРУППЫ (по группам):
+
+[6] Активы уровня АККАУНТА (customer_asset):
+
+[7] Кампанийные минус-слова: число = 83
+
+Сохранено: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\gads_state_dump_general_search_poliweglan_2026-12-07.txt

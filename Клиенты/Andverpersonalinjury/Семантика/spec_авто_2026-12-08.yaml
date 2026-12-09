@@ -1,0 +1,81 @@
+# Маркеры и стартовые фразы: авто-аварии с травмами (Landver). Вход для Скрипты/semantics_markers_sheet.py build.
+categories:
+  - name: "Транспорт и кто пострадал"
+    words: [car, cars, auto, automobile, vehicle, motor vehicle, car passenger, passenger, driver, suv]
+  - name: "Травма и последствия"
+    words: [injury, injured, hurt, injuries, serious injury, catastrophic injury, trauma, head injury, brain injury,
+      traumatic brain injury, tbi, concussion, spinal injury, spinal cord injury, neck injury, back injury,
+      shoulder injury, knee injury, whiplash, herniated disc, soft tissue injury, broken bones, broken leg,
+      broken arm, fracture, amputation, paralysis, internal injuries, surgery, hospital, pain, death, fatal,
+      fatality, killed, wrongful death]
+  - name: "Юрист и юрпомощь"
+    words: [lawyer, attorney, lawyers, attorneys, law firm, law firms, law office, law offices, law group,
+      legal help, legal advice, legal representation, counsel, advocate, advocates]
+  - name: "Происшествие"
+    words: [accident, accidents, crash, crashes, wreck, wrecks, collision, collisions, hit, hit and run,
+      rear ended, rear end, t bone, t boned, sideswiped, head on collision, rollover, pile up, fender bender]
+  - name: "Деньги и иск"
+    words: [claim, claims, accident claim, insurance claim, insurance, settlement, settlements, compensation,
+      lawsuit, sue, suing, case, damages, payout, payouts, litigation, case value, worth, calculator]
+  - name: "Намерение и уточнения"
+    words: [near me, best, top, top rated, good, local, free consultation, consultation, contingency,
+      no win no fee, affordable, hire, specialist, experienced, trial, cost, fees, average]
+  - name: "Обстоятельства"
+    words: [uninsured motorist, uninsured driver, underinsured, drunk driver, distracted driver, intersection,
+      freeway, highway, left turn, lane change, red light, parking lot, road hazard, at fault, not at fault]
+  - name: "Гео"
+    words: [california, ca, los angeles, la, beverly hills, santa monica, west hollywood, hollywood, culver city,
+      pasadena, glendale, burbank, inglewood, torrance, long beach, sherman oaks, encino, woodland hills,
+      orange county, anaheim, santa ana, irvine, newport beach, riverside, san bernardino, san diego, oceanside,
+      sacramento, stockton, fresno, bakersfield, san francisco, san jose]
+
+groups:
+  - name: "юрист и город"
+    series: 1
+    slots: [[car, auto], [accident], [lawyer, attorney], [los angeles]]
+  - name: "юрист и город"
+    series: 1
+    slots: [[car], [accident], [injury], [lawyer], [los angeles]]
+  - name: "юрист и город"
+    series: 1
+    slots: [[car], [accident], [law firm], [los angeles]]
+  - name: "юрист и город"
+    series: 1
+    slots: [[car], [accident], [lawyer, attorney], [beverly hills]]
+  - name: "юрист без города"
+    series: 1
+    slots: [[car], [accident], [lawyer, attorney]]
+  - name: "юрист без города"
+    series: 1
+    slots: [[car], [accident], [injury], [lawyer]]
+  - name: "юрист без города"
+    series: 1
+    slots: [[auto, vehicle], [accident], [lawyer]]
+  - name: "юрист без города"
+    series: 1
+    slots: [[car], [crash, wreck], [lawyer]]
+  - name: "деньги и иск"
+    series: 1
+    slots: [[car], [accident], [injury], [settlement, claim]]
+  - name: "деньги и иск"
+    series: 1
+    slots: [[car], [accident], [settlement], [california]]
+  - name: "деньги и иск"
+    series: 1
+    slots: [[car], [accident], [compensation]]
+  - name: "травмы"
+    series: 2
+    slots: [[car], [accident], [neck injury, back injury, head injury, brain injury, spinal cord injury,
+      shoulder injury, knee injury, whiplash, broken bones]]
+  - name: "ситуации пострадавшего"
+    series: 2
+    slots: [[rear end], [car], [accident], [injury]]
+  - name: "ситуации пострадавшего"
+    series: 2
+    slots: [[car], [accident], [passenger], [injury]]
+  - name: "ситуации пострадавшего"
+    series: 2
+    slots: [[hit and run, drunk driver], [car], [accident], [injury]]
+  - name: "ситуации пострадавшего"
+    series: 2
+    slots: [[uninsured motorist], [car], [accident]]

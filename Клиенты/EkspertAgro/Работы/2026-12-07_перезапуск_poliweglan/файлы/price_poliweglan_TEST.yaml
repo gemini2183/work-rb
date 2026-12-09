@@ -1,0 +1,34 @@
+# ТЕСТОВЫЙ ФАЙЛ: только для проверки gads_price_asset_swap.py (validate_only). Не боевой, не согласован.
+# test: true - скрипт откажется записывать с --execute.
+# Цены - с сайта на 07.12 (10_данные.md, раздел «Что на сайте сейчас»); header, description, тип, язык и адреса -
+# из действующего ассета 315701787953 (файлы/state_dump_23337339547.txt), против сайта заново не сверялись.
+# Адреса сайт переводит на новые (файлы/price_urls_redirect.txt, проверено 2 из 4).
+test: true
+type: BRANDS
+language: pl
+qualifier: UNSPECIFIED
+offerings:
+  - header: Szklarnia Ekspert 3x2m
+    description: 2 drzwi i 2 okna
+    price: 1199
+    currency: PLN
+    unit: UNSPECIFIED
+    final_url: https://ekspertagro.pl/szklarni/tproduct/1500649011-759704932172-szklarnia-ekspert-tunel-2020-3x2m-z-poli
+  - header: Szklarnia Ekspert 3x4m
+    description: 2 drzwi i 2 okna
+    price: 1799
+    currency: PLN
+    unit: UNSPECIFIED
+    final_url: https://ekspertagro.pl/szklarni/tproduct/1500649011-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli
+  - header: Szklarnia Ekspert 3x6m
+    description: 2 drzwi i 2 okna
+    price: 2199
+    currency: PLN
+    unit: UNSPECIFIED
+    final_url: https://ekspertagro.pl/szklarni/tproduct/1500649011-611456390152-szklarnia-ekspert-tunel-4020-3x6m-z-poli
+  - header: Szklarnia Ekspert 3x8m
+    description: 2 drzwi i 2 okna
+    price: 2549
+    currency: PLN
+    unit: UNSPECIFIED
+    final_url: https://ekspertagro.pl/szklarni/tproduct/1500649011-917018440262-szklarnia-ekspert-tunel-4020-3x8m-z-poli

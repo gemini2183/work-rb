@@ -1,0 +1,30 @@
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\poliweglan_rsa_producent_before.json
+Операций в пакете: 1
+  ad_group_ad_operation: 1
+validate_only: ОК — Google принял пакет без ошибок
+ЗАПИСАНО: 1 операций
+
+=== Состояние после записи (читаем из аккаунта) ===
+список минусов: Общий | членов: 144 | ENABLED
+список минусов: Из запросов | членов: 1001 | ENABLED
+кампанийных минусов: 83 | 'hollywood' есть: False
+объявления кампании (включённые / на паузе) по группам:
+  szklarnie z poliwęglanu [exact]: {'PAUSED': 2, 'ENABLED': 2}
+  szklarnie z poliwęglanu [phrase]: {'PAUSED': 2, 'ENABLED': 2}
+  szklarnie z poliwęglanu producent: {'PAUSED': 2, 'ENABLED': 2}
+  tunele z poliwęglanu: {'ENABLED': 2}
+  Динамика: {'ENABLED': 1}
+  STRUCTURED_SNIPPET: Typy: Szklarnie 3x4 m, Szklarnie 3x6 m, Mini-szklarnie, Wzmocniona konstrukcja
+  SITELINK: Wszystkie rozmiary -> https://ekspertagro.pl/#bs1  [tpl: наследует кампанию]
+  SITELINK: Oszczędność przy zakupie -> https://ekspertagro.pl/#bs2  [tpl: наследует кампанию]
+  SITELINK: Pomoc w wyborze szklarni -> https://ekspertagro.pl/#bs3  [tpl: наследует кампанию]
+  SITELINK: Szybka dostawa -> https://ekspertagro.pl/#bs4  [tpl: наследует кампанию]
+  SITELINK: Sprawdzony producent -> https://ekspertagro.pl/#bs5  [tpl: наследует кампанию]
+  SITELINK: Wygodna płatność -> https://ekspertagro.pl/#bs6  [tpl: наследует кампанию]
+  CALLOUT: Trwałość 15+ lat
+  CALLOUT: Ochrona przed UV
+  CALLOUT: Najlepsza termoizolacja
+  CALLOUT: Wytrzymuje grad i śnieg
+  CALLOUT: Pełny zestaw montażowy
+
+Готово. Откат — по снимку «до» ( D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\poliweglan_rsa_producent_before.json )

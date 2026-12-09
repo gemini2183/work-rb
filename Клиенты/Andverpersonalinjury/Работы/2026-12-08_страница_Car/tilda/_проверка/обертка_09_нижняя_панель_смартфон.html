@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка блоков Tilda (обёртка, не часть поставки)</title>
+<link rel="stylesheet" href="tilda_css/tilda-grid-3.0.min.css"><link rel="stylesheet" href="tilda_css/tilda-forms-1.0.min.css"><link rel="stylesheet" href="tilda_css/blocks_page.css">
+<style>
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 800;src:url(montserrat_test.woff2) format('woff2')}
+html,body{margin:0;padding:0;font-family:Arial,sans-serif}
+.mock{display:flex;align-items:center;justify-content:center;color:#555;background:#e8e8e8;font-size:13px}
+.popup{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:9999999}
+.popup.on{display:flex}
+.popup .box{background:#fff;padding:24px;border-radius:8px;width:320px}
+</style></head><body>
+<!-- Блок Tilda "HTML-код" (T123). Файл: 09_нижняя_панель_смартфон.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root .lv-btn-secondary{background:#fff;color:var(--lv-gold)}
+.lv-root .lv-btn-secondary:hover{background:var(--lv-cream)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-bar{position:fixed;left:0;right:0;bottom:0;z-index:999;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--lv-line);box-shadow:0 -6px 20px rgba(0,0,0,.08);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility 0s .25s}
+.lv-root .lv-bar.lv-show{transform:none;visibility:visible;transition:transform .25s}
+.lv-root .lv-bar .lv-btn{flex:1;min-height:50px;padding:8px 10px;font-size:14.5px}
+@media(min-width:900px){
+  .lv-root .lv-bar{display:none}
+}
+
+</style>
+<div class="lv-root" id="lv-b09">
+<nav class="lv-bar" id="lv-bar">
+<a class="lv-btn lv-btn-secondary" href="tel:+18444529465" data-ldv-cta="sticky_call">Call now · 24/7</a>
+<a class="lv-btn lv-btn-primary" href="#accident-case-review" data-ldv-cta="sticky_form">Call me back</a>
+</nav>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b09"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+
+  var bar = root.querySelector('.lv-bar');
+  var hero = document.getElementById('lv-first-screen');
+  function update(){
+    var past = hero ? (hero.getBoundingClientRect().bottom <= 0) : (window.pageYOffset > window.innerHeight * 0.8);
+    if (past) bar.classList.add('lv-show'); else bar.classList.remove('lv-show');
+  }
+  window.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update);
+  bindPopupLinks(root, null);
+  update();
+
+})();
+</script>
+
+<div class="mock" id="mock-final" style="height:300px">(блок 8: нынешняя финальная форма, заглушка)</div>
+<div class="mock" id="mock-footer" style="height:260px;background:#302d28;color:#bbb">(подвал страницы: заглушка)</div>
+<div class="popup" id="popup" data-tooltip-hook="#accident-case-review"><div class="box"><b>Prefer we call you? Leave your number.</b><br><br>
+<input name="name" placeholder="Your name"><br><br><input name="phone" placeholder="Phone"><input type="hidden" name="situation" value="" id="sit-field"><br><br><a href="#" id="pop-close">закрыть</a></div></div>
+<script>
+document.addEventListener('click',function(e){var pu=document.getElementById('popup'); if(!pu) return; var a=e.target.closest&&e.target.closest('a[href="#accident-case-review"]'); if(a){e.preventDefault();pu.classList.add('on');}
+ if(e.target.id==='pop-close'){e.preventDefault();pu.classList.remove('on');}});
+</script>
+</body></html>

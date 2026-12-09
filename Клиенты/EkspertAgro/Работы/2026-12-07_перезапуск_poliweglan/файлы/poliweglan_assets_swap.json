@@ -1,0 +1,61 @@
+{
+ "customer_id": "8826134558",
+ "client_folder": "EkspertAgro",
+ "campaign": "general / search / poliweglan",
+ "unlink_assets": [
+  315545297514,
+  315545297517,
+  315545297520,
+  315545297523,
+  315545297526,
+  315545297529,
+  315426059837,
+  315426059843
+ ],
+ "sitelinks": [
+  {
+   "text": "Wszystkie szklarnie",
+   "desc1": "Tunele i domki od producenta",
+   "desc2": "Wybierz rozmiar i poliwęglan",
+   "url": "https://ekspertagro.pl/szklarni"
+  },
+  {
+   "text": "Ekspert Tunel 3 m",
+   "desc1": "Tunel z profilem 40x20 mm",
+   "desc2": "Poliwęglan 4 lub 6 mm",
+   "url": "https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20"
+  },
+  {
+   "text": "Mini szklarnie 2 m",
+   "desc1": "Do małego ogrodu i na działkę",
+   "desc2": "Ocynkowany profil 20x20 mm",
+   "url": "https://ekspertagro.pl/szklarnia-mini-ekspert-tunel"
+  },
+  {
+   "text": "Pomoc w wyborze",
+   "desc1": "Doradca pomoże dobrać szklarnię",
+   "desc2": "Zostaw numer, oddzwonimy",
+   "url": "https://ekspertagro.pl/kontakt"
+  },
+  {
+   "text": "Dostawa i płatność",
+   "desc1": "Płatność przy odbiorze towaru",
+   "desc2": "Transport na terenie Polski",
+   "url": "https://ekspertagro.pl/wysylka-i-platnosc"
+  },
+  {
+   "text": "O producencie",
+   "desc1": "Produkcja szklarni od 2008 roku",
+   "desc2": "Poznaj naszą firmę",
+   "url": "https://ekspertagro.pl/o-sklepie"
+  }
+ ],
+ "callouts": [
+  "Darmowa dostawa w 3–7 dni",
+  "Rabat na 2 szklarnie",
+  "Bez przedpłaty",
+  "Bezpłatna konsultacja",
+  "Instrukcja po polsku",
+  "Doskonała termoizolacja"
+ ]
+}

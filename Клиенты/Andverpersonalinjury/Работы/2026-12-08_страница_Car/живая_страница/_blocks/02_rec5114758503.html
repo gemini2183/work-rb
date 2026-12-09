@@ -1,0 +1,234 @@
+<div id="rec5114758503" class="r t-rec" style=" " data-animationappear="off" data-record-type="131"> <!-- T123 --> <div class="t123"> <div class="t-container_100 "> <div class="t-width t-width_100 "> <!-- nominify begin --> <!-- LANDVER LAW | STAGE 2 | FREE CASE REVIEW --> <!-- T123 immediately BEFORE a native Tilda form block --> <style>
+.ldv2 {
+  --cream:#f6f2ea;
+  --ink:#17242b;
+  --muted:#4d5a60;
+  --line:#ddd7ce;
+  --coral:#e8563f;
+  font-family:Manrope,Arial,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  padding:24px 16px 0;
+  box-sizing:border-box;
+}
+.ldv2 * {
+  box-sizing:border-box;
+}
+.ldv2__inner {
+  max-width:520px;
+  margin:0 auto;
+}
+.ldv2__eyebrow {
+  margin:0 0 7px;
+  color:#b65241;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.ldv2__title {
+  margin:0 0 8px;
+  font-size:clamp(22px,4.5vw,28px);
+  font-weight:800;
+  line-height:1.2;
+  letter-spacing:-.025em;
+}
+.ldv2__desc {
+  margin:0;
+  color:var(--muted);
+  font-size:15px;
+  line-height:1.55;
+}
+
+/* Styling is limited to the next native Tilda form */
+.ldv2-native {
+  background:#f6f2ea !important;
+  font-family:Manrope,Arial,sans-serif;
+}
+.ldv2-native > .t-container,
+.ldv2-native > .t396__artboard {
+  max-width:100%;
+}
+.ldv2-native .t-form,
+.ldv2-native .t-form__inputsbox {
+  max-width:520px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.ldv2-native .t-input,
+.ldv2-native .t-input-phonemask {
+  box-sizing:border-box;
+  width:100%;
+  min-height:52px;
+  border:1px solid #ddd7ce !important;
+  border-radius:10px !important;
+  background:#fffdfa !important;
+  color:#17242b !important;
+  font-family:Manrope,Arial,sans-serif !important;
+  font-size:16px !important;
+  padding-left:15px !important;
+  padding-right:15px !important;
+  outline-offset:2px;
+}
+.ldv2-native .t-input:focus {
+  border-color:#c9a56a !important;
+  outline:2px solid rgba(201,165,106,.22);
+}
+.ldv2-native .t-input::placeholder {
+  color:#68747a !important;
+  opacity:1;
+}
+.ldv2-native .t-submit {
+  width:100%;
+  min-height:54px;
+  padding:12px 18px;
+  border:0 !important;
+  border-radius:12px !important;
+  background:#e8563f !important;
+  color:#fff !important;
+  font-family:Manrope,Arial,sans-serif !important;
+  font-size:16px !important;
+  font-weight:800 !important;
+  line-height:1.3;
+  white-space:normal;
+  transition:background .2s,transform .2s;
+  cursor:pointer;
+}
+.ldv2-native .t-submit:hover {
+  background:#cf4633 !important;
+}
+.ldv2-native .t-submit:active {
+  transform:scale(.99);
+}
+.ldv2-native .t-input-group {
+  margin-bottom:10px;
+}
+.ldv2-native .t-input-error {
+  font-family:Manrope,Arial,sans-serif;
+}
+.ldv2-native .t-form__errorbox-wrapper,
+.ldv2-native .t-form__successbox {
+  max-width:520px;
+  margin-left:auto;
+  margin-right:auto;
+  border-radius:10px;
+}
+.ldv2-native .t-form__successbox {
+  background:#e3eee5;
+  color:#17242b;
+}
+.ldv2__legal {
+  max-width:520px;
+  margin:0 auto;
+  padding:12px 0 22px;
+  color:#68747a;
+  font:400 12px/1.5 Manrope,Arial,sans-serif;
+}
+
+/* Applied if a normal Tilda form record follows */
+.ldv2-native .t-form__inputsbox {
+  padding-top:0;
+}
+@media(min-width:700px) {
+  .ldv2 {
+    padding:28px 24px 0;
+  }
+}
+@media(max-width:699px) {
+  .ldv2-native .t-submit {
+    min-height:56px;
+  }
+}
+</style> <section class="ldv2" id="ldv-form-section"
+         aria-labelledby="ldv2-title"> <div class="ldv2__inner"> <p class="ldv2__eyebrow">
+      FREE CONSULTATION
+    </p> <h2 class="ldv2__title" id="ldv2-title">
+      Prefer we call you? Leave your number.
+    </h2> <p class="ldv2__desc">
+      Leave your name and phone. We'll contact
+      you to set up your free review with an attorney.
+    </p> </div> </section> <script>
+(function(){
+  "use strict";
+
+  function setupLandverForm() {
+    var heading = document.getElementById(
+      'ldv-form-section'
+    );
+    if (!heading) return;
+
+    /* Find the next Tilda record containing a form */
+    var parentRec = heading.closest('.r');
+    if (!parentRec) {
+      parentRec = heading.closest('[id^="rec"]');
+    }
+    if (!parentRec) return;
+
+    var rec = parentRec.nextElementSibling;
+    var formRec = null;
+
+    /* Only the immediately following Tilda block */
+    if (rec && rec.querySelector('form.t-form')) {
+      formRec = rec;
+    }
+
+    if (!formRec) return;
+
+    formRec.classList.add('ldv2-native');
+
+    /* Anchor used by Stage 1 buttons */
+    if (!document.getElementById('ldv-form')) {
+      var anchor = document.createElement('span');
+      anchor.id = 'ldv-form';
+      anchor.style.cssText =
+        'display:block;height:0;scroll-margin-top:72px';
+      formRec.insertBefore(anchor,formRec.firstChild);
+    }
+
+    /* Add legal note following the native form */
+    if (!formRec.querySelector('.ldv2__legal')) {
+      var legal = document.createElement('p');
+      legal.className = 'ldv2__legal';
+      legal.textContent =
+        'Submitting this form does not by itself ' +
+        'create an attorney-client relationship.';
+      formRec.appendChild(legal);
+    }
+
+    /* Identify submission source for analytics */
+    var form = formRec.querySelector('form.t-form');
+    if (form && !form.dataset.ldv2Ready) {
+      form.dataset.ldv2Ready = 'true';
+
+      form.addEventListener('submit',function(){
+        var source = form.querySelector(
+          'input[name="cta_source"]'
+        );
+
+        if (!source) {
+          source = document.createElement('input');
+          source.type = 'hidden';
+          source.name = 'cta_source';
+          form.appendChild(source);
+        }
+        source.value = 'hero_form';
+
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event:'ldv_form_submit_attempt',
+          form_location:'hero'
+        });
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener(
+      'DOMContentLoaded',
+      setupLandverForm
+    );
+  } else {
+    setupLandverForm();
+  }
+})();
+</script> <!-- nominify end --> </div> </div> </div> </div> 

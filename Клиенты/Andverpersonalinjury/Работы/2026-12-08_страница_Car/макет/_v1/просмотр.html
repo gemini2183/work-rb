@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Макет Car: просмотр</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{display:flex;flex-direction:column;background:#2b2b2e;font-family:Segoe UI,Arial,sans-serif;color:#eee}
+.top{display:flex;gap:8px;justify-content:center;align-items:center;padding:10px;flex-wrap:wrap}
+.top button{padding:9px 16px;border:1px solid #666;border-radius:8px;background:#3a3a3f;color:#eee;font:600 14px Segoe UI,Arial,sans-serif;cursor:pointer}
+.top button.on{background:#826510;border-color:#d2b16d}
+.top a{color:#d2b16d;font-size:13px;margin-left:12px}
+.stage{flex:1;position:relative;min-height:0}
+.dev{position:absolute;left:50%;top:0;transform-origin:top center;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.dev.m{padding:10px;border-radius:40px}
+.dev.m iframe{width:390px;height:844px;border-radius:30px}
+.dev.d iframe{width:1440px;height:900px}
+iframe{display:block;border:0;background:#fff}
+</style>
+</head>
+<body>
+<div class="top">
+<button type="button" id="bm">Смартфон 390×844</button>
+<button type="button" id="bd">Компьютер 1440×900</button>
+<a href="макет_Car.html" target="_blank">открыть макет отдельно</a>
+</div>
+<div class="stage" id="stage"><div class="dev m" id="dev"><iframe id="f" src="макет_Car.html" title="макет"></iframe></div></div>
+<script>
+var dev=document.getElementById('dev'),stage=document.getElementById('stage'),bm=document.getElementById('bm'),bd=document.getElementById('bd');
+function fit(){
+  var w=dev.offsetWidth,h=dev.offsetHeight;
+  var k=Math.min(1,(stage.clientWidth-20)/w,(stage.clientHeight-12)/h);
+  dev.style.transform='translateX(-50%) scale('+k+')';
+  dev.style.marginLeft='0';
+}
+function mode(m){
+  dev.className='dev '+m;
+  bm.classList.toggle('on',m==='m'); bd.classList.toggle('on',m==='d');
+  document.getElementById('f').src='макет_Car.html';
+  fit();
+}
+bm.onclick=function(){mode('m')}; bd.onclick=function(){mode('d')};
+window.onresize=fit;
+mode('m');
+</script>
+</body>
+</html>

@@ -1,0 +1,4310 @@
+{
+ "campaign": [
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "status": "PAUSED",
+    "ad_serving_optimization_status": "OPTIMIZE",
+    "network_settings": {
+     "target_google_search": true,
+     "target_search_network": false,
+     "target_content_network": false,
+     "target_partner_search_network": false
+    },
+    "serving_status": "SERVING",
+    "bidding_strategy_type": "MANUAL_CPC",
+    "manual_cpc": {
+     "enhanced_cpc_enabled": false
+    },
+    "dynamic_search_ads_setting": {
+     "domain_name": "ekspertagro.pl",
+     "language_code": "pl",
+     "use_supplied_urls_only": false
+    },
+    "name": "general / search / poliweglan",
+    "id": "23337339547",
+    "final_url_suffix": "utm_source=google&utm_medium=cpc&utm_campaign=s_{campaignid}_{ifsearch:search}{ifcontent:context}&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ],
+    "asset_automation_settings": [
+     {
+      "asset_automation_type": "TEXT_ASSET_AUTOMATION",
+      "asset_automation_status": "OPTED_OUT"
+     },
+     {
+      "asset_automation_type": "FINAL_URL_EXPANSION_TEXT_ASSET_AUTOMATION",
+      "asset_automation_status": "OPTED_OUT"
+     }
+    ],
+    "ai_max_setting": {
+     "enable_ai_max": false
+    },
+    "start_date_time": "2025-12-05 12:43:03"
+   },
+   "campaign_budget": {
+    "resource_name": "customers/8826134558/campaignBudgets/15194744118",
+    "amount_micros": "120000000",
+    "explicitly_shared": false
+   }
+  }
+ ],
+ "campaign_criteria": [
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1000",
+    "type_": "LANGUAGE",
+    "status": "ENABLED",
+    "criterion_id": "1000",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1030",
+    "type_": "LANGUAGE",
+    "status": "ENABLED",
+    "criterion_id": "1030",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20847",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20847"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20847",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20848",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20848"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20848",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20849",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20849"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20849",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20850",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20850"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20850",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20851",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20851"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20851",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20852",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20852"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20852",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20853",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20853"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20853",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20854",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20854"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20854",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20855",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20855"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20855",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20856",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20856"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20856",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20857",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20857"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20857",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20858",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20858"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20858",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20859",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20859"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20859",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20860",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20860"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20860",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20861",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20861"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20861",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~20862",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/20862"
+    },
+    "status": "ENABLED",
+    "criterion_id": "20862",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~30000",
+    "type_": "DEVICE",
+    "status": "ENABLED",
+    "criterion_id": "30000",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~30001",
+    "type_": "DEVICE",
+    "status": "ENABLED",
+    "criterion_id": "30001",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~30002",
+    "type_": "DEVICE",
+    "status": "ENABLED",
+    "criterion_id": "30002",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~303168",
+    "type_": "AD_SCHEDULE",
+    "status": "ENABLED",
+    "criterion_id": "303168",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~313168",
+    "type_": "AD_SCHEDULE",
+    "status": "ENABLED",
+    "criterion_id": "313168",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~323168",
+    "type_": "AD_SCHEDULE",
+    "status": "ENABLED",
+    "criterion_id": "323168",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~333168",
+    "type_": "AD_SCHEDULE",
+    "status": "ENABLED",
+    "criterion_id": "333168",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~343168",
+    "type_": "AD_SCHEDULE",
+    "status": "ENABLED",
+    "criterion_id": "343168",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~353664",
+    "type_": "AD_SCHEDULE",
+    "status": "ENABLED",
+    "criterion_id": "353664",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~363664",
+    "type_": "AD_SCHEDULE",
+    "status": "ENABLED",
+    "criterion_id": "363664",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011243",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011243"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011243",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011251",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011251"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011251",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011272",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011272"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011272",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011308",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011308"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011308",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011367",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011367"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011367",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011373",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011373"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011373",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011388",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011388"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011388",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011414",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011414"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011414",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011419",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011419"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011419",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011435",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011435"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011435",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011445",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011445"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011445",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011448",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011448"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011448",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011450",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011450"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011450",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011453",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011453"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011453",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011463",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011463"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011463",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011475",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011475"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011475",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011476",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011476"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011476",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011498",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011498"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011498",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011507",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011507"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011507",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011515",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011515"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011515",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011516",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011516"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011516",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011517",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011517"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011517",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011518",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011518"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011518",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011519",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011519"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011519",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011521",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011521"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011521",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011536",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011536"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011536",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011537",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011537"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011537",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011539",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011539"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011539",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011542",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011542"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011542",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011545",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011545"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011545",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011564",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011564"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011564",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011590",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011590"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011590",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011607",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011607"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011607",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011610",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011610"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011610",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011615",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011615"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011615",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011658",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011658"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011658",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1011672",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1011672"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1011672",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~1031147",
+    "type_": "LOCATION",
+    "location": {
+     "geo_target_constant": "geoTargetConstants/1031147"
+    },
+    "status": "ENABLED",
+    "criterion_id": "1031147",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~47984196386",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/91910"
+    },
+    "status": "ENABLED",
+    "criterion_id": "47984196386",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~48619155967",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/90800"
+    },
+    "status": "ENABLED",
+    "criterion_id": "48619155967",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~49980865607",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80240"
+    },
+    "status": "ENABLED",
+    "criterion_id": "49980865607",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~51668100535",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/90700"
+    },
+    "status": "ENABLED",
+    "criterion_id": "51668100535",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~51668102095",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/91601"
+    },
+    "status": "ENABLED",
+    "criterion_id": "51668102095",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~51668102215",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/91602"
+    },
+    "status": "ENABLED",
+    "criterion_id": "51668102215",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~51668104255",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/92507"
+    },
+    "status": "ENABLED",
+    "criterion_id": "51668104255",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~51668104375",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/92508"
+    },
+    "status": "ENABLED",
+    "criterion_id": "51668104375",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~53679711743",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80241"
+    },
+    "status": "ENABLED",
+    "criterion_id": "53679711743",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~53925721391",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80237"
+    },
+    "status": "ENABLED",
+    "criterion_id": "53925721391",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~55162877405",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80253"
+    },
+    "status": "ENABLED",
+    "criterion_id": "55162877405",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~56976469538",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80287"
+    },
+    "status": "ENABLED",
+    "criterion_id": "56976469538",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~57068628587",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80268"
+    },
+    "status": "ENABLED",
+    "criterion_id": "57068628587",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~70176679368",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80438"
+    },
+    "status": "ENABLED",
+    "criterion_id": "70176679368",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~70259810614",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80483"
+    },
+    "status": "ENABLED",
+    "criterion_id": "70259810614",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~70339538614",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80494"
+    },
+    "status": "ENABLED",
+    "criterion_id": "70339538614",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~73240938576",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80486"
+    },
+    "status": "ENABLED",
+    "criterion_id": "73240938576",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~73240941696",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80502"
+    },
+    "status": "ENABLED",
+    "criterion_id": "73240941696",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~93219290463",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80501"
+    },
+    "status": "ENABLED",
+    "criterion_id": "93219290463",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~103997905950",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/92913"
+    },
+    "status": "ENABLED",
+    "criterion_id": "103997905950",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~157933455888",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80605"
+    },
+    "status": "ENABLED",
+    "criterion_id": "157933455888",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~188980698738",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80607"
+    },
+    "status": "ENABLED",
+    "criterion_id": "188980698738",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~296412521929",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/93003"
+    },
+    "status": "ENABLED",
+    "criterion_id": "296412521929",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~320470134428",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80495"
+    },
+    "status": "ENABLED",
+    "criterion_id": "320470134428",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~336143654308",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/92926"
+    },
+    "status": "ENABLED",
+    "criterion_id": "336143654308",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~345911565063",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/92946"
+    },
+    "status": "ENABLED",
+    "criterion_id": "345911565063",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~374935195401",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80896"
+    },
+    "status": "ENABLED",
+    "criterion_id": "374935195401",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~375290637593",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80926"
+    },
+    "status": "ENABLED",
+    "criterion_id": "375290637593",
+    "bid_modifier": 1.0,
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~375703281543",
+    "type_": "USER_INTEREST",
+    "user_interest": {
+     "user_interest_category": "customers/8826134558/userInterests/80927"
+    },
+    "status": "ENABLED",
+    "criterion_id": "375703281543",
+    "negative": false
+   }
+  },
+  {
+   "campaign_criterion": {
+    "resource_name": "customers/8826134558/campaignCriteria/23337339547~2499829685942",
+    "type_": "USER_LIST",
+    "user_list": {
+     "user_list": "customers/8826134558/userLists/9475706784"
+    },
+    "status": "ENABLED",
+    "criterion_id": "2499829685942",
+    "negative": true
+   }
+  }
+ ],
+ "shared_sets": [
+  {
+   "shared_set": {
+    "resource_name": "customers/8826134558/sharedSets/11887429320",
+    "type_": "NEGATIVE_KEYWORDS",
+    "id": "11887429320",
+    "name": "Общий",
+    "member_count": "144"
+   },
+   "campaign_shared_set": {
+    "resource_name": "customers/8826134558/campaignSharedSets/23337339547~11887429320",
+    "status": "ENABLED"
+   }
+  },
+  {
+   "shared_set": {
+    "resource_name": "customers/8826134558/sharedSets/11889044089",
+    "type_": "NEGATIVE_KEYWORDS",
+    "id": "11889044089",
+    "name": "Из запросов",
+    "member_count": "1001"
+   },
+   "campaign_shared_set": {
+    "resource_name": "customers/8826134558/campaignSharedSets/23337339547~11889044089",
+    "status": "ENABLED"
+   }
+  }
+ ],
+ "ad_groups": [
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "status": "ENABLED",
+    "type_": "SEARCH_STANDARD",
+    "targeting_setting": {
+     "target_restrictions": [
+      {
+       "targeting_dimension": "PLACEMENT",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "TOPIC",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "AUDIENCE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "GENDER",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "AGE_RANGE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "PARENTAL_STATUS",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "INCOME_RANGE",
+       "bid_only": true
+      }
+     ]
+    },
+    "id": "188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]",
+    "cpc_bid_micros": "2000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "status": "ENABLED",
+    "type_": "SEARCH_STANDARD",
+    "targeting_setting": {
+     "target_restrictions": [
+      {
+       "targeting_dimension": "PLACEMENT",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "TOPIC",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "AUDIENCE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "GENDER",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "AGE_RANGE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "PARENTAL_STATUS",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "INCOME_RANGE",
+       "bid_only": true
+      }
+     ]
+    },
+    "id": "188429111943",
+    "name": "tunele z poliwęglanu",
+    "cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111983",
+    "status": "ENABLED",
+    "type_": "SEARCH_STANDARD",
+    "targeting_setting": {
+     "target_restrictions": [
+      {
+       "targeting_dimension": "PLACEMENT",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "TOPIC",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "AUDIENCE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "GENDER",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "AGE_RANGE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "PARENTAL_STATUS",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "INCOME_RANGE",
+       "bid_only": true
+      }
+     ]
+    },
+    "id": "188429111983",
+    "name": "szklarnie z poliwęglanu producent",
+    "cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429112143",
+    "status": "ENABLED",
+    "type_": "SEARCH_STANDARD",
+    "targeting_setting": {
+     "target_restrictions": [
+      {
+       "targeting_dimension": "PLACEMENT",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "TOPIC",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "AUDIENCE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "GENDER",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "AGE_RANGE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "PARENTAL_STATUS",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "INCOME_RANGE",
+       "bid_only": true
+      }
+     ]
+    },
+    "id": "188429112143",
+    "name": "szklarnie z poliwęglanu [exact]",
+    "cpc_bid_micros": "2500000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "status": "PAUSED",
+    "type_": "SEARCH_DYNAMIC_ADS",
+    "targeting_setting": {
+     "target_restrictions": [
+      {
+       "targeting_dimension": "AUDIENCE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "AGE_RANGE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "GENDER",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "PARENTAL_STATUS",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "INCOME_RANGE",
+       "bid_only": true
+      },
+      {
+       "targeting_dimension": "PLACEMENT",
+       "bid_only": false
+      },
+      {
+       "targeting_dimension": "TOPIC",
+       "bid_only": false
+      }
+     ]
+    },
+    "id": "193683752287",
+    "name": "Динамика",
+    "cpc_bid_micros": "4000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "AD_GROUP_PAUSED",
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111943~326136746",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnie"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "326136746",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111943~757297822",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnia"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "757297822",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~1816701373",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnie"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "1816701373",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~8325144457",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnia"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "8325144457",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~10729772685",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnie ogrodowe"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "10729772685",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~16120343111",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnia ogrodowa"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "16120343111",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~18613185833",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnie z poliwęglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "18613185833",
+    "negative": true,
+    "effective_cpc_bid_micros": "2000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~48329816472",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "2740000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "szklarnie ogrodowe z poliwęglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "48329816472",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~300944879250",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "tunele ogrodowe"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "300944879250",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429112143",
+    "name": "szklarnie z poliwęglanu [exact]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429112143~302713119531",
+    "status": "ENABLED",
+    "quality_info": {
+     "quality_score": 7
+    },
+    "position_estimates": {
+     "first_page_cpc_micros": "6470000",
+     "top_of_page_cpc_micros": "6470000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnia z poliwęglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "302713119531",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_BELOW_FIRST_PAGE_BID"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429112143",
+    "name": "szklarnie z poliwęglanu [exact]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429112143~304185003722",
+    "status": "PAUSED",
+    "quality_info": {
+     "quality_score": 7
+    },
+    "position_estimates": {
+     "first_page_cpc_micros": "1630000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnia z poliwęglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "304185003722",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~304185004202",
+    "status": "PAUSED",
+    "position_estimates": {
+     "first_page_cpc_micros": "1080000",
+     "top_of_page_cpc_micros": "1080000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnie ogrodowe poliwęglan"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "304185004202",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~312139493900",
+    "status": "PAUSED",
+    "position_estimates": {
+     "first_page_cpc_micros": "1250000",
+     "top_of_page_cpc_micros": "1470000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnie ogrodowe z poliwęglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "312139493900",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~317153849981",
+    "status": "PAUSED",
+    "quality_info": {
+     "quality_score": 10
+    },
+    "position_estimates": {
+     "first_page_cpc_micros": "310000",
+     "top_of_page_cpc_micros": "450000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnie z poliweglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "317153849981",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111943~324038247499",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "5320000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "tunele ogrodnicze z poliwęglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "324038247499",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111943~324038248019",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "5120000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "tunele ogrodowe z poliwęglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "324038248019",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~330351240842",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "tunele ogrodnicze"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "330351240842",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~331391881115",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarenka"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "331391881115",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~333472853434",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "tunel ogrodowy"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "333472853434",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111983",
+    "name": "szklarnie z poliwęglanu producent"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111983~349768887082",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "2270000",
+     "top_of_page_cpc_micros": "2270000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "szklarnie z poliwęglanu producent"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "349768887082",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111943~357830665802",
+    "status": "ENABLED",
+    "quality_info": {
+     "quality_score": 8
+    },
+    "position_estimates": {
+     "first_page_cpc_micros": "4680000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "tunele z poliwęglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "357830665802",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~364604291190",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "profimet"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "364604291190",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~370836654405",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "poligreen"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "370836654405",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111983",
+    "name": "szklarnie z poliwęglanu producent"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111983~375381157385",
+    "status": "PAUSED",
+    "position_estimates": {
+     "first_page_cpc_micros": "1600000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnie z poliwęglanu producent"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "375381157385",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429112143",
+    "name": "szklarnie z poliwęglanu [exact]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429112143~391908886735",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "2500000",
+     "top_of_page_cpc_micros": "2500000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnie poliweglanowe"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "391908886735",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~410411923822",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "3880000",
+     "top_of_page_cpc_micros": "4080000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "szklarnie ogrodowe poliwęglan"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "410411923822",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~410411927742",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "4090000",
+     "top_of_page_cpc_micros": "5120000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "szklarnie poliweglanowe"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "410411927742",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~410411931022",
+    "status": "ENABLED",
+    "quality_info": {
+     "quality_score": 10
+    },
+    "position_estimates": {
+     "first_page_cpc_micros": "5120000",
+     "top_of_page_cpc_micros": "5120000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "szklarnie z poliweglanu"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "410411931022",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111943~410411943982",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "6460000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "tunele poliwęglanowe"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "410411943982",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_BELOW_FIRST_PAGE_BID"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111903~412237826325",
+    "status": "PAUSED",
+    "position_estimates": {
+     "first_page_cpc_micros": "1840000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnie poliweglanowe"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "412237826325",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429112143",
+    "name": "szklarnie z poliwęglanu [exact]"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429112143~412237826325",
+    "status": "PAUSED",
+    "position_estimates": {
+     "first_page_cpc_micros": "1840000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnie poliweglanowe"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "412237826325",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~539700348911",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "agro szklarnie"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "539700348911",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111983",
+    "name": "szklarnie z poliwęglanu producent"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111983~1074218763025",
+    "status": "PAUSED",
+    "position_estimates": {
+     "first_page_cpc_micros": "1820000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "BROAD",
+     "text": "szklarnie poliwęglanowe producent"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "1074218763025",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_CRITERION_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111983",
+    "name": "szklarnie z poliwęglanu producent"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111983~1129645212614",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "2920000",
+     "top_of_page_cpc_micros": "3240000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "szklarnie poliwęglanowe producent"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "1129645212614",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~1270943514647",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "etl szklarnia pl"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "1270943514647",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~1391803838098",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "e szklarnia"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "1391803838098",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~1465920320818",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnia qube 816"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "1465920320818",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~1600982804579",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "mocna szklarnia pl"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "1600982804579",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~1641702452814",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "nowa szklarnia"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "1641702452814",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~1833707411712",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "garant szklarnie"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "1833707411712",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~1833707411752",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "szklarnie garant"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "1833707411752",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/188429111943~1926675070460",
+    "status": "ENABLED",
+    "position_estimates": {
+     "first_page_cpc_micros": "1530000",
+     "top_of_page_cpc_micros": "1530000"
+    },
+    "effective_cpc_bid_source": "AD_GROUP_CRITERION",
+    "keyword": {
+     "match_type": "PHRASE",
+     "text": "tunele ogrodowe poliwęglanowe"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "approval_status": "APPROVED",
+    "criterion_id": "1926675070460",
+    "negative": false,
+    "cpc_bid_micros": "6000000",
+    "effective_cpc_bid_micros": "6000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~2140240051870",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "e szklarnia kontakt"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "2140240051870",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~2297746254899",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "agro szklarnia"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "2297746254899",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~2297746256099",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "wesoły rolnik szklarnie"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "2297746256099",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~2375718784229",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "czyste pole szklarnie"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "2375718784229",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~2397869129467",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "agroszklarnia"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "2397869129467",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~2441809393899",
+    "status": "ENABLED",
+    "effective_cpc_bid_source": "AD_GROUP",
+    "keyword": {
+     "match_type": "EXACT",
+     "text": "poligreen zhuk sp k"
+    },
+    "system_serving_status": "ELIGIBLE",
+    "criterion_id": "2441809393899",
+    "negative": true,
+    "effective_cpc_bid_micros": "4000000",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  }
+ ],
+ "webpage_criteria": [
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "name": "Динамика"
+   },
+   "ad_group_criterion": {
+    "resource_name": "customers/8826134558/adGroupCriteria/193683752287~397996381170",
+    "status": "ENABLED",
+    "webpage": {
+     "conditions": [
+      {
+       "operand": "CATEGORY",
+       "operator": "EQUALS",
+       "argument": "szklarnie"
+      }
+     ],
+     "criterion_name": "CATEGORY==szklarnie"
+    },
+    "criterion_id": "397996381170"
+   }
+  }
+ ],
+ "ads": [
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429111903~787125285116",
+    "status": "PAUSED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/787125285116",
+     "id": "787125285116"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "AVERAGE",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_AD_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "status": "ENABLED",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429111943~787125285119",
+    "status": "ENABLED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/787125285119",
+     "id": "787125285119"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "AVERAGE",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111983",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu producent"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429111983~787125285242",
+    "status": "PAUSED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/787125285242",
+     "id": "787125285242"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "AVERAGE",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_AD_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429112143",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu [exact]"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429112143~787125285245",
+    "status": "PAUSED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/787125285245",
+     "id": "787125285245"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "AVERAGE",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_AD_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/193683752287",
+    "status": "PAUSED",
+    "name": "Динамика"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/193683752287~787741153597",
+    "status": "ENABLED",
+    "ad": {
+     "type_": "EXPANDED_DYNAMIC_SEARCH_AD",
+     "expanded_dynamic_search_ad": {
+      "description": "Szklarnie dla polskiego klimatu. Rabat 20% na montaż. Rabat na 2+ szklarnie."
+     },
+     "resource_name": "customers/8826134558/ads/787741153597",
+     "id": "787741153597"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429111903~787844991107",
+    "status": "PAUSED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/787844991107",
+     "id": "787844991107"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "GOOD",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_AD_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111943",
+    "status": "ENABLED",
+    "name": "tunele z poliwęglanu"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429111943~787844991110",
+    "status": "ENABLED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/787844991110",
+     "id": "787844991110"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "GOOD",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111983",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu producent"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429111983~787844991113",
+    "status": "PAUSED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/787844991113",
+     "id": "787844991113"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "GOOD",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_AD_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429112143",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu [exact]"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429112143~787844991116",
+    "status": "PAUSED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/787844991116",
+     "id": "787844991116"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "GOOD",
+    "primary_status": "PAUSED",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED",
+     "AD_GROUP_AD_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111983",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu producent"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429111983~831798850962",
+    "status": "ENABLED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/831798850962",
+     "id": "831798850962"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "GOOD",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429112143",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu [exact]"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429112143~831798850965",
+    "status": "ENABLED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/831798850965",
+     "id": "831798850965"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "GOOD",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  },
+  {
+   "ad_group": {
+    "resource_name": "customers/8826134558/adGroups/188429111903",
+    "status": "ENABLED",
+    "name": "szklarnie z poliwęglanu [phrase]"
+   },
+   "ad_group_ad": {
+    "resource_name": "customers/8826134558/adGroupAds/188429111903~831798850968",
+    "status": "ENABLED",
+    "ad": {
+     "type_": "RESPONSIVE_SEARCH_AD",
+     "resource_name": "customers/8826134558/ads/831798850968",
+     "id": "831798850968"
+    },
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "ad_strength": "GOOD",
+    "primary_status": "NOT_ELIGIBLE",
+    "primary_status_reasons": [
+     "CAMPAIGN_PAUSED"
+    ]
+   }
+  }
+ ],
+ "campaign_assets": [
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315776994688",
+    "type_": "STRUCTURED_SNIPPET",
+    "id": "315776994688",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315776994688~STRUCTURED_SNIPPET",
+    "field_type": "STRUCTURED_SNIPPET",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297514",
+    "type_": "SITELINK",
+    "id": "315545297514",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs1"
+    ],
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297514~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297517",
+    "type_": "SITELINK",
+    "id": "315545297517",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs2"
+    ],
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297517~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297520",
+    "type_": "SITELINK",
+    "id": "315545297520",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs3"
+    ],
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297520~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297523",
+    "type_": "SITELINK",
+    "id": "315545297523",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs4"
+    ],
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297523~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297526",
+    "type_": "SITELINK",
+    "id": "315545297526",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs5"
+    ],
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297526~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315545297529",
+    "type_": "SITELINK",
+    "id": "315545297529",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "final_urls": [
+     "https://ekspertagro.pl/#bs6"
+    ],
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315545297529~SITELINK",
+    "field_type": "SITELINK",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059831",
+    "type_": "CALLOUT",
+    "id": "315426059831",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059831~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059834",
+    "type_": "CALLOUT",
+    "id": "315426059834",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059834~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059837",
+    "type_": "CALLOUT",
+    "id": "315426059837",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059837~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059840",
+    "type_": "CALLOUT",
+    "id": "315426059840",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059840~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315426059843",
+    "type_": "CALLOUT",
+    "id": "315426059843",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315426059843~CALLOUT",
+    "field_type": "CALLOUT",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315700577477",
+    "type_": "CALL",
+    "id": "315700577477",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "call_asset": {
+     "country_code": "PL",
+     "phone_number": "+48-225-987-224",
+     "call_conversion_reporting_state": "USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION",
+     "call_conversion_action": "customers/8826134558/conversionActions/179"
+    },
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315700577477~CALL",
+    "field_type": "CALL",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315701787953",
+    "type_": "PRICE",
+    "id": "315701787953",
+    "policy_summary": {
+     "review_status": "REVIEWED",
+     "approval_status": "APPROVED"
+    },
+    "price_asset": {
+     "price_offerings": [
+      {
+       "header": "Szklarnia Ekspert 3x2m",
+       "description": "2 drzwi i 2 okna",
+       "price": {
+        "currency_code": "PLN",
+        "amount_micros": "1299000000"
+       },
+       "final_url": "https://ekspertagro.pl/szklarni/tproduct/1500649011-759704932172-szklarnia-ekspert-tunel-2020-3x2m-z-poli"
+      },
+      {
+       "header": "Szklarnia Ekspert 3x4m",
+       "description": "2 drzwi i 2 okna",
+       "price": {
+        "currency_code": "PLN",
+        "amount_micros": "1929000000"
+       },
+       "final_url": "https://ekspertagro.pl/szklarni/tproduct/1500649011-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli"
+      },
+      {
+       "header": "Szklarnia Ekspert 3x6m",
+       "description": "2 drzwi i 2 okna",
+       "price": {
+        "currency_code": "PLN",
+        "amount_micros": "2329000000"
+       },
+       "final_url": "https://ekspertagro.pl/szklarni/tproduct/1500649011-611456390152-szklarnia-ekspert-tunel-4020-3x6m-z-poli"
+      },
+      {
+       "header": "Szklarnia Ekspert 3x8m",
+       "description": "2 drzwi i 2 okna",
+       "price": {
+        "currency_code": "PLN",
+        "amount_micros": "2679000000"
+       },
+       "final_url": "https://ekspertagro.pl/szklarni/tproduct/1500649011-917018440262-szklarnia-ekspert-tunel-4020-3x8m-z-poli"
+      }
+     ]
+    },
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315701787953~PRICE",
+    "field_type": "PRICE",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547",
+    "id": "23337339547"
+   },
+   "asset": {
+    "resource_name": "customers/8826134558/assets/315822292116",
+    "type_": "IMAGE",
+    "id": "315822292116",
+    "name": "logo-1.png",
+    "source": "ADVERTISER"
+   },
+   "campaign_asset": {
+    "resource_name": "customers/8826134558/campaignAssets/23337339547~315822292116~BUSINESS_LOGO",
+    "field_type": "BUSINESS_LOGO",
+    "status": "ENABLED",
+    "source": "ADVERTISER",
+    "primary_status": "ELIGIBLE"
+   }
+  }
+ ],
+ "ad_group_assets": [],
+ "customer_assets": [],
+ "customer": [
+  {
+   "customer": {
+    "resource_name": "customers/8826134558",
+    "call_reporting_setting": {
+     "call_reporting_enabled": true,
+     "call_conversion_action": "customers/8826134558/conversionActions/179"
+    },
+    "currency_code": "PLN",
+    "time_zone": "Europe/Warsaw",
+    "auto_tagging_enabled": true
+   }
+  }
+ ],
+ "change_events": [
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795433958285135~0~0",
+    "change_date_time": "2026-11-23 12:39:18.285135",
+    "change_resource_type": "CAMPAIGN_ASSET",
+    "client_type": "GOOGLE_ADS_API",
+    "user_email": "adwhitemcc@gmail.com",
+    "old_resource": {
+     "campaign_asset": {
+      "resource_name": "customers/8826134558/campaignAssets/23337339547~315547243524~PROMOTION",
+      "field_type": "PROMOTION",
+      "status": "ENABLED",
+      "campaign": "customers/8826134558/campaigns/23337339547",
+      "asset": "customers/8826134558/assets/315547243524",
+      "source": "ADVERTISER"
+     }
+    },
+    "new_resource": {
+     "campaign_asset": {}
+    },
+    "resource_change_operation": "REMOVE",
+    "changed_fields": "asset,campaign,fieldType,resourceName,source,status"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795088222429741~0~0",
+    "change_date_time": "2026-11-19 12:37:02.429741",
+    "change_resource_type": "CAMPAIGN",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "campaign": {
+      "status": "ENABLED"
+     }
+    },
+    "new_resource": {
+     "campaign": {
+      "status": "PAUSED"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "status"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083359539391~0~0",
+    "change_date_time": "2026-11-19 11:15:59.539391",
+    "change_resource_type": "AD_GROUP",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group": {
+      "status": "PAUSED"
+     }
+    },
+    "new_resource": {
+     "ad_group": {
+      "status": "ENABLED"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "status"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342850833~0~0",
+    "change_date_time": "2026-11-19 11:15:42.850833",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342850833~1~0",
+    "change_date_time": "2026-11-19 11:15:42.850833",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342850833~2~0",
+    "change_date_time": "2026-11-19 11:15:42.850833",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342850833~3~0",
+    "change_date_time": "2026-11-19 11:15:42.850833",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342828291~0~0",
+    "change_date_time": "2026-11-19 11:15:42.828291",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342828291~1~0",
+    "change_date_time": "2026-11-19 11:15:42.828291",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342828291~2~0",
+    "change_date_time": "2026-11-19 11:15:42.828291",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342828291~3~0",
+    "change_date_time": "2026-11-19 11:15:42.828291",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342828291~4~0",
+    "change_date_time": "2026-11-19 11:15:42.828291",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342828291~5~0",
+    "change_date_time": "2026-11-19 11:15:42.828291",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342828291~6~0",
+    "change_date_time": "2026-11-19 11:15:42.828291",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342828291~7~0",
+    "change_date_time": "2026-11-19 11:15:42.828291",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342817736~0~0",
+    "change_date_time": "2026-11-19 11:15:42.817736",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342817736~1~0",
+    "change_date_time": "2026-11-19 11:15:42.817736",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342817736~2~0",
+    "change_date_time": "2026-11-19 11:15:42.817736",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342817736~3~0",
+    "change_date_time": "2026-11-19 11:15:42.817736",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342627760~0~0",
+    "change_date_time": "2026-11-19 11:15:42.62776",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3120000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342627760~1~0",
+    "change_date_time": "2026-11-19 11:15:42.62776",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342627760~2~0",
+    "change_date_time": "2026-11-19 11:15:42.62776",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342627760~3~0",
+    "change_date_time": "2026-11-19 11:15:42.62776",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3020000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795083342627760~4~0",
+    "change_date_time": "2026-11-19 11:15:42.62776",
+    "change_resource_type": "AD_GROUP_CRITERION",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "3000000"
+     }
+    },
+    "new_resource": {
+     "ad_group_criterion": {
+      "cpc_bid_micros": "6000000"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "cpcBidMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795081727461893~0~0",
+    "change_date_time": "2026-11-19 10:48:47.461893",
+    "change_resource_type": "CAMPAIGN",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "campaign": {
+      "tracking_url_template": "{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=s_{campaignid}_{ifsearch:search}{ifcontent:context}&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}"
+     }
+    },
+    "new_resource": {
+     "campaign": {
+      "final_url_suffix": "utm_source=google&utm_medium=cpc&utm_campaign=s_{campaignid}_{ifsearch:search}{ifcontent:context}&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}"
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "finalUrlSuffix,trackingUrlTemplate"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1795081572597432~0~0",
+    "change_date_time": "2026-11-19 10:46:12.597432",
+    "change_resource_type": "CAMPAIGN",
+    "client_type": "GOOGLE_ADS_WEB_CLIENT",
+    "user_email": "infobox.anton@gmail.com",
+    "old_resource": {
+     "campaign": {
+      "maximize_conversions": {
+       "target_cpa_micros": "30000000"
+      }
+     }
+    },
+    "new_resource": {
+     "campaign": {
+      "manual_cpc": {
+       "enhanced_cpc_enabled": false
+      }
+     }
+    },
+    "resource_change_operation": "UPDATE",
+    "changed_fields": "manualCpc.enhancedCpcEnabled,maximizeConversions.targetCpaMicros"
+   }
+  },
+  {
+   "change_event": {
+    "resource_name": "customers/8826134558/changeEvents/1794974412309663~0~0",
+    "change_date_time": "2026-11-18 05:00:12.309663",
+    "change_resource_type": "CAMPAIGN_CRITERION",
+    "client_type": "GOOGLE_ADS_API",
+    "user_email": "it-support@profimetpl.com",
+    "old_resource": {
+     "campaign_criterion": {}
+    },
+    "new_resource": {
+     "campaign_criterion": {
+      "resource_name": "customers/8826134558/campaignCriteria/23337339547~2499829685942",
+      "user_list": {
+       "user_list": "customers/8826134558/userLists/9475706784"
+      },
+      "status": "ENABLED",
+      "campaign": "customers/8826134558/campaigns/23337339547",
+      "criterion_id": "2499829685942",
+      "negative": true
+     }
+    },
+    "resource_change_operation": "CREATE",
+    "changed_fields": "campaign,criterionId,negative,resourceName,status,userList.userList"
+   }
+  }
+ ],
+ "last_days": [
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "17",
+    "conversions": 0.0,
+    "cost_micros": "46160000",
+    "impressions": "113"
+   },
+   "segments": {
+    "date": "2026-09-01"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "13",
+    "conversions": 0.0,
+    "cost_micros": "36620000",
+    "impressions": "121"
+   },
+   "segments": {
+    "date": "2026-09-02"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "15",
+    "conversions": 0.0,
+    "cost_micros": "59370000",
+    "impressions": "101"
+   },
+   "segments": {
+    "date": "2026-09-09"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "12",
+    "conversions": 0.0,
+    "cost_micros": "44742501",
+    "impressions": "72"
+   },
+   "segments": {
+    "date": "2026-09-10"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "8",
+    "conversions": 0.0,
+    "cost_micros": "33860000",
+    "impressions": "76"
+   },
+   "segments": {
+    "date": "2026-09-11"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "1",
+    "conversions": 0.0,
+    "cost_micros": "2966888",
+    "impressions": "18"
+   },
+   "segments": {
+    "date": "2026-09-12"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "6",
+    "conversions": 1.0,
+    "cost_micros": "7315387",
+    "impressions": "37"
+   },
+   "segments": {
+    "date": "2026-09-13"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "13",
+    "conversions": 1.0,
+    "cost_micros": "58970810",
+    "impressions": "126"
+   },
+   "segments": {
+    "date": "2026-09-14"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "11",
+    "conversions": 0.0,
+    "cost_micros": "45956102",
+    "impressions": "139"
+   },
+   "segments": {
+    "date": "2026-09-15"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "9",
+    "conversions": 0.0,
+    "cost_micros": "40486631",
+    "impressions": "82"
+   },
+   "segments": {
+    "date": "2026-09-16"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "9",
+    "conversions": 0.0,
+    "cost_micros": "20942045",
+    "impressions": "86"
+   },
+   "segments": {
+    "date": "2026-09-17"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "7",
+    "conversions": 0.0,
+    "cost_micros": "21441216",
+    "impressions": "85"
+   },
+   "segments": {
+    "date": "2026-09-18"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "3",
+    "conversions": 0.013654,
+    "cost_micros": "11885197",
+    "impressions": "45"
+   },
+   "segments": {
+    "date": "2026-09-19"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "6",
+    "conversions": 0.0,
+    "cost_micros": "12193207",
+    "impressions": "56"
+   },
+   "segments": {
+    "date": "2026-09-20"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "16",
+    "conversions": 0.0,
+    "cost_micros": "118776893",
+    "impressions": "144"
+   },
+   "segments": {
+    "date": "2026-09-21"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "0",
+    "conversions": 0.0,
+    "cost_micros": "0",
+    "impressions": "7"
+   },
+   "segments": {
+    "date": "2026-11-17"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "4",
+    "conversions": 0.0,
+    "cost_micros": "15300000",
+    "impressions": "26"
+   },
+   "segments": {
+    "date": "2026-11-18"
+   }
+  },
+  {
+   "campaign": {
+    "resource_name": "customers/8826134558/campaigns/23337339547"
+   },
+   "metrics": {
+    "clicks": "14",
+    "conversions": 0.0,
+    "cost_micros": "66430000",
+    "impressions": "140"
+   },
+   "segments": {
+    "date": "2026-11-19"
+   }
+  }
+ ]
+}

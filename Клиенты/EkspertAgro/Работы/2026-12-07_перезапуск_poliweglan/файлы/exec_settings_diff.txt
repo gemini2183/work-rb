@@ -1,0 +1,329 @@
+== Кампания: строк 79 -> 79; убрано 0, добавлено 0
+== Цели конверсий: строк 19 -> 19; убрано 0, добавлено 0
+== Группы и ключи: строк 49 -> 49; убрано 0, добавлено 0
+== Минусы: строк 1229 -> 1229; убрано 0, добавлено 0
+== Объявления: строк 175 -> 263; убрано 5, добавлено 93
+== Быстрые ссылки: строк 7 -> 7; убрано 6, добавлено 6
+  -  кампания |  | Wszystkie rozmiary | Od kompaktowych do profesjonalnych | Szybka wysyłka z magazynu | https://ekspertagro.pl/#bs1 | #bs1 | ENABLED | ELIGIBLE | 315545297514
+  -  кампания |  | Oszczędność przy zakupie | Rabat od 100 zł na 2+ sztuki | Montaż z rabatem 20% | https://ekspertagro.pl/#bs2 | #bs2 | ENABLED | ELIGIBLE | 315545297517
+  -  кампания |  | Pomoc w wyborze szklarni | Ekspert-ogrodnik odpowie na pytania | Pomożemy wybrać idealny rozmiar | https://ekspertagro.pl/#bs3 | #bs3 | ENABLED | ELIGIBLE | 315545297520
+  -  кампания |  | Szybka dostawa | Darmowa dostawa za 5-10 dni | Wysyłka w całej Polsce | https://ekspertagro.pl/#bs4 | #bs4 | ENABLED | ELIGIBLE | 315545297523
+  -  кампания |  | Sprawdzony producent | Własna produkcja od 2008 roku | Eksport do 7 krajów Europy | https://ekspertagro.pl/#bs5 | #bs5 | ENABLED | ELIGIBLE | 315545297526
+  -  кампания |  | Wygodna płatność | Płatność za pobraniem towaru | Bez wymaganej przedpłaty | https://ekspertagro.pl/#bs6 | #bs6 | ENABLED | ELIGIBLE | 315545297529
+  +  кампания |  | O producencie | Produkcja szklarni od 2008 roku | Poznaj naszą firmę | https://ekspertagro.pl/o-sklepie |  | ENABLED | PENDING | 446566206998
+  +  кампания |  | Mini szklarnie 2 m | Do małego ogrodu i na działkę | Ocynkowany profil 20x20 mm | https://ekspertagro.pl/szklarnia-mini-ekspert-tunel |  | ENABLED | PENDING | 446668666810
+  +  кампания |  | Wszystkie szklarnie | Tunele i domki od producenta | Wybierz rozmiar i poliwęglan | https://ekspertagro.pl/szklarni |  | ENABLED | PENDING | 446668669690
+  +  кампания |  | Ekspert Tunel 3 m | Tunel z profilem 40x20 mm | Poliwęglan 4 lub 6 mm | https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20 |  | ENABLED | PENDING | 446668670653
+  +  кампания |  | Dostawa i płatność | Płatność przy odbiorze towaru | Transport na terenie Polski | https://ekspertagro.pl/wysylka-i-platnosc |  | ENABLED | PENDING | 446668677172
+  +  кампания |  | Pomoc w wyborze | Doradca pomoże dobrać szklarnię | Zostaw numer, oddzwonimy | https://ekspertagro.pl/kontakt |  | ENABLED | PENDING | 446668686202
+== Callouts и ассеты: строк 10 -> 19; убрано 4, добавлено 13
+  -  кампания | CALLOUT | Najlepsza termoizolacja | ENABLED | ELIGIBLE | 315426059837
+  -  кампания | CALLOUT | Pełny zestaw montażowy | ENABLED | ELIGIBLE | 315426059843
+  -  кампания | PRICE |  | ENABLED | ELIGIBLE | 315701787953
+  -  кампания | STRUCTURED_SNIPPET | Typy: Szklarnie 3x4 m, Szklarnie 3x6 m, Mini-szklarnie, Wzmocniona konstrukcja | ENABLED | ELIGIBLE | 315776994688
+  +  кампания | CALLOUT | 4 prezenty gratis | ENABLED | ELIGIBLE | 442204659379
+  +  кампания | CALLOUT | Bez przedpłaty | ENABLED | PENDING | 446739860739
+  +  кампания | CALLOUT | Bezpłatna konsultacja | ENABLED | PENDING | 446739882474
+  +  кампания | CALLOUT | Darmowa dostawa w 3–7 dni | ENABLED | PENDING | 446739854097
+  +  кампания | CALLOUT | Doskonała termoizolacja | ENABLED | PENDING | 446566234598
+  +  кампания | CALLOUT | Faktura VAT | ENABLED | ELIGIBLE | 429951863842
+  +  кампания | CALLOUT | Instrukcja po polsku | ENABLED | PENDING | 446566233575
+  +  кампания | CALLOUT | Poliwęglan 4 i 6 mm | ENABLED | ELIGIBLE | 430036308144
+  +  кампания | CALLOUT | Producent od 2008 roku | ENABLED | ELIGIBLE | 429850194446
+  +  кампания | CALLOUT | Płatność przy odbiorze | ENABLED | ELIGIBLE | 429850187288
+  +  кампания | CALLOUT | Rabat na 2 szklarnie | ENABLED | PENDING | 446668707703
+  +  кампания | PRICE |  | ENABLED | PENDING | 446669715445
+  +  кампания | STRUCTURED_SNIPPET | Typy: Szklarnie tunelowe, Szklarnie typu domek, Mini szklarnie, Ekspert Tunel, Domek NORDIS, Tytan 4 m | ENABLED | PENDING | 446567025107
+== Картинки: строк 1 -> 1; убрано 0, добавлено 0
+######## ПОСЛЕ: Объявления
+ | Группа | ID | Статус | Одобрение | Поле | Текст | Знаков | Закрепление
+Объявление | szklarnie z poliwęglanu [phrase] | 787125285116 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie z Poliwęglanu | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie z Poliwęglanu TIG | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Darmowa Dostawa w 5-10 Dni | 26 | HEADLINE_2
+ |  |  |  |  | Заголовок 5 | Płatność przy Odbiorze | 22 | HEADLINE_2
+ |  |  |  |  | Заголовок 6 | Producent od 2008 Roku | 22 | HEADLINE_3
+ |  |  |  |  | Заголовок 7 | Eksport do 7 Krajów Europy | 26 | HEADLINE_3
+ |  |  |  |  | Описание 1 | Szklarnie dla polskiego klimatu. Rabat 20% na montaż. Rabat na 2+ szklarnie. | 76 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Darmowa dostawa. Płatność przy odbiorze . Producent od 2008 roku | 64 | DESCRIPTION_2
+Объявление | szklarnie z poliwęglanu [phrase] | 787844991107 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | szklarnie z poliwęglanu [phrase] | 831798850968 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | 4 prezenty gratis | 17 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Szklarnie dla polskiego klimatu. Darmowa dostawa. Płatność przy odbiorze. | 73 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | 4 prezenty gratis. Sprawdzona jakość.18 lat doświadczenia. Ceny od producenta bez marży. | 88 | 
+ |  |  |  |  | Описание 3 | 4 prezenty gratis. Własna produkcja. Stal ocynkowana 40x20 mm, żywotność ponad 15 lat. | 86 | 
+Объявление | szklarnie z poliwęglanu [phrase] | 833944950238 | ENABLED | UNKNOWN |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/ogrodowe |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie ogrodowe poliwęglan | 29 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie z poliwęglanu | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie poliwęglanowe | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Szklarnie ogrodowe TIG | 22 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Własne warzywa i zioła | 22 | 
+ |  |  |  |  | Заголовок 6 | Szerokość od 2 do 4 m | 21 | 
+ |  |  |  |  | Заголовок 7 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 8 | Żywotność ponad 15 lat | 22 | 
+ |  |  |  |  | Заголовок 9 | Pomożemy dobrać rozmiar | 23 | 
+ |  |  |  |  | Заголовок 10 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 11 | 4 prezenty przy zamówieniu | 26 | 
+ |  |  |  |  | Заголовок 12 | Prezenty o wartości od 250 zł | 29 | 
+ |  |  |  |  | Заголовок 13 | Darmowa dostawa w 3–7 dni | 25 | 
+ |  |  |  |  | Заголовок 14 | Rabat od 100 zł na 2 szklarnie | 30 | 
+ |  |  |  |  | Заголовок 15 | Ocynkowany profil stalowy | 25 | 
+ |  |  |  |  | Описание 1 | Ogrodowe szklarnie z poliwęglanu: świeże warzywa i zioła z własnej działki. | 75 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Płacisz przy odbiorze, bez przedpłaty. Bezpłatna konsultacja – zadzwoń i zapytaj! | 81 | 
+ |  |  |  |  | Описание 3 | Zamów szklarnię i odbierz 4 prezenty o wartości od 250 zł. Sprawdź ofertę! | 74 | 
+ |  |  |  |  | Описание 4 | Darmowa dostawa w 3–7 dni. Rabat od 100 zł przy 2 szklarniach pod jeden adres. | 78 | 
+Объявление | tunele z poliwęglanu | 787125285119 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Tunele z Poliwęglanu | 20 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | {Keyword:Tunele z Poliwęglanu} | 30 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Tunele z Poliwęglanu TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Darmowa Dostawa w 5-10 Dni | 26 | HEADLINE_2
+ |  |  |  |  | Заголовок 5 | Płatność przy Odbiorze | 22 | HEADLINE_2
+ |  |  |  |  | Заголовок 6 | Producent od 2008 Roku | 22 | HEADLINE_3
+ |  |  |  |  | Заголовок 7 | Eksport do 7 Krajów Europy | 26 | HEADLINE_3
+ |  |  |  |  | Описание 1 | Szklarnie dla polskiego klimatu. Rabat 20% na montaż. Rabat na 2+ szklarnie. | 76 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Darmowa dostawa. Płatność przy odbiorze . Producent od 2008 roku | 64 | DESCRIPTION_2
+Объявление | tunele z poliwęglanu | 787844991110 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Tunele TIG z poliwęglanu | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Tunele od producenta | 20 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Tunele TIG — od 2008 roku | 25 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe Tunele TIG | 21 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Tunele dla Twojej działki | 25 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Tunele z poliwęglanu} | 30 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | tunele z poliwęglanu | 834024074570 | ENABLED | UNKNOWN |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | tunele/z-poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Tunele z poliwęglanu | 20 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Tunele poliwęglanowe | 20 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Tunele ogrodowe z poliwęglanu | 29 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Tunele ogrodnicze TIG | 21 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Poliwęglan zamiast folii | 24 | 
+ |  |  |  |  | Заголовок 6 | Szerokość od 2 do 4 m | 21 | 
+ |  |  |  |  | Заголовок 7 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 8 | Żywotność ponad 15 lat | 22 | 
+ |  |  |  |  | Заголовок 9 | Pomożemy dobrać rozmiar | 23 | 
+ |  |  |  |  | Заголовок 10 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 11 | 4 prezenty przy zamówieniu | 26 | 
+ |  |  |  |  | Заголовок 12 | Prezenty o wartości od 250 zł | 29 | 
+ |  |  |  |  | Заголовок 13 | Darmowa dostawa w 3–7 dni | 25 | 
+ |  |  |  |  | Заголовок 14 | Rabat od 100 zł na 2 tunele | 27 | 
+ |  |  |  |  | Заголовок 15 | Ocynkowany profil stalowy | 25 | 
+ |  |  |  |  | Описание 1 | Tunele ogrodowe z poliwęglanu od producenta TIG. Ocynkowany profil, szer. 2–4 m. | 80 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Płacisz przy odbiorze, bez przedpłaty. Bezpłatna konsultacja – zadzwoń i zapytaj! | 81 | 
+ |  |  |  |  | Описание 3 | Zamów tunel i odbierz 4 prezenty o wartości od 250 zł. Sprawdź ofertę! | 70 | 
+ |  |  |  |  | Описание 4 | Darmowa dostawa w 3–7 dni. Rabat od 100 zł przy dwóch tunelach pod jeden adres. | 79 | 
+Объявление | szklarnie z poliwęglanu producent | 787125285242 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie z Poliwęglanu | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie od Producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Darmowa Dostawa w 5-10 Dni | 26 | HEADLINE_2
+ |  |  |  |  | Заголовок 5 | Płatność przy Odbiorze | 22 | HEADLINE_2
+ |  |  |  |  | Заголовок 6 | Producent od 2008 Roku | 22 | HEADLINE_3
+ |  |  |  |  | Заголовок 7 | Eksport do 7 Krajów Europy | 26 | HEADLINE_3
+ |  |  |  |  | Описание 1 | Szklarnie dla polskiego klimatu. Rabat 20% na montaż. Rabat na 2+ szklarnie. | 76 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Darmowa dostawa. Płatność przy odbiorze . Producent od 2008 roku | 64 | DESCRIPTION_2
+Объявление | szklarnie z poliwęglanu producent | 787844991113 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | szklarnie z poliwęglanu producent | 831798850962 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | 4 prezenty gratis | 17 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Szklarnie dla polskiego klimatu. Darmowa dostawa. Płatność przy odbiorze. | 73 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | 4 prezenty gratis. Sprawdzona jakość.18 lat doświadczenia. Ceny od producenta bez marży. | 88 | 
+ |  |  |  |  | Описание 3 | 4 prezenty gratis. Własna produkcja. Stal ocynkowana 40x20 mm, żywotność ponad 15 lat. | 86 | 
+Объявление | szklarnie z poliwęglanu producent | 834024042710 | ENABLED | UNKNOWN |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/producent |  | 
+ |  |  |  |  | Заголовок 1 | Producent szklarni TIG | 22 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Producent szklarni od 2008 r. | 29 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Szklarnie poliwęglanowe TIG | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Sprzedaż w krajach Europy | 25 | 
+ |  |  |  |  | Заголовок 6 | Bezpłatna konsultacja | 21 | 
+ |  |  |  |  | Заголовок 7 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 8 | Żywotność ponad 15 lat | 22 | 
+ |  |  |  |  | Заголовок 9 | Pomożemy dobrać rozmiar | 23 | 
+ |  |  |  |  | Заголовок 10 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 11 | 4 prezenty przy zamówieniu | 26 | 
+ |  |  |  |  | Заголовок 12 | Prezenty o wartości od 250 zł | 29 | 
+ |  |  |  |  | Заголовок 13 | Darmowa dostawa w 3–7 dni | 25 | 
+ |  |  |  |  | Заголовок 14 | Rabat od 100 zł na 2 szklarnie | 30 | 
+ |  |  |  |  | Заголовок 15 | Ocynkowany profil stalowy | 25 | 
+ |  |  |  |  | Описание 1 | Szklarnie z poliwęglanu produkujemy od 2008 roku. Kupujesz prosto od producenta. | 80 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Płacisz przy odbiorze, bez przedpłaty. Bezpłatna konsultacja – zadzwoń i zapytaj! | 81 | 
+ |  |  |  |  | Описание 3 | Zamów szklarnię i odbierz 4 prezenty o wartości od 250 zł. Sprawdź ofertę! | 74 | 
+ |  |  |  |  | Описание 4 | Darmowa dostawa w 3–7 dni. Rabat od 100 zł przy 2 szklarniach pod jeden adres. | 78 | 
+Объявление | szklarnie z poliwęglanu [exact] | 787125285245 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie z Poliwęglanu | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie z Poliwęglanu TIG | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Darmowa Dostawa w 5-10 Dni | 26 | HEADLINE_2
+ |  |  |  |  | Заголовок 5 | Płatność przy Odbiorze | 22 | HEADLINE_2
+ |  |  |  |  | Заголовок 6 | Producent od 2008 Roku | 22 | HEADLINE_3
+ |  |  |  |  | Заголовок 7 | Eksport do 7 Krajów Europy | 26 | HEADLINE_3
+ |  |  |  |  | Описание 1 | Szklarnie dla polskiego klimatu. Rabat 20% na montaż. Rabat na 2+ szklarnie. | 76 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Darmowa dostawa. Płatność przy odbiorze . Producent od 2008 roku | 64 | DESCRIPTION_2
+Объявление | szklarnie z poliwęglanu [exact] | 787844991116 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | Rabat od 100 zł za 2 szt | 24 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Wysokiej jakości szklarnie z poliwęglanu od producenta. Rabat od 100 zł za 2 szt. Dzwoń! | 88 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Szklarnie TIG od 2008 roku — 15+ lat doświadczenia. Eksport do 7 krajów UE. Dzwoń! | 82 | DESCRIPTION_1
+ |  |  |  |  | Описание 3 | Dostawa za 5-10 dni w całym kraju. Rabat 20% na profesjonalny montaż. Konsultacja! | 82 | DESCRIPTION_2
+ |  |  |  |  | Описание 4 | Własna produkcja. Sprawdzona jakość. Ceny od producenta bez marży. Darmowa dostawa! | 83 | 
+Объявление | szklarnie z poliwęglanu [exact] | 831798850965 | PAUSED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/z poliwęglanu |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnie TIG z poliwęglanu | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie od producenta | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie TIG — od 2008 roku | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Wytrzymałe szklarnie TIG | 24 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Szklarnie dla Twojej działki | 28 | HEADLINE_1
+ |  |  |  |  | Заголовок 6 | 4 prezenty gratis | 17 | 
+ |  |  |  |  | Заголовок 7 | Dostawa 5-10 dni gratis | 23 | 
+ |  |  |  |  | Заголовок 8 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 9 | Eksport do 7 krajów Europy | 26 | 
+ |  |  |  |  | Заголовок 10 | Plony w każdą pogodę | 20 | 
+ |  |  |  |  | Заголовок 11 | {Keyword:Szklarnie z poliwęglanu} | 33 | HEADLINE_1
+ |  |  |  |  | Описание 1 | Szklarnie dla polskiego klimatu. Darmowa dostawa. Płatność przy odbiorze. | 73 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | 4 prezenty gratis. Sprawdzona jakość.18 lat doświadczenia. Ceny od producenta bez marży. | 88 | 
+ |  |  |  |  | Описание 3 | 4 prezenty gratis. Własna produkcja. Stal ocynkowana 40x20 mm, żywotność ponad 15 lat. | 86 | 
+Объявление | szklarnie z poliwęglanu [exact] | 833889476109 | ENABLED | UNKNOWN |  |  |  | 
+ |  |  |  |  | Конечный URL | https://ekspertagro.pl/ |  | 
+ |  |  |  |  | Путь | szklarnie/poliwęglan |  | 
+ |  |  |  |  | Заголовок 1 | Szklarnia z poliwęglanu | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 2 | Szklarnie z poliwęglanu | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 3 | Szklarnie poliwęglanowe | 23 | HEADLINE_1
+ |  |  |  |  | Заголовок 4 | Szklarnia od producenta TIG | 27 | HEADLINE_1
+ |  |  |  |  | Заголовок 5 | Wcześniejszy wysiew wiosną | 26 | 
+ |  |  |  |  | Заголовок 6 | Sprawdź towar, potem płać | 25 | 
+ |  |  |  |  | Заголовок 7 | Płatność przy odbiorze | 22 | 
+ |  |  |  |  | Заголовок 8 | Żywotność ponad 15 lat | 22 | 
+ |  |  |  |  | Заголовок 9 | Pomożemy dobrać rozmiar | 23 | 
+ |  |  |  |  | Заголовок 10 | Poliwęglan 4 lub 6 mm | 21 | 
+ |  |  |  |  | Заголовок 11 | 4 prezenty przy zamówieniu | 26 | 
+ |  |  |  |  | Заголовок 12 | Prezenty o wartości od 250 zł | 29 | 
+ |  |  |  |  | Заголовок 13 | Darmowa dostawa w 3–7 dni | 25 | 
+ |  |  |  |  | Заголовок 14 | Rabat od 100 zł na 2 szklarnie | 30 | 
+ |  |  |  |  | Заголовок 15 | Ocynkowany profil stalowy | 25 | 
+ |  |  |  |  | Описание 1 | Szklarnie z poliwęglanu od producenta TIG. Mocny, ocynkowany profil na lata. | 76 | DESCRIPTION_1
+ |  |  |  |  | Описание 2 | Płacisz przy odbiorze, bez przedpłaty. Bezpłatna konsultacja – zadzwoń i zapytaj! | 81 | 
+ |  |  |  |  | Описание 3 | Zamów szklarnię i odbierz 4 prezenty o wartości od 250 zł. Sprawdź ofertę! | 74 | 
+ |  |  |  |  | Описание 4 | Darmowa dostawa w 3–7 dni. Rabat od 100 zł przy 2 szklarniach pod jeden adres. | 78 | 
+Объявление | Динамика | 787741153597 | ENABLED | APPROVED |  |  |  | 
+ |  |  |  |  | Конечный URL |  |  | 
+ |  |  |  |  | Путь | / |  | 
+######## ПОСЛЕ: Быстрые ссылки
+Уровень | Группа | Текст ссылки | Описание 1 | Описание 2 | Страница | Якорь | Статус | Primary | ID ассета
+кампания |  | O producencie | Produkcja szklarni od 2008 roku | Poznaj naszą firmę | https://ekspertagro.pl/o-sklepie |  | ENABLED | PENDING | 446566206998
+кампания |  | Mini szklarnie 2 m | Do małego ogrodu i na działkę | Ocynkowany profil 20x20 mm | https://ekspertagro.pl/szklarnia-mini-ekspert-tunel |  | ENABLED | PENDING | 446668666810
+кампания |  | Wszystkie szklarnie | Tunele i domki od producenta | Wybierz rozmiar i poliwęglan | https://ekspertagro.pl/szklarni |  | ENABLED | PENDING | 446668669690
+кампания |  | Ekspert Tunel 3 m | Tunel z profilem 40x20 mm | Poliwęglan 4 lub 6 mm | https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20 |  | ENABLED | PENDING | 446668670653
+кампания |  | Dostawa i płatność | Płatność przy odbiorze towaru | Transport na terenie Polski | https://ekspertagro.pl/wysylka-i-platnosc |  | ENABLED | PENDING | 446668677172
+кампания |  | Pomoc w wyborze | Doradca pomoże dobrać szklarnię | Zostaw numer, oddzwonimy | https://ekspertagro.pl/kontakt |  | ENABLED | PENDING | 446668686202
+######## ПОСЛЕ: Callouts и ассеты
+Уровень | Тип | Текст / значение | Статус | Primary | ID ассета
+кампания | BUSINESS_LOGO | logo-1.png | ENABLED | ELIGIBLE | 315822292116
+кампания | CALL | +48-225-987-224 | ENABLED | ELIGIBLE | 315700577477
+кампания | CALLOUT | 4 prezenty gratis | ENABLED | ELIGIBLE | 442204659379
+кампания | CALLOUT | Bez przedpłaty | ENABLED | PENDING | 446739860739
+кампания | CALLOUT | Bezpłatna konsultacja | ENABLED | PENDING | 446739882474
+кампания | CALLOUT | Darmowa dostawa w 3–7 dni | ENABLED | PENDING | 446739854097
+кампания | CALLOUT | Doskonała termoizolacja | ENABLED | PENDING | 446566234598
+кампания | CALLOUT | Faktura VAT | ENABLED | ELIGIBLE | 429951863842
+кампания | CALLOUT | Instrukcja po polsku | ENABLED | PENDING | 446566233575
+кампания | CALLOUT | Ochrona przed UV | ENABLED | ELIGIBLE | 315426059834
+кампания | CALLOUT | Poliwęglan 4 i 6 mm | ENABLED | ELIGIBLE | 430036308144
+кампания | CALLOUT | Producent od 2008 roku | ENABLED | ELIGIBLE | 429850194446
+кампания | CALLOUT | Płatność przy odbiorze | ENABLED | ELIGIBLE | 429850187288
+кампания | CALLOUT | Rabat na 2 szklarnie | ENABLED | PENDING | 446668707703
+кампания | CALLOUT | Trwałość 15+ lat | ENABLED | ELIGIBLE | 315426059831
+кампания | CALLOUT | Wytrzymuje grad i śnieg | ENABLED | ELIGIBLE | 315426059840
+кампания | PRICE |  | ENABLED | PENDING | 446669715445
+кампания | STRUCTURED_SNIPPET | Typy: Szklarnie tunelowe, Szklarnie typu domek, Mini szklarnie, Ekspert Tunel, Domek NORDIS, Tytan 4 m | ENABLED | PENDING | 446567025107

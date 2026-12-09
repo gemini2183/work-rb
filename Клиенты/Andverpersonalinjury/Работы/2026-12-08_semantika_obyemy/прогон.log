@@ -1,0 +1,105 @@
+Ключи: строк 181, уникальных фраз 181, групп 4
+Минусы: 0; проверено пар минус-фраза: 0; конфликтов: 0
+Planner: США (id 2840): результатов 166 на 181 фраз
+Planner: California (id 21137): результатов 166 на 181 фраз
+
+Кластеров: 158
+Не сопоставлено строк: 0
+Кластеров без объёма (США), в суммы не вошли: 87
+  C003: best attorney for motorcycle accident, best attorney for motorcycle accidents
+  C005: best law firm for motorcycle accident
+  C011: best motorcycle attorney near me
+  C016: best motorcycle lawyer near me
+  C017: car motorcycle accident lawyer
+  C018: do i need a lawyer for motorcycle accident
+  C019: find a motorcycle accident lawyer near you
+  C020: how to find best motorcycle attorney in my area
+  C022: injured in motorcycle accident lawyer
+  C025: law firm motorcycle
+  C026: lawyer for a motorcycle
+  C031: motorbike attorney
+  C034: motorcycle accident injury attorneys
+  C035: motorcycle accident injury lawyer for severe crash cases
+  C037: motorcycle accident law firm
+  C038: motorcycle accident lawyers for injury
+  C040: motorcycle attorney lawyers
+  C045: motorcycle crash law firm
+  C049: motorcycle injury attorney near me, motorcycle injury attorneys near me
+  C058: motorcycle personal injury attorney
+  C061: motorcycle wreck lawyer
+  C063: personal injury lawyer motorcycle accident
+  C064: personal injury lawyer motorcycles
+  C065: personal injury motorcycle accident attorneys
+  C066: should i get a lawyer for a motorcycle accident
+  C067: should i get a lawyer for motorcycle accident
+  C069: top motorcycle accident attorney
+  C073: top rated motorcycle accident attorneys near me
+  C074: top rated motorcycle accident lawyer
+  C075: where i find the best motorcycle accident lawyer
+  C084: motorcycle accident attorney california
+  C085: motorcycle accident attorney irvine
+  C086: motorcycle accident attorney los angeles
+  C087: motorcycle accident attorney san diego
+  C088: motorcycle accident attorneys in california
+  C091: motorcycle accident lawyer culver city ca
+  C092: motorcycle accident lawyer in los angeles
+  C093: motorcycle accident lawyer inglewood ca
+  C094: motorcycle accident lawyer lake elsinore
+  C095: motorcycle accident lawyer los angeles ca
+  C096: motorcycle accident lawyer san diego, san diego motorcycle accident lawyer
+  C097: motorcycle accident lawyer san francisco
+  C099: motorcycle accident lawyer santa monica ca
+  C101: motorcycle accident lawyers in san jose
+  C102: motorcycle accident lawyers los angeles
+  C103: motorcycle attorney in victorville
+  C105: motorcycle attorney near sacramento
+  C106: motorcycle attorney near victorville
+  C108: motorcycle attorneys in california
+  C109: motorcycle attorneys in san bernardino
+  C110: motorcycle attorneys near bakersfield
+  C111: motorcycle attorneys near fresno
+  C112: motorcycle attorneys near lake elsinore
+  C113: motorcycle attorneys near los angeles
+  C114: motorcycle attorneys near victorville
+  C116: motorcycle lawyer fontana
+  C117: motorcycle lawyer in victorville
+  C119: motorcycle lawyer menifee
+  C120: motorcycle lawyer near sacramento
+  C121: motorcycle lawyer near victorville
+  C122: motorcycle lawyer san bernardino
+  C126: motorcycle lawyer westlake village
+  C127: motorcycle lawyers in california
+  C128: motorcycle lawyers in los angeles
+  C129: motorcycle lawyers in sacramento
+  C130: motorcycle lawyers near bakersfield
+  C131: motorcycle lawyers near los angeles
+  C132: motorcycle lawyers near san bernardino
+  C133: porterville motorcycle accident lawyer
+  C135: sacramento motorcycle accident lawyer
+  C136: san bernardino motorcycle accident lawyer
+  C140: stockton motorcycle accident lawyer
+  C142: lawyers for motorcycle
+  C143: best motorcycle accident lawyers los angeles
+  C146: motorcycle lane splitting lawyer
+  C147: motorcycle uninsured motorist lawyer
+  C148: motorcycle left turn accident lawyer
+  C149: motorcycle head on collision lawyer
+  C150: motorcycle hit by car lawyer
+  C151: motorcycle drunk driver accident lawyer
+  C152: motorcycle rear end accident lawyer
+  C153: motorcycle passenger lawyer
+  C154: motorcycle road rash lawyer
+  C155: motorcycle head injury lawyer
+  C156: motorcycle brain injury lawyer
+  C157: motorcycle broken leg lawyer
+  C158: motorcycle spinal cord injury lawyer
+Расхождений кластеризации: 0; результатов API без входной фразы: 0 (подробности - лист «О данных»)
+
+Группа | фраз | кластеров | объём в месяц: США | California
+17 фраз: без гео | 94 | 76 | 344300 | 42030
+17 фраз: с гео | 69 | 65 | 3360 | 2470
+травмы-ДТП: подсказка | 5 | 5 | 20 | 20
+травмы-ДТП: сама стартовая фраза | 13 | 13 | нет данных | нет данных
+ИТОГО без двойного счёта | 181 | 158 | 347680 | 44520
+
+Файл: D:\GitHub\work-rb\Клиенты\Andverpersonalinjury\Работы\2026-12-08_semantika_obyemy\объёмы_наш_2026-12-08.xlsx

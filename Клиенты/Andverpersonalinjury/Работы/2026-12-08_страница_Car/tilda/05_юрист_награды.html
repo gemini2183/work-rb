@@ -1,0 +1,71 @@
+<!-- Блок Tilda "HTML-код" (T123). Файл: 05_юрист_награды.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root img{max-width:100%}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root ul, .lv-root ol{list-style:none}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-eyebrow{margin:0 0 8px;font-size:12px;font-weight:800;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--lv-eyebrow)}
+.lv-root .lv-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lv-root .lv-badges li{display:flex;justify-content:center;align-items:center;background:#fff;border:1px solid var(--lv-line);border-radius:10px;padding:6px}
+.lv-root .lv-badges img{display:block;width:76px;height:76px;object-fit:contain}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-dark{background:var(--lv-dark);color:#fff}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-att{display:grid;gap:24px;align-items:center}
+.lv-root .lv-att-photo{width:100%;max-width:240px;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid rgba(210,177,109,.3)}
+.lv-root .lv-att-photo img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover}
+.lv-root .lv-sec-dark .lv-eyebrow{color:var(--lv-gold-light)}
+.lv-root .lv-att h2{font-size:clamp(23px,4.6vw,32px);margin-bottom:16px}
+.lv-root .lv-creds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.lv-root .lv-creds li{padding:8px 12px;border-radius:999px;background:#41392e;border:1px solid #947b4d;font-size:12.5px;font-weight:700;line-height:1.35}
+.lv-root .lv-att-text{font-size:15.5px;line-height:1.65;color:#ded8ce}
+.lv-root .lv-team{margin:30px auto 0;max-width:620px}
+.lv-root .lv-team img{display:block;width:100%;height:auto;border-radius:16px}
+.lv-root .lv-team figcaption{margin-top:10px;text-align:center;font-size:13px;color:#cfc7b9}
+.lv-root .lv-att-badges{margin-top:28px}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+  .lv-root .lv-badges{grid-template-columns:repeat(6,1fr)}
+  .lv-root .lv-att{grid-template-columns:240px minmax(0,1fr);gap:36px}
+  .lv-root .lv-att-photo{margin:0}
+}
+@media(min-width:900px){
+  .lv-root .lv-team{max-width:500px}
+  .lv-root .lv-att-badges .lv-badges li{padding:8px}
+  .lv-root .lv-att-badges .lv-badges img{width:100%;height:auto;aspect-ratio:1}
+}
+
+</style>
+<div class="lv-root" id="lv-b05">
+<section class="lv-sec lv-sec-dark" id="lv-attorney"><div class="lv-in">
+<div class="lv-att">
+<figure class="lv-att-photo"><img src="https://static.tildacdn.one/tila3361-3332-4562-a439-393431663064/lawyer_photo.webp" alt="Alina Landver, California personal injury attorney"></figure>
+<div>
+<p class="lv-eyebrow">Your attorney</p>
+<h2>Your California car accident attorney: Alina Landver, Esq., MBA</h2>
+<ul class="lv-creds"><li>Managing Partner · Trial Attorney</li><li>California Bar 231077</li><li>Admitted June 2004</li></ul>
+<p class="lv-att-text">Alina Landver has practiced personal injury law for over 20 years in State and Federal Court throughout California. She began her career on the defense side, representing corporate clients, which gives her direct insight into how insurers undervalue claims.</p>
+</div>
+</div>
+<figure class="lv-team"><img src="https://static.tildacdn.one/tila3932-3761-4264-a533-303735656264/team_photo.webp" alt="The Landver Law legal team"><figcaption>The Landver Law Team</figcaption></figure>
+<div class="lv-att-badges"><ul class="lv-badges"><li><img src="https://static.tildacdn.one/tila6664-3137-4133-a233-666565336263/badge_litigator_awar.png" alt="Litigator Awards, ranked top 1% lawyers" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila3062-6439-4162-a133-316161626266/badge_super_lawyers.png" alt="Super Lawyers" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila6534-3236-4063-a338-366165313961/badge_aitl_litigator.png" alt="American Institute of Trial Lawyers, Litigator of the Year 2021" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila6164-6435-4133-b232-653735653831/badge_naa_attorney_2.png" alt="National Alliance of Attorneys, Member, Attorney of the Year 2021" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila3766-6365-4461-b763-323965336533/badge_million_dollar.png" alt="Million Dollar Advocates Forum" width="72" height="72"></li><li><img src="https://static.tildacdn.one/tila3734-3434-4466-b539-393966633830/badge_lacba.png" alt="Los Angeles County Bar Association (LACBA)" width="72" height="72"></li></ul></div>
+
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b05"); if(!root) return;
+
+})();
+</script>

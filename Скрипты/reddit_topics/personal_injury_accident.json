@@ -1,0 +1,327 @@
+{
+  "name": "personal_injury_accident",
+  "description": "Человек или близкий получил травму в ДТП (машина, мотоцикл, пешеход, велосипед, грузовик, такси/rideshare). Только ущерб машине и вопросы о полисе без травмы не нужны.",
+  "strip": [
+    "\\b(no[ -]?one|nobody|none of (us|them)|neither (of us|one|party|driver))( (in|on) [\\w ]{1,20}?)? (was |were |is |got |has been )?(seriously |badly |physically )?(hurt|injured|harmed)\\b",
+    "\\b(i|we|he|she|they|you|everyone|everybody|both|passengers?|driver|which|that|thankfully|luckily|fortunately)('m|'re|'s)? (was |were |am |is |are |have been |has been )?(not|n't) (seriously |badly |physically |really |actually )?(hurt|injured|harmed)\\b",
+    "\\b(wasn't|weren't|isn't|aren't|not|never|without( being| getting| anyone( being| getting)?)?) (seriously |badly |physically |really |actually |been |getting |being )?(hurt|injured|harmed)\\b",
+    "\\bno([- ](one|reported|apparent|visible|serious|major|physical|bodily|known))?[- ](injur(y|ies)|harm done)\\b",
+    "\\bno one(’|')?s? (is )?(hurt|injured)\\b",
+    "\\bwithout (any )?(injur(y|ies)|incident)\\b",
+    "\\b(didn't|did not|don't|doesn't) (sustain|suffer|have|get|claim) (any )?injur(y|ies|ed)\\b",
+    "\\b(personal injury protection|(un|under)[- ]?insured motorists?( bodily injury)?|bodily[- ]injury( liability)?( coverage| limits?| insurance| portion| policy)?|medical payments? coverage)\\b",
+    "\\b(liability|limits?|coverage)[^.?!]{0,20}\\bper (person|accident)\\b",
+    "\\b(hurt|injure)s? (my|your|our|his|her|their) (insurance|rates?|premiums?|record|credit|chances|case|claim|feelings|pride|wallet)\\b",
+    "\\b(unless|if|whether|in case|asked (me )?if) (someone|anyone|somebody|anybody|you|i|we|they) (is|are|was|were|gets?|got|had been|has been) (hurt|injured)\\b",
+    "\\bhospital (parking|lot|garage)\\b",
+    "\\b(could|would|might|may|almost|nearly)( have|'ve)?( easily| really)?( been| be| gotten| get)? (seriously |badly )?(hurt|injured|killed|run over|hit by (a|an) \\w+( truck)?)\\b",
+    "\\b(come back to|going to|gonna|will it|would it|could it|might it) hurt\\b",
+    "\\brear[- ]end area\\b",
+    "\\bemergency (room )?fund\\b",
+    "\\b(no[ -]?one|nobody)( \\w+){0,2}? (suffered|sustained|had|reported|received)( any)?( serious| major| visible)? injur(y|ies)\\b",
+    "\\b(no[ -]?one|nobody|neither)( \\w+){0,2}? (said|reported|claimed|complained|mentioned)( that)? (they|he|she) (was|were) (hurt|injured)\\b",
+    "\\b(work ?place|work|industrial|household|freak) accident\\b",
+    "\\baccident at (home|work)\\b",
+    "\\baccident (policy|forgiveness|insurance|coverage|benefits?)\\b",
+    "\\b(my|his|her|their|our|your) head on\\b",
+    "\\b(didn't|did not) get (hurt|injured)\\b"
+  ],
+  "require": [
+    {
+      "name": "авария",
+      "patterns": [
+        "\\b(car|auto|motorcycle|motor ?bike|truck|semi|traffic|vehicle|vehicular|road|bike|bicycle|e-?bike|scooter|bus|uber|lyft|rideshare|taxi|cab) (accident|crash|wreck|collision)s?\\b",
+        "\\b(MVA|MVC)\\b",
+        "\\b(rear[- ]?end(ed|ing)|rear[- ]?end (collision|accident|crash)|t[- ]?boned?|t[- ]?boning|side[- ]?swiped?)\\b",
+        "\\bhit[- ](and|&|n)[- ]run\\b",
+        "\\b(hit|struck|run over|ran over) by (a|an) ((drunk|distracted|uninsured|reckless|speeding|city|police|delivery|semi|pickup|company) ){0,2}(car|truck|driver|vehicle|bus|suv|van|motorcycle|semi|pickup)\\b",
+        "\\b(head[- ]on (collision|crash|accident)|(hit|collided|struck|crashed)( \\w+){0,3} head[- ]on)\\b",
+        "\\b(was|were|got|gotten|been|being|is|am|me)( \\w+)? (hit|struck|run over|ran over|mowed down|plowed into|clipped|knocked (off|down|over)|doored) by (a|an|the|this|some|another)( [\\w-]+){0,3}? (car|truck|driver|vehicle|bus|suv|van|motorcycle|semi|pickup|sedan|jeep|uber|lyft|taxi|cab|waymo)\\b",
+        "\\b(car|truck|driver|vehicle|bus|suv|van|semi|pickup) (just |then )?(hit|struck|ran over|run over|ran into|slammed into|crashed into|plowed into|clipped|doored|backed into) (me|us|my|him|her|our)\\b",
+        "\\b(hit|struck|ran over|run over) (me|him|her|us|my (son|daughter|kid|child|wife|husband|mom|mother|dad|father|brother|sister|friend|girlfriend|boyfriend|partner|fianc\\w+)) (with|in) (a|his|her|their|the) (car|truck|vehicle|suv|van)\\b",
+        "\\b(i|we|he|she|they|son|daughter|wife|husband|mom|dad|brother|sister|friend|girlfriend|boyfriend|partner)( was| were| got)? (hit|struck|run over) (by a car|while (walking|crossing|biking|cycling|riding|jogging|running))\\b",
+        "\\b(crash|crashed|slam(med)?|plow(ed)?|drove|ran|swerved) (right |straight )?into (me|us|my car|my vehicle|my bike|our car|the back of|the side of|a (tree|pole|wall|car|truck|ditch|guard ?rail))\\b",
+        "\\b(drunk|distracted|reckless|uninsured|at[- ]fault) driver\\b",
+        "\\b(i|we|he|she|they|and|was|been|got|were) (was |were |got )?(in|into|involved in) (a|an|this|that) (\\w+ ){0,2}?(wreck|collision|fender[- ]bender)\\b",
+        "\\b(in|into|involved in|caused|had|after|since|from|because of|due to) (a|an|the|this|that|my|our) (\\w+ ){0,2}?(accident|crash)\\b(?=.*\\b(car|truck|driv(er|ing|e|en)|vehicle|road|highway|freeway|intersection|lane|motorcycle|bike|bicycle|uber|lyft|bus|insurance|pedestrian|crosswalk|red light|passenger|totall?ed|airbags?)\\b)",
+        "\\b(accident|crash)\\b(?=.*\\b(other driver|rear[- ]ended|red light|intersection|crosswalk|totall?ed|airbags?|at[- ]fault)\\b)",
+        "\\b(other driver|totall?ed (my|the|our) (car|truck|vehicle|bike))\\b(?=.*\\b(accident|crash|collision|hit)\\b)",
+        "\\b(wrecked|crashed|laid down|dropped) (my|his|her) (motorcycle|bike|bicycle|e-?bike|scooter)\\b",
+        "\\b((bike|bicycle|e-?bike|scooter|motorcycle) (wiped out|went down|slid out)|(wiped out|crashed|fell|thrown) (on|off|from) (my|his|her|a|the)( \\w+)? (bike|bicycle|e-?bike|scooter|motorcycle))\\b",
+        "\\bcrashed (my|his|her) (car|truck|vehicle|motorcycle|bike|bicycle|scooter)\\b",
+        "\\b(driver|teen|girl|guy|lady|woman|man|\\d+ ?yo) hit me (on|while|as|at)\\b",
+        "\\b(motorcycle|bike|bicycle|scooter)\\b(?=.{0,300}\\b(and|I) crashed\\b)"
+      ]
+    },
+    {
+      "name": "травма",
+      "patterns": [
+        "\\b(was|were|got|gotten|am|is|are|been|being|seriously|badly|severely|slightly) (hurt|injured)\\b",
+        "\\b(my|his|her|our|their|sustained|suffered|suffering|causing|caused) (\\w+ ){0,3}?injur(y|ies)\\b",
+        "\\b(injured|hurt) (me|him|her|us|myself|(my|his|her) (son|daughter|kid|child|baby|wife|husband|mom|mother|dad|father|brother|sister|friend|girlfriend|boyfriend|partner|passenger)|in (the|a|an|this|that) (accident|crash|wreck|collision))\\b",
+        "\\bi (also |really |now )?(injured|hurt) (my|myself)\\b",
+        "\\b(hurt|injured) (pretty |very |really )?(bad(ly)?|seriously|severely)\\b",
+        "\\b(personal[- ]injury|injury (claim|case|settlement|lawyer|attorney|lawsuit|firm))\\b",
+        "\\b(whiplash|concussion|concussed|fractur(e|ed|es|ing)|herniated|bulging dis[ck]s?|slipped dis[ck]|dislocated|collapsed lung|punctured lung|internal bleeding|brain bleed|traumatic brain|TBI|spinal (cord )?(injury|damage|fracture)|paraly[sz]ed|amputat\\w+|road rash|torn (acl|mcl|meniscus|rotator|labrum|ligament))\\b",
+        "\\b(broke|broken|breaking|shattered|torn|tore|sprained|messed up|screwed up|injured|hurt) (my|his|her|both( of my)?|a few|several|multiple|two|three) (\\w+ )?(leg|arm|wrist|ankle|hip|pelvis|rib|ribs|collar ?bone|clavicle|neck|back|spine|jaw|nose|foot|knee|shoulder|hand|finger|femur|tibia|skull|bones?|vertebrae?|legs|arms)\\b",
+        "\\bbroken (leg|arm|wrist|ankle|hip|pelvis|ribs?|collar ?bone|neck|back|jaw|femur|tibia|bones?|vertebrae?)\\b",
+        "\\b(neck|back|shoulder|knee|hip|head|chest|wrist) (and [\\w]+ )?(pain|injury|injuries|hurts|hurting|surgery|problems|issues)\\b",
+        "\\b(went|go|going|taken|took|rushed|transported|airlifted|admitted|drove|driven)( \\w+){0,3}? (to|into|at) (the |a |an )?(hospital|emergency room|ER|urgent care|ICU|trauma center)\\b",
+        "\\b(was|am|still|is|been|spent|stayed|ended up|treated|seen|nights?|days?|weeks?|months?|woke up|released|discharged) (\\w+ ){0,2}?(in|at|from) the (hospital|emergency room|ER|ICU)\\b",
+        "\\b(by|in) (an )?ambulance\\b",
+        "\\b(ambulance|hospital|ER|medical) (bill|bills|expenses|costs)\\b",
+        "\\b(need(ed|s)?|having|had|getting|got|undergo(ing|ne)?|underwent|require[ds]?|scheduled for) (a |an )?(\\w+ )?(surgery|stitches|physical therapy|chiropractor|MRI|CT scan|x-?rays?)\\b",
+        "\\b(been|going|started|attending|doing) (to )?(physical therapy|PT|a chiropractor|the chiropractor|chiropractic)\\b",
+        "\\b(was|were|got|been) (killed|paraly[sz]ed|ejected)\\b",
+        "\\b(he|she|my (son|daughter|kid|child|wife|husband|mom|mother|dad|father|brother|sister|friend|girlfriend|boyfriend|partner|fianc\\w+|grand\\w+|cousin|uncle|aunt)) (passed away|died|was killed|didn't (make it|survive))\\b",
+        "\\bwrongful death\\b",
+        "\\bpain and suffering\\b",
+        "\\b(was|were|got|been) (hit|struck|run over)( by (a|an)( \\w+){1,2})? (when|while) (i |he |she )?(was )?(walking|crossing|biking|cycling|riding|jogging|running)\\b",
+        "\\b(was|were|been|got|am) hospitali[sz]ed\\b",
+        "\\b(plastic surgery|medical treatment|hospital billed)\\b",
+        "\\b(spine|spinal|neck / spine|disc) (injury|injuries|damage)\\b",
+        "\\b(due to|because of) (my |his |her )?(injury|injuries)\\b",
+        "\\bpersonal injuries\\b",
+        "\\binjury(/accident| and accident)? law ?(firm|yer)\\b",
+        "\\b(neck|back|muscle|wrist|ankle|knee) (strain|sprain)\\b",
+        "\\brotator cuff (injury|tear)\\b",
+        "\\b(was|were|got) (sent|brought) to (the |a )?(hospital|emergency room|ER|trauma center)\\b",
+        "\\bresult(ed|ing) in (a |multiple |several |two )?(surgery|surgeries)\\b",
+        "\\b(was|am|been) concussed\\b"
+      ]
+    }
+  ],
+  "exclude": [
+    {
+      "name": "травма на работе без дороги",
+      "scope": "any",
+      "patterns": [
+        "\\bworkers'? comp(ensation)?\\b"
+      ],
+      "unless": [
+        "\\b(car|auto|motorcycle|truck|traffic|vehicle) (accident|crash|wreck|collision)\\b",
+        "\\brear[- ]?ended\\b",
+        "\\b(hit|struck|run over) by (a |an )?(\\w+ )?(car|truck|vehicle|driver)\\b"
+      ]
+    },
+    {
+      "name": "авиа, поезд, лодка",
+      "scope": "title",
+      "patterns": [
+        "\\b(plane|airplane|aircraft|flight|train|boat|jet ?ski) (crash|accident|collision)\\b"
+      ]
+    },
+    {
+      "name": "художественный текст, игра, гипотетика",
+      "scope": "any",
+      "patterns": [
+        "\\bhypothetical(ly)?\\b",
+        "\\b(my|the|this) (novel|screenplay|short story|video game|d&d|campaign setting)\\b",
+        "\\bwriting a (book|story|novel|script)\\b"
+      ]
+    },
+    {
+      "name": "автор - ответчик или обвиняемый",
+      "scope": "any",
+      "patterns": [
+        "\\bI('m| am| was|'ve been| have been)? ?(being )?sued\\b",
+        "\\bsued (me )?after\\b",
+        "\\bbeing sued (by|for)\\b",
+        "\\bI (was |am )?(found |deemed |considered |ruled )?(100% |fully |completely )?at[- ]fault\\b",
+        "\\bI rear[- ]?ended\\b",
+        "\\b(the (person|guy|driver|man|woman|car)) I (hit|rear[- ]?ended)\\b",
+        "\\bvehic(le|ular) (homicide|manslaughter|assault)\\b",
+        "\\b(charged with|criminal case)\\b(?=.*\\b(accident|crash)\\b)",
+        "\\bI (just )?(struck|hit|ran into|ran over|backed into|bumped into) (a|an|the|another)( parked)? (person|pedestrian|cyclist|bicyclist|biker|rider|motorcyclist|man|woman|guy|kid|child|car|vehicle)\\b",
+        "\\b(crashed and )?hit a pedestrian\\b",
+        "\\b(other (party|driver|person)|they)('s| is| are)? (is |are )?(now )?(claiming|suing)\\b",
+        "\\bclaiming( bodily)? injur(y|ies)\\b",
+        "\\b(took|taking) the other (party|driver) to\\b",
+        "\\bmy (first )?at[- ]fault accident\\b",
+        "\\b(determined|found|says?|decided)( that)? (I|he|she) (was|is|am) (100% )?at[- ]fault\\b",
+        "\\b(they are|they're|is) blaming me\\b"
+      ],
+      "unless": [
+        "\\bI (was )?(hit|struck|rear[- ]?ended|t[- ]?boned) (by|while)\\b",
+        "\\b(hit|rear[- ]?ended|t[- ]?boned) me\\b"
+      ]
+    },
+    {
+      "name": "укус, драка, нападение без наезда",
+      "scope": "title",
+      "patterns": [
+        "\\b(dog (bit|bite|attack)\\w*|bit me|assault(ed)?|pulled a (gun|knife)|punched|fight)\\b"
+      ],
+      "unless": [
+        "\\b(hit|struck|ran) (me |him |her )?(over )?(with|by) (a |his |her |their )?(car|truck|vehicle)\\b"
+      ]
+    },
+    {
+      "name": "новость, а не свой случай",
+      "scope": "any",
+      "patterns": [
+        "\\baccording to (reporting|police reports|authorities|local (media|news))\\b"
+      ]
+    }
+  ],
+  "tags": {
+    "California": {
+      "patterns": [
+        "\\b(california|californian|calif\\.|socal|norcal)\\b",
+        "\\b(los angeles|san diego|san francisco|san jose|sacramento|oakland|fresno|long beach|bakersfield|anaheim|santa ana|san bernardino|santa clara|santa monica|santa barbara|santa cruz|ventura county|silicon valley|inland empire|san fernando|bay area)\\b"
+      ],
+      "weak_patterns": [
+        "(?-i:(?<![\\w.])CA(?![\\w$]))"
+      ],
+      "weak_unless": [
+        "\\b(canada|canadian|ontario|toronto|british columbia|vancouver|alberta|calgary|edmonton|quebec|montreal|manitoba|winnipeg|saskatchewan|nova scotia|halifax|new brunswick|ottawa|province|CAD|ICBC|WSIB)\\b",
+        "(?-i:\\bBC\\b)"
+      ],
+      "subreddits": [
+        "California",
+        "AskLosAngeles",
+        "LosAngeles",
+        "bayarea",
+        "sandiego",
+        "CalRiders",
+        "orangecounty",
+        "Sacramento",
+        "sanfrancisco"
+      ]
+    },
+    "motorcycle": {
+      "patterns": [
+        "\\b(motorcycle|motorcyclist|motor ?bike|sport ?bike|dirt ?bike)s?\\b",
+        "\\b(i was|while) (riding|on) my (bike|ducati|harley|yamaha|kawasaki|honda cbr|ninja)\\b(?=.*\\b(lane split|helmet|throttle|motorcycle)\\w*)"
+      ],
+      "subreddits": []
+    },
+    "pedestrian": {
+      "patterns": [
+        "\\b(pedestrian|cross ?walk)\\b",
+        "\\b(hit|struck|run over|ran over) (me )?(by a [\\w ]{0,20}?)?while (i was )?(walking|crossing|jogging|running)\\b",
+        "\\bwhile (walking|crossing the (street|road))\\b"
+      ]
+    },
+    "bicycle": {
+      "patterns": [
+        "\\b(bicycle|bicyclist|cyclist|e-?bike|bike lane)s?\\b",
+        "\\b(riding|rode) (my )?(a )?(bicycle|pedal bike)\\b",
+        "\\bwhile (biking|cycling)\\b"
+      ]
+    },
+    "truck": {
+      "patterns": [
+        "\\b(semi[- ]?truck|semi[- ]trailer|18[- ]?wheeler|eighteen[- ]wheeler|tractor[- ]trailer|big rig|commercial truck|delivery truck|box truck|garbage truck|dump truck|trucking company)s?\\b",
+        "\\b(hit|rear[- ]ended|struck) by (a )?semi\\b"
+      ]
+    },
+    "rideshare": {
+      "patterns": [
+        "\\b(rideshare|ride[- ]share)\\b",
+        "\\b(uber|lyft)\\b(?![- ]?eats)",
+        "\\b(taxi|waymo)\\b"
+      ]
+    }
+  },
+  "mock_posts": [
+    {
+      "title": "Rear-ended at a red light in Los Angeles, now I have whiplash",
+      "text": "The other driver's insurance offered $500. Should I accept?",
+      "expect": true,
+      "tags": [
+        "California"
+      ]
+    },
+    {
+      "title": "Hit by a car while crossing the street, broke my leg",
+      "text": "Driver fled the scene.",
+      "expect": true,
+      "tags": [
+        "pedestrian"
+      ]
+    },
+    {
+      "title": "Motorcycle accident, I was taken to the hospital",
+      "text": "A truck turned left into my lane. I'm in Ontario, CA near Toronto.",
+      "expect": true,
+      "tags": [
+        "motorcycle"
+      ]
+    },
+    {
+      "title": "My Uber was in a car accident and I needed surgery",
+      "text": "I'm in San Diego, who pays?",
+      "expect": true,
+      "tags": [
+        "California",
+        "rideshare"
+      ]
+    },
+    {
+      "title": "Car accident, no one was injured",
+      "text": "Only my bumper is damaged. Will my rates go up?",
+      "expect": false
+    },
+    {
+      "title": "Question about bodily injury liability limits",
+      "text": "Is 25/50 enough for my car policy?",
+      "expect": false
+    },
+    {
+      "title": "Someone rear ended me, I wasn't hurt but the car is totaled",
+      "text": "They offer less than I owe.",
+      "expect": false
+    },
+    {
+      "title": "Hurt my back lifting boxes at work",
+      "text": "Employer refuses workers comp.",
+      "expect": false
+    },
+    {
+      "title": "My landlord will not return the deposit",
+      "text": "It has been 60 days.",
+      "expect": false
+    },
+    {
+      "title": "I rear ended someone and now I'm being sued",
+      "text": "The other driver claims neck pain and back pain.",
+      "expect": false
+    },
+    {
+      "title": "Dropped my bike in the yard",
+      "text": "Good boots matter, I could have been injured.",
+      "expect": false
+    },
+    {
+      "title": "Parking lot fender bender",
+      "text": "Police said they only report if someone was injured. We are both fine.",
+      "expect": false
+    },
+    {
+      "title": "Backed into a car at the hospital",
+      "text": "It was a small fender bender, do I report it?",
+      "expect": false
+    },
+    {
+      "title": "Car accident in VA",
+      "text": "As far as I know, no one suffered serious injuries. I was cited.",
+      "expect": false
+    },
+    {
+      "title": "Accident at home, broke my ankle",
+      "text": "I had an accident at home and had surgery. My car is fine.",
+      "expect": false
+    },
+    {
+      "title": "My wife caused a low speed accident",
+      "text": "Progressive determined she was 100% at fault. The other driver is now claiming injuries.",
+      "expect": false
+    },
+    {
+      "title": "Man fell from his wheelchair",
+      "text": "He hit his head on the sidewalk next to a bus stop, was hurt, I helped.",
+      "expect": false
+    }
+  ]
+}

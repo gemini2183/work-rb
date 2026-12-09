@@ -1,0 +1,237 @@
+=== План (аккаунт 8826134558): было - кампании нет -> станет ===
+кампания: general_demand_gen / feed | Demand Gen | ПАУЗА | бюджет в день 50 (валюта аккаунта)
+стратегия: TARGET_CPA 100
+Merchant Center: 5690794627 | feed_label: не задан (все фиды)
+группа: feed_g1 (ENABLED) | опт.таргетинг выкл
+каналы вкл: ['youtube_in_feed', 'youtube_shorts', 'discover']; выкл: ['youtube_in_stream', 'gmail', 'display']; Maps через API не задаётся - проверить в интерфейсе
+аудитория: включить {'user_lists': [9509955865]}; исключить {'user_lists': [9475706784]}
+гео: [2616] (PRESENCE); исключить []; языки [1030, 1000]
+расписание: MONDAY 9:00-17:00; TUESDAY 9:00-17:00; WEDNESDAY 9:00-17:00; THURSDAY 9:00-17:00; FRIDAY 9:00-17:00
+объявление headline: «Szklarnie – płacisz przy odbiorze» (33/40)
+объявление description: «Darmowa dostawa w 3–7 dni. Bez przedpłat. 4 prezenty przy zamówieniu szklarni.» (78/90)
+объявление business_name: «Ekspert Agro» (12/25)
+объявление path1: «szklarnie» (9/15)
+логотип: ассет 315822292116 | URL: https://ekspertagro.pl/ | кнопка: SHOP_NOW
+шаблон отслеживания: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_feed&utm_content=prod_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}
+цели (шаг 2, после создания): вкл ['SUBMIT_LEAD_FORM:WEBSITE', 'PHONE_CALL_LEAD:WEBSITE', 'PHONE_CALL_LEAD:CALL_FROM_ADS']; выкл ['PURCHASE:WEBSITE', 'ADD_TO_CART:WEBSITE', 'CONTACT:WEBSITE']
+
+Было: кампании «general_demand_gen / feed» нет (проверено по аккаунту)
+
+отбор по правилу: статусы ['ELIGIBLE'], любое из условий:
+  условие 1: {'product_type_level1': 'szklarnie'} -> товаров 66
+  условие 2: {'product_type_level1': '', 'title_starts_with': 'Szklarni'} -> товаров 53
+  против прошлой выгрузки: добавилось 0 [], ушло 0 []
+  список товаров фильтра: D:\GitHub\work-rb\Клиенты\EkspertAgro\Работы\2026-12-07_DG_товарный_фид\файлы\товары_фильтра.csv
+
+фильтр: product_item_id, значений 119; всё остальное исключено
+товары (shopping_product, merchant кампании): всего строк 164, допущенных 120
+  под фильтром: 119 строк, из них допущенных 119; типы: {'szklarnie': 66, '(без типа)': 53}
+  вне фильтра: 45 строк, из них допущенных 1; типы допущенных вне: {'(без типа)': 1}
+  типы всех вне фильтра: {'(без типа)': 28, 'fundamenty': 8, 'akcesoria': 9}
+  примеры допущенных ВНЕ фильтра (первые 5): Fundament ze stali ocynkowanej pod szklarnię 2,1×6 m
+  первое слово названия у допущенных вне фильтра: {'Fundament': 1}
+логотип 315822292116: 500x500
+существующих ассетов кнопки SHOP_NOW: 0 - будет создан новый
+
+атомарный запрос: 136 операций {'campaign_budget': 1, 'campaign': 1, 'campaign_criterion': 8, 'ad_group': 1, 'ad_group_criterion': 122, 'audience': 1, 'asset': 1, 'ad_group_ad': 1}
+  campaign_budget_result customers/8826134558/campaignBudgets/16161367903
+  campaign_result customers/8826134558/campaigns/24604858955
+  campaign_criterion_result customers/8826134558/campaignCriteria/24604858955~2616
+  campaign_criterion_result customers/8826134558/campaignCriteria/24604858955~1030
+  campaign_criterion_result customers/8826134558/campaignCriteria/24604858955~1000
+  campaign_criterion_result customers/8826134558/campaignCriteria/24604858955~303668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24604858955~313668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24604858955~323668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24604858955~333668
+  campaign_criterion_result customers/8826134558/campaignCriteria/24604858955~343668
+  ad_group_result customers/8826134558/adGroups/208393227531
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~293946777986
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254557
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306214437
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249997
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306299677
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750947
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306248997
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254517
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306298677
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306214477
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960101941
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608751427
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960103661
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249197
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306208437
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155197
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555045954
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249957
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306253837
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306156077
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750707
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155357
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306248797
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046194
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249277
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306248957
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046154
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306250157
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555045994
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155437
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249757
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046394
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306156557
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555045914
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306248517
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046434
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155917
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155117
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306156637
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254717
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249237
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249437
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750627
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306214677
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306299117
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750227
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254277
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155877
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750867
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608815467
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046474
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155837
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249677
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155637
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750387
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306161197
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306248757
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254317
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608751347
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306156397
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306156157
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750667
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960103821
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306214717
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306299917
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306299637
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306154957
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608751147
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960103861
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960103901
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960104061
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306253997
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960104101
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046234
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306248717
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750427
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249517
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306298477
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608910707
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155597
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608910747
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254077
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155157
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046714
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608749747
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306299437
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608749947
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960104141
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306298637
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608749907
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306214637
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306297517
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750187
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254237
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608751107
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750467
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608749987
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608751387
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249037
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306202917
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254477
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960104301
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960105261
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249717
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960105301
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306156117
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2517960105341
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306154917
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608815427
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306299157
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046634
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608815507
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608751187
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306155677
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306254757
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2489555046674
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306255277
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2500608750907
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306249917
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2567306299597
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~294682000766
+  audience_result customers/8826134558/audiences/367713577
+  ad_group_criterion_result customers/8826134558/adGroupCriteria/208393227531~2515118756865
+  asset_result customers/8826134558/assets/446561591639
+  ad_group_ad_result customers/8826134558/adGroupAds/208393227531~833889086874
+Создано на ПАУЗЕ: кампания 24604858955
+
+=== Шаг 2: цели кампании ===
+Уровень целей до: CUSTOMER
+  до: PURCHASE:WEBSITE biddable=True
+  до: ADD_TO_CART:WEBSITE biddable=True
+  до: PHONE_CALL_LEAD:WEBSITE biddable=True
+  до: PHONE_CALL_LEAD:CALL_FROM_ADS biddable=True
+  до: SUBMIT_LEAD_FORM:WEBSITE biddable=True
+  до: CONTACT:WEBSITE biddable=True
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\gads_campaign_goals_before_24604858955_20261207_1202.csv
+Шаг 1: уровень целей → CAMPAIGN (записано)
+  изменить PURCHASE:WEBSITE: True → False
+  изменить ADD_TO_CART:WEBSITE: True → False
+  изменить CONTACT:WEBSITE: True → False
+Шаг 2: изменений целей: 3 (записано)
+Прочитано обратно. Уровень целей: CAMPAIGN
+  после: PURCHASE:WEBSITE biddable=False
+  после: ADD_TO_CART:WEBSITE biddable=False
+  после: PHONE_CALL_LEAD:WEBSITE biddable=True
+  после: PHONE_CALL_LEAD:CALL_FROM_ADS biddable=True
+  после: SUBMIT_LEAD_FORM:WEBSITE biddable=True
+  после: CONTACT:WEBSITE biddable=False
+
+=== Чтение из аккаунта: кампания 24604858955 ===
+кампания: general_demand_gen / feed | PAUSED | primary PAUSED | DEMAND_GEN
+бюджет в день: 50 (общий: False)
+стратегия: TARGET_CPA | tCPA 100
+Merchant Center: 5690794627 | feed_label: не задан
+гео-режим: PRESENCE / исключения PRESENCE
+шаблон отслеживания: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=general_demand_gen_feed&utm_content=prod_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}
+суффикс URL: -
+гео: ['2616'] | языки: ['1000', '1030']
+расписание: ['MON 9:00-17:00', 'TUE 9:00-17:00', 'WED 9:00-17:00', 'THU 9:00-17:00', 'FRI 9:00-17:00'] | прочие критерии кампании: {'DEVICE': 4}
+группа 208393227531 | feed_g1 | ENABLED | опт.таргетинг False
+  каналы вкл: ['youtube_in_feed', 'youtube_shorts', 'discover']; выкл: ['youtube_in_stream', 'gmail', 'display']; Maps через API не читается
+правило отбора из конфига сейчас даёт товаров: 119
+дерево товаров группы 208393227531: узлов 121
+  включённых значений 119 (первые 5: ['108374611122', '114516080024', '120227161902', '121396387852', '133884544782'])
+  SUBDIVISION корень
+  UNIT        product_item_id = (всё остальное) | ИСКЛЮЧЕНО
+  сверка с конфигом: СОВПАДАЕТ
+объявление 833889086874 (группа 208393227531) | feed ad products | DEMAND_GEN_PRODUCT_AD | ENABLED | UNKNOWN / REVIEW_IN_PROGRESS
+  URL ['https://ekspertagro.pl/'] | шаблон на объявлении: -
+  заголовок «Szklarnie – płacisz przy odbiorze» | описание «Darmowa dostawa w 3–7 dni. Bez przedpłat. 4 prezenty przy zamówieniu szklarni.» | бизнес «Ekspert Agro» | путь szklarnie/
+  логотип 315822292116
+  кнопка: ассет 446561591639 «general_demand_gen / feed_cta_20261207_120233» SHOP_NOW
+объявлений: 1
+Audience 367713577 (группа 208393227531) | general_demand_gen / feed audience 20261207_120233 | включено ['9509955865'] | исключено ['9475706784']
+цели: уровень CAMPAIGN
+  PURCHASE:WEBSITE biddable=False
+  ADD_TO_CART:WEBSITE biddable=False
+  PHONE_CALL_LEAD:WEBSITE biddable=True
+  PHONE_CALL_LEAD:CALL_FROM_ADS biddable=True
+  SUBMIT_LEAD_FORM:WEBSITE biddable=True
+  CONTACT:WEBSITE biddable=False
+  сверка с конфигом: СОВПАДАЕТ
+
+счёт товаров по дереву группы 208393227531:
+товары (shopping_product, merchant кампании): всего строк 164, допущенных 120
+  под фильтром: 119 строк, из них допущенных 119; типы: {'szklarnie': 66, '(без типа)': 53}
+  вне фильтра: 45 строк, из них допущенных 1; типы допущенных вне: {'(без типа)': 1}
+  типы всех вне фильтра: {'(без типа)': 28, 'fundamenty': 8, 'akcesoria': 9}
+  примеры допущенных ВНЕ фильтра (первые 5): Fundament ze stali ocynkowanej pod szklarnię 2,1×6 m
+  первое слово названия у допущенных вне фильтра: {'Fundament': 1}

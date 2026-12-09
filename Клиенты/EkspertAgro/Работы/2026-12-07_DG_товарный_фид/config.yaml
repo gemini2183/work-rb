@@ -1,0 +1,63 @@
+# Скрипты/gads_dg_product_builder.py: EkspertAgro, Demand Gen «только товары» (30_план.md, 07.12.2026).
+# Запуск из папки Скрипты: python gads_dg_product_builder.py --config "<этот файл>" [--execute | --read-back <id>]
+# Общий лимит 500 zł из плана здесь НЕ задаётся (это конфиг сторожа guard_config.yaml, отдельным «да»).
+
+customer_id: "8826134558"
+client_folder: EkspertAgro
+campaign_name: "shop_demand_gen / lal25"
+budget_per_day: 50                      # PLN
+bidding: {strategy: TARGET_CPA, target_cpa: 100}
+
+merchant_id: 5690794627
+feed_label: null                        # план не задаёт; в фиде на 07.12 один feed label (PL)
+product_filter:                         # все теплицы (07.12): тип szklarnie ИЛИ без типа с названием «Szklarni…»
+  dimension: product_item_id            # item_id берутся из фида при каждом запуске, руками не вписываются
+  select:
+    statuses: [ELIGIBLE]
+    any_of:
+      - {product_type_level1: szklarnie}
+      - {product_type_level1: "", title_starts_with: Szklarni}
+  export_csv: файлы/товары_фильтра.csv
+
+ad_group:
+  name: feed_g1                         # допущение: в плане имени нет, по образцу lal5_a_g1
+  status: ENABLED                       # допущение: показы держит пауза кампании
+  optimized_targeting: false
+
+channels:                               # Maps через API не задаётся (П-051): проверить в интерфейсе
+  youtube_in_feed: true
+  youtube_shorts: true
+  discover: true
+  youtube_in_stream: false
+  gmail: false
+  display: false
+
+audience:
+  include:
+    user_lists: [9509955865]            # look-alike 2.5% (NARROW), PL - Паспорт
+  exclude:
+    user_lists: [9475706784]            # уже купившие (CRM) - Паспорт
+  description: "EA general_demand_gen / feed: look-alike 2.5% PL (9509955865), исключены купившие (9475706784)"
+
+geo_ids: [2616]                         # Польша
+geo_mode: PRESENCE
+languages: [1030, 1000]                 # pl, en
+schedule:
+  - {days: [MON, TUE, WED, THU, FRI], start: "9:00", end: "17:00"}
+
+ad:
+  name: feed ad products
+  headline: "Szklarnie – płacisz przy odbiorze"
+  description: "Darmowa dostawa w 3–7 dni. Bez przedpłat. 4 prezenty przy zamówieniu szklarni."
+  business_name: "Ekspert Agro"
+  logo_asset_id: 315822292116
+  final_url: https://ekspertagro.pl/
+  path1: szklarnie
+  call_to_action: SHOP_NOW
+
+tracking_url_template: "{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=shop_demand_gen_lal25&utm_content=prod_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}"
+
+goals:                                  # как у других DG EA (Паспорт, Работы/2026-11-27_DG_lal5/03_цели_запись.txt)
+  "on": [SUBMIT_LEAD_FORM:WEBSITE, PHONE_CALL_LEAD:WEBSITE, PHONE_CALL_LEAD:CALL_FROM_ADS]
+  "off": [PURCHASE:WEBSITE, ADD_TO_CART:WEBSITE, CONTACT:WEBSITE]
+snapshot_dir: Клиенты/EkspertAgro/Статистика

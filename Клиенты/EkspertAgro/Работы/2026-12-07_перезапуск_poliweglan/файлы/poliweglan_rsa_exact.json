@@ -1,0 +1,78 @@
+{
+ "customer_id": "8826134558",
+ "campaign": "general / search / poliweglan",
+ "rsa": {
+  "ad_groups": [
+   "szklarnie z poliwęglanu [exact]"
+  ],
+  "final_url": "https://ekspertagro.pl/",
+  "headlines": [
+   {
+    "text": "Szklarnia z poliwęglanu",
+    "pin": "HEADLINE_1"
+   },
+   {
+    "text": "Szklarnie z poliwęglanu",
+    "pin": "HEADLINE_1"
+   },
+   {
+    "text": "Szklarnie poliwęglanowe",
+    "pin": "HEADLINE_1"
+   },
+   {
+    "text": "Szklarnia od producenta TIG",
+    "pin": "HEADLINE_1"
+   },
+   {
+    "text": "Wcześniejszy wysiew wiosną"
+   },
+   {
+    "text": "Sprawdź towar, potem płać"
+   },
+   {
+    "text": "Płatność przy odbiorze"
+   },
+   {
+    "text": "Żywotność ponad 15 lat"
+   },
+   {
+    "text": "Pomożemy dobrać rozmiar"
+   },
+   {
+    "text": "Poliwęglan 4 lub 6 mm"
+   },
+   {
+    "text": "4 prezenty przy zamówieniu"
+   },
+   {
+    "text": "Prezenty o wartości od 250 zł"
+   },
+   {
+    "text": "Darmowa dostawa w 3–7 dni"
+   },
+   {
+    "text": "Rabat od 100 zł na 2 szklarnie"
+   },
+   {
+    "text": "Ocynkowany profil stalowy"
+   }
+  ],
+  "descriptions": [
+   {
+    "text": "Szklarnie z poliwęglanu od producenta TIG. Mocny, ocynkowany profil na lata.",
+    "pin": "DESCRIPTION_1"
+   },
+   {
+    "text": "Płacisz przy odbiorze, bez przedpłaty. Bezpłatna konsultacja – zadzwoń i zapytaj!"
+   },
+   {
+    "text": "Zamów szklarnię i odbierz 4 prezenty o wartości od 250 zł. Sprawdź ofertę!"
+   },
+   {
+    "text": "Darmowa dostawa w 3–7 dni. Rabat od 100 zł przy 2 szklarniach pod jeden adres."
+   }
+  ],
+  "path1": "szklarnie",
+  "path2": "poliwęglan"
+ }
+}

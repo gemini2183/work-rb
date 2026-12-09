@@ -1,0 +1,11 @@
+﻿campaign,action,category,conversions,all_conversions,view_through
+yt_warm,addToCart_gtm,ADD_TO_CART,0.0,3.0,0
+yt_warm,mocnaszklarnia.pl - GA4 (web) addToCart_session,ADD_TO_CART,0.0,4.9,0
+yt_warm,Клик по номеру,OUTBOUND_CLICK,0.0,1.0,0
+yt_cold,addToCart_gtm,ADD_TO_CART,0.0,52.0,0
+yt_cold,mocnaszklarnia.pl - GA4 (web) addToCart_session,ADD_TO_CART,0.0,33.05,0
+yt_cold,"Ringostat — уникальный звонок (офлайн, gclid)",PHONE_CALL_LEAD,0.0,39.0,0
+yt_cold,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,PHONE_CALL_LEAD,12.0,12.0,0
+yt_cold,form_submit_gtm,SUBMIT_LEAD_FORM,2.0,2.0,0
+yt_cold,mocnaszklarnia.pl - GA4 (web) form_submit,SUBMIT_LEAD_FORM,0.0,1.0,0
+yt_cold,Клик по номеру,OUTBOUND_CLICK,0.0,56.0,0

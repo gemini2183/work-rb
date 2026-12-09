@@ -1,0 +1,3 @@
+﻿campaign_id,campaign,income,cost,cost_share,impressions,clicks,ctr,ctr_lo95,ctr_hi95,cpc,cpm,video_views,view_rate,view_rate_lo95,view_rate_hi95,p25,p50,p75,p100,conversions,all_conversions,cost_per_conv_lo95,cost_per_conv_hi95,ctr_vs_rest,view_rate_vs_rest
+24427037270,yt_warm,INCOME_RANGE_UNDETERMINED,136.97,1.0,4241,94,0.022165,0.018147,0.027047,1.457082,32.295615,379,0.089366,0.081148,0.098327,0.278121,0.180826,0.12767,0.090176,0.0,8.9,37.129352,,мало показов,мало показов
+24468615055,yt_cold,INCOME_RANGE_UNDETERMINED,967.43,1.0,416240,6567,0.015777,0.015403,0.01616,0.147316,2.324202,30925,0.074296,0.073503,0.075097,0.15478,0.087,0.061763,0.035486,14.0,195.05,41.185244,126.39595,мало показов,мало показов

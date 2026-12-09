@@ -1,0 +1,650 @@
+﻿номер,ссылка,дата_utc,сабреддит,травма,тип_случая,вид_если_не_ДТП,группа_вопроса,California,мотоцикл,пешеход,велосипед,rideshare,грузовик,вне_США,подозрение_на_засев,есть_адвокат,похож_на_клиента,история,основная_запись_истории
+1,https://www.reddit.com/r/legaladvice/comments/1yeif27/,2026-12-06 19:27,legaladvice,да,ДТП с травмой,,Вопрос не виден (текст обрезан или пуст),,,да,,,,,,не сказано,да,1,да
+2,https://www.reddit.com/r/legaladvice/comments/1yeid0n/,2026-12-06 19:25,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,,не сказано,неясно,2,да
+3,https://www.reddit.com/r/CarAccidents/comments/1ye80en/,2026-12-06 11:30,CarAccidents,неясно,"ДТП, травма неясна",,Вопрос не виден (текст обрезан или пуст),,,,,,,,,не сказано,неясно,3,да
+4,https://www.reddit.com/r/legaladvice/comments/1ye2ckh/,2026-12-06 05:39,legaladvice,да,ДТП с травмой,,Работа и увольнение после травмы,,,,,,,,,не сказано,неясно,4,да
+5,https://www.reddit.com/r/Insurance/comments/1ye15kt/,2026-12-06 04:33,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",да,да,,,,,,,нет,да,5,да
+6,https://www.reddit.com/r/legaladvice/comments/1yd6bet/,2026-12-05 02:25,legaladvice,нет,ДТП без травмы (имущество),,"Спор о вине, доказательства",,,,,,,,,не сказано,нет,6,да
+7,https://www.reddit.com/r/CarAccidents/comments/1ycysew/,2026-12-04 20:39,CarAccidents,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,не сказано,да,7,да
+8,https://www.reddit.com/r/Insurance/comments/1ycx90s/,2026-12-04 19:37,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,да,8,да
+9,https://www.reddit.com/r/CarAccidents/comments/1ycx50u/,2026-12-04 19:32,CarAccidents,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,да,,не сказано,да,9,нет
+10,https://www.reddit.com/r/AskLegal/comments/1ycx2kg/,2026-12-04 19:30,AskLegal,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,да,,не сказано,да,9,да
+11,https://www.reddit.com/r/Insurance/comments/1ycwd30/,2026-12-04 19:01,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,11,да
+12,https://www.reddit.com/r/CarAccidents/comments/1ycqb0y/,2026-12-04 15:01,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,12,да
+13,https://www.reddit.com/r/legaladvice/comments/1yceckf/,2026-12-04 03:54,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,нет,да,13,да
+14,https://www.reddit.com/r/CarAccidents/comments/1yc6787/,2026-12-03 21:37,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,да,,,,,,не сказано,неясно,14,да
+15,https://www.reddit.com/r/legaladvice/comments/1yc630w/,2026-12-03 21:32,legaladvice,да,не по теме,,не по теме,да,,,,,,,,не сказано,нет,15,да
+16,https://www.reddit.com/r/legaladvice/comments/1yc5tw2/,2026-12-03 21:22,legaladvice,да,не по теме,,не по теме,да,,,,,,,,не сказано,нет,15,нет
+17,https://www.reddit.com/r/legaladvice/comments/1yc5jli/,2026-12-03 21:10,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,да,,да,,,,,,да,нет,17,да
+18,https://www.reddit.com/r/legaladvice/comments/1yc3gm3/,2026-12-03 19:46,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,18,да
+19,https://www.reddit.com/r/Insurance/comments/1yc24ux/,2026-12-03 18:53,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,19,да
+20,https://www.reddit.com/r/Insurance/comments/1ybzx2p/,2026-12-03 17:28,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,нет,да,20,да
+21,https://www.reddit.com/r/AskLegal/comments/1ybzfsd/,2026-12-03 17:10,AskLegal,неясно,"ДТП, травма неясна",,"Машина: ремонт, total loss, аренда",,,,,,,,,нет,неясно,21,да
+22,https://www.reddit.com/r/AskLawyers/comments/1ybv0na/,2026-12-03 14:10,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,да,,да,нет,да,22,да
+23,https://www.reddit.com/r/Insurance/comments/1ybtywk/,2026-12-03 13:22,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",да,,,,,,,,не сказано,да,23,да
+24,https://www.reddit.com/r/AskLawyers/comments/1ybpmic/,2026-12-03 09:16,AskLawyers,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,да,,,да,нет,да,24,да
+25,https://www.reddit.com/r/AskLegal/comments/1ybltx1/,2026-12-03 05:28,AskLegal,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,25,да
+26,https://www.reddit.com/r/AskLegal/comments/1ybkm19/,2026-12-03 04:25,AskLegal,неясно,не по теме,,не по теме,,,,,,,,,не сказано,нет,26,да
+27,https://www.reddit.com/r/Insurance/comments/1ybj7ou/,2026-12-03 03:15,Insurance,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,да,,,да,нет,27,да
+28,https://www.reddit.com/r/CarAccidents/comments/1ybhh0l/,2026-12-03 01:53,CarAccidents,да,ДТП с травмой,,Боль появилась позже,,,,,,,,,не сказано,да,28,да
+29,https://www.reddit.com/r/legaladvice/comments/1ybcwfw/,2026-12-02 22:34,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,нет,да,29,нет
+30,https://www.reddit.com/r/legaladvice/comments/1ybcso4/,2026-12-02 22:29,legaladvice,да,ДТП с травмой,,Работа и увольнение после травмы,,,,,,,,,не сказано,да,30,да
+31,https://www.reddit.com/r/Insurance/comments/1ybcdbz/,2026-12-02 22:13,Insurance,да,ДТП с травмой,,"Спор о вине, доказательства",,да,,,,,,,да,нет,31,да
+32,https://www.reddit.com/r/CarAccidents/comments/1yb9o19/,2026-12-02 20:27,CarAccidents,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,32,нет
+33,https://www.reddit.com/r/AskLegal/comments/1yb84qf/,2026-12-02 19:29,AskLegal,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,32,да
+34,https://www.reddit.com/r/Insurance/comments/1yawgfx/,2026-12-02 11:40,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,34,да
+35,https://www.reddit.com/r/Insurance/comments/1yarpu2/,2026-12-02 06:50,Insurance,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,35,да
+36,https://www.reddit.com/r/CarAccidents/comments/1yapbfw/,2026-12-02 04:39,CarAccidents,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,неясно,36,да
+37,https://www.reddit.com/r/legaladvice/comments/1yam0pi/,2026-12-02 01:59,legaladvice,да,"не ДТП, но травма",прочее,"Есть ли у меня дело, можно ли подать в суд",,,,да,,,,,нет,да,37,нет
+38,https://www.reddit.com/r/Insurance/comments/1yam02r/,2026-12-02 01:58,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,38,да
+39,https://www.reddit.com/r/legaladvice/comments/1yalzdg/,2026-12-02 01:57,legaladvice,да,"не ДТП, но травма",прочее,"Есть ли у меня дело, можно ли подать в суд",,,,да,,,,,нет,да,37,да
+40,https://www.reddit.com/r/CarAccidents/comments/1yaf85o/,2026-12-01 21:08,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,нет,да,40,да
+41,https://www.reddit.com/r/Insurance/comments/1ya9nkr/,2026-12-01 17:38,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,да,нет,41,да
+42,https://www.reddit.com/r/legaladvice/comments/1y9sxzt/,2026-12-01 03:46,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,да,,,,,,,да,нет,42,да
+43,https://www.reddit.com/r/Insurance/comments/1y9od5r/,2026-12-01 00:10,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,43,да
+44,https://www.reddit.com/r/Insurance/comments/1y9n6kr/,2026-11-30 23:20,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,44,да
+45,https://www.reddit.com/r/Insurance/comments/1y9kksa/,2026-11-30 21:33,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,нет,да,45,да
+46,https://www.reddit.com/r/Insurance/comments/1y9j3fo/,2026-11-30 20:35,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,46,да
+47,https://www.reddit.com/r/legaladvice/comments/1y9cttk/,2026-11-30 16:41,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,47,да
+48,https://www.reddit.com/r/Insurance/comments/1y9bp45/,2026-11-30 15:58,Insurance,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,не сказано,да,48,да
+49,https://www.reddit.com/r/legaladvice/comments/1y95am8/,2026-11-30 10:55,legaladvice,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,нет,неясно,49,да
+50,https://www.reddit.com/r/AskLawyers/comments/1y8xsnv/,2026-11-30 03:34,AskLawyers,да,ДТП с травмой,,Потерянный доход,,да,,,,,,,не сказано,неясно,50,да
+51,https://www.reddit.com/r/legaladvice/comments/1y8w0pw/,2026-11-30 02:06,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,да,,не сказано,нет,51,да
+52,https://www.reddit.com/r/CarAccidents/comments/1y8oozr/,2026-11-29 20:31,CarAccidents,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,да,нет,да,52,да
+53,https://www.reddit.com/r/CarAccidents/comments/1y8olaz/,2026-11-29 20:27,CarAccidents,да,ДТП с травмой,,Боль появилась позже,,,,,,,,,не сказано,да,53,да
+54,https://www.reddit.com/r/legaladvice/comments/1y8l1rr/,2026-11-29 18:02,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,54,да
+55,https://www.reddit.com/r/legaladvice/comments/1y888t4/,2026-11-29 06:56,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,да,,,,,,,не сказано,да,55,да
+56,https://www.reddit.com/r/AskLawyers/comments/1y87dc8/,2026-11-29 06:04,AskLawyers,да,"не ДТП, но травма",прочее,Как найти и выбрать адвоката,да,,,,,,,,нет,да,56,да
+57,https://www.reddit.com/r/legaladvice/comments/1y870x5/,2026-11-29 05:45,legaladvice,да,ДТП с травмой,,Работа и увольнение после травмы,,,,,,,,,не сказано,неясно,57,да
+58,https://www.reddit.com/r/legaladvice/comments/1y84idz/,2026-11-29 03:31,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,нет,нет,58,да
+59,https://www.reddit.com/r/legaladvice/comments/1y84i6d/,2026-11-29 03:31,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,59,да
+60,https://www.reddit.com/r/legaladvice/comments/1y7yeuz/,2026-11-28 22:29,legaladvice,нет,не по теме,,не по теме,да,,,,,,,,не сказано,нет,60,да
+61,https://www.reddit.com/r/AskLawyers/comments/1y7x447/,2026-11-28 21:30,AskLawyers,да,"не ДТП, но травма",slip and fall,Как найти и выбрать адвоката,,,,,,,,да,нет,да,61,да
+62,https://www.reddit.com/r/legaladvice/comments/1y7oxe2/,2026-11-28 15:39,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,62,да
+63,https://www.reddit.com/r/AskLegal/comments/1y77jlu/,2026-11-27 23:45,AskLegal,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,63,да
+64,https://www.reddit.com/r/legaladvice/comments/1y72ott/,2026-11-27 20:05,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,64,да
+65,https://www.reddit.com/r/legaladvice/comments/1y725kv/,2026-11-27 19:43,legaladvice,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,65,да
+66,https://www.reddit.com/r/Insurance/comments/1y70gsk/,2026-11-27 18:32,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,66,да
+67,https://www.reddit.com/r/CarAccidents/comments/1y6wb13/,2026-11-27 15:41,CarAccidents,нет,ДТП без травмы (имущество),,Страховки виновника нет или не хватает,,,,,,,,,не сказано,нет,67,да
+68,https://www.reddit.com/r/legaladvice/comments/1y6s872/,2026-11-27 12:36,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",да,,,,,да,,,нет,да,68,да
+69,https://www.reddit.com/r/AskLawyers/comments/1y6oveb/,2026-11-27 09:13,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,да,нет,да,69,да
+70,https://www.reddit.com/r/CarAccidents/comments/1y5vg3w/,2026-11-26 07:50,CarAccidents,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,70,да
+71,https://www.reddit.com/r/AskLawyers/comments/1y5jzab/,2026-11-25 21:57,AskLawyers,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,71,да
+72,https://www.reddit.com/r/Insurance/comments/1y5j6ju/,2026-11-25 21:22,Insurance,нет,ДТП без травмы (имущество),,"Спор о вине, доказательства",,,,,,,,,не сказано,нет,72,да
+73,https://www.reddit.com/r/AskLawyers/comments/1y5h9s5/,2026-11-25 20:03,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,да,не сказано,да,73,да
+74,https://www.reddit.com/r/legaladvice/comments/1y5cjw9/,2026-11-25 17:00,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,да,,,,,,,да,нет,74,да
+75,https://www.reddit.com/r/legaladvice/comments/1y59nz8/,2026-11-25 15:08,legaladvice,да,не по теме,,не по теме,,да,,,,,,,не сказано,нет,75,да
+76,https://www.reddit.com/r/CarAccidents/comments/1y58n8h/,2026-11-25 14:25,CarAccidents,да,не по теме,,не по теме,,да,,,,,да,,не сказано,нет,76,да
+77,https://www.reddit.com/r/AskLawyers/comments/1y571ud/,2026-11-25 13:14,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,да,,,нет,да,77,да
+78,https://www.reddit.com/r/AskLawyers/comments/1y4zlgx/,2026-11-25 05:47,AskLawyers,да,ДТП с травмой,,Срок подачи: не поздно ли,,,,,,,,да,нет,да,78,да
+79,https://www.reddit.com/r/legaladvice/comments/1y4z7oy/,2026-11-25 05:25,legaladvice,нет,не по теме,,не по теме,да,,,,,,,,не сказано,нет,79,да
+80,https://www.reddit.com/r/Ask_Lawyers/comments/1y4sxqh/,2026-11-25 00:02,Ask_Lawyers,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,80,да
+81,https://www.reddit.com/r/Insurance/comments/1y4stpa/,2026-11-24 23:59,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,81,да
+82,https://www.reddit.com/r/legaladvice/comments/1y4rl7o/,2026-11-24 23:01,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,80,нет
+83,https://www.reddit.com/r/AskLegal/comments/1y4rlio/,2026-11-24 23:01,AskLegal,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,80,нет
+84,https://www.reddit.com/r/legaladvice/comments/1y4qt7k/,2026-11-24 22:27,legaladvice,нет,ДТП без травмы (имущество),,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,нет,84,да
+85,https://www.reddit.com/r/legaladvice/comments/1y4p89y/,2026-11-24 21:21,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,85,да
+86,https://www.reddit.com/r/legaladvice/comments/1y4kcnd/,2026-11-24 18:10,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,да,,,,,да,нет,86,да
+87,https://www.reddit.com/r/Insurance/comments/1y44roc/,2026-11-24 05:14,Insurance,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,87,да
+88,https://www.reddit.com/r/CarAccidents/comments/1y3riv8/,2026-11-23 19:24,CarAccidents,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,да,88,да
+89,https://www.reddit.com/r/Insurance/comments/1y3odbo/,2026-11-23 17:28,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,89,да
+90,https://www.reddit.com/r/legaladvice/comments/1y3n3x5/,2026-11-23 16:42,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,90,да
+91,https://www.reddit.com/r/CarAccidents/comments/1y3fbjk/,2026-11-23 10:52,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,нет,91,да
+92,https://www.reddit.com/r/Insurance/comments/1y3bkpj/,2026-11-23 06:53,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,92,да
+93,https://www.reddit.com/r/AskLawyers/comments/1y36dqm/,2026-11-23 02:09,AskLawyers,да,"не ДТП, но травма",slip and fall,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,93,да
+94,https://www.reddit.com/r/CarAccidents/comments/1y2wtt6/,2026-11-22 18:54,CarAccidents,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,94,да
+95,https://www.reddit.com/r/Insurance/comments/1y2wdty/,2026-11-22 18:36,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,95,да
+96,https://www.reddit.com/r/Insurance/comments/1y2wdie/,2026-11-22 18:35,Insurance,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,нет,96,да
+97,https://www.reddit.com/r/legaladvice/comments/1y2vdr6/,2026-11-22 17:54,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,97,да
+98,https://www.reddit.com/r/CarAccidents/comments/1y2n5vs/,2026-11-22 11:24,CarAccidents,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,,да,,,,не сказано,да,98,да
+99,https://www.reddit.com/r/CarAccidents/comments/1y2h3zy/,2026-11-22 05:08,CarAccidents,неясно,"ДТП, травма неясна",,Вопрос не виден (текст обрезан или пуст),,,,,,,,,не сказано,неясно,99,нет
+100,https://www.reddit.com/r/legaladvice/comments/1y2h3vt/,2026-11-22 05:07,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,99,да
+101,https://www.reddit.com/r/Insurance/comments/1y281jl/,2026-11-21 21:29,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,да,,,,,да,нет,101,да
+102,https://www.reddit.com/r/legaladvice/comments/1y24ej2/,2026-11-21 18:50,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,да,,,,,да,,не сказано,нет,102,да
+103,https://www.reddit.com/r/legaladvice/comments/1y22uhq/,2026-11-21 17:45,legaladvice,да,"не ДТП, но травма",прочее,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,103,да
+104,https://www.reddit.com/r/Ask_Lawyers/comments/1y1whd2/,2026-11-21 12:58,Ask_Lawyers,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,104,да
+105,https://www.reddit.com/r/legaladvice/comments/1y1pezg/,2026-11-21 05:45,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,105,да
+106,https://www.reddit.com/r/legaladvice/comments/1y1ecg4/,2026-11-20 20:44,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,106,да
+107,https://www.reddit.com/r/legaladvice/comments/1y1ec8t/,2026-11-20 20:44,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,107,да
+108,https://www.reddit.com/r/legaladvice/comments/1y1drbf/,2026-11-20 20:20,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,107,нет
+109,https://www.reddit.com/r/AskLegal/comments/1y1df6l/,2026-11-20 20:06,AskLegal,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,не сказано,да,109,нет
+110,https://www.reddit.com/r/legaladvice/comments/1y1anak/,2026-11-20 18:16,legaladvice,неясно,"ДТП, травма неясна",,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,неясно,110,да
+111,https://www.reddit.com/r/CarAccidents/comments/1y1ahh2/,2026-11-20 18:10,CarAccidents,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,111,да
+112,https://www.reddit.com/r/Insurance/comments/1y18wrk/,2026-11-20 17:09,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,112,да
+113,https://www.reddit.com/r/Insurance/comments/1y17n76/,2026-11-20 16:20,Insurance,неясно,"ДТП, травма неясна",,"Спор о вине, доказательства",,,,,,,,,не сказано,неясно,113,да
+114,https://www.reddit.com/r/legaladvice/comments/1y150tn/,2026-11-20 14:34,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,29,да
+115,https://www.reddit.com/r/Insurance/comments/1y0u2q6/,2026-11-20 04:20,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,115,да
+116,https://www.reddit.com/r/AskLegal/comments/1y0s2au/,2026-11-20 02:35,AskLegal,да,ДТП с травмой,,Нужен ли адвокат,,,да,,,,,,не сказано,да,116,нет
+117,https://www.reddit.com/r/legaladvice/comments/1y0rsmw/,2026-11-20 02:22,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,да,,,,,,нет,да,116,да
+118,https://www.reddit.com/r/legaladvice/comments/1y0no73/,2026-11-19 23:07,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,да,,,,,,,да,нет,118,да
+119,https://www.reddit.com/r/Insurance/comments/1y0le50/,2026-11-19 21:28,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,да,нет,119,да
+120,https://www.reddit.com/r/legaladvice/comments/1y0lalh/,2026-11-19 21:24,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,120,да
+121,https://www.reddit.com/r/legaladvice/comments/1y0kgar/,2026-11-19 20:49,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,да,,,да,нет,121,да
+122,https://www.reddit.com/r/AskLawyers/comments/1y0hn45/,2026-11-19 18:58,AskLawyers,нет,ДТП без травмы (имущество),,Потерянный доход,,,,,,,,,нет,нет,122,да
+123,https://www.reddit.com/r/legaladvice/comments/1y0gdfz/,2026-11-19 18:08,legaladvice,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,123,да
+124,https://www.reddit.com/r/CarAccidents/comments/1y078xe/,2026-11-19 11:37,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,нет,124,да
+125,https://www.reddit.com/r/legal/comments/1y032uj/,2026-11-19 07:04,legal,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,,,,не сказано,да,125,да
+126,https://www.reddit.com/r/AskLegal/comments/1y00dwy/,2026-11-19 04:27,AskLegal,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,да,,,нет,да,126,да
+127,https://www.reddit.com/r/legaladvice/comments/1xzznb1/,2026-11-19 03:48,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,да,,,,да,,,да,нет,127,да
+128,https://www.reddit.com/r/CarAccidents/comments/1xzy7y2/,2026-11-19 02:36,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,да,,,не сказано,нет,128,да
+129,https://www.reddit.com/r/CarAccidents/comments/1xzvs09/,2026-11-19 00:38,CarAccidents,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,,,,нет,да,129,да
+130,https://www.reddit.com/r/legaladvice/comments/1xznwnx/,2026-11-18 19:11,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,да,,,не сказано,да,130,да
+131,https://www.reddit.com/r/legaladvice/comments/1xznm4p/,2026-11-18 19:00,legaladvice,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,,,,не сказано,да,125,нет
+132,https://www.reddit.com/r/legaladvice/comments/1xzll0q/,2026-11-18 17:44,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,132,да
+133,https://www.reddit.com/r/Insurance/comments/1xzkbja/,2026-11-18 16:57,Insurance,да,ДТП с травмой,,Страховки виновника нет или не хватает,да,,,,,,,,не сказано,да,133,да
+134,https://www.reddit.com/r/legal/comments/1xzekh3/,2026-11-18 12:57,legal,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,да,,,да,нет,134,да
+135,https://www.reddit.com/r/legaladvice/comments/1xz5e87/,2026-11-18 03:55,legaladvice,неясно,"ДТП, травма неясна",,Обвиняют или подают в суд на меня,,,,,,,,,нет,нет,135,да
+136,https://www.reddit.com/r/AskLegal/comments/1xz5e8g/,2026-11-18 03:55,AskLegal,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,да,,,да,нет,да,136,да
+137,https://www.reddit.com/r/Ask_Lawyers/comments/1xz5by8/,2026-11-18 03:52,Ask_Lawyers,неясно,"ДТП, травма неясна",,"Штраф, полиция, уголовное",,,,,,,,,нет,нет,135,нет
+138,https://www.reddit.com/r/CarAccidents/comments/1xz4917/,2026-11-18 02:58,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,неясно,138,да
+139,https://www.reddit.com/r/AskLegal/comments/1xz3hsl/,2026-11-18 02:21,AskLegal,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,да,,,да,нет,134,нет
+140,https://www.reddit.com/r/legaladvice/comments/1xz3gkc/,2026-11-18 02:20,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,да,,,да,нет,134,нет
+141,https://www.reddit.com/r/Insurance/comments/1xyw72z/,2026-11-17 21:04,Insurance,да,ДТП с травмой,,Страховки виновника нет или не хватает,,да,,,,,,,да,нет,141,да
+142,https://www.reddit.com/r/Insurance/comments/1xyn969/,2026-11-17 15:25,Insurance,да,не по теме,,не по теме,,да,,,,,,,не сказано,нет,142,да
+143,https://www.reddit.com/r/legaladvice/comments/1xyfp9u/,2026-11-17 09:03,legaladvice,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,да,нет,143,да
+144,https://www.reddit.com/r/Insurance/comments/1xyfa0d/,2026-11-17 08:37,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,144,да
+145,https://www.reddit.com/r/legaladvice/comments/1xyc1ud/,2026-11-17 05:21,legaladvice,нет,ДТП без травмы (имущество),,Обвиняют или подают в суд на меня,да,,,,,,,,не сказано,нет,145,да
+146,https://www.reddit.com/r/Insurance/comments/1xy9gj1/,2026-11-17 03:06,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,нет,да,146,да
+147,https://www.reddit.com/r/legaladvice/comments/1xy5cae/,2026-11-16 23:54,legaladvice,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,да,109,да
+148,https://www.reddit.com/r/AskLawyers/comments/1xxrgzf/,2026-11-16 14:58,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,148,да
+149,https://www.reddit.com/r/legaladvice/comments/1xxpvdd/,2026-11-16 13:52,legaladvice,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,не сказано,да,149,да
+150,https://www.reddit.com/r/legaladvice/comments/1xxctmv/,2026-11-16 01:38,legaladvice,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,150,да
+151,https://www.reddit.com/r/CarAccidents/comments/1xxbkhp/,2026-11-16 00:37,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,151,да
+152,https://www.reddit.com/r/AskLawyers/comments/1xx2udi/,2026-11-15 18:28,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,да,,да,нет,да,152,да
+153,https://www.reddit.com/r/legaladvice/comments/1xwxc4o/,2026-11-15 14:49,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,да,,,,,,не сказано,нет,153,да
+154,https://www.reddit.com/r/Insurance/comments/1xww229/,2026-11-15 13:54,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,нет,да,154,да
+155,https://www.reddit.com/r/Insurance/comments/1xwoqzs/,2026-11-15 06:48,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,да,нет,155,да
+156,https://www.reddit.com/r/legaladvice/comments/1xwnprv/,2026-11-15 05:47,legaladvice,неясно,"ДТП, травма неясна",,Обвиняют или подают в суд на меня,да,,,,,,,,нет,нет,156,да
+157,https://www.reddit.com/r/CarAccidents/comments/1xwjffp/,2026-11-15 01:54,CarAccidents,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,157,да
+158,https://www.reddit.com/r/AskLegal/comments/1xwbdfe/,2026-11-14 19:43,AskLegal,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,да,,да,нет,да,158,да
+159,https://www.reddit.com/r/Insurance/comments/1xw7vcf/,2026-11-14 17:21,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,не сказано,да,159,да
+160,https://www.reddit.com/r/legaladvice/comments/1xw61in/,2026-11-14 16:07,legaladvice,да,ДТП с травмой,,Как найти и выбрать адвоката,да,,да,,,,,,нет,да,160,да
+161,https://www.reddit.com/r/legaladvice/comments/1xw4x5h/,2026-11-14 15:20,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,161,да
+162,https://www.reddit.com/r/legaladvice/comments/1xw3oo7/,2026-11-14 14:27,legaladvice,неясно,"ДТП, травма неясна",,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,162,да
+163,https://www.reddit.com/r/Insurance/comments/1xvyy62/,2026-11-14 10:11,Insurance,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,да,,,,да,нет,163,да
+164,https://www.reddit.com/r/AskLegal/comments/1xvyho0/,2026-11-14 09:42,AskLegal,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,да,,,нет,да,164,да
+165,https://www.reddit.com/r/legaladvice/comments/1xvx5tg/,2026-11-14 08:17,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,да,,,,нет,да,165,да
+166,https://www.reddit.com/r/legal/comments/1xvsdw9/,2026-11-14 03:44,legal,нет,ДТП без травмы (имущество),,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,166,да
+167,https://www.reddit.com/r/CarAccidents/comments/1xvrq74/,2026-11-14 03:09,CarAccidents,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,да,нет,167,да
+168,https://www.reddit.com/r/Insurance/comments/1xvq60y/,2026-11-14 01:50,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,неясно,168,да
+169,https://www.reddit.com/r/legaladvice/comments/1xvpqqq/,2026-11-14 01:28,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,да,,,,,нет,да,169,да
+170,https://www.reddit.com/r/AskLawyers/comments/1xvl2qs/,2026-11-13 21:59,AskLawyers,да,не по теме,,не по теме,,,,,,,,,не сказано,нет,170,да
+171,https://www.reddit.com/r/legaladvice/comments/1xvkx1u/,2026-11-13 21:53,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,171,да
+172,https://www.reddit.com/r/Insurance/comments/1xvi383/,2026-11-13 20:01,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,да,нет,172,да
+173,https://www.reddit.com/r/legaladvice/comments/1xvej54/,2026-11-13 17:47,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,да,173,да
+174,https://www.reddit.com/r/legaladvice/comments/1xv0r8v/,2026-11-13 06:39,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,,нет,да,174,да
+175,https://www.reddit.com/r/legaladvice/comments/1xuy7cu/,2026-11-13 04:17,legaladvice,да,не по теме,,не по теме,да,,,,,,,,не сказано,нет,175,да
+176,https://www.reddit.com/r/AskLegal/comments/1xuxrj8/,2026-11-13 03:54,AskLegal,да,не по теме,,не по теме,,,,,,,,,не сказано,нет,176,да
+177,https://www.reddit.com/r/legaladvice/comments/1xurasp/,2026-11-12 22:50,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,177,да
+178,https://www.reddit.com/r/Insurance/comments/1xum9g0/,2026-11-12 19:31,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,178,да
+179,https://www.reddit.com/r/AskLawyers/comments/1xuiop7/,2026-11-12 17:19,AskLawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,да,не сказано,да,179,да
+180,https://www.reddit.com/r/AskLawyers/comments/1xuin1k/,2026-11-12 17:18,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,да,,да,нет,да,180,да
+181,https://www.reddit.com/r/AskLawyers/comments/1xuigv4/,2026-11-12 17:12,AskLawyers,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,да,,да,нет,да,181,да
+182,https://www.reddit.com/r/AskLawyers/comments/1xuhhlh/,2026-11-12 16:36,AskLawyers,да,ДТП с травмой,,Нужен ли адвокат,,,,,,да,,да,нет,да,182,да
+183,https://www.reddit.com/r/Insurance/comments/1xu7u7n/,2026-11-12 08:52,Insurance,неясно,"ДТП, травма неясна",,"Спор о вине, доказательства",,,,,,,,,не сказано,неясно,183,да
+184,https://www.reddit.com/r/legaladvice/comments/1xu0cup/,2026-11-12 01:57,legaladvice,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,184,да
+185,https://www.reddit.com/r/legaladvice/comments/1xtys8s/,2026-11-12 00:43,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,да,,,,,,да,нет,185,да
+186,https://www.reddit.com/r/Insurance/comments/1xtnyxv/,2026-11-11 17:31,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,186,да
+187,https://www.reddit.com/r/legaladvice/comments/1xt6vcl/,2026-11-11 03:08,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,да,,да,,,,,,не сказано,нет,187,да
+188,https://www.reddit.com/r/legaladvice/comments/1xt656p/,2026-11-11 02:32,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,188,да
+189,https://www.reddit.com/r/legaladvice/comments/1xt4rls/,2026-11-11 01:26,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,да,,,да,,,,,не сказано,нет,189,да
+190,https://www.reddit.com/r/Insurance/comments/1xt3q9r/,2026-11-11 00:38,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,не сказано,да,190,да
+191,https://www.reddit.com/r/CarAccidents/comments/1xsu79c/,2026-11-10 18:13,CarAccidents,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,191,нет
+192,https://www.reddit.com/r/AskLegal/comments/1xsu59c/,2026-11-10 18:11,AskLegal,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,191,да
+193,https://www.reddit.com/r/legaladvice/comments/1xstt61/,2026-11-10 17:59,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,да,,,,,,,не сказано,нет,193,да
+194,https://www.reddit.com/r/legaladvice/comments/1xst3iu/,2026-11-10 17:32,legaladvice,нет,ДТП без травмы (имущество),,Нужен ли адвокат,,,,,,,,,нет,нет,194,да
+195,https://www.reddit.com/r/legal/comments/1xsm81q/,2026-11-10 12:57,legal,да,ДТП с травмой,,Работа и увольнение после травмы,,,,,,,,,да,нет,195,да
+196,https://www.reddit.com/r/AskLawyers/comments/1xslkcm/,2026-11-10 12:24,AskLawyers,да,ДТП с травмой,,Проблема со своим адвокатом,,да,,,,,,,да,нет,196,да
+197,https://www.reddit.com/r/legaladvice/comments/1xsd5hx/,2026-11-10 04:03,legaladvice,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,да,,,,да,нет,197,да
+198,https://www.reddit.com/r/AskLawyers/comments/1xsc16l/,2026-11-10 03:06,AskLawyers,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,198,да
+199,https://www.reddit.com/r/Insurance/comments/1xs4pgl/,2026-11-09 21:43,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,да,,,,,,,нет,да,199,да
+200,https://www.reddit.com/r/AskLegal/comments/1xs2hfj/,2026-11-09 20:17,AskLegal,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,да,не сказано,да,200,да
+201,https://www.reddit.com/r/AskLegal/comments/1xs290a/,2026-11-09 20:08,AskLegal,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,да,нет,да,201,нет
+202,https://www.reddit.com/r/AskLegal/comments/1xs0zt0/,2026-11-09 19:22,AskLegal,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,да,,да,нет,да,202,да
+203,https://www.reddit.com/r/CarAccidents/comments/1xs0ylm/,2026-11-09 19:21,CarAccidents,да,ДТП с травмой,,Как найти и выбрать адвоката,да,,,,да,,,,нет,да,203,нет
+204,https://www.reddit.com/r/legaladvice/comments/1xs0xth/,2026-11-09 19:20,legaladvice,да,ДТП с травмой,,Как найти и выбрать адвоката,да,,,,да,,,,нет,да,203,да
+205,https://www.reddit.com/r/AskLegal/comments/1xs0x2v/,2026-11-09 19:19,AskLegal,да,ДТП с травмой,,Нужен ли адвокат,,,,,,да,,да,нет,да,205,да
+206,https://www.reddit.com/r/legaladvice/comments/1xs0803/,2026-11-09 18:54,legaladvice,да,"не ДТП, но травма",медицина,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,206,да
+207,https://www.reddit.com/r/legal/comments/1xrzg2c/,2026-11-09 18:25,legal,неясно,"ДТП, травма неясна",,Обвиняют или подают в суд на меня,да,,,,,,,,не сказано,нет,207,да
+208,https://www.reddit.com/r/Insurance/comments/1xrs3av/,2026-11-09 13:48,Insurance,да,"не ДТП, но травма",прочее,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,нет,208,да
+209,https://www.reddit.com/r/legaladvice/comments/1xrkv2h/,2026-11-09 06:53,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,209,да
+210,https://www.reddit.com/r/legal/comments/1xqt9qw/,2026-11-08 08:04,legal,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,,,,да,нет,210,да
+211,https://www.reddit.com/r/legaladvice/comments/1xqla70/,2026-11-08 00:30,legaladvice,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,да,нет,211,нет
+212,https://www.reddit.com/r/AskLegal/comments/1xqlali/,2026-11-08 00:30,AskLegal,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,да,нет,211,да
+213,https://www.reddit.com/r/CarAccidents/comments/1xqkqze/,2026-11-08 00:03,CarAccidents,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,,,,не сказано,да,213,да
+214,https://www.reddit.com/r/legaladvice/comments/1xqjwaj/,2026-11-07 23:23,legaladvice,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,214,да
+215,https://www.reddit.com/r/Insurance/comments/1xq8msv/,2026-11-07 15:12,Insurance,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,215,да
+216,https://www.reddit.com/r/AskLegal/comments/1xq3pqu/,2026-11-07 10:57,AskLegal,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,да,нет,да,201,да
+217,https://www.reddit.com/r/legaladvice/comments/1xpvg84/,2026-11-07 02:42,legaladvice,да,не по теме,,не по теме,,,,,,,,,не сказано,нет,217,да
+218,https://www.reddit.com/r/legaladvice/comments/1xpqsxq/,2026-11-06 22:58,legaladvice,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,218,да
+219,https://www.reddit.com/r/Insurance/comments/1xpnb4f/,2026-11-06 20:30,Insurance,да,ДТП с травмой,,Как идёт дело и сколько ждать,да,,,,,,,,да,нет,219,да
+220,https://www.reddit.com/r/legaladvice/comments/1xpmls3/,2026-11-06 20:01,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,220,да
+221,https://www.reddit.com/r/Insurance/comments/1xpipke/,2026-11-06 17:28,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,221,да
+222,https://www.reddit.com/r/legaladvice/comments/1xpi095/,2026-11-06 17:02,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,222,да
+223,https://www.reddit.com/r/legaladvice/comments/1xph6nw/,2026-11-06 16:30,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,223,да
+224,https://www.reddit.com/r/CarAccidents/comments/1xp581p/,2026-11-06 05:49,CarAccidents,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,224,да
+225,https://www.reddit.com/r/legal/comments/1xp2hcq/,2026-11-06 03:19,legal,да,не по теме,,не по теме,,да,,,,,,,не сказано,нет,225,да
+226,https://www.reddit.com/r/legaladvice/comments/1xp2crv/,2026-11-06 03:13,legaladvice,нет,ДТП без травмы (имущество),,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,нет,226,да
+227,https://www.reddit.com/r/legaladvice/comments/1xp1l2t/,2026-11-06 02:34,legaladvice,неясно,"ДТП, травма неясна",,"Спор о вине, доказательства",,,,,,,,,не сказано,неясно,227,да
+228,https://www.reddit.com/r/legaladvice/comments/1xoz683/,2026-11-06 00:36,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,да,,,,,,,,нет,да,228,да
+229,https://www.reddit.com/r/legaladvice/comments/1xoyh0a/,2026-11-06 00:04,legaladvice,неясно,"ДТП, травма неясна",,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,229,да
+230,https://www.reddit.com/r/Insurance/comments/1xowplu/,2026-11-05 22:46,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,да,,,да,нет,230,да
+231,https://www.reddit.com/r/legaladvice/comments/1xoucr6/,2026-11-05 21:08,legaladvice,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,231,да
+232,https://www.reddit.com/r/Insurance/comments/1xotxue/,2026-11-05 20:51,Insurance,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,232,да
+233,https://www.reddit.com/r/legaladvice/comments/1xor92m/,2026-11-05 19:05,legaladvice,да,не по теме,,не по теме,,да,,,,,,,не сказано,нет,225,нет
+234,https://www.reddit.com/r/Insurance/comments/1xoqzz6/,2026-11-05 18:56,Insurance,нет,ДТП без травмы (имущество),,Страховки виновника нет или не хватает,,,,,,,,,не сказано,нет,234,да
+235,https://www.reddit.com/r/Ask_Lawyers/comments/1xoqyrd/,2026-11-05 18:54,Ask_Lawyers,нет,ДТП без травмы (имущество),,Страховки виновника нет или не хватает,,,,,,,,,не сказано,нет,234,нет
+236,https://www.reddit.com/r/legaladvice/comments/1xoqwhg/,2026-11-05 18:52,legaladvice,да,не по теме,,не по теме,,да,,,,,,,не сказано,нет,225,нет
+237,https://www.reddit.com/r/AskLegal/comments/1xon34a/,2026-11-05 16:28,AskLegal,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,да,,да,нет,да,237,да
+238,https://www.reddit.com/r/legaladvice/comments/1xomxr9/,2026-11-05 16:22,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,238,да
+239,https://www.reddit.com/r/Insurance/comments/1xoms6d/,2026-11-05 16:17,Insurance,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,239,да
+240,https://www.reddit.com/r/AskLawyers/comments/1xohlxm/,2026-11-05 12:38,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,да,,,,,,да,нет,да,240,да
+241,https://www.reddit.com/r/Insurance/comments/1xo7nud/,2026-11-05 02:51,Insurance,да,ДТП с травмой,,"Страховая тянет, молчит или отказала",,,,,,,,,не сказано,да,241,да
+242,https://www.reddit.com/r/Insurance/comments/1xo707r/,2026-11-05 02:19,Insurance,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,не сказано,да,242,да
+243,https://www.reddit.com/r/Insurance/comments/1xo6vu3/,2026-11-05 02:13,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,243,да
+244,https://www.reddit.com/r/legal/comments/1xo44lc/,2026-11-05 00:02,legal,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,да,нет,244,да
+245,https://www.reddit.com/r/AskLegal/comments/1xnzxgt/,2026-11-04 21:06,AskLegal,да,ДТП с травмой,,Нужен ли адвокат,,,,,да,,,да,нет,да,245,да
+246,https://www.reddit.com/r/legaladvice/comments/1xnz67d/,2026-11-04 20:37,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,да,,,,,,,да,нет,246,да
+247,https://www.reddit.com/r/AskLegal/comments/1xnytoz/,2026-11-04 20:23,AskLegal,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,нет,нет,247,да
+248,https://www.reddit.com/r/legal/comments/1xnxeqq/,2026-11-04 19:28,legal,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,248,да
+249,https://www.reddit.com/r/legaladvice/comments/1xnx5u1/,2026-11-04 19:18,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,да,,да,,не сказано,да,249,да
+250,https://www.reddit.com/r/AskLawyers/comments/1xnq27q/,2026-11-04 14:47,AskLawyers,да,ДТП с травмой,,Нужен ли адвокат,,,,да,,,,да,нет,да,250,да
+251,https://www.reddit.com/r/Insurance/comments/1xnplgr/,2026-11-04 14:27,Insurance,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,да,251,да
+252,https://www.reddit.com/r/Insurance/comments/1xnpfkn/,2026-11-04 14:21,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,252,да
+253,https://www.reddit.com/r/AskLawyers/comments/1xnjwx2/,2026-11-04 09:29,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,да,нет,да,253,да
+254,https://www.reddit.com/r/AskLawyers/comments/1xnju1y/,2026-11-04 09:23,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,да,,,,,,да,нет,да,254,да
+255,https://www.reddit.com/r/Insurance/comments/1xnclig/,2026-11-04 02:30,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,255,да
+256,https://www.reddit.com/r/legaladvice/comments/1xnby0g/,2026-11-04 01:59,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,да,,,,,,не сказано,неясно,256,да
+257,https://www.reddit.com/r/CarAccidents/comments/1xn8blm/,2026-11-03 23:12,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,да,,,да,нет,257,да
+258,https://www.reddit.com/r/CarAccidents/comments/1xn76uk/,2026-11-03 22:25,CarAccidents,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,258,да
+259,https://www.reddit.com/r/Insurance/comments/1xn5r22/,2026-11-03 21:28,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,нет,да,259,нет
+260,https://www.reddit.com/r/legaladvice/comments/1xn5oo1/,2026-11-03 21:25,legaladvice,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,нет,да,259,да
+261,https://www.reddit.com/r/legaladvice/comments/1xn59cj/,2026-11-03 21:08,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,261,да
+262,https://www.reddit.com/r/Ask_Lawyers/comments/1xn4zbc/,2026-11-03 20:58,Ask_Lawyers,да,не по теме,,не по теме,,,,,,,да,,не сказано,нет,262,да
+263,https://www.reddit.com/r/Insurance/comments/1xn4tcp/,2026-11-03 20:52,Insurance,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,неясно,263,да
+264,https://www.reddit.com/r/CarAccidents/comments/1xn37lp/,2026-11-03 19:51,CarAccidents,нет,ДТП без травмы (имущество),,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,да,,не сказано,нет,264,да
+265,https://www.reddit.com/r/legaladvice/comments/1xn2sxv/,2026-11-03 19:37,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,265,да
+266,https://www.reddit.com/r/Insurance/comments/1xms6c4/,2026-11-03 12:53,Insurance,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,266,да
+267,https://www.reddit.com/r/legaladvice/comments/1xmh8zo/,2026-11-03 02:39,legaladvice,да,ДТП с травмой,,Работа и увольнение после травмы,,,,,,,,,не сказано,неясно,267,да
+268,https://www.reddit.com/r/legaladvice/comments/1xmcbch/,2026-11-02 22:57,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,да,268,да
+269,https://www.reddit.com/r/CarAccidents/comments/1xmc7wn/,2026-11-02 22:52,CarAccidents,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,да,268,нет
+270,https://www.reddit.com/r/Ask_Lawyers/comments/1xmapu4/,2026-11-02 21:52,Ask_Lawyers,да,"не ДТП, но травма",прочее,"Штраф, полиция, уголовное",,,,,,,,,нет,нет,270,да
+271,https://www.reddit.com/r/Insurance/comments/1xm7ui3/,2026-11-02 20:03,Insurance,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,271,да
+272,https://www.reddit.com/r/CarAccidents/comments/1xm3dun/,2026-11-02 17:23,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,272,да
+273,https://www.reddit.com/r/Insurance/comments/1xlv61d/,2026-11-02 11:53,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,нет,да,273,да
+274,https://www.reddit.com/r/AskLawyers/comments/1xlqxm9/,2026-11-02 07:32,AskLawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",да,,,,,,,,да,нет,274,да
+275,https://www.reddit.com/r/legaladvice/comments/1xll4oq/,2026-11-02 02:10,legaladvice,да,ДТП с травмой,,Как найти и выбрать адвоката,,,да,,да,,,,нет,да,275,да
+276,https://www.reddit.com/r/legal/comments/1xlj1r0/,2026-11-02 00:28,legal,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,276,да
+277,https://www.reddit.com/r/legaladvice/comments/1xld3pw/,2026-11-01 20:11,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,277,да
+278,https://www.reddit.com/r/AskLegal/comments/1xlcnr5/,2026-11-01 19:54,AskLegal,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,278,да
+279,https://www.reddit.com/r/Insurance/comments/1xlc1hk/,2026-11-01 19:29,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,да,,,нет,да,279,да
+280,https://www.reddit.com/r/legaladvice/comments/1xl1ant/,2026-11-01 12:00,legaladvice,нет,ДТП без травмы (имущество),,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,нет,280,да
+281,https://www.reddit.com/r/legaladvice/comments/1xkuxx1/,2026-11-01 05:22,legaladvice,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,да,нет,281,да
+282,https://www.reddit.com/r/legaladvice/comments/1xkfu8q/,2026-10-31 17:17,legaladvice,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,да,,,,,,нет,да,282,да
+283,https://www.reddit.com/r/CarAccidents/comments/1xkfnzq/,2026-10-31 17:11,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,да,,,,,,нет,да,282,нет
+284,https://www.reddit.com/r/Insurance/comments/1xk8k4j/,2026-10-31 12:08,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,да,,,,,,нет,да,282,нет
+285,https://www.reddit.com/r/legaladvice/comments/1xk5uvn/,2026-10-31 09:33,legaladvice,неясно,не по теме,,не по теме,,,,,,,,,не сказано,нет,285,да
+286,https://www.reddit.com/r/AskLawyers/comments/1xk2l0a/,2026-10-31 06:06,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,да,,,,,,,нет,да,286,да
+287,https://www.reddit.com/r/AskLawyers/comments/1xk1x1j/,2026-10-31 05:25,AskLawyers,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,да,287,да
+288,https://www.reddit.com/r/Insurance/comments/1xjwmck/,2026-10-31 00:50,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,288,да
+289,https://www.reddit.com/r/AskLegal/comments/1xjugnn/,2026-10-30 23:15,AskLegal,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,289,да
+290,https://www.reddit.com/r/Ask_Lawyers/comments/1xjuec5/,2026-10-30 23:12,Ask_Lawyers,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,289,нет
+291,https://www.reddit.com/r/Insurance/comments/1xju2au/,2026-10-30 22:57,Insurance,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,291,да
+292,https://www.reddit.com/r/legaladvice/comments/1xjrvf3/,2026-10-30 21:25,legaladvice,да,ДТП с травмой,,Потерянный доход,,да,,,,,,,нет,да,292,да
+293,https://www.reddit.com/r/AskLawyers/comments/1xjr2wg/,2026-10-30 20:53,AskLawyers,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,293,да
+294,https://www.reddit.com/r/AskLegal/comments/1xjpsfn/,2026-10-30 20:02,AskLegal,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,293,нет
+295,https://www.reddit.com/r/Insurance/comments/1xjov8t/,2026-10-30 19:27,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,да,,,,,,не сказано,да,295,да
+296,https://www.reddit.com/r/Insurance/comments/1xjoksy/,2026-10-30 19:16,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,да,,,,,,не сказано,да,296,да
+297,https://www.reddit.com/r/legaladvice/comments/1xjl87f/,2026-10-30 17:11,legaladvice,да,"не ДТП, но травма",прочее,Как найти и выбрать адвоката,,,,,,,,,нет,да,297,да
+298,https://www.reddit.com/r/Insurance/comments/1xizbdx/,2026-10-29 23:11,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,да,,,,,,,,не сказано,да,298,нет
+299,https://www.reddit.com/r/legaladvice/comments/1xiz9rl/,2026-10-29 23:09,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,да,,,,,,,,не сказано,да,298,да
+300,https://www.reddit.com/r/Insurance/comments/1xiutdb/,2026-10-29 20:12,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,300,да
+301,https://www.reddit.com/r/Ask_Lawyers/comments/1xite5m/,2026-10-29 19:19,Ask_Lawyers,да,не по теме,,не по теме,,,,,,,,,не сказано,нет,301,да
+302,https://www.reddit.com/r/Insurance/comments/1xisq58/,2026-10-29 18:54,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",да,,,,,,,,не сказано,нет,302,да
+303,https://www.reddit.com/r/Insurance/comments/1xinpkt/,2026-10-29 15:51,Insurance,да,"не ДТП, но травма",прочее,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,неясно,303,да
+304,https://www.reddit.com/r/legal/comments/1xik5g4/,2026-10-29 13:35,legal,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,304,да
+305,https://www.reddit.com/r/Insurance/comments/1xihc0h/,2026-10-29 11:26,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,305,да
+306,https://www.reddit.com/r/legal/comments/1xi8f2p/,2026-10-29 02:47,legal,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,306,да
+307,https://www.reddit.com/r/Insurance/comments/1xi8elo/,2026-10-29 02:46,Insurance,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,да,нет,307,да
+308,https://www.reddit.com/r/legaladvice/comments/1xhynga/,2026-10-28 19:54,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,308,да
+309,https://www.reddit.com/r/legaladvice/comments/1xhuuqy/,2026-10-28 17:37,legaladvice,да,"не ДТП, но травма",работа,Работа и увольнение после травмы,,,,,,,,,не сказано,да,309,да
+310,https://www.reddit.com/r/Insurance/comments/1xhug1y/,2026-10-28 17:23,Insurance,неясно,"ДТП, травма неясна",,Как найти и выбрать адвоката,,,,,,да,,,нет,неясно,310,да
+311,https://www.reddit.com/r/AskLawyers/comments/1xhl82q/,2026-10-28 11:14,AskLawyers,да,ДТП с травмой,,Нужен ли адвокат,да,,,,,да,,да,нет,да,311,да
+312,https://www.reddit.com/r/AskLawyers/comments/1xhk259/,2026-10-28 10:10,AskLawyers,да,ДТП с травмой,,Нужен ли адвокат,да,,,,,,,да,нет,да,312,да
+313,https://www.reddit.com/r/legaladvice/comments/1xhiu69/,2026-10-28 08:54,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,313,да
+314,https://www.reddit.com/r/legal/comments/1xh9d8s/,2026-10-28 00:12,legal,да,ДТП с травмой,,Проблема со своим адвокатом,,,,да,,,,,да,нет,314,да
+315,https://www.reddit.com/r/Insurance/comments/1xh4lmy/,2026-10-27 20:58,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,да,315,да
+316,https://www.reddit.com/r/CarAccidents/comments/1xh4375/,2026-10-27 20:38,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,316,да
+317,https://www.reddit.com/r/Insurance/comments/1xgx9op/,2026-10-27 16:29,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,да,нет,317,да
+318,https://www.reddit.com/r/Insurance/comments/1xgpy84/,2026-10-27 11:27,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,нет,да,318,да
+319,https://www.reddit.com/r/legaladvice/comments/1xgh9g8/,2026-10-27 02:55,legaladvice,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,319,да
+320,https://www.reddit.com/r/legaladvice/comments/1xgee07/,2026-10-27 00:42,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,320,да
+321,https://www.reddit.com/r/AskLawyers/comments/1xg6qyu/,2026-10-26 19:33,AskLawyers,да,"не ДТП, но травма",прочее,"Есть ли у меня дело, можно ли подать в суд",,,,да,,,,,нет,да,321,нет
+322,https://www.reddit.com/r/legaladvice/comments/1xg6k0q/,2026-10-26 19:25,legaladvice,да,"не ДТП, но травма",прочее,"Есть ли у меня дело, можно ли подать в суд",,,,да,,,,,нет,да,321,да
+323,https://www.reddit.com/r/Insurance/comments/1xg5mtf/,2026-10-26 18:52,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,323,нет
+324,https://www.reddit.com/r/legaladvice/comments/1xg4aen/,2026-10-26 18:02,legaladvice,неясно,"ДТП, травма неясна",,"Машина: ремонт, total loss, аренда",,,,,,,,,нет,нет,324,да
+325,https://www.reddit.com/r/AskLegal/comments/1xfzvzo/,2026-10-26 15:24,AskLegal,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,да,,,да,не сказано,неясно,325,да
+326,https://www.reddit.com/r/legaladvice/comments/1xfx1hw/,2026-10-26 13:37,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,326,да
+327,https://www.reddit.com/r/CarAccidents/comments/1xfwoz9/,2026-10-26 13:23,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,да,не сказано,неясно,327,да
+328,https://www.reddit.com/r/CarAccidents/comments/1xfq7ze/,2026-10-26 07:30,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,нет,да,328,да
+329,https://www.reddit.com/r/Insurance/comments/1xfgya1/,2026-10-25 23:21,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,да,329,да
+330,https://www.reddit.com/r/Insurance/comments/1xfcqqg/,2026-10-25 20:21,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,330,да
+331,https://www.reddit.com/r/Insurance/comments/1xf1ady/,2026-10-25 12:37,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,331,да
+332,https://www.reddit.com/r/AskLawyers/comments/1xeui4y/,2026-10-25 06:00,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,да,,,,,да,нет,да,332,да
+333,https://www.reddit.com/r/legal/comments/1xeteov/,2026-10-25 04:56,legal,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,333,нет
+334,https://www.reddit.com/r/legal/comments/1xetcyi/,2026-10-25 04:53,legal,да,ДТП с травмой,,Вопрос не виден (текст обрезан или пуст),,,,,,,,,не сказано,неясно,333,нет
+335,https://www.reddit.com/r/legaladvice/comments/1xesgz4/,2026-10-25 04:04,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,333,да
+336,https://www.reddit.com/r/legaladvice/comments/1xenxua/,2026-10-25 00:12,legaladvice,нет,не по теме,,не по теме,да,,,,,,,,не сказано,нет,336,да
+337,https://www.reddit.com/r/legaladvice/comments/1xek75x/,2026-10-24 21:19,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,337,да
+338,https://www.reddit.com/r/CarAccidents/comments/1xehqlr/,2026-10-24 19:36,CarAccidents,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,333,нет
+339,https://www.reddit.com/r/legaladvice/comments/1xeelpl/,2026-10-24 17:31,legaladvice,да,не по теме,,не по теме,да,,,,,,,,не сказано,нет,339,да
+340,https://www.reddit.com/r/Insurance/comments/1xe6h52/,2026-10-24 11:41,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,да,,,,,нет,да,340,да
+341,https://www.reddit.com/r/Ask_Lawyers/comments/1xe0na2/,2026-10-24 05:48,Ask_Lawyers,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,341,да
+342,https://www.reddit.com/r/legal/comments/1xe0lh1/,2026-10-24 05:45,legal,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,341,нет
+343,https://www.reddit.com/r/legaladvice/comments/1xdvdpt/,2026-10-24 01:04,legaladvice,да,"не ДТП, но травма",slip and fall,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,343,да
+344,https://www.reddit.com/r/AskLawyers/comments/1xdrex4/,2026-10-23 22:00,AskLawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,344,да
+345,https://www.reddit.com/r/Insurance/comments/1xdqmwb/,2026-10-23 21:29,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,не сказано,да,345,да
+346,https://www.reddit.com/r/legaladvice/comments/1xdqkdq/,2026-10-23 21:26,legaladvice,да,не по теме,,не по теме,,,,,,,,,не сказано,нет,346,да
+347,https://www.reddit.com/r/Insurance/comments/1xdq9rn/,2026-10-23 21:13,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,да,,,не сказано,да,347,да
+348,https://www.reddit.com/r/AskLawyers/comments/1xdiust/,2026-10-23 16:30,AskLawyers,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,348,да
+349,https://www.reddit.com/r/AskLawyers/comments/1xdi5h8/,2026-10-23 16:04,AskLawyers,да,не по теме,,не по теме,,,,,,,,,не сказано,нет,349,да
+350,https://www.reddit.com/r/legaladvice/comments/1xdf2zq/,2026-10-23 14:08,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,да,,,да,,,,,нет,да,350,да
+351,https://www.reddit.com/r/legaladvice/comments/1xdf1yo/,2026-10-23 14:07,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,да,,,да,,,,,нет,да,350,нет
+352,https://www.reddit.com/r/AskLawyers/comments/1xd3ntm/,2026-10-23 03:54,AskLawyers,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,не сказано,да,352,да
+353,https://www.reddit.com/r/Ask_Lawyers/comments/1xcuu72/,2026-10-22 21:06,Ask_Lawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,неясно,353,да
+354,https://www.reddit.com/r/Insurance/comments/1xcq9hq/,2026-10-22 18:15,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,354,да
+355,https://www.reddit.com/r/legaladvice/comments/1xclkaw/,2026-10-22 15:23,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,355,да
+356,https://www.reddit.com/r/legaladvice/comments/1xcjb9q/,2026-10-22 13:57,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,356,да
+357,https://www.reddit.com/r/legaladvice/comments/1xcj4n2/,2026-10-22 13:50,legaladvice,да,ДТП с травмой,,Страховки виновника нет или не хватает,,да,,,,,,,да,нет,357,да
+358,https://www.reddit.com/r/CarAccidents/comments/1xc4r1w/,2026-10-22 00:58,CarAccidents,да,ДТП с травмой,,"Спор о вине, доказательства",да,,,,,,,,не сказано,да,358,да
+359,https://www.reddit.com/r/legaladvice/comments/1xc4izm/,2026-10-22 00:47,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,да,,,,,,,,не сказано,нет,359,да
+360,https://www.reddit.com/r/Insurance/comments/1xc18wu/,2026-10-21 22:18,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,да,,,,,,не сказано,да,360,да
+361,https://www.reddit.com/r/legaladvice/comments/1xbzdwb/,2026-10-21 21:03,legaladvice,да,ДТП с травмой,,Срок подачи: не поздно ли,да,,,,,,,,нет,да,361,да
+362,https://www.reddit.com/r/Ask_Lawyers/comments/1xb61ak/,2026-10-20 22:21,Ask_Lawyers,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,362,да
+363,https://www.reddit.com/r/Insurance/comments/1xb53gr/,2026-10-20 21:42,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,не сказано,да,363,да
+364,https://www.reddit.com/r/Insurance/comments/1xb23w7/,2026-10-20 19:44,Insurance,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,364,да
+365,https://www.reddit.com/r/legaladvice/comments/1xazgk1/,2026-10-20 18:06,legaladvice,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,да,,,,,,не сказано,да,365,да
+366,https://www.reddit.com/r/legal/comments/1xawhd3/,2026-10-20 16:16,legal,да,ДТП с травмой,,"Страховая тянет, молчит или отказала",,,,,,,,,да,нет,366,да
+367,https://www.reddit.com/r/Insurance/comments/1xaurbt/,2026-10-20 15:12,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,367,да
+368,https://www.reddit.com/r/CarAccidents/comments/1xaj75j/,2026-10-20 04:58,CarAccidents,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,да,нет,368,да
+369,https://www.reddit.com/r/legaladvice/comments/1xaf0di/,2026-10-20 01:24,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,нет,да,369,да
+370,https://www.reddit.com/r/legal/comments/1x9za0t/,2026-10-19 15:02,legal,да,ДТП с травмой,,Как идёт дело и сколько ждать,да,,,,,,,,да,нет,370,да
+371,https://www.reddit.com/r/legal/comments/1x9ypv3/,2026-10-19 14:41,legal,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,371,да
+372,https://www.reddit.com/r/AskLegal/comments/1x9ri6z/,2026-10-19 08:40,AskLegal,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",да,,,,,да,,да,нет,да,372,да
+373,https://www.reddit.com/r/CarAccidents/comments/1x9r9bh/,2026-10-19 08:24,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",да,,,,,да,,да,нет,да,372,нет
+374,https://www.reddit.com/r/AskLawyers/comments/1x9px1p/,2026-10-19 07:00,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,да,,да,нет,да,374,да
+375,https://www.reddit.com/r/legaladvice/comments/1x9ggth/,2026-10-18 22:35,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,375,да
+376,https://www.reddit.com/r/CarAccidents/comments/1x9cwiu/,2026-10-18 20:04,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,да,нет,376,да
+377,https://www.reddit.com/r/AskLegal/comments/1x9cn8l/,2026-10-18 19:54,AskLegal,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,да,,,,,,нет,да,377,да
+378,https://www.reddit.com/r/legaladvice/comments/1x9cf1z/,2026-10-18 19:45,legaladvice,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,378,да
+379,https://www.reddit.com/r/legaladvice/comments/1x96m4n/,2026-10-18 15:54,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,379,да
+380,https://www.reddit.com/r/legal/comments/1x8k62q/,2026-10-17 20:20,legal,нет,ДТП без травмы (имущество),,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,380,да
+381,https://www.reddit.com/r/legaladvice/comments/1x7tmdz/,2026-10-16 22:13,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,да,,,,нет,да,381,да
+382,https://www.reddit.com/r/Insurance/comments/1x7r3nj/,2026-10-16 20:28,Insurance,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,382,да
+383,https://www.reddit.com/r/legaladvice/comments/1x7fto3/,2026-10-16 13:10,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,383,да
+384,https://www.reddit.com/r/Insurance/comments/1x7dnyh/,2026-10-16 11:26,Insurance,да,"не ДТП, но травма",прочее,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,нет,384,да
+385,https://www.reddit.com/r/CarAccidents/comments/1x74dou/,2026-10-16 02:20,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,385,да
+386,https://www.reddit.com/r/Insurance/comments/1x74csi/,2026-10-16 02:18,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,385,нет
+387,https://www.reddit.com/r/Insurance/comments/1x71w68/,2026-10-16 00:15,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,387,да
+388,https://www.reddit.com/r/CarAccidents/comments/1x70ts8/,2026-10-15 23:26,CarAccidents,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,не сказано,да,388,да
+389,https://www.reddit.com/r/legaladvice/comments/1x6upaf/,2026-10-15 19:12,legaladvice,да,ДТП с травмой,,"Спор о вине, доказательства",да,,,,,,,,да,нет,389,да
+390,https://www.reddit.com/r/Insurance/comments/1x6ulkm/,2026-10-15 19:08,Insurance,да,ДТП с травмой,,"Спор о вине, доказательства",да,,,,,,,,да,нет,389,нет
+391,https://www.reddit.com/r/legaladvice/comments/1x6lpyg/,2026-10-15 13:31,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,391,да
+392,https://www.reddit.com/r/Insurance/comments/1x6j4hx/,2026-10-15 11:27,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,392,да
+393,https://www.reddit.com/r/AskLegal/comments/1x6hx26/,2026-10-15 10:17,AskLegal,да,ДТП с травмой,,Как устроен гонорар (no win no fee),,,,,,,,,нет,да,393,да
+394,https://www.reddit.com/r/Ask_Lawyers/comments/1x6csq8/,2026-10-15 04:57,Ask_Lawyers,да,не по теме,,не по теме,,,,да,,,,,не сказано,нет,394,да
+395,https://www.reddit.com/r/Ask_Lawyers/comments/1x6crbg/,2026-10-15 04:55,Ask_Lawyers,да,не по теме,,не по теме,,,,да,,,,,не сказано,нет,395,да
+396,https://www.reddit.com/r/legaladvice/comments/1x6cglx/,2026-10-15 04:38,legaladvice,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,да,396,да
+397,https://www.reddit.com/r/Insurance/comments/1x6bz5u/,2026-10-15 04:10,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,не сказано,да,397,да
+398,https://www.reddit.com/r/legaladvice/comments/1x64k63/,2026-10-14 22:06,legaladvice,да,"не ДТП, но травма",прочее,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,неясно,398,да
+399,https://www.reddit.com/r/Insurance/comments/1x6373q/,2026-10-14 21:09,Insurance,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,399,да
+400,https://www.reddit.com/r/legaladvice/comments/1x5vywj/,2026-10-14 16:33,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,да,,,не сказано,неясно,400,да
+401,https://www.reddit.com/r/legaladvice/comments/1x5rchg/,2026-10-14 13:33,legaladvice,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,да,,,,да,нет,401,да
+402,https://www.reddit.com/r/AskLawyers/comments/1x5iii8/,2026-10-14 04:58,AskLawyers,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,да,нет,402,да
+403,https://www.reddit.com/r/CarAccidents/comments/1x5g4to/,2026-10-14 02:47,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,да,,не сказано,да,403,да
+404,https://www.reddit.com/r/CarAccidents/comments/1x5g3ys/,2026-10-14 02:46,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,404,да
+405,https://www.reddit.com/r/legaladvice/comments/1x5ewte/,2026-10-14 01:46,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,405,да
+406,https://www.reddit.com/r/Insurance/comments/1x5d940/,2026-10-14 00:24,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,не сказано,да,406,да
+407,https://www.reddit.com/r/Insurance/comments/1x5br18/,2026-10-13 23:14,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,да,,не сказано,да,407,да
+408,https://www.reddit.com/r/Insurance/comments/1x5bmus/,2026-10-13 23:09,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,408,да
+409,https://www.reddit.com/r/Insurance/comments/1x59yu5/,2026-10-13 21:56,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,409,да
+410,https://www.reddit.com/r/legaladvice/comments/1x4z9d2/,2026-10-13 15:11,legaladvice,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,410,да
+411,https://www.reddit.com/r/legaladvice/comments/1x4o2a6/,2026-10-13 05:12,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,да,,не сказано,нет,411,да
+412,https://www.reddit.com/r/Insurance/comments/1x4nt7a/,2026-10-13 04:58,Insurance,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,не сказано,да,323,да
+413,https://www.reddit.com/r/CarAccidents/comments/1x4npk0/,2026-10-13 04:52,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,неясно,413,да
+414,https://www.reddit.com/r/legal/comments/1x4kzeg/,2026-10-13 02:28,legal,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,414,да
+415,https://www.reddit.com/r/Insurance/comments/1x4d7rs/,2026-10-12 20:36,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,415,да
+416,https://www.reddit.com/r/AskLawyers/comments/1x4bm3m/,2026-10-12 19:36,AskLawyers,да,ДТП с травмой,,Workers comp (травма на работе),,,,,,,,,не сказано,да,416,да
+417,https://www.reddit.com/r/legaladvice/comments/1x49tq0/,2026-10-12 18:30,legaladvice,да,"не ДТП, но травма",работа,Workers comp (травма на работе),,,,,,,,,не сказано,да,417,да
+418,https://www.reddit.com/r/Insurance/comments/1x49741/,2026-10-12 18:07,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,418,да
+419,https://www.reddit.com/r/Insurance/comments/1x47m4u/,2026-10-12 17:09,Insurance,неясно,ДТП без травмы (имущество),,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,нет,419,да
+420,https://www.reddit.com/r/legaladvice/comments/1x44o4p/,2026-10-12 15:20,legaladvice,неясно,"ДТП, травма неясна",,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,неясно,420,да
+421,https://www.reddit.com/r/legaladvice/comments/1x43mmu/,2026-10-12 14:39,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,421,да
+422,https://www.reddit.com/r/Insurance/comments/1x43kz4/,2026-10-12 14:38,Insurance,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,421,нет
+423,https://www.reddit.com/r/AskLawyers/comments/1x3ydzd/,2026-10-12 10:32,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,да,,,,,да,нет,да,423,да
+424,https://www.reddit.com/r/CarAccidents/comments/1x3loes/,2026-10-11 22:41,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,да,424,да
+425,https://www.reddit.com/r/legaladvice/comments/1x3gnmm/,2026-10-11 19:09,legaladvice,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,не сказано,да,425,да
+426,https://www.reddit.com/r/Ask_Lawyers/comments/1x3fw4r/,2026-10-11 18:39,Ask_Lawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,426,да
+427,https://www.reddit.com/r/Insurance/comments/1x3ftnf/,2026-10-11 18:37,Insurance,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,427,да
+428,https://www.reddit.com/r/Insurance/comments/1x3ap34/,2026-10-11 15:13,Insurance,нет,ДТП без травмы (имущество),,"Машина: ремонт, total loss, аренда",да,,,,,,,,не сказано,нет,428,да
+429,https://www.reddit.com/r/legaladvice/comments/1x39dsh/,2026-10-11 14:19,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,429,да
+430,https://www.reddit.com/r/legaladvice/comments/1x3076m/,2026-10-11 05:45,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,да,,да,,,,,,нет,да,430,да
+431,https://www.reddit.com/r/Insurance/comments/1x2x2u6/,2026-10-11 02:51,Insurance,неясно,"ДТП, травма неясна",,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,неясно,431,да
+432,https://www.reddit.com/r/CarAccidents/comments/1x2oclp/,2026-10-10 19:51,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,432,да
+433,https://www.reddit.com/r/AskLawyers/comments/1x2j9p2/,2026-10-10 16:18,AskLawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,да,,,да,,,,,нет,да,433,да
+434,https://www.reddit.com/r/legaladvice/comments/1x2h9p4/,2026-10-10 14:54,legaladvice,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,434,да
+435,https://www.reddit.com/r/legaladvice/comments/1x2geii/,2026-10-10 14:16,legaladvice,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,нет,435,да
+436,https://www.reddit.com/r/legaladvice/comments/1x2g4ai/,2026-10-10 14:04,legaladvice,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,да,,,не сказано,да,436,да
+437,https://www.reddit.com/r/Insurance/comments/1x2b14c/,2026-10-10 09:31,Insurance,нет,ДТП без травмы (имущество),,"Страховая тянет, молчит или отказала",,,,,,,,,не сказано,нет,437,да
+438,https://www.reddit.com/r/legal/comments/1x2aube/,2026-10-10 09:19,legal,да,ДТП с травмой,,Сколько может стоить дело,,,да,,,,,,нет,да,438,да
+439,https://www.reddit.com/r/CarAccidents/comments/1x29cza/,2026-10-10 07:45,CarAccidents,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,439,да
+440,https://www.reddit.com/r/legal/comments/1x21frk/,2026-10-10 00:25,legal,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,да,440,да
+441,https://www.reddit.com/r/legaladvice/comments/1x20a6v/,2026-10-09 23:30,legaladvice,да,ДТП с травмой,,Сколько может стоить дело,,,да,,,,,,нет,да,438,нет
+442,https://www.reddit.com/r/AskLawyers/comments/1x202re/,2026-10-09 23:21,AskLawyers,да,"не ДТП, но травма",медицина,Как найти и выбрать адвоката,,,,,,,,,нет,да,442,да
+443,https://www.reddit.com/r/legaladvice/comments/1x1uqli/,2026-10-09 19:35,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,да,,,,,не сказано,нет,443,да
+444,https://www.reddit.com/r/legaladvice/comments/1x1clvl/,2026-10-09 05:03,legaladvice,да,ДТП с травмой,,Как идёт дело и сколько ждать,да,,,,,,,,да,нет,444,да
+445,https://www.reddit.com/r/legaladvice/comments/1x1auye/,2026-10-09 03:26,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,445,да
+446,https://www.reddit.com/r/CarAccidents/comments/1x172j1/,2026-10-09 00:14,CarAccidents,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,да,нет,446,да
+447,https://www.reddit.com/r/legaladvice/comments/1x1485g/,2026-10-08 22:04,legaladvice,неясно,"ДТП, травма неясна",,Страховки виновника нет или не хватает,да,,,,,да,,,нет,неясно,447,да
+448,https://www.reddit.com/r/legaladvice/comments/1x0vmmk/,2026-10-08 16:33,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,448,да
+449,https://www.reddit.com/r/Insurance/comments/1x0ssne/,2026-10-08 14:44,Insurance,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,449,да
+450,https://www.reddit.com/r/CarAccidents/comments/1x0qmy7/,2026-10-08 13:15,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,да,450,да
+451,https://www.reddit.com/r/CarAccidents/comments/1x0j8p7/,2026-10-08 06:01,CarAccidents,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,да,,,,,,,не сказано,нет,451,да
+452,https://www.reddit.com/r/Ask_Lawyers/comments/1x0f5fh/,2026-10-08 02:16,Ask_Lawyers,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,452,да
+453,https://www.reddit.com/r/legaladvice/comments/1x09h1n/,2026-10-07 21:51,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,453,да
+454,https://www.reddit.com/r/legaladvice/comments/1x00w5o/,2026-10-07 16:20,legaladvice,нет,ДТП без травмы (имущество),,"Машина: ремонт, total loss, аренда",да,,,,,,,,не сказано,нет,454,да
+455,https://www.reddit.com/r/CarAccidents/comments/1wzjhsf/,2026-10-07 01:02,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,неясно,455,да
+456,https://www.reddit.com/r/legaladvice/comments/1wzik1d/,2026-10-07 00:16,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,456,да
+457,https://www.reddit.com/r/legaladvice/comments/1wzd8tx/,2026-10-06 20:24,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,да,,,,,,,не сказано,нет,457,да
+458,https://www.reddit.com/r/legaladvice/comments/1wz29g3/,2026-10-06 13:12,legaladvice,неясно,"ДТП, травма неясна",,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,неясно,458,да
+459,https://www.reddit.com/r/legaladvice/comments/1wyz6wd/,2026-10-06 10:32,legaladvice,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,459,да
+460,https://www.reddit.com/r/Insurance/comments/1wyvqbu/,2026-10-06 06:45,Insurance,да,ДТП с травмой,,Как идёт дело и сколько ждать,да,,,,да,,,,не сказано,да,460,да
+461,https://www.reddit.com/r/legaladvice/comments/1wyqilx/,2026-10-06 01:50,legaladvice,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,да,нет,461,да
+462,https://www.reddit.com/r/legaladvice/comments/1wyifso/,2026-10-05 19:52,legaladvice,нет,ДТП без травмы (имущество),,"Спор о вине, доказательства",,,,,,,,,нет,нет,462,да
+463,https://www.reddit.com/r/legaladvice/comments/1wyholw/,2026-10-05 19:23,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,463,да
+464,https://www.reddit.com/r/legaladvice/comments/1wyfy2v/,2026-10-05 18:17,legaladvice,да,ДТП с травмой,,Срок подачи: не поздно ли,,,,,,,,,нет,да,464,да
+465,https://www.reddit.com/r/legaladvice/comments/1wyecwp/,2026-10-05 17:17,legaladvice,нет,ДТП без травмы (имущество),,Обвиняют или подают в суд на меня,да,,,,,,,,не сказано,нет,465,да
+466,https://www.reddit.com/r/AskLegal/comments/1wydj1u/,2026-10-05 16:46,AskLegal,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,466,да
+467,https://www.reddit.com/r/Insurance/comments/1wy9uo5/,2026-10-05 14:22,Insurance,нет,ДТП без травмы (имущество),,Страховки виновника нет или не хватает,,,,,,,,,не сказано,нет,467,да
+468,https://www.reddit.com/r/Insurance/comments/1wy5sii/,2026-10-05 11:10,Insurance,да,ДТП с травмой,,Потерянный доход,,,,,,,,,не сказано,да,468,да
+469,https://www.reddit.com/r/AskLawyers/comments/1wy2o73/,2026-10-05 07:50,AskLawyers,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,469,да
+470,https://www.reddit.com/r/legaladvice/comments/1wxoopm/,2026-10-04 19:45,legaladvice,да,"не ДТП, но травма",прочее,"Есть ли у меня дело, можно ли подать в суд",,,,да,,,,,нет,да,470,да
+471,https://www.reddit.com/r/AskLegal/comments/1wxonup/,2026-10-04 19:44,AskLegal,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,да,,,,да,нет,471,да
+472,https://www.reddit.com/r/Insurance/comments/1wxkfkd/,2026-10-04 16:52,Insurance,нет,ДТП без травмы (имущество),,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,нет,472,да
+473,https://www.reddit.com/r/legaladvice/comments/1wx21rz/,2026-10-04 00:20,legaladvice,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,473,да
+474,https://www.reddit.com/r/legal/comments/1wws6g0/,2026-10-03 17:00,legal,да,ДТП с травмой,,"Штраф, полиция, уголовное",да,,,,,,,,не сказано,нет,474,да
+475,https://www.reddit.com/r/AskLawyers/comments/1wwoxzq/,2026-10-03 14:42,AskLawyers,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,да,,,,не сказано,да,475,да
+476,https://www.reddit.com/r/Insurance/comments/1wwk77w/,2026-10-03 10:44,Insurance,да,ДТП с травмой,,Как идёт дело и сколько ждать,,да,,,,,,,да,нет,476,да
+477,https://www.reddit.com/r/legaladvice/comments/1wwe971/,2026-10-03 04:37,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",да,,,,,,,,нет,да,477,да
+478,https://www.reddit.com/r/CarAccidents/comments/1wwe9cg/,2026-10-03 04:37,CarAccidents,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,477,нет
+479,https://www.reddit.com/r/legaladvice/comments/1ww4oi2/,2026-10-02 20:43,legaladvice,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,479,да
+480,https://www.reddit.com/r/AskLawyers/comments/1ww3ckx/,2026-10-02 19:49,AskLawyers,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,480,да
+481,https://www.reddit.com/r/legaladvice/comments/1ww3258/,2026-10-02 19:37,legaladvice,да,ДТП с травмой,,Страховки виновника нет или не хватает,,да,,,,,,,не сказано,да,481,да
+482,https://www.reddit.com/r/AskLawyers/comments/1ww1aqh/,2026-10-02 18:28,AskLawyers,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,да,нет,482,да
+483,https://www.reddit.com/r/Insurance/comments/1wvynxv/,2026-10-02 16:43,Insurance,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,да,,,,,не сказано,нет,483,да
+484,https://www.reddit.com/r/Insurance/comments/1wvuk59/,2026-10-02 13:59,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,484,да
+485,https://www.reddit.com/r/legaladvice/comments/1wvu03o/,2026-10-02 13:35,legaladvice,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,485,да
+486,https://www.reddit.com/r/AskLegal/comments/1wvsnpc/,2026-10-02 12:35,AskLegal,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,486,да
+487,https://www.reddit.com/r/legaladvice/comments/1wvmfd4/,2026-10-02 06:18,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,487,да
+488,https://www.reddit.com/r/CarAccidents/comments/1wvkj60/,2026-10-02 04:27,CarAccidents,да,ДТП с травмой,,Обвиняют или подают в суд на меня,да,,,,,,,,не сказано,нет,488,да
+489,https://www.reddit.com/r/CarAccidents/comments/1wvk1vi/,2026-10-02 04:00,CarAccidents,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,да,,,,,,,не сказано,нет,457,нет
+490,https://www.reddit.com/r/legaladvice/comments/1wvf2ql/,2026-10-01 23:53,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,490,да
+491,https://www.reddit.com/r/AskLawyers/comments/1wv7aki/,2026-10-01 18:30,AskLawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,491,да
+492,https://www.reddit.com/r/Insurance/comments/1wv6sdt/,2026-10-01 18:11,Insurance,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,492,да
+493,https://www.reddit.com/r/AskLegal/comments/1wv5ld7/,2026-10-01 17:26,AskLegal,да,"не ДТП, но травма",прочее,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,неясно,493,да
+494,https://www.reddit.com/r/Insurance/comments/1wuwina/,2026-10-01 11:04,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,нет,да,494,да
+495,https://www.reddit.com/r/Insurance/comments/1wuo4vs/,2026-10-01 02:43,Insurance,неясно,"ДТП, травма неясна",,Потерянный доход,,,,,,,,,не сказано,нет,495,да
+496,https://www.reddit.com/r/legaladvice/comments/1wumsw1/,2026-10-01 01:37,legaladvice,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,нет,да,496,да
+497,https://www.reddit.com/r/legaladvice/comments/1wulo5a/,2026-10-01 00:42,legaladvice,да,ДТП с травмой,,Вопрос не виден (текст обрезан или пуст),,,,,,,,,не сказано,да,497,да
+498,https://www.reddit.com/r/Insurance/comments/1wuhsnw/,2026-09-30 21:45,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,неясно,498,да
+499,https://www.reddit.com/r/Insurance/comments/1wug32e/,2026-09-30 20:36,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,да,,,,,,нет,да,499,да
+500,https://www.reddit.com/r/CarAccidents/comments/1wu7jy4/,2026-09-30 15:12,CarAccidents,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,500,да
+501,https://www.reddit.com/r/CarAccidents/comments/1wtwtrb/,2026-09-30 05:38,CarAccidents,да,не по теме,,не по теме,,,,,,,да,,не сказано,нет,501,да
+502,https://www.reddit.com/r/AskLegal/comments/1wthl0b/,2026-09-29 18:12,AskLegal,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,502,да
+503,https://www.reddit.com/r/legaladvice/comments/1wthf55/,2026-09-29 18:06,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,503,да
+504,https://www.reddit.com/r/Insurance/comments/1wtcrt7/,2026-09-29 15:13,Insurance,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,да,,да,нет,504,да
+505,https://www.reddit.com/r/CarAccidents/comments/1wt70qk/,2026-09-29 10:57,CarAccidents,да,не по теме,,не по теме,,да,,,,,,,не сказано,нет,505,да
+506,https://www.reddit.com/r/AskLawyers/comments/1wsta88/,2026-09-28 22:41,AskLawyers,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,506,да
+507,https://www.reddit.com/r/Insurance/comments/1wsrlnq/,2026-09-28 21:31,Insurance,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,да,,,,,да,нет,507,да
+508,https://www.reddit.com/r/legaladvice/comments/1wsmhht/,2026-09-28 18:23,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,508,да
+509,https://www.reddit.com/r/Insurance/comments/1wsmgdt/,2026-09-28 18:22,Insurance,нет,ДТП без травмы (имущество),,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,нет,509,да
+510,https://www.reddit.com/r/CarAccidents/comments/1wsktm7/,2026-09-28 17:23,CarAccidents,да,ДТП с травмой,,Вопрос не виден (текст обрезан или пуст),,,,,,,,,не сказано,неясно,510,да
+511,https://www.reddit.com/r/legaladvice/comments/1wskpvf/,2026-09-28 17:19,legaladvice,да,ДТП с травмой,,Срок подачи: не поздно ли,,,,,,,,,нет,неясно,511,да
+512,https://www.reddit.com/r/Ask_Lawyers/comments/1wsknlx/,2026-09-28 17:17,Ask_Lawyers,да,ДТП с травмой,,Срок подачи: не поздно ли,,,,,,,,,нет,неясно,511,нет
+513,https://www.reddit.com/r/Ask_Lawyers/comments/1ws0iwl/,2026-09-28 00:42,Ask_Lawyers,неясно,не по теме,,не по теме,,,,,,,,,не сказано,нет,513,да
+514,https://www.reddit.com/r/legaladvice/comments/1wr0drt/,2026-09-26 20:13,legaladvice,неясно,"ДТП, травма неясна",,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,неясно,514,да
+515,https://www.reddit.com/r/Insurance/comments/1wqz6j3/,2026-09-26 19:24,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,515,да
+516,https://www.reddit.com/r/CarAccidents/comments/1wqyvyu/,2026-09-26 19:12,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",да,,,,да,,,,нет,да,516,да
+517,https://www.reddit.com/r/CarAccidents/comments/1wqtcda/,2026-09-26 15:27,CarAccidents,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,517,да
+518,https://www.reddit.com/r/Insurance/comments/1wqtap8/,2026-09-26 15:25,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,517,нет
+519,https://www.reddit.com/r/legaladvice/comments/1wqrzwu/,2026-09-26 14:31,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,,нет,да,519,да
+520,https://www.reddit.com/r/AskLawyers/comments/1wqrmim/,2026-09-26 14:15,AskLawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,,нет,да,519,нет
+521,https://www.reddit.com/r/Insurance/comments/1wqqcwy/,2026-09-26 13:18,Insurance,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,,не сказано,да,521,да
+522,https://www.reddit.com/r/Insurance/comments/1wq0vfh/,2026-09-25 16:27,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,да,,,,,нет,да,522,да
+523,https://www.reddit.com/r/CarAccidents/comments/1wpv8hg/,2026-09-25 12:37,CarAccidents,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,523,да
+524,https://www.reddit.com/r/CarAccidents/comments/1wpt5uf/,2026-09-25 10:51,CarAccidents,да,не по теме,,не по теме,,,,,,,да,,не сказано,нет,524,да
+525,https://www.reddit.com/r/Insurance/comments/1wpkxla/,2026-09-25 02:43,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,525,да
+526,https://www.reddit.com/r/Insurance/comments/1wpc1w5/,2026-09-24 20:03,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,нет,526,да
+527,https://www.reddit.com/r/legaladvice/comments/1worso9/,2026-09-24 04:17,legaladvice,да,ДТП с травмой,,Workers comp (травма на работе),,,,,,,,,не сказано,да,527,да
+528,https://www.reddit.com/r/legaladvice/comments/1won19s/,2026-09-24 00:28,legaladvice,нет,ДТП без травмы (имущество),,Обвиняют или подают в суд на меня,,,,да,,,,,не сказано,нет,528,да
+529,https://www.reddit.com/r/legaladvice/comments/1womyj8/,2026-09-24 00:24,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,529,да
+530,https://www.reddit.com/r/CarAccidents/comments/1wokubn/,2026-09-23 22:52,CarAccidents,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,да,530,да
+531,https://www.reddit.com/r/Insurance/comments/1woko8u/,2026-09-23 22:44,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,531,да
+532,https://www.reddit.com/r/CarAccidents/comments/1woe7oi/,2026-09-23 18:34,CarAccidents,да,ДТП с травмой,,"Спор о вине, доказательства",,,,да,,,,,да,нет,532,да
+533,https://www.reddit.com/r/AskLawyers/comments/1wo4s9f/,2026-09-23 12:35,AskLawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,,не сказано,да,533,да
+534,https://www.reddit.com/r/legaladvice/comments/1wnyjyw/,2026-09-23 06:51,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,да,,,,нет,да,534,да
+535,https://www.reddit.com/r/CarAccidents/comments/1wnxb4r/,2026-09-23 05:40,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,нет,535,да
+536,https://www.reddit.com/r/CarAccidents/comments/1wnx9uv/,2026-09-23 05:38,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,нет,535,нет
+537,https://www.reddit.com/r/legaladvice/comments/1wntjyd/,2026-09-23 02:28,legaladvice,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,537,да
+538,https://www.reddit.com/r/legaladvice/comments/1wnqu48/,2026-09-23 00:25,legaladvice,да,ДТП с травмой,,Workers comp (травма на работе),,,,,,,,,нет,да,538,да
+539,https://www.reddit.com/r/CarAccidents/comments/1wnh788/,2026-09-22 18:12,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,539,да
+540,https://www.reddit.com/r/CarAccidents/comments/1wndfg3/,2026-09-22 15:57,CarAccidents,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,540,да
+541,https://www.reddit.com/r/Insurance/comments/1wnavg0/,2026-09-22 14:22,Insurance,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,541,да
+542,https://www.reddit.com/r/Insurance/comments/1wn9oa1/,2026-09-22 13:34,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,нет,неясно,542,да
+543,https://www.reddit.com/r/CarAccidents/comments/1wn64lq/,2026-09-22 10:49,CarAccidents,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,да,нет,543,да
+544,https://www.reddit.com/r/legaladvice/comments/1wmz3lv/,2026-09-22 04:06,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,да,,,,,,,не сказано,нет,544,да
+545,https://www.reddit.com/r/Insurance/comments/1wmy05a/,2026-09-22 03:12,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,545,да
+546,https://www.reddit.com/r/legaladvice/comments/1wmxnd8/,2026-09-22 02:55,legaladvice,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,545,нет
+547,https://www.reddit.com/r/Insurance/comments/1wmo9le/,2026-09-21 20:22,Insurance,нет,ДТП без травмы (имущество),,"Машина: ремонт, total loss, аренда",,,,,,,да,,не сказано,нет,547,да
+548,https://www.reddit.com/r/CarAccidents/comments/1wmm8r6/,2026-09-21 19:09,CarAccidents,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,,,,да,нет,548,да
+549,https://www.reddit.com/r/Insurance/comments/1wmm7hu/,2026-09-21 19:08,Insurance,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,,,,да,нет,548,нет
+550,https://www.reddit.com/r/legaladvice/comments/1wml7a3/,2026-09-21 18:32,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,да,,,,,,,не сказано,нет,550,да
+551,https://www.reddit.com/r/Insurance/comments/1wmgu0u/,2026-09-21 15:58,Insurance,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,551,да
+552,https://www.reddit.com/r/CarAccidents/comments/1wmb4fr/,2026-09-21 12:16,CarAccidents,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,да,,,,да,нет,да,552,да
+553,https://www.reddit.com/r/Insurance/comments/1wm1w20/,2026-09-21 03:49,Insurance,нет,ДТП без травмы (имущество),,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,нет,553,да
+554,https://www.reddit.com/r/legaladvice/comments/1wlub2t/,2026-09-20 22:01,legaladvice,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,нет,да,554,да
+555,https://www.reddit.com/r/legaladvice/comments/1wlsb5m/,2026-09-20 20:42,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,да,,,,,,,,не сказано,нет,555,да
+556,https://www.reddit.com/r/legaladvice/comments/1wln4uj/,2026-09-20 17:27,legaladvice,нет,не по теме,,не по теме,,,,,,,да,,не сказано,нет,556,да
+557,https://www.reddit.com/r/legaladvice/comments/1wli8u1/,2026-09-20 14:16,legaladvice,нет,"ДТП, травма неясна",,"Штраф, полиция, уголовное",,,,,,,,,не сказано,нет,557,да
+558,https://www.reddit.com/r/CarAccidents/comments/1wl2dg8/,2026-09-20 00:34,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,да,,,,,не сказано,нет,558,да
+559,https://www.reddit.com/r/legaladvice/comments/1wkx6om/,2026-09-19 20:48,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,да,,,,,,,нет,да,559,да
+560,https://www.reddit.com/r/CarAccidents/comments/1wkv19g/,2026-09-19 19:22,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,да,560,да
+561,https://www.reddit.com/r/CarAccidents/comments/1wkuw8q/,2026-09-19 19:16,CarAccidents,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,да,,,,,,да,нет,561,да
+562,https://www.reddit.com/r/CarAccidents/comments/1wkh4b8/,2026-09-19 08:58,CarAccidents,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,,,,,,да,нет,562,да
+563,https://www.reddit.com/r/Insurance/comments/1wk1i50/,2026-09-18 20:29,Insurance,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,да,563,да
+564,https://www.reddit.com/r/CarAccidents/comments/1wk0zjl/,2026-09-18 20:09,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,да,нет,да,564,да
+565,https://www.reddit.com/r/Insurance/comments/1wk0pa8/,2026-09-18 19:59,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,не сказано,да,565,да
+566,https://www.reddit.com/r/Insurance/comments/1wk0ijm/,2026-09-18 19:52,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,566,да
+567,https://www.reddit.com/r/Ask_Lawyers/comments/1wjsvsw/,2026-09-18 15:11,Ask_Lawyers,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,567,да
+568,https://www.reddit.com/r/Ask_Lawyers/comments/1wjgrpt/,2026-09-18 04:56,Ask_Lawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,,не сказано,да,568,да
+569,https://www.reddit.com/r/Insurance/comments/1wjcgrr/,2026-09-18 01:27,Insurance,да,не по теме,,не по теме,,,,,,,,,не сказано,нет,569,да
+570,https://www.reddit.com/r/CarAccidents/comments/1wjaizi/,2026-09-17 23:59,CarAccidents,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,да,,,,,нет,неясно,570,да
+571,https://www.reddit.com/r/Insurance/comments/1wj8545/,2026-09-17 22:17,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,,,,,,,,да,нет,571,да
+572,https://www.reddit.com/r/legaladvice/comments/1wj1h71/,2026-09-17 18:05,legaladvice,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,572,да
+573,https://www.reddit.com/r/AskLawyers/comments/1wiraoa/,2026-09-17 11:24,AskLawyers,да,ДТП с травмой,,"Штраф, полиция, уголовное",,да,,,,,да,,не сказано,нет,573,да
+574,https://www.reddit.com/r/legaladvice/comments/1wii7co/,2026-09-17 03:05,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,574,да
+575,https://www.reddit.com/r/legaladvice/comments/1wig4af/,2026-09-17 01:29,legaladvice,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,да,нет,575,да
+576,https://www.reddit.com/r/legal/comments/1wifn0b/,2026-09-17 01:08,legal,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,576,да
+577,https://www.reddit.com/r/Insurance/comments/1wibzy9/,2026-09-16 22:31,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,577,да
+578,https://www.reddit.com/r/legaladvice/comments/1wiagnh/,2026-09-16 21:29,legaladvice,да,не по теме,,не по теме,,,,,,,,,не сказано,нет,578,да
+579,https://www.reddit.com/r/legaladvice/comments/1wi9hgk/,2026-09-16 20:52,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,нет,нет,579,да
+580,https://www.reddit.com/r/CarAccidents/comments/1wi7xbd/,2026-09-16 19:54,CarAccidents,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,580,да
+581,https://www.reddit.com/r/legaladvice/comments/1wi35a3/,2026-09-16 17:05,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,581,да
+582,https://www.reddit.com/r/Insurance/comments/1wi31cr/,2026-09-16 17:01,Insurance,неясно,"ДТП, травма неясна",,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,неясно,582,да
+583,https://www.reddit.com/r/legaladvice/comments/1whkrbd/,2026-09-16 02:39,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,583,да
+584,https://www.reddit.com/r/legaladvice/comments/1whi4lz/,2026-09-16 00:40,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,584,да
+585,https://www.reddit.com/r/legaladvice/comments/1whf80o/,2026-09-15 22:37,legaladvice,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,не сказано,да,585,да
+586,https://www.reddit.com/r/Insurance/comments/1wha9sl/,2026-09-15 19:28,Insurance,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,не сказано,да,586,да
+587,https://www.reddit.com/r/Ask_Lawyers/comments/1wh9yq9/,2026-09-15 19:17,Ask_Lawyers,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,да,,,да,нет,587,да
+588,https://www.reddit.com/r/AskLegal/comments/1wh9dmx/,2026-09-15 18:57,AskLegal,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,нет,да,588,да
+589,https://www.reddit.com/r/Insurance/comments/1wgsuq9/,2026-09-15 06:51,Insurance,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,нет,589,да
+590,https://www.reddit.com/r/Insurance/comments/1wgmv55/,2026-09-15 01:51,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,нет,да,590,да
+591,https://www.reddit.com/r/legaladvice/comments/1wgmumt/,2026-09-15 01:50,legaladvice,нет,ДТП без травмы (имущество),,Как идёт дело и сколько ждать,,,,,,,,,да,нет,591,да
+592,https://www.reddit.com/r/CarAccidents/comments/1wgmek2/,2026-09-15 01:28,CarAccidents,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,нет,да,590,нет
+593,https://www.reddit.com/r/Insurance/comments/1wgjw39/,2026-09-14 23:37,Insurance,нет,ДТП без травмы (имущество),,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,нет,593,да
+594,https://www.reddit.com/r/legaladvice/comments/1wgiwt9/,2026-09-14 22:55,legaladvice,неясно,"ДТП, травма неясна",,"Спор о вине, доказательства",да,,,,,,,,не сказано,неясно,594,да
+595,https://www.reddit.com/r/AskLegal/comments/1wgfri0/,2026-09-14 20:52,AskLegal,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,595,да
+596,https://www.reddit.com/r/Insurance/comments/1wgfggx/,2026-09-14 20:41,Insurance,да,ДТП с травмой,,Предложили выплату: соглашаться ли,,,,,,,,,не сказано,да,596,да
+597,https://www.reddit.com/r/Insurance/comments/1wgdfol/,2026-09-14 19:28,Insurance,неясно,"ДТП, травма неясна",,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,597,да
+598,https://www.reddit.com/r/AskLawyers/comments/1wfw3og/,2026-09-14 06:55,AskLawyers,нет,ДТП без травмы (имущество),,"Спор о вине, доказательства",,,,,,,,,не сказано,нет,598,да
+599,https://www.reddit.com/r/legaladvice/comments/1wftirr/,2026-09-14 04:33,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,неясно,599,да
+600,https://www.reddit.com/r/Ask_Lawyers/comments/1wfqku2/,2026-09-14 02:09,Ask_Lawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,неясно,600,да
+601,https://www.reddit.com/r/legaladvice/comments/1wfotq7/,2026-09-14 00:47,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,601,да
+602,https://www.reddit.com/r/legal/comments/1wfmeic/,2026-09-13 22:57,legal,нет,ДТП без травмы (имущество),,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,нет,602,да
+603,https://www.reddit.com/r/Insurance/comments/1wf0pdx/,2026-09-13 07:10,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,603,да
+604,https://www.reddit.com/r/Insurance/comments/1wewpyv/,2026-09-13 03:34,Insurance,да,ДТП с травмой,,"Спор о вине, доказательства",,,,,,,,,не сказано,да,604,да
+605,https://www.reddit.com/r/legaladvice/comments/1wesuj5/,2026-09-13 00:25,legaladvice,да,ДТП с травмой,,Нужен ли адвокат,да,,,,,,,,нет,да,605,да
+606,https://www.reddit.com/r/CarAccidents/comments/1wervn9/,2026-09-12 23:41,CarAccidents,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,не сказано,да,606,да
+607,https://www.reddit.com/r/CarAccidents/comments/1weqdbg/,2026-09-12 22:34,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",да,,,,,,,,не сказано,да,607,да
+608,https://www.reddit.com/r/Insurance/comments/1weq7m3/,2026-09-12 22:27,Insurance,неясно,"ДТП, травма неясна",,"Машина: ремонт, total loss, аренда",,,,,,,,,не сказано,неясно,608,да
+609,https://www.reddit.com/r/legaladvice/comments/1wem6ns/,2026-09-12 19:43,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,609,да
+610,https://www.reddit.com/r/Insurance/comments/1wegz1x/,2026-09-12 16:25,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,да,,,,нет,да,610,да
+611,https://www.reddit.com/r/CarAccidents/comments/1webrey/,2026-09-12 12:48,CarAccidents,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,нет,да,611,да
+612,https://www.reddit.com/r/legaladvice/comments/1weayw7/,2026-09-12 12:10,legaladvice,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,612,да
+613,https://www.reddit.com/r/Insurance/comments/1weah9j/,2026-09-12 11:46,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,613,да
+614,https://www.reddit.com/r/Insurance/comments/1we6c0t/,2026-09-12 07:50,Insurance,неясно,"ДТП, травма неясна",,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,неясно,614,да
+615,https://www.reddit.com/r/legaladvice/comments/1we6b3o/,2026-09-12 07:49,legaladvice,неясно,"ДТП, травма неясна",,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,неясно,614,нет
+616,https://www.reddit.com/r/CarAccidents/comments/1we68gv/,2026-09-12 07:45,CarAccidents,неясно,"ДТП, травма неясна",,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,неясно,614,нет
+617,https://www.reddit.com/r/CarAccidents/comments/1we4ccr/,2026-09-12 06:00,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,нет,617,да
+618,https://www.reddit.com/r/legaladvice/comments/1wdyy6g/,2026-09-12 01:29,legaladvice,нет,не по теме,,не по теме,,,,,,,,,не сказано,нет,618,да
+619,https://www.reddit.com/r/Insurance/comments/1wdw9g6/,2026-09-11 23:28,Insurance,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,неясно,619,да
+620,https://www.reddit.com/r/legal/comments/1wdq0hi/,2026-09-11 19:22,legal,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,620,да
+621,https://www.reddit.com/r/AskLawyers/comments/1wdo4f1/,2026-09-11 18:16,AskLawyers,да,ДТП с травмой,,Проблема со своим адвокатом,да,,,,,,,,да,нет,621,да
+622,https://www.reddit.com/r/legaladvice/comments/1wdltjh/,2026-09-11 16:54,legaladvice,да,ДТП с травмой,,Как найти и выбрать адвоката,,,,,,,,,нет,да,622,да
+623,https://www.reddit.com/r/legaladvice/comments/1wdi6vz/,2026-09-11 14:40,legaladvice,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,623,да
+624,https://www.reddit.com/r/legaladvice/comments/1wdi51u/,2026-09-11 14:38,legaladvice,да,ДТП с травмой,,Сколько может стоить дело,,,,,,,,,да,нет,623,нет
+625,https://www.reddit.com/r/CarAccidents/comments/1wd64tv/,2026-09-11 04:34,CarAccidents,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,,,,,,,не сказано,да,625,да
+626,https://www.reddit.com/r/legaladvice/comments/1wd1o7t/,2026-09-11 01:06,legaladvice,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,626,да
+627,https://www.reddit.com/r/AskLawyers/comments/1wd1jtj/,2026-09-11 01:01,AskLawyers,да,ДТП с травмой,,"Кто платит медсчета, лиены, возврат своей страховой",,,,,,,,,да,нет,626,нет
+628,https://www.reddit.com/r/Insurance/comments/1wcwgxa/,2026-09-10 21:29,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,,,,нет,да,628,да
+629,https://www.reddit.com/r/legaladvice/comments/1wcozjm/,2026-09-10 17:01,legaladvice,да,ДТП с травмой,,"Штраф, полиция, уголовное",,,,,,,,,не сказано,да,629,да
+630,https://www.reddit.com/r/legaladvice/comments/1wcofus/,2026-09-10 16:41,legaladvice,нет,ДТП без травмы (имущество),,"Штраф, полиция, уголовное",,,да,,,,,,не сказано,нет,630,да
+631,https://www.reddit.com/r/Insurance/comments/1wcm7mv/,2026-09-10 15:20,Insurance,да,ДТП с травмой,,Нужен ли адвокат,,,,,,да,,,нет,да,631,да
+632,https://www.reddit.com/r/CarAccidents/comments/1wcl8ty/,2026-09-10 14:45,CarAccidents,нет,ДТП без травмы (имущество),,Страховки виновника нет или не хватает,,да,,,,,,,нет,нет,632,да
+633,https://www.reddit.com/r/Insurance/comments/1wc5qm5/,2026-09-10 02:08,Insurance,да,ДТП с травмой,,Сколько может стоить дело,,,,,,да,,,да,нет,633,да
+634,https://www.reddit.com/r/Insurance/comments/1wc08o6/,2026-09-09 22:17,Insurance,да,ДТП с травмой,,Проблема со своим адвокатом,,,,,,,,,да,нет,634,да
+635,https://www.reddit.com/r/legaladvice/comments/1wbym6i/,2026-09-09 21:16,legaladvice,неясно,"ДТП, травма неясна",,"Что делать сейчас, что говорить страховой",да,,,,,,,,не сказано,неясно,635,да
+636,https://www.reddit.com/r/AskLawyers/comments/1wbvx4q/,2026-09-09 19:39,AskLawyers,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,неясно,636,да
+637,https://www.reddit.com/r/legaladvice/comments/1wbsxep/,2026-09-09 17:56,legaladvice,да,ДТП с травмой,,"Своя страховка: покрытие, взносы",,,,,,,,,не сказано,да,637,да
+638,https://www.reddit.com/r/Insurance/comments/1wbsejt/,2026-09-09 17:37,Insurance,неясно,"ДТП, травма неясна",,Обвиняют или подают в суд на меня,,да,,,,,,,не сказано,нет,638,да
+639,https://www.reddit.com/r/legal/comments/1wbn5ir/,2026-09-09 14:27,legal,нет,ДТП без травмы (имущество),,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,639,да
+640,https://www.reddit.com/r/CarAccidents/comments/1wbfjqn/,2026-09-09 08:20,CarAccidents,да,ДТП с травмой,,Как идёт дело и сколько ждать,,,,,,,,,не сказано,да,640,да
+641,https://www.reddit.com/r/CarAccidents/comments/1wb9y4w/,2026-09-09 03:17,CarAccidents,да,ДТП с травмой,,"Прочее (опыт, лечение, рассказ без вопроса)",,,,,,,,,не сказано,да,641,да
+642,https://www.reddit.com/r/Insurance/comments/1wb99du/,2026-09-09 02:45,Insurance,да,ДТП с травмой,,"Машина: ремонт, total loss, аренда",,да,,,,,,,не сказано,нет,642,да
+643,https://www.reddit.com/r/legaladvice/comments/1wb7riv/,2026-09-09 01:37,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,да,,,,,,не сказано,да,643,да
+644,https://www.reddit.com/r/legaladvice/comments/1wb5pa7/,2026-09-09 00:07,legaladvice,да,ДТП с травмой,,Обвиняют или подают в суд на меня,,,,,,,,,не сказано,нет,644,да
+645,https://www.reddit.com/r/legaladvice/comments/1wb591g/,2026-09-08 23:48,legaladvice,да,ДТП с травмой,,"Есть ли у меня дело, можно ли подать в суд",,,,,,,,,не сказано,да,645,да
+646,https://www.reddit.com/r/CarAccidents/comments/1wb1r8k/,2026-09-08 21:28,CarAccidents,да,ДТП с травмой,,Страховки виновника нет или не хватает,,,,,,,,,не сказано,да,646,да
+647,https://www.reddit.com/r/legaladvice/comments/1wacfkm/,2026-09-08 02:55,legaladvice,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,да,,,,,,не сказано,да,647,нет
+648,https://www.reddit.com/r/Insurance/comments/1wacdd8/,2026-09-08 02:52,Insurance,да,ДТП с травмой,,"Что делать сейчас, что говорить страховой",,,да,,,,,,не сказано,да,647,да
+649,https://www.reddit.com/r/Insurance/comments/1wa8pkd/,2026-09-08 00:02,Insurance,да,ДТП с травмой,,Срок подачи: не поздно ли,,,,,,,да,,нет,да,649,да

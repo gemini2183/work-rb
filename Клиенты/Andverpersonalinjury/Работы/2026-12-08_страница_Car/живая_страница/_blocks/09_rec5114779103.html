@@ -1,0 +1,959 @@
+<div id="rec5114779103" class="r t-rec" style=" " data-animationappear="off" data-record-type="131"> <!-- T123 --> <div class="t123"> <div class="t-container_100 "> <div class="t-width t-width_100 "> <!-- nominify begin --> <!--
+LANDVER LAW — STAGE 5
+INTERACTIVE CAR ACCIDENT QUIZ
+RINGOSTAT DYNAMIC PHONE FIX
+T123 BLOCK 5114779103
+--> <style>
+.ldvq5 {
+  --dark:#101820;
+  --panel:#17242b;
+  --coral:#e8563f;
+  --gold:#c9a56a;
+  --cream:#fffdfa;
+  font-family:Manrope,Arial,sans-serif;
+  background:var(--dark);
+  color:var(--cream);
+  padding:44px 16px 52px;
+  -webkit-font-smoothing:antialiased;
+}
+.ldvq5 *,
+.ldvq5 *::before,
+.ldvq5 *::after {
+  box-sizing:border-box;
+}
+.ldvq5__wrap {
+  max-width:760px;
+  margin:0 auto;
+}
+.ldvq5__eyebrow {
+  margin:0 0 8px;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--gold);
+}
+.ldvq5__title {
+  margin:0 0 14px;
+  font-size:clamp(26px,5.4vw,38px);
+  line-height:1.15;
+  letter-spacing:-.015em;
+  font-weight:800;
+}
+.ldvq5__intro {
+  margin:0 0 24px;
+  font-size:16.5px;
+  line-height:1.55;
+  color:#ddd7ce;
+}
+.ldvq5__card {
+  padding:22px 18px;
+  background:var(--panel);
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:18px;
+  box-shadow:0 18px 50px rgba(0,0,0,.25);
+  scroll-margin-top:30px;
+}
+.ldvq5__progress {
+  display:flex;
+  gap:6px;
+  margin-bottom:20px;
+}
+.ldvq5__progress span {
+  height:5px;
+  flex:1;
+  border-radius:4px;
+  background:rgba(255,255,255,.14);
+}
+.ldvq5__progress span.active {
+  background:var(--coral);
+}
+.ldvq5__step {
+  margin:0 0 8px;
+  color:var(--gold);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+.ldvq5__question {
+  margin:0 0 8px;
+  color:#fffdfa;
+  font-size:clamp(21px,4.6vw,28px);
+  font-weight:800;
+  line-height:1.25;
+}
+.ldvq5__hint {
+  margin:0 0 18px;
+  color:#b9b4ab;
+  font-size:14.5px;
+  line-height:1.5;
+}
+.ldvq5__options {
+  display:grid;
+  gap:10px;
+}
+.ldvq5__option {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-height:56px;
+  width:100%;
+  padding:13px 16px;
+  text-align:left;
+  font:700 16px/1.35 Manrope,Arial,sans-serif;
+  color:#fffdfa;
+  background:#0d151b;
+  border:1.5px solid rgba(255,255,255,.14);
+  border-radius:12px;
+  cursor:pointer;
+  transition:background .15s,border-color .15s;
+}
+.ldvq5__option::before {
+  content:"";
+  flex:0 0 20px;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  border:2px solid rgba(255,255,255,.4);
+}
+.ldvq5__option:hover,
+.ldvq5__option:focus-visible {
+  background:#14212a;
+  border-color:var(--coral);
+  outline:none;
+}
+.ldvq5__option.selected {
+  background:#2a1c1b;
+  border-color:var(--coral);
+}
+.ldvq5__option.selected::before {
+  background:var(--coral);
+  border-color:var(--coral);
+  box-shadow:inset 0 0 0 3px #2a1c1b;
+}
+.ldvq5__back,
+.ldvq5__restart {
+  margin-top:16px;
+  padding:6px 0;
+  border:0;
+  background:none;
+  color:#b9b4ab;
+  font:600 14px Manrope,Arial,sans-serif;
+  text-decoration:underline;
+  cursor:pointer;
+}
+.ldvq5__back:hover,
+.ldvq5__restart:hover {
+  color:#fff;
+}
+
+/* QUIZ RESULT */
+
+.ldvq5__result-title {
+  margin:0 0 14px;
+  font-size:clamp(23px,5vw,30px);
+  font-weight:800;
+  line-height:1.2;
+}
+.ldvq5__text {
+  margin:0 0 18px;
+  font-size:16px;
+  line-height:1.6;
+  color:#ddd7ce;
+}
+.ldvq5__chips {
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin:0 0 22px;
+}
+.ldvq5__chip {
+  padding:7px 10px;
+  background:#0d151b;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:8px;
+  color:#ddd7ce;
+  font-size:12px;
+  line-height:1.4;
+}
+.ldvq5__chip b {
+  color:var(--gold);
+}
+.ldvq5__subhead {
+  margin:18px 0 12px;
+  font-size:19px;
+  font-weight:800;
+  line-height:1.35;
+}
+.ldvq5__mistakes {
+  margin:0 0 16px;
+  padding:0;
+  list-style:none;
+  counter-reset:mistake;
+}
+.ldvq5__mistakes li {
+  position:relative;
+  counter-increment:mistake;
+  margin:0 0 9px;
+  padding:13px 14px 13px 48px;
+  background:#0d151b;
+  border:1px solid rgba(232,86,63,.28);
+  border-radius:12px;
+  color:#f6f2ea;
+  font-size:15px;
+  line-height:1.5;
+}
+.ldvq5__mistakes li::before {
+  content:counter(mistake);
+  position:absolute;
+  left:13px;
+  top:13px;
+  width:24px;
+  height:24px;
+  border-radius:50%;
+  background:var(--coral);
+  color:#fff;
+  font-size:13px;
+  font-weight:800;
+  line-height:24px;
+  text-align:center;
+}
+.ldvq5__personal {
+  margin:16px 0 20px;
+  padding:16px;
+  background:rgba(201,165,106,.12);
+  border-left:4px solid var(--gold);
+  border-radius:0 12px 12px 0;
+  color:#fffdfa;
+  font-size:16px;
+  font-weight:700;
+  line-height:1.5;
+}
+.ldvq5__ticks {
+  margin:0 0 18px;
+  padding:0;
+  list-style:none;
+}
+.ldvq5__ticks li {
+  position:relative;
+  padding-left:27px;
+  margin-bottom:9px;
+  font-size:15.5px;
+  line-height:1.5;
+}
+.ldvq5__ticks li::before {
+  content:"✓";
+  position:absolute;
+  left:0;
+  color:var(--coral);
+  font-weight:800;
+}
+.ldvq5__fee {
+  margin:0 0 18px;
+  color:var(--gold);
+  font-size:16px;
+  font-weight:800;
+}
+.ldvq5__buttons {
+  display:grid;
+  gap:10px;
+  margin:0 0 14px;
+}
+.ldvq5__button {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:56px;
+  padding:14px;
+  border-radius:12px;
+  text-align:center;
+  text-decoration:none;
+  font:800 16px/1.3 Manrope,Arial,sans-serif;
+  border:2px solid var(--coral);
+}
+.ldvq5__button--main {
+  background:var(--coral);
+  color:#fff !important;
+}
+.ldvq5__button--main:hover {
+  background:#cf4633;
+}
+.ldvq5__button--call {
+  background:transparent;
+  color:#fffdfa !important;
+  border-color:rgba(255,255,255,.4);
+}
+.ldvq5__button--call:hover {
+  border-color:#fff;
+}
+.ldvq5__fine {
+  margin:12px 0 0;
+  color:#929a9e;
+  font-size:12.5px;
+  line-height:1.6;
+}
+
+@media(min-width:700px) {
+  .ldvq5 {
+    padding:64px 24px;
+  }
+  .ldvq5__card {
+    padding:30px;
+  }
+  .ldvq5__options {
+    grid-template-columns:1fr 1fr;
+  }
+  .ldvq5__buttons {
+    grid-template-columns:1fr 1fr;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .ldvq5__option {
+    transition:none;
+  }
+}
+</style> <section class="ldvq5" id="ldvq"> <div class="ldvq5__wrap"> <p class="ldvq5__eyebrow">
+      Not ready to call?
+    </p> <h2 class="ldvq5__title">
+      Answer 5 quick questions to see
+      what applies to your case
+    </h2> <p class="ldvq5__intro">
+      See what can raise or lower the value
+      of a car accident claim like yours,
+      and what to avoid before you talk
+      to the insurance company.
+      Not a settlement calculator:
+      no honest formula can name a number
+      from a few answers.
+    </p> <div
+      class="ldvq5__card"
+      id="ldvq5-card"
+      aria-live="polite"
+    > <p>Loading questions...</p> <noscript>
+        Please call (844) 452-9465.
+      </noscript> </div> </div> </section> <script>
+(function(){
+  "use strict";
+
+  var root = document.getElementById('ldvq5-card');
+  if (!root || root.dataset.ready) return;
+  root.dataset.ready = '1';
+
+  var PHONE = '(844) 452-9465';
+
+  /* Fallback phone — DO NOT REMOVE */
+  var PHONE_URL = 'tel:+18444529465';
+
+  var QUESTIONS = [
+    {
+      key:'injury_type',
+      name:'Injury',
+      question:'What was the most serious injury?',
+      hint:'Pick the closest one. You can explain details later.',
+      options:[
+        ['head','Head or brain injury'],
+        ['spine','Neck or back (spine)'],
+        ['fracture','Broken bone'],
+        ['soft','Soft tissue (sprain, whiplash, bruising)'],
+        ['other','Other / not sure yet']
+      ]
+    },
+    {
+      key:'treatment_status',
+      name:'Treatment',
+      question:'Where is your treatment right now?',
+      hint:'This is not a medical diagnosis.',
+      options:[
+        ['hospital','Hospital or ER so far'],
+        ['ongoing','Ongoing treatment (doctor, therapy)'],
+        ['surgery','Surgery recommended or completed'],
+        ['none','No treatment yet'],
+        ['diagnosing','Still being diagnosed']
+      ]
+    },
+    {
+      key:'work_missed',
+      name:'Missed work',
+      question:'Have you missed work?',
+      hint:'Include reduced hours.',
+      options:[
+        ['none','No'],
+        ['days','A few days'],
+        ['weeks','Several weeks'],
+        ['cant',"I can't return to my job"]
+      ]
+    },
+    {
+      key:'fault',
+      name:'Fault',
+      question:'Who was at fault?',
+      hint:'Not sure is a fine answer.',
+      options:[
+        ['other','The other driver'],
+        ['shared','Shared or disputed'],
+        ['unsure',"I'm not sure"]
+      ]
+    },
+    {
+      key:'insurer_status',
+      name:'Insurer',
+      question:'Has an insurance company contacted you?',
+      hint:"Yours or the other driver's.",
+      options:[
+        ['none','No, not yet'],
+        ['statement','Yes, they asked for a statement'],
+        ['offer',"Yes, they made an offer (I haven't signed)"],
+        ['signed','I already signed something']
+      ]
+    }
+  ];
+
+  var answers = {};
+  var step = 0;
+  var started = false;
+  var transitioning = false;
+
+  function track(event,extra) {
+    var data = extra || {};
+    data.event = event;
+    (window.dataLayer=window.dataLayer||[]).push(data);
+  }
+
+  function make(tag,cls,txt) {
+    var el = document.createElement(tag);
+    if(cls) el.className=cls;
+    if(txt !== undefined) el.textContent=txt;
+    return el;
+  }
+
+  function add(parent,tag,cls,txt) {
+    var e=make(tag,cls,txt);
+    parent.appendChild(e);
+    return e;
+  }
+
+  function getLabel(q,value) {
+    var found=q.options.find(function(o){
+      return o[0] === value;
+    });
+    return found ? found[1] : '';
+  }
+
+  function getTier(a) {
+    if (
+      a.treatment_status === 'none' ||
+      a.treatment_status === 'diagnosing'
+    ) return 'developing';
+
+    if (
+      a.treatment_status === 'surgery' ||
+      a.injury_type === 'head' ||
+      a.work_missed === 'cant' ||
+      (
+        ['spine','fracture'].indexOf(a.injury_type)>-1 &&
+        ['hospital','ongoing'].indexOf(a.treatment_status)>-1
+      )
+    ) return 'serious';
+
+    return 'moderate';
+  }
+
+  function getPersonal(a) {
+    if(a.insurer_status==='signed')
+      return 'You already signed something. Tell the attorney what you signed, because it may affect your options.';
+
+    if(a.insurer_status==='offer')
+      return 'An offer is on the table. Before accepting it, consider whether it accounts for your injuries and future needs.';
+
+    if(a.insurer_status==='statement')
+      return 'An insurer asked for a statement. Your obligations may differ depending on which insurer is asking.';
+
+    if(a.treatment_status==='none')
+      return "Treatment hasn't started. Consider seeking appropriate medical evaluation and keeping records of your symptoms.";
+
+    return 'An insurer may contact you soon. Understanding your obligations and options can help you prepare.';
+  }
+
+  function summary() {
+    var parts=[];
+
+    QUESTIONS.forEach(function(q){
+      if(answers[q.key]){
+        parts.push(
+          q.name+': '+getLabel(q,answers[q.key])
+        );
+      }
+    });
+
+    if(parts.length === QUESTIONS.length) {
+      parts.push('Result: '+getTier(answers));
+    }
+
+    return parts.join(' | ');
+  }
+
+  /*
+   SYNC ANSWERS WITH NATIVE TILDA FORMS
+  */
+
+  function syncForms(source) {
+    var values={
+      injury_type:'',
+      treatment_status:'',
+      work_missed:'',
+      fault:'',
+      insurer_status:'',
+      result_tier:'',
+      quiz_summary:summary()
+    };
+
+    QUESTIONS.forEach(function(q){
+      if(answers[q.key]){
+        values[q.key]=getLabel(
+          q,answers[q.key]
+        );
+      }
+    });
+
+    if(Object.keys(answers).length===QUESTIONS.length){
+      values.result_tier=getTier(answers);
+    }
+
+    if(source) values.cta_source=source;
+
+    document.querySelectorAll('form.t-form')
+      .forEach(function(form){
+
+        Object.keys(values).forEach(function(key){
+
+          var field=form.querySelector(
+            '[name="'+key+'"]'
+          );
+
+          if(!field) {
+            field=document.createElement('input');
+            field.type='hidden';
+            field.name=key;
+            form.appendChild(field);
+          }
+
+          field.value=values[key];
+
+          if(field.type!=='hidden'){
+            field.dispatchEvent(new Event(
+              'input',{bubbles:true}
+            ));
+            field.dispatchEvent(new Event(
+              'change',{bubbles:true}
+            ));
+          }
+        });
+      });
+
+    try {
+      sessionStorage.setItem(
+        'landver_car_quiz',
+        JSON.stringify(answers)
+      );
+    } catch(e) {}
+  }
+
+  function progress() {
+    var bar=add(root,'div','ldvq5__progress');
+
+    bar.setAttribute(
+      'aria-label',
+      'Question '+(step+1)+' of 5'
+    );
+
+    for(var i=0;i<5;i++){
+      add(
+        bar,'span',
+        i<=step?'active':''
+      );
+    }
+  }
+
+  function focusQuestion() {
+    var h=root.querySelector(
+      '.ldvq5__question,.ldvq5__result-title'
+    );
+
+    if(h){
+      h.setAttribute('tabindex','-1');
+
+      try {
+        h.focus({preventScroll:true});
+      } catch(e) {
+        h.focus();
+      }
+    }
+  }
+
+  function renderQuestion() {
+    root.innerHTML='';
+
+    var q=QUESTIONS[step];
+
+    progress();
+
+    add(
+      root,'p','ldvq5__step',
+      'Question '+(step+1)+' of 5'
+    );
+
+    add(
+      root,'h3','ldvq5__question',
+      q.question
+    );
+
+    add(
+      root,'p','ldvq5__hint',
+      q.hint
+    );
+
+    var group=add(
+      root,'div','ldvq5__options'
+    );
+
+    group.setAttribute('role','group');
+    group.setAttribute('aria-label',q.question);
+
+    q.options.forEach(function(opt){
+
+      var btn=add(
+        group,'button',
+        'ldvq5__option',
+        opt[1]
+      );
+
+      btn.type='button';
+
+      if(answers[q.key]===opt[0]){
+        btn.classList.add('selected');
+      }
+
+      btn.addEventListener(
+        'click',
+        function(){
+          choose(opt[0],btn);
+        }
+      );
+    });
+
+    if(step>0){
+      var back=add(
+        root,'button',
+        'ldvq5__back',
+        '← Back'
+      );
+
+      back.type='button';
+
+      back.addEventListener(
+        'click',
+        function(){
+          step--;
+          renderQuestion();
+          focusQuestion();
+        }
+      );
+    }
+  }
+
+  function choose(value,btn) {
+    if(transitioning) return;
+    transitioning=true;
+
+    var q=QUESTIONS[step];
+
+    if(!started){
+      started=true;
+      track('quiz_start',{
+        quiz_name:'landver_car'
+      });
+    }
+
+    answers[q.key]=value;
+
+    root.querySelectorAll('.ldvq5__option')
+      .forEach(function(b){
+        b.classList.remove('selected');
+      });
+
+    btn.classList.add('selected');
+
+    track('quiz_step',{
+      quiz_step:step+1,
+      quiz_question:q.key,
+      quiz_answer:value
+    });
+
+    syncForms();
+
+    setTimeout(function(){
+
+      if(step<QUESTIONS.length-1){
+        step++;
+        renderQuestion();
+      } else {
+        step=QUESTIONS.length;
+        renderResult();
+      }
+
+      transitioning=false;
+      focusQuestion();
+
+    },170);
+  }
+
+  /*
+   RINGOSTAT PHONE SYNC
+   Reads current phone and text from hero_call.
+   Preserves the fallback PHONE_URL.
+  */
+
+  function syncCallButton(call) {
+    var live=document.querySelector(
+      'a[data-ldv-cta="hero_call"]'
+    );
+
+    if(live){
+      call.href=live.getAttribute('href');
+      call.textContent=live.textContent
+        .replace(/\s+/g,' ').trim();
+    }else{
+      call.href=PHONE_URL;
+    }
+  }
+
+  function renderResult() {
+    root.innerHTML='';
+
+    var tier=getTier(answers);
+
+    var titles={
+      serious:'Your answers suggest a potentially serious injury situation.',
+      moderate:'Your answers suggest a situation worth reviewing with an attorney.',
+      developing:'Your injury picture is still developing.'
+    };
+
+    track('quiz_complete',{
+      quiz_name:'landver_car',
+      result_tier:tier,
+      insurer_status:answers.insurer_status,
+      treatment_status:answers.treatment_status
+    });
+
+    syncForms();
+
+    add(
+      root,'h3','ldvq5__result-title',
+      titles[tier]
+    );
+
+    add(
+      root,'p','ldvq5__text',
+      'These answers cannot determine the legal value of your claim, diagnose an injury, or establish liability. An attorney can review your individual circumstances.'
+    );
+
+    var chips=add(
+      root,'div','ldvq5__chips'
+    );
+
+    QUESTIONS.forEach(function(q){
+      var chip=add(
+        chips,'span','ldvq5__chip'
+      );
+
+      add(
+        chip,'b','',q.name+': '
+      );
+
+      chip.appendChild(
+        document.createTextNode(
+          getLabel(q,answers[q.key])
+        )
+      );
+    });
+
+    add(
+      root,'h3','ldvq5__subhead',
+      '3 things to be careful about after a crash'
+    );
+
+    var mistakes=add(
+      root,'ol','ldvq5__mistakes'
+    );
+
+    [
+      'Giving an inaccurate or incomplete recorded statement without understanding your obligations.',
+      'Failing to document symptoms, treatment and how the injuries affect your daily life.',
+      'Accepting a settlement and signing a release without understanding what claims it resolves.'
+    ].forEach(function(item){
+      add(mistakes,'li','',item);
+    });
+
+    add(
+      root,'p','ldvq5__personal',
+      getPersonal(answers)
+    );
+
+    add(
+      root,'h3','ldvq5__subhead',
+      'Get a free review of your case with an attorney'
+    );
+
+    add(
+      root,'p','ldvq5__text',
+      'Call or leave your number. An attorney can explain the issues relevant to your case and possible next steps.'
+    );
+
+    var ticks=add(
+      root,'ul','ldvq5__ticks'
+    );
+
+    [
+      'What applies to your individual situation',
+      'What information and documents may matter',
+      'Possible next steps under California law',
+      'What to consider before accepting an offer'
+    ].forEach(function(t){
+      add(ticks,'li','',t);
+    });
+
+    add(
+      root,'p','ldvq5__fee',
+      'No fee unless we win.'
+    );
+
+    var btns=add(
+      root,'div','ldvq5__buttons'
+    );
+
+    /* FORM CTA */
+
+    var form=add(
+      btns,'a',
+      'ldvq5__button ldvq5__button--main',
+      'Get my free case review'
+    );
+
+    form.href='#ldv-form';
+
+    form.addEventListener(
+      'click',
+      function(){
+        syncForms('quiz_result');
+
+        track('quiz_cta',{
+          cta:'form',
+          result_tier:tier
+        });
+      }
+    );
+
+    /* PHONE CTA — DYNAMIC RINGOSTAT NUMBER */
+
+    var call=add(
+      btns,'a',
+      'ldvq5__button ldvq5__button--call',
+      'Call '+PHONE+' · 24/7'
+    );
+
+    /* NEW: Copy current number and text
+       from the hero call button */
+
+    syncCallButton(call);
+
+    call.addEventListener(
+      'click',
+      function(){
+        /* Refresh immediately before the call
+           in case Ringostat changed the number */
+        syncCallButton(call);
+
+        track('quiz_cta',{
+          cta:'call',
+          result_tier:tier
+        });
+      }
+    );
+
+    add(
+      root,'p','ldvq5__fine',
+      'Free. No obligation. This is general information, not legal or medical advice, a settlement prediction, or a guarantee of representation. Submitting a form does not by itself create an attorney-client relationship.'
+    );
+
+    var restart=add(
+      root,'button',
+      'ldvq5__restart',
+      'Change my answers'
+    );
+
+    restart.type='button';
+
+    restart.addEventListener(
+      'click',
+      function(){
+        track('quiz_restart',{
+          quiz_name:'landver_car'
+        });
+
+        step=0;
+        renderQuestion();
+        focusQuestion();
+      }
+    );
+  }
+
+  /*
+   RESTORE ANSWERS
+  */
+
+  try {
+    var saved=sessionStorage.getItem(
+      'landver_car_quiz'
+    );
+
+    if(saved){
+      var parsed=JSON.parse(saved);
+
+      if(parsed && typeof parsed==='object'){
+
+        QUESTIONS.forEach(function(q){
+          if(q.options.some(function(o){
+            return o[0]===parsed[q.key];
+          })){
+            answers[q.key]=parsed[q.key];
+          }
+        });
+      }
+    }
+  } catch(e) {}
+
+  function restoreForms() {
+    syncForms();
+  }
+
+  renderQuestion();
+
+  if(document.readyState==='loading'){
+    document.addEventListener(
+      'DOMContentLoaded',
+      restoreForms
+    );
+  } else {
+    restoreForms();
+  }
+
+  window.addEventListener(
+    'pageshow',
+    restoreForms
+  );
+
+  window.landverQuizSync=syncForms;
+
+})();
+</script> <!-- nominify end --> </div> </div> </div> </div> 

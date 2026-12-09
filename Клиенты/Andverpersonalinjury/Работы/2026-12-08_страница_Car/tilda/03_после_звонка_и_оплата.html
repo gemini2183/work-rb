@@ -1,0 +1,92 @@
+<!-- Блок Tilda "HTML-код" (T123). Файл: 03_после_звонка_и_оплата.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root img{max-width:100%}
+.lv-root h1, .lv-root h2, .lv-root h3, .lv-root p, .lv-root ul, .lv-root ol, .lv-root figure{margin:0;padding:0}
+.lv-root ul, .lv-root ol{list-style:none}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root .lv-only-d{display:none!important}
+.lv-root .lv-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:10px;border:2px solid var(--lv-gold);font:800 16px/1.25 var(--lv-font);text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.lv-root .lv-btn-primary{background:var(--lv-gold);color:#fff}
+.lv-root .lv-btn-primary:hover{background:var(--lv-gold-dark);border-color:var(--lv-gold-dark)}
+.lv-root .lv-btn-secondary{background:#fff;color:var(--lv-gold)}
+.lv-root .lv-btn-secondary:hover{background:var(--lv-cream)}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-sec{padding:44px 16px;scroll-margin-top:0}
+.lv-root .lv-sec-white{background:#fff}
+.lv-root .lv-in{max-width:860px;margin:0 auto}
+.lv-root h2{text-wrap:balance;margin:0 0 20px;font-size:clamp(25px,5.4vw,38px);line-height:1.16;font-weight:800;letter-spacing:-.02em}
+.lv-root .lv-how-grid{display:grid;gap:24px}
+.lv-root .lv-how-photo img{display:block;width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;box-shadow:0 12px 35px rgba(69,50,22,.1)}
+.lv-root .lv-steps{counter-reset:s;display:grid;gap:20px;align-content:center}
+.lv-root .lv-steps li{position:relative;counter-increment:s;padding-left:52px;min-height:38px}
+.lv-root .lv-steps li::before{content:counter(s);position:absolute;left:0;top:0;display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--lv-gold);color:#fff;font-size:16px;font-weight:800}
+.lv-root .lv-steps h3{margin:0 0 5px;font-size:17px;line-height:1.35;font-weight:800}
+.lv-root .lv-steps p{font-size:15px;line-height:1.55;color:var(--lv-muted)}
+.lv-root .lv-fee{margin-top:32px;padding:22px 18px;border-radius:14px;background:var(--lv-cream);border-left:4px solid var(--lv-gold-light)}
+.lv-root .lv-fee h3{margin:0 0 14px;font-size:21px;line-height:1.3;font-weight:800}
+.lv-root .lv-fee li{position:relative;margin:0 0 10px;padding-left:26px;font-size:15px;line-height:1.55}
+.lv-root .lv-fee li::before{content:"✓";position:absolute;left:0;top:0;color:var(--lv-gold-mid);font-weight:800;font-size:17px}
+.lv-root .lv-pair{display:grid;gap:10px;margin-top:22px}
+@media(min-width:700px){
+  .lv-root .lv-sec{padding:64px 24px}
+  .lv-root .lv-pair{grid-template-columns:repeat(2,max-content)}
+  .lv-root .lv-fee{padding:28px 30px}
+}
+@media(min-width:900px){
+  .lv-root .lv-only-m{display:none!important}
+  .lv-root span.lv-only-d{display:inline!important}
+  .lv-root div.lv-only-d, .lv-root button.lv-only-d{display:block!important}
+  .lv-root .lv-how-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px}
+  .lv-root .lv-how-photo img{aspect-ratio:auto;min-height:300px}
+}
+
+</style>
+<div class="lv-root" id="lv-b03">
+<section class="lv-sec lv-sec-white" id="lv-how-it-works"><div class="lv-in">
+<h2>What happens when you call</h2>
+<div class="lv-how-grid">
+<ol class="lv-steps"><li><h3>Tell us what happened</h3><p>The crash, your injuries, your treatment so far. You don't need documents yet.</p></li><li><h3>Free review with an attorney</h3><p>The attorney explains what applies to you and what to avoid.</p></li><li><h3>You decide</h3><p>Hire the firm now, later, or not at all. No pressure.</p></li></ol>
+<figure class="lv-how-photo"><img src="https://static.tildacdn.one/tila3965-6464-4764-b138-663539613938/how_it_works_office.webp" alt="Professional California law office with legal documents and scales of justice"></figure>
+</div>
+<div class="lv-fee">
+<h3>How the fee works</h3>
+<ul><li>The first review is free, with no obligation to hire the firm.</li><li>If you hire the firm, you sign a written agreement first. It states the fee, and you can read it before you sign.</li><li>The attorney fee is paid out of what is recovered. If nothing is recovered, you owe no attorney fee.</li><li>There are no upfront costs.</li><li>We cover case costs and collect only when we win.</li></ul>
+
+<div class="lv-pair"><a class="lv-btn lv-btn-primary" href="#accident-case-review" data-ldv-cta="how_form">Get my free case review</a><a class="lv-btn lv-btn-secondary" href="tel:+18444529465" data-ldv-cta="how_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a></div>
+</div>
+</div></section>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b03"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+  bindPopupLinks(root, null);
+
+})();
+</script>

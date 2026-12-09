@@ -1,0 +1,102 @@
+[
+ {
+  "metricName": "DeadClickCount",
+  "information": []
+ },
+ {
+  "metricName": "ExcessiveScroll",
+  "information": []
+ },
+ {
+  "metricName": "RageClickCount",
+  "information": []
+ },
+ {
+  "metricName": "QuickbackClick",
+  "information": []
+ },
+ {
+  "metricName": "ScriptErrorCount",
+  "information": []
+ },
+ {
+  "metricName": "ErrorClickCount",
+  "information": []
+ },
+ {
+  "metricName": "ScrollDepth",
+  "information": []
+ },
+ {
+  "metricName": "Traffic",
+  "information": [
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://gtm-msr.appspot.com/render?id=GTM-KVLHDKJJ"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/california-car-accident-lawyer?utm_source=google&utm_medium=cpc&utm_campaign=24331208797_search&utm_content=rb_cid_24331208797_search%7Cgid_196130859330%7Caid_827196760550%7Cpos_%7Cdev_c%7Cplc_%7Cregion_id_%7Ctargetid_%7Cgclid_&utm_term=car%20accident%20lawyer#ldv-fee"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/abogado-accidentes-auto-lawyer-california#ldv-attorney"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/abogado-accidentes-auto-lawyer-california#ldv-reviews"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/california-car-accident-lawyer"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/california-car-accident-lawyer?utm_source=google&utm_medium=cpc&utm_campaign=24331208797_search&utm_content=rb_cid_24331208797_search%7Cgid_196130859330%7Caid_827196760550%7Cpos_%7Cdev_c%7Cplc_%7Cregion_id_%7Ctargetid_%7Cgclid_&utm_term=car%20accident%20lawyer#ldv-faq"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/california-car-truck-accident#ldv-faq"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/abogado-accidentes-auto-lawyer-california#ldv-fee"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/abogado-accidentes-auto-lawyer-california#ldv-form-section"
+   }
+  ]
+ },
+ {
+  "metricName": "EngagementTime",
+  "information": []
+ }
+]

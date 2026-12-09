@@ -9,3 +9,6 @@ pyyaml
 playwright
 streamlit
 plotly
+markdown-it-py
+pypdf
+pypdfium2

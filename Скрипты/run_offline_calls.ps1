@@ -1,6 +1,9 @@
 # Wrapper for Task Scheduler: one offline-calls upload run (gads_offline_unique_calls.py), then exit. Pattern: run_clarity_daily.ps1.
 # Usage: powershell -NoProfile -File run_offline_calls.ps1 -CustomerId <id> -ClientFolder <folder> [-Days 90] [-UniqueRule window]
-#        [-WindowDays 60] [-Recover visits] [-RepeatFallback [-FallbackAfterAdsCall]] [-HistoryFrom yyyy-MM-dd] [-Execute]
+#        [-WindowDays 60] [-Recover visits] [-RepeatFallback [-FallbackAfterAdsCall]] [-HistoryFrom yyyy-MM-dd]
+#        [-Streams calls,static] [-Execute]
+# -Streams: calls|forms|static, comma separated, no spaces; passed as --streams. Empty (default) = --streams is not added.
+#        Use with powershell -File (as Task Scheduler does). From an interactive PowerShell quote it: -Streams 'calls,static'.
 # WITHOUT -Execute nothing is sent (validateOnly): safe to test the task by hand.
 # Script output goes to Scripts\logs\offline_calls_<ClientFolder>.log (gitignored, rotated at 1 MB); exit code is passed to the task
 # (Task Scheduler "Last Run Result": 0 = ok). Keys are read by the python script from its configs, nothing secret here.
@@ -21,6 +24,7 @@ param(
     [switch]$RepeatFallback,          # excludes windows with an earlier call-from-ads call (python default)
     [switch]$FallbackAfterAdsCall,    # turns that exclusion off; only with -RepeatFallback
     [ValidatePattern('^(\d{4}-\d{2}-\d{2})?$')][string]$HistoryFrom = '',
+    [ValidatePattern('^((calls|forms|static)(,(calls|forms|static))*)?$', Options = 'None')][string]$Streams = '',
     [switch]$Execute,
     [switch]$NoAlert,
     [switch]$AlertDryRun,
@@ -53,7 +57,8 @@ if ($Recover)        { $argList += " --recover $Recover" }
 if ($RepeatFallback) { $argList += " --repeat-fallback" }
 if ($FallbackAfterAdsCall) { $argList += " --fallback-after-ads-call" }
 if ($HistoryFrom)    { $argList += " --history-from $HistoryFrom" }
-if ($Execute)        { $argList += " --execute" }
+if ($Streams)        { $argList += " --streams $Streams" }
+if ($Execute)       { $argList += " --execute" }
 
 Write-Log "start gads_offline_unique_calls.py $argList"
 # cmd handles redirection, so Python's UTF-8 output is written to the log as is

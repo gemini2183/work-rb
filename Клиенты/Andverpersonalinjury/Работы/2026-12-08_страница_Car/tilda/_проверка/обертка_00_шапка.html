@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка блоков Tilda (обёртка, не часть поставки)</title>
+<link rel="stylesheet" href="tilda_css/tilda-grid-3.0.min.css"><link rel="stylesheet" href="tilda_css/tilda-forms-1.0.min.css"><link rel="stylesheet" href="tilda_css/blocks_page.css">
+<style>
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 800;src:url(montserrat_test.woff2) format('woff2')}
+html,body{margin:0;padding:0;font-family:Arial,sans-serif}
+.mock{display:flex;align-items:center;justify-content:center;color:#555;background:#e8e8e8;font-size:13px}
+.popup{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:9999999}
+.popup.on{display:flex}
+.popup .box{background:#fff;padding:24px;border-radius:8px;width:320px}
+</style></head><body>
+<div id="recmock9" class="r t-rec" style="padding:0"><!-- Блок Tilda "HTML-код" (T123). Файл: 00_шапка.html. Вставлять целиком (стили и скрипт внутри). Класс-префикс lv-, обёртка .lv-root. -->
+<style>
+.lv-root{
+  /* ==== НАСТРОЙКИ: шрифт и цвета (меняются здесь, в одном месте каждого блока) ==== */
+  --lv-font: Montserrat, Arial, sans-serif;
+  --lv-gold:#826510; --lv-gold-dark:#6e530d; --lv-gold-light:#d2b16d; --lv-gold-mid:#b19154; --lv-eyebrow:#937a4e;
+  --lv-text:#292929; --lv-text2:#3e3933; --lv-muted:#66615b; --lv-muted2:#6f6962;
+  --lv-cream:#f7f2ea; --lv-line:#e7dfd2; --lv-line2:#ded5c7; --lv-line3:#cdbfa6; --lv-dark:#302d28;
+  /* ==== конец настроек ==== */
+}
+.lv-root, .lv-root *, .lv-root *::before, .lv-root *::after{box-sizing:border-box}
+.lv-root{margin:0;font-family:var(--lv-font);color:var(--lv-text);background:#fff;-webkit-font-smoothing:antialiased}
+.lv-root a{color:var(--lv-gold)}
+.lv-root [hidden]{display:none!important}
+.lv-root a:focus-visible, .lv-root button:focus-visible, .lv-root summary:focus-visible, .lv-root input:focus-visible{outline:2px solid var(--lv-gold-mid);outline-offset:2px}
+.lv-root .lv-hdr{background:#fff;border-bottom:1px solid var(--lv-line)}
+.lv-root .lv-hdr-in{max-width:1200px;margin:0 auto;min-height:60px;padding:7px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lv-root .lv-logo{display:flex;flex-direction:column;text-decoration:none;color:var(--lv-eyebrow);line-height:1.1}
+.lv-root .lv-logo b{font-size:19px;font-weight:600;letter-spacing:-.045em}
+.lv-root .lv-logo span{margin-top:3px;font-size:7.5px;font-weight:800;letter-spacing:.14em}
+.lv-root .lv-hdr-tel{display:none;flex-direction:column;text-align:right;text-decoration:none;color:var(--lv-text);font-size:16px;font-weight:800;line-height:1.15}
+.lv-root .lv-hdr-tel small{font-size:9.5px;letter-spacing:.12em;color:var(--lv-eyebrow);text-transform:uppercase}
+.lv-root .lv-hdr-cta{display:inline-flex;align-items:center;min-height:44px;padding:9px 13px;border:0;border-radius:40px;background:var(--lv-gold);color:#fff;font:700 11px/1.2 var(--lv-font);text-transform:uppercase;cursor:pointer;white-space:nowrap}
+@media(max-width:899px) and (min-height:760px){
+  .lv-root .lv-hdr-in{min-height:66px}
+}
+@media(max-width:374px){
+  .lv-root .lv-hdr-cta{font-size:10px;padding:8px 10px}
+}
+@media(min-width:900px){
+  .lv-root .lv-hdr-in{min-height:78px;padding:12px 24px;max-width:1160px}
+  .lv-root .lv-logo b{font-size:23px}
+  .lv-root .lv-logo span{font-size:9px}
+  .lv-root .lv-hdr-tel{display:flex}
+  .lv-root .lv-hdr-cta{font-size:13.5px;padding:10px 16px}
+}
+
+</style>
+<div class="lv-root" id="lv-b00">
+<header class="lv-hdr" id="lv-top"><div class="lv-hdr-in">
+<a class="lv-logo" href="#lv-top"><b>LANDVER LAW</b><span>PERSONAL INJURY ATTORNEYS</span></a>
+<a class="lv-hdr-tel" href="tel:+18444529465" data-ldv-cta="header_call"><small>Free consultation · 24/7</small>(844) 452-9465</a>
+<a class="lv-hdr-cta" href="#accident-case-review" data-ldv-cta="header_form">Free case review</a>
+</div></header>
+</div>
+<script>
+(function(){
+  var root=document.getElementById("lv-b00"); if(!root) return;
+
+  var POP='#accident-case-review';
+  function setSit(v){
+    try{
+      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(f){ f.value=v; }
+    }catch(e){}
+  }
+  function bindPopupLinks(scope, valueFn){
+    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
+      a.addEventListener('click', function(){
+        var v = valueFn ? valueFn(a) : '';
+        setSit(v); setTimeout(function(){ setSit(v); }, 300);
+      });
+    });
+  }
+  bindPopupLinks(root, null);
+
+})();
+</script>
+</div>
+<div class="mock" id="mock-final" style="height:300px">(блок 8: нынешняя финальная форма, заглушка)</div>
+<div class="mock" id="mock-footer" style="height:260px;background:#302d28;color:#bbb">(подвал страницы: заглушка)</div>
+<div class="popup" id="popup" data-tooltip-hook="#accident-case-review"><div class="box"><b>Prefer we call you? Leave your number.</b><br><br>
+<input name="name" placeholder="Your name"><br><br><input name="phone" placeholder="Phone"><input type="hidden" name="situation" value="" id="sit-field"><br><br><a href="#" id="pop-close">закрыть</a></div></div>
+<script>
+document.addEventListener('click',function(e){var pu=document.getElementById('popup'); if(!pu) return; var a=e.target.closest&&e.target.closest('a[href="#accident-case-review"]'); if(a){e.preventDefault();pu.classList.add('on');}
+ if(e.target.id==='pop-close'){e.preventDefault();pu.classList.remove('on');}});
+</script>
+</body></html>

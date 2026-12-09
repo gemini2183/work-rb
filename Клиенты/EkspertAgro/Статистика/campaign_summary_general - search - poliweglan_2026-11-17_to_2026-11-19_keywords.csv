@@ -1,0 +1,11 @@
+﻿group,keyword,match,status,impr,clicks,cost,conv
+szklarnie z poliwęglanu [phrase],szklarnie ogrodowe z poliwęglanu,PHRASE,ENABLED,43,7,25.04,0.0
+szklarnie z poliwęglanu [phrase],szklarnie ogrodowe poliwęglan,PHRASE,ENABLED,40,3,17.8,0.0
+szklarnie z poliwęglanu [exact],szklarnia z poliwęglanu,EXACT,ENABLED,32,3,15.12,0.0
+tunele z poliwęglanu,tunele z poliwęglanu,PHRASE,ENABLED,9,2,10.6,0.0
+szklarnie z poliwęglanu producent,szklarnie z poliwęglanu producent,PHRASE,ENABLED,13,2,7.34,0.0
+szklarnie z poliwęglanu [phrase],szklarnie z poliweglanu,PHRASE,ENABLED,10,1,5.83,0.0
+tunele z poliwęglanu,tunele ogrodnicze z poliwęglanu,PHRASE,ENABLED,1,0,0.0,0.0
+tunele z poliwęglanu,tunele ogrodowe z poliwęglanu,PHRASE,ENABLED,1,0,0.0,0.0
+tunele z poliwęglanu,tunele poliwęglanowe,PHRASE,ENABLED,1,0,0.0,0.0
+szklarnie z poliwęglanu [exact],szklarnie poliweglanowe,EXACT,ENABLED,23,0,0.0,0.0

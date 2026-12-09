@@ -1,0 +1,202 @@
+# EkspertAgro - шаблон Search-текстов (теплицы из поликарбоната, Польша). Язык объявлений: pl.
+# Как пользоваться:
+#   RSA группы = groups.<код>.headlines (6) + base.headlines (4) + promo.headlines (3) + promo.type_headlines.<тип> (2) = 15
+#   описания   = groups.<код>.description (D1) + base.descriptions (D2) + promo.descriptions.<тип> (D3, D4)
+#   Смена акции, цен или доставки: правится ТОЛЬКО блок promo (и дата meta.promo_checked).
+#   pin: 1 = позиция 1; "нет" = без закрепления. Лимиты: H 30, D 90, path 15, sitelink 25/35/35, callout 25, snippet 25, price 25/25.
+meta:
+  client: EkspertAgro
+  campaign_id: 23337339547
+  language: pl
+  checked: '2026-12-07'
+  promo_checked: '2026-12-07'
+  facts_checked: '2026-12-07 (35_факты.md в папке задачи 2026-12-07_перезапуск_poliweglan)'
+  status: черновик, факты проверены, в кабинет не записан
+
+# Факты: ключ -> цитата с сайта, URL, дата проверки
+sources:
+  H1:      {url: 'https://ekspertagro.pl/', quote: 'Szklarnie ogrodowe i tunele z poliwęglanu od producenta TIG Ekspertagro', checked: '2026-12-07'}
+  Y2008:   {url: 'https://ekspertagro.pl/', quote: 'Od 2008 roku produkujemy szklarnie', checked: '2026-12-07'}
+  C7:      {url: 'https://ekspertagro.pl/', quote: 'Sprzedajemy szklarnie w 7 krajach Europy', checked: '2026-12-07'}
+  C11:     {url: 'https://ekspertagro.pl/o-sklepie', quote: 'Nasze produkty sprzedawane są na Litwie, Łotwie, w Niemczech, Czechach i na Słowacji.', checked: '2026-12-07'}
+  PAY:     {url: 'https://ekspertagro.pl/', quote: 'Teraz wszystkie zamówienia można opłacić przy odbiorze. Nie ma potrzeby płacenia na stronie.', checked: '2026-12-07'}
+  CHECK:   {url: 'https://ekspertagro.pl/ (окно заказа)', quote: 'żadnych przedpłat, najpierw sprawdzasz produkt!', checked: '2026-12-07'}
+  LIFE:    {url: 'https://ekspertagro.pl/', quote: 'Żywotność ponad 15 lat', checked: '2026-12-07'}
+  PC:      {url: 'https://ekspertagro.pl/ (FAQ и карточки)', quote: 'zalecamy zakup szklarni z poliwęglanem 6mm', checked: '2026-12-07'}
+  PC4:     {url: 'https://ekspertagro.pl/', quote: 'Szklarnia Ekspert Tunel 40×20 3x6m z poliwęglanem 4mm', checked: '2026-12-07'}
+  ADV:     {url: 'https://ekspertagro.pl/', quote: 'Każdy z naszych doradców ma wieloletnie doświadczenie w branży rolniczej i ogrodniczej.', checked: '2026-12-07'}
+  CONS:    {url: 'https://ekspertagro.pl/ (окно консультации)', quote: 'Zamów bezpłatną konsultację', checked: '2026-12-07'}
+  SELECT:  {url: 'https://ekspertagro.pl/', quote: 'pomoże nam dobrać szklarnię o odpowiednich wymiarach i konstrukcji', checked: '2026-12-07'}
+  SPRING:  {url: 'https://ekspertagro.pl/', quote: 'Wczesny wysiew i rozsady wiosną', checked: '2026-12-07'}
+  VEG:     {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli', quote: 'uprawiać świeże warzywa, kwiaty i zioła przez cały rok', checked: '2026-12-07'}
+  GALV:    {url: 'https://ekspertagro.pl/', quote: 'antykorozyjnie: 40×20 mm', checked: '2026-12-07'}
+  GALVC:   {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli', quote: 'zamknięty profil ze stali ocynkowanej 40x20 mm', checked: '2026-12-07'}
+  UV:      {url: 'https://ekspertagro.pl/', quote: 'chroni przed promieniami UV', checked: '2026-12-07'}
+  TUNNEL:  {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20', quote: 'Typ konstrukcji: tunel', checked: '2026-12-07'}
+  DOMEK:   {url: 'https://ekspertagro.pl/szklarnia-domek-nordis-40-20', quote: 'Typ konstrukcji: Domek', checked: '2026-12-07'}
+  W2:      {url: 'https://ekspertagro.pl/szklarnia-mini-ekspert-tunel', quote: 'Szklarnia Mini Ekspert Tunel 20x20 - 2 m', checked: '2026-12-07'}
+  W4:      {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-tytan', quote: 'Szklarnia Ekspert Tunel Tytan 40x20 - 4 m', checked: '2026-12-07'}
+  W3:      {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20', quote: 'Szklarnia Ekspert Tunel 40×20 - 3 m', checked: '2026-12-07'}
+  DOORS4:  {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-tytan', quote: 'cztery drzwi (dwie z przodu i z tyłu)', checked: '2026-12-07'}
+  FILM:    {url: 'https://ekspertagro.pl/ (отзыв покупателя)', quote: 'Dzięki poliwęglanowi można wcześniej zacząć sadzenie i nie martwić z powodu folii.', checked: '2026-12-07'}
+  CALL:    {url: 'https://ekspertagro.pl/kontakt', quote: 'Nasz konsultant oddzwoni w godzinach pracy', checked: '2026-12-07'}
+  VAT:     {url: 'https://ekspertagro.pl/', quote: 'Nasz sklep wystawia fakturę VAT.', checked: '2026-12-07'}
+  INSTR:   {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli', quote: 'Instrukcja montażu w języku polskim', checked: '2026-12-07'}
+  FACTORY: {url: 'https://ekspertagro.pl/o-sklepie', quote: 'Od 2008 roku zajmujemy się produkcją szklarni ogrodowych krytych poliwęglanem.', checked: '2026-12-07'}
+  PRIZE:   {url: 'https://ekspertagro.pl/', quote: 'i odbierz 4 prezenty!', checked: '2026-12-07'}
+  PRIZEV:  {url: 'https://ekspertagro.pl/', quote: 'Od 250 do 400 zł', checked: '2026-12-07'}
+  PRIZEC:  {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli', quote: 'Przy zakupie szklarni otrzymujesz 4 prezenty', checked: '2026-12-07'}
+  DEL:     {url: 'https://ekspertagro.pl/', quote: 'Darmowa dostawa w ciągu 3–7 dni', checked: '2026-12-07'}
+  DELW:    {url: 'https://ekspertagro.pl/wysylka-i-platnosc', quote: 'Darmowa wysyłka na terenie całej Polski dla wszystkich zamówien powyżej 1200 zł.', checked: '2026-12-07'}
+  DISC:    {url: 'https://ekspertagro.pl/', quote: 'rabaty już od 100 zł przy zamówieniu co najmniej dwóch szklarń z dostawą pod ten sam adres', checked: '2026-12-07'}
+  P3X2:    {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-20-20/tproduct/2024415033-759704932172-szklarnia-ekspert-tunel-2020-3x2m-z-poli', quote: '1 199zł', checked: '2026-12-07'}
+  P3X4:    {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli', quote: '1 799zł', checked: '2026-12-07'}
+  P3X6:    {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-611456390152-szklarnia-ekspert-tunel-4020-3x6m-z-poli', quote: '2 199zł', checked: '2026-12-07'}
+  P3X8:    {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-917018440262-szklarnia-ekspert-tunel-4020-3x8m-z-poli', quote: '2 549zł', checked: '2026-12-07'}
+  INSUL:   {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli', quote: 'zapewnia doskonałą izolację cieplną', checked: '2026-12-07'}
+  WEATHER: {url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20/tproduct/1998727403-616744282622-szklarnia-ekspert-tunel-4020-3x4m-z-poli', quote: 'Ochrona przed śniegiem, gradem i wiatrem', checked: '2026-12-07'}
+
+base:
+  headlines:
+    - {text: 'Płatność przy odbiorze', pin: нет, ru: 'Оплата при получении', src: [PAY]}
+    - {text: 'Żywotność ponad 15 lat', pin: нет, ru: 'Служит больше 15 лет', src: [LIFE]}
+    - {text: 'Pomożemy dobrać rozmiar', pin: нет, ru: 'Поможем подобрать размер', src: [SELECT]}
+    - {text: 'Poliwęglan 4 lub 6 mm', pin: нет, ru: 'Поликарбонат 4 или 6 мм', src: [PC, PC4]}
+  descriptions:
+    - {text: 'Płacisz przy odbiorze, bez przedpłaty. Bezpłatna konsultacja – zadzwoń i zapytaj!', pin: нет, ru: 'Платите при получении, без предоплаты. Бесплатная консультация - позвоните и спросите!', src: [PAY, CHECK, CONS]}
+
+groups:
+  exact:
+    ad_group: 'szklarnie z poliwęglanu [exact]'
+    ad_group_id: 188429112143
+    type: szklarnie
+    final_url: 'https://ekspertagro.pl/'
+    path1: 'szklarnie'
+    path2: 'poliwęglan'
+    headlines:
+      - {text: 'Szklarnia z poliwęglanu', pin: '1', ru: 'Теплица из поликарбоната', src: [H1]}
+      - {text: 'Szklarnie z poliwęglanu', pin: '1', ru: 'Теплицы из поликарбоната', src: [H1]}
+      - {text: 'Szklarnie poliwęglanowe', pin: '1', ru: 'Поликарбонатные теплицы', src: [H1]}
+      - {text: 'Szklarnia od producenta TIG', pin: '1', ru: 'Теплица от производителя TIG', src: [H1]}
+      - {text: 'Wcześniejszy wysiew wiosną', pin: нет, ru: 'Весной сеете раньше', src: [SPRING, FILM]}
+      - {text: 'Sprawdź towar, potem płać', pin: нет, ru: 'Сначала проверьте товар, потом платите', src: [CHECK]}
+    description: {text: 'Szklarnie z poliwęglanu od producenta TIG. Mocny, ocynkowany profil na lata.', pin: '1', ru: 'Теплицы из поликарбоната от производителя TIG. Прочный оцинкованный профиль на годы.', src: [H1, GALV, LIFE]}
+  phrase:
+    ad_group: 'szklarnie z poliwęglanu [phrase]'
+    ad_group_id: 188429111903
+    type: szklarnie
+    final_url: 'https://ekspertagro.pl/'
+    path1: 'szklarnie'
+    path2: 'ogrodowe'
+    headlines:
+      - {text: 'Szklarnie ogrodowe poliwęglan', pin: '1', ru: 'Садовые теплицы поликарбонат', src: [H1]}
+      - {text: 'Szklarnie z poliwęglanu', pin: '1', ru: 'Теплицы из поликарбоната', src: [H1]}
+      - {text: 'Szklarnie poliwęglanowe', pin: '1', ru: 'Поликарбонатные теплицы', src: [H1]}
+      - {text: 'Szklarnie ogrodowe TIG', pin: '1', ru: 'Садовые теплицы TIG', src: [H1]}
+      - {text: 'Własne warzywa i zioła', pin: нет, ru: 'Свои овощи и зелень', src: [VEG]}
+      - {text: 'Szerokość od 2 do 4 m', pin: нет, ru: 'Ширина от 2 до 4 м', src: [W2, W4]}
+    description: {text: 'Ogrodowe szklarnie z poliwęglanu: świeże warzywa i zioła z własnej działki.', pin: '1', ru: 'Садовые теплицы из поликарбоната: свежие овощи и зелень со своего участка.', src: [H1, VEG]}
+  producent:
+    ad_group: 'szklarnie z poliwęglanu producent'
+    ad_group_id: 188429111983
+    type: szklarnie
+    final_url: 'https://ekspertagro.pl/'
+    path1: 'szklarnie'
+    path2: 'producent'
+    headlines:
+      - {text: 'Producent szklarni TIG', pin: '1', ru: 'Производитель теплиц TIG', src: [H1]}
+      - {text: 'Szklarnie od producenta', pin: '1', ru: 'Теплицы от производителя', src: [H1]}
+      - {text: 'Producent szklarni od 2008 r.', pin: '1', ru: 'Производитель теплиц с 2008 г.', src: [Y2008]}
+      - {text: 'Szklarnie poliwęglanowe TIG', pin: '1', ru: 'Поликарбонатные теплицы TIG', src: [H1]}
+      # без числа стран: подвал сайта «7 krajach», /o-sklepie «11 krajów» (проверка фактов 2026-12-07)
+      - {text: 'Sprzedaż w krajach Europy', pin: нет, ru: 'Продажи в странах Европы', src: [C7, C11]}
+      - {text: 'Bezpłatna konsultacja', pin: нет, ru: 'Бесплатная консультация', src: [CONS]}
+    description: {text: 'Szklarnie z poliwęglanu produkujemy od 2008 roku. Kupujesz prosto od producenta.', pin: '1', ru: 'Теплицы из поликарбоната производим с 2008 года. Покупаете напрямую у производителя.', src: [Y2008, H1]}
+  tunele:
+    ad_group: 'tunele z poliwęglanu'
+    ad_group_id: 188429111943
+    type: tunele
+    final_url: 'https://ekspertagro.pl/'
+    path1: 'tunele'
+    path2: 'z-poliwęglanu'
+    headlines:
+      - {text: 'Tunele z poliwęglanu', pin: '1', ru: 'Туннели из поликарбоната', src: [H1, TUNNEL]}
+      - {text: 'Tunele poliwęglanowe', pin: '1', ru: 'Поликарбонатные туннели', src: [H1, TUNNEL]}
+      - {text: 'Tunele ogrodowe z poliwęglanu', pin: '1', ru: 'Садовые туннели из поликарбоната', src: [H1, TUNNEL]}
+      - {text: 'Tunele ogrodnicze TIG', pin: '1', ru: 'Садоводческие туннели TIG', src: [H1, TUNNEL]}
+      - {text: 'Poliwęglan zamiast folii', pin: нет, ru: 'Поликарбонат вместо плёнки', src: [FILM]}
+      - {text: 'Szerokość od 2 do 4 m', pin: нет, ru: 'Ширина от 2 до 4 м', src: [W2, W4, TUNNEL]}
+    description: {text: 'Tunele ogrodowe z poliwęglanu od producenta TIG. Ocynkowany profil, szer. 2–4 m.', pin: '1', ru: 'Садовые туннели из поликарбоната от производителя TIG. Оцинкованный профиль, ширина 2-4 м.', src: [H1, GALV, W2, W4]}
+
+# ВСЁ, что зависит от акции, цен и доставки. Меняется только этот блок.
+promo:
+  note: 'Акция на сайте: 4 подарка, 250-400 zł, на баннере указан срок до конца декабря 2026. Дата в тексты не ставится.'
+  reserve_headline: {text: '4 prezenty do końca miesiąca', pin: нет, ru: '4 подарка до конца месяца (не включён: решение «без даты»)', src: [PRIZE]}
+  headlines:
+    - {text: '4 prezenty przy zamówieniu', pin: нет, ru: '4 подарка при заказе', src: [PRIZE, PRIZEC]}
+    - {text: 'Prezenty o wartości od 250 zł', pin: нет, ru: 'Подарки стоимостью от 250 zł', src: [PRIZEV]}
+    - {text: 'Darmowa dostawa w 3–7 dni', pin: нет, ru: 'Бесплатная доставка за 3-7 дней', src: [DEL]}
+  type_headlines:
+    szklarnie:
+      - {text: 'Rabat od 100 zł na 2 szklarnie', pin: нет, ru: 'Скидка от 100 zł на 2 теплицы', src: [DISC]}
+      # цена «od 1199 zł» в текстах не ставится: бесплатная доставка на сайте от 1200 zł (2026-12-07)
+      - {text: 'Ocynkowany profil stalowy', pin: нет, ru: 'Оцинкованный стальной профиль', src: [GALV, GALVC]}
+    tunele:
+      - {text: 'Rabat od 100 zł na 2 tunele', pin: нет, ru: 'Скидка от 100 zł на 2 туннеля', src: [DISC, TUNNEL]}
+      - {text: 'Ocynkowany profil stalowy', pin: нет, ru: 'Оцинкованный стальной профиль', src: [GALV, GALVC]}
+  descriptions:
+    szklarnie:
+      - {text: 'Zamów szklarnię i odbierz 4 prezenty o wartości od 250 zł. Sprawdź ofertę!', pin: нет, ru: 'Закажите теплицу и получите 4 подарка стоимостью от 250 zł. Посмотрите предложение!', src: [PRIZE, PRIZEV]}
+      - {text: 'Darmowa dostawa w 3–7 dni. Rabat od 100 zł przy 2 szklarniach pod jeden adres.', pin: нет, ru: 'Бесплатная доставка за 3-7 дней. Скидка от 100 zł при 2 теплицах на один адрес.', src: [DEL, DISC]}
+    tunele:
+      - {text: 'Zamów tunel i odbierz 4 prezenty o wartości od 250 zł. Sprawdź ofertę!', pin: нет, ru: 'Закажите туннель и получите 4 подарка стоимостью от 250 zł. Посмотрите предложение!', src: [PRIZE, PRIZEV, TUNNEL]}
+      - {text: 'Darmowa dostawa w 3–7 dni. Rabat od 100 zł przy dwóch tunelach pod jeden adres.', pin: нет, ru: 'Бесплатная доставка за 3-7 дней. Скидка от 100 zł при двух туннелях на один адрес.', src: [DEL, DISC, TUNNEL]}
+  callouts:
+    - {text: '4 prezenty gratis', ru: '4 подарка бесплатно', src: [PRIZE], asset_id: 442204659379}
+    - {text: 'Darmowa dostawa w 3–7 dni', ru: 'Бесплатная доставка за 3-7 дней', src: [DEL]}
+    - {text: 'Rabat na 2 szklarnie', ru: 'Скидка на 2 теплицы', src: [DISC]}
+  sitelinks:
+    - {text: 'Dostawa i płatność', d1: 'Płatność przy odbiorze towaru', d2: 'Transport na terenie Polski', url: 'https://ekspertagro.pl/wysylka-i-platnosc', ru: 'Доставка и оплата / Оплата при получении товара / Перевозка по Польше', src: [PAY, DELW]}
+  prices:
+    asset_type: BRANDS
+    language: pl
+    currency: PLN
+    items:
+      - {header: 'Ekspert Tunel 3x2 m', description: 'Profil 20x20, 4 mm', price: 1199, url_src: P3X2, ru: 'Туннель Ekspert 3x2 м / профиль 20x20, 4 мм'}
+      - {header: 'Ekspert Tunel 3x4 m', description: 'Profil 40x20, 4 mm', price: 1799, url_src: P3X4, ru: 'Туннель Ekspert 3x4 м / профиль 40x20, 4 мм'}
+      - {header: 'Ekspert Tunel 3x6 m', description: 'Profil 40x20, 4 mm', price: 2199, url_src: P3X6, ru: 'Туннель Ekspert 3x6 м / профиль 40x20, 4 мм'}
+      - {header: 'Ekspert Tunel 3x8 m', description: 'Profil 40x20, 4 mm', price: 2549, url_src: P3X8, ru: 'Туннель Ekspert 3x8 м / профиль 40x20, 4 мм'}
+
+# Быстрые ссылки без зависимости от акции/цен/доставки (доставка - в promo.sitelinks)
+sitelinks:
+  - {text: 'Wszystkie szklarnie', d1: 'Tunele i domki od producenta', d2: 'Wybierz rozmiar i poliwęglan', url: 'https://ekspertagro.pl/szklarni', ru: 'Все теплицы / Туннели и домики от производителя / Выберите размер и поликарбонат', src: [TUNNEL, DOMEK, PC]}
+  - {text: 'Ekspert Tunel 3 m', d1: 'Tunel z profilem 40x20 mm', d2: 'Poliwęglan 4 lub 6 mm', url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20', ru: 'Туннель Ekspert 3 м / Туннель с профилем 40x20 / Поликарбонат 4 или 6 мм', src: [W3, TUNNEL, PC]}
+  - {text: 'Mini szklarnie 2 m', d1: 'Do małego ogrodu i na działkę', d2: 'Ocynkowany profil 20x20 mm', url: 'https://ekspertagro.pl/szklarnia-mini-ekspert-tunel', ru: 'Мини-теплицы 2 м / Для маленького сада и участка / Оцинкованный профиль 20x20', src: [W2, GALV]}
+  - {text: 'Pomoc w wyborze', d1: 'Doradca pomoże dobrać szklarnię', d2: 'Zostaw numer, oddzwonimy', url: 'https://ekspertagro.pl/kontakt', ru: 'Помощь в выборе / Консультант поможет подобрать / Оставьте номер, перезвоним', src: [ADV, CALL]}
+  - {text: 'O producencie', d1: 'Produkcja szklarni od 2008 roku', d2: 'Poznaj naszą firmę', url: 'https://ekspertagro.pl/o-sklepie', ru: 'О производителе / Производим теплицы с 2008 года / Узнайте о компании', src: [FACTORY]}
+sitelinks_reserve:
+  - {text: 'Szeroka szklarnia 4 m', d1: 'Tytan: 4 drzwi i 4 okienka', d2: 'Więcej miejsca na uprawy', url: 'https://ekspertagro.pl/szklarnia-ekspert-tunel-tytan', ru: 'Широкая теплица 4 м / Tytan: 4 двери и 4 окошка / Больше места под посадки', src: [W4, DOORS4]}
+
+callouts:
+  - {text: 'Producent od 2008 roku', ru: 'Производитель с 2008 года', src: [Y2008], asset_id: 429850194446}
+  - {text: 'Płatność przy odbiorze', ru: 'Оплата при получении', src: [PAY], asset_id: 429850187288}
+  - {text: 'Bez przedpłaty', ru: 'Без предоплаты', src: [CHECK]}
+  - {text: 'Bezpłatna konsultacja', ru: 'Бесплатная консультация', src: [CONS]}
+  - {text: 'Trwałość 15+ lat', ru: 'Срок службы 15+ лет', src: [LIFE], asset_id: 315426059831}
+  - {text: 'Ochrona przed UV', ru: 'Защита от УФ', src: [UV], asset_id: 315426059834}
+  - {text: 'Poliwęglan 4 i 6 mm', ru: 'Поликарбонат 4 и 6 мм', src: [PC, PC4], asset_id: 430036308144}
+  - {text: 'Faktura VAT', ru: 'Счёт-фактура VAT', src: [VAT], asset_id: 429951863842}
+  - {text: 'Instrukcja po polsku', ru: 'Инструкция на польском', src: [INSTR]}
+  # новый ассет вместо 315426059837 «Najlepsza termoizolacja»: превосходная степень, на сайте «doskonałą izolację cieplną»
+  - {text: 'Doskonała termoizolacja', ru: 'Отличная теплоизоляция', src: [INSUL]}
+  - {text: 'Wytrzymuje grad i śnieg', ru: 'Выдерживает град и снег', src: [WEATHER, PC], asset_id: 315426059840}
+
+structured_snippet:
+  header: 'Typy'
+  values:
+    - {text: 'Szklarnie tunelowe', ru: 'Туннельные теплицы', src: [TUNNEL]}
+    - {text: 'Szklarnie typu domek', ru: 'Теплицы-домики', src: [DOMEK]}
+    - {text: 'Mini szklarnie', ru: 'Мини-теплицы', src: [W2]}
+    - {text: 'Ekspert Tunel', ru: 'модель Ekspert Tunel', src: [W3]}
+    - {text: 'Domek NORDIS', ru: 'модель Domek NORDIS', src: [DOMEK]}
+    - {text: 'Tytan 4 m', ru: 'модель Tytan шириной 4 м', src: [W4]}
