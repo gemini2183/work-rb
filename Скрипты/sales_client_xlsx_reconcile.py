@@ -41,7 +41,7 @@ import pickle
 import re
 import sys
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # при запуске с -I папка скрипта не в sys.path
@@ -452,12 +452,778 @@ def add_sheet(wb, title, blocks, widths=None, wrap_all=False):
     return ws
 
 
+# ------------------------------------------------------------------ режим ТЗ: заявки и продажи по правилам истории обращений (2026-12-18)
+# Правила - База_знаний/Паттерны/Правила-истории-обращений-60-дней-ТЗ-дашборд-ProfiMet.md (ТЗ разработчику дашборда, подтверждено 18.12).
+# Боевой profimet_sources_dashboard.py не меняется: берём из него только константы (W, WINDOW, SOURCES, AD_SRC).
+TZ_GAP = D.WINDOW                      # история обрывается, если между СОСЕДНИМИ обращениями больше этого числа календарных дней
+TZ_SRC_ORDER = ["Google Ads", "YouTube", "Facebook", "Google SEO", "Нет метки", "Телефон", "Прочее", "Без обращения"]
+TZ_KNOWN_SRC = {"Google Ads", "YouTube", "Facebook", "Google SEO", "Нет метки", "Телефон", "Прочее"}
+TZ_TEST_TAGS = {"тест"}                               # тестовые формы
+TZ_COMMON = {
+    "sheet_id": SHEET_ID, "orders_sheet": "Все заказы",
+    # Схема «Заявки / Нецелевые» (решение пользователя 18.12.2026). Отметки читаются из колонки «Причина» строки звонка БЕЗ заказа (у звонка с заказом там тег заказа, тега звонка в выгрузке нет, П-105).
+    # nontarget_tags: звонок с такой отметкой - НЕ заявка и не обращение (срок 60 дней не продлевает), идёт в «Нецелевые» с разбивкой по тегам (Сервис и Opinia - по ТЗ; Спам и Ошибка - решение 18.12,
+    #                 что они не продлевают срок, как Сервис/Opinia, - допущение скрипта, ТЗ его не даёт).
+    # lead_tags:      звонок с такой отметкой остаётся заявкой (исход = отметка), в «Нецелевые» не входит. Отметка вне обоих списков - заявка; сравнение без учёта регистра.
+    "nontarget_tags": ["Сервис", "Opinia", "Спам", "Ошибка"],
+    "lead_tags": ["Отказ", "Нет модели", "Не размечено"],
+    "projects": {"ProfiMet": ["mocnaszklarnia.pl", "szklarniaprofimet.pl"], "Ekspertagro": ["Ekspertagro.pl"]},   # проект -> листы выгрузки CRM
+    # площадки заказов, которые не считаются (маркетплейсы); сравнение без учёта регистра. Arena - предположение, проверить с клиентом
+    "marketplaces": {"allegro", "allegro_tig_pl", "erly", "erly_tig", "olx", "tig_olx", "ceneo", "empik", "arena"},
+    # источник строки «Все заказы» (колонка «Источник (как в CRM)») с этим началом и временем звонка - обращение маркетплейса, отдельная строка вкладки
+    # с marketplace_rows (название строки = значение источника: «Маркетплейс Allegro TIG» и т.д.); список меняется параметром --marketplace-src
+    "marketplace_src_prefixes": ["Маркетплейс"],
+    # звонок на этот номер дублируется Ringostat-переадресацией в другой проект: в ProfiMet не считаем (ТЗ, п. 5)
+    "forward_dst": "579774289", "forward_tol_sec": 10,   # дубль - строка того же звонка (проверено 18.12: у настоящих дублей разница 0-5 с, другие звонки того же номера - от 26 с)
+    # проект-получатель переадресации: строки его листа тоже бывают дублем (CRM пишет звонок дважды: с источником рекламы и «Телефон» с названием пула переадресации);
+    # дубль внутри листа получателя - строка «Телефон»-звонок, у которой есть переадресованный звонок Ringostat и рядом (в пределах forward_tol_sec) строка звонка того же номера с другим источником
+    "forward_to_project": "Ekspertagro",
+    # «Телефон» по ТЗ - перезвон на номер менеджеров или СМС. Звонок клиента на номер сайта без метки CRM тоже пишет как «Телефон» - по ТЗ это «Нет метки».
+    # Правило включается по проекту листа: {проект: значения utm_campaign (строчными), которыми CRM помечает такой звонок}. Перезвоны («Дзвінки з СМС», «Исходящие») остаются «Телефон».
+    # Проекты без записи не меняются.
+    "unlabeled_call_campaigns": {"Ekspertagro": {"", "(direct)", "ekspertagro.pl"}},
+    "unlabeled_tol_sec": 60,   # время строки CRM и звонка Ringostat у звонка без метки расходятся до 40 с (проверено 18.12: 4 из 5 строк 01-17.12 - до 1 с, одна - 40 с); у дублей 0-5 с
+}
+TZ_TABS = {   # набор вкладки клиентского дашборда: проект и источники первого обращения
+    "ads_fb": {"project": "ProfiMet", "sources": ["Google Ads", "Facebook", "YouTube", "Нет метки", "Телефон", "Прочее", "Без обращения"], "title": "Ads + FB"},
+    "seo": {"project": "ProfiMet", "sources": ["Google SEO"], "title": "SEO"},
+    "all": {"project": "ProfiMet", "sources": None, "title": "Все источники ProfiMet (без Ekspertagro)", "marketplace_rows": True},
+    "ekspertagro": {"project": "Ekspertagro", "sources": None, "title": "Ekspertagro"},
+}
+TZ_DEFAULT_TAB = {"ProfiMet": "ads_fb", "EkspertAgro": "ekspertagro"}
+TZ_COLS = {"Дата и время обращения": "ts_raw", "Номер телефона": "phone", "Тип обращения": "type", "Источник (как в CRM)": "src", "utm_campaign": "campaign",
+           "Номер заказа": "order", "Статус заказа на момент обращения": "status_then", "Дата продажи": "sale_date", "Дата отмены заказа": "cancel_date",
+           "Причина": "reason", "Дата заказа": "order_date", "Текущий статус заказа": "cur", "Площадка": "platform", "Проект": "project"}
+TZ_STATUS = {"Продажа": "sold", "предзаказ": "pre", "заказ отменён": "cancel"}
+OUTCOME_SALE, OUTCOME_PRE, OUTCOME_CANCEL = "Продажа", "Предзаказ", "Заказ отменён"
+TZ_MP = "Маркетплейс"   # заказ маркетплейса в истории номера: начинает историю (источник «Маркетплейс»), в вкладки сайта не входит
+
+
+def tz_day(x):
+    t = pd.to_datetime(x, errors="coerce")
+    return None if pd.isna(t) else t.date()
+
+
+def tz_tag(reason):
+    """Отметка звонка/заказа: текст до « — » в первой строке («Отказ — ...» -> «Отказ»)."""
+    return str(reason or "").strip().split("\n")[0].split(" — ")[0].strip()
+
+
+def tz_read_crm(src, cfg):
+    """Выгрузка CRM: id Google-таблицы (сервисный аккаунт, только чтение) или путь к xlsx-копии. Возвращает {лист: DataFrame по названиям колонок}."""
+    need = [t for ts in cfg["projects"].values() for t in ts] + [cfg["orders_sheet"]]
+    if Path(str(src)).is_file():
+        raw = pd.read_excel(src, sheet_name=None, dtype=str).items()
+        return {k: v.fillna("") for k, v in raw if k in need}
+    import gspread
+    from google.oauth2.service_account import Credentials
+    from _config import SCOPES, SERVICE_ACCOUNT_FILE
+    sh = gspread.authorize(Credentials.from_service_account_file(str(SERVICE_ACCOUNT_FILE), scopes=SCOPES)).open_by_key(str(src))
+    out = {}
+    for ws in sh.worksheets():
+        if ws.title in need:
+            v = ws.get_all_values()
+            out[ws.title] = pd.DataFrame(v[1:], columns=v[0])
+    return out
+
+
+def tz_norm(df, title):
+    """Колонки читаются по названиям (формат выгрузки с 17.12.2026 - 17 колонок, на листе заказов ещё «Площадка» и «Проект»)."""
+    miss = [c for c in ("Текущий статус заказа", "Номер заказа", "Дата и время обращения", "Номер телефона") if c not in df.columns]
+    if miss:
+        sys.exit(f"Лист «{title}»: нет колонок {miss} - это выгрузка старого формата, режим ТЗ её не читает")
+    r = df.rename(columns=TZ_COLS)[[v for k, v in TZ_COLS.items() if k in df.columns]].copy()
+    for c in TZ_COLS.values():
+        if c not in r.columns:
+            r[c] = ""
+    r = r.replace("—", "")
+    r["p9"] = r["phone"].map(p9)
+    return r
+
+
+def tz_prepare(crm, cfg):
+    """Обращения (все листы сайтов) и заказы (лист «Все заказы», один раз на номер+площадку)."""
+    site_project = {s: p for p, ss in cfg["projects"].items() for s in ss}
+    cs = []
+    for site, project in site_project.items():
+        c = tz_norm(crm[site], site)
+        c["site"], c["project_sheet"] = site, project
+        cs.append(c)
+    C = pd.concat(cs, ignore_index=True)
+    C["ts"] = pd.to_datetime(C["ts_raw"], utc=True, errors="coerce")
+    n_bad = int(C["ts"].isna().sum())
+    C = C[C["ts"].notna() & (C["p9"] != "")].copy()
+    C["day"] = C["ts"].dt.tz_convert(W).dt.date
+    C["tag"] = C["reason"].map(tz_tag)
+    C["src"] = [s if s in TZ_KNOWN_SRC else ("Нет метки" if not s else "Прочее") for s in C["src"]]
+    C = C.sort_values("ts", kind="mergesort").reset_index(drop=True)
+    O = tz_norm(crm[cfg["orders_sheet"]], cfg["orders_sheet"])
+    O["has_contact"] = O["type"] != ""
+    n_rows = len(O)
+    O = O.sort_values("has_contact", ascending=False, kind="mergesort").drop_duplicates(["order", "platform"]).copy()
+    O = O[O["order"] != ""]
+    is_test_order = O["reason"].map(lambda x: tz_tag(x).lower() in TZ_TEST_TAGS)   # заказ с причиной «Тест ...» - тестовый, как и тестовое обращение
+    n_test_orders = int(is_test_order.sum())
+    O = O[~is_test_order].copy()
+    O["kind"] = O["cur"].map(TZ_STATUS).fillna("other")
+    for a_, b_ in (("order_day", "order_date"), ("sale_day", "sale_date"), ("cancel_day", "cancel_date")):
+        O[a_] = O[b_].map(tz_day)
+    O["marketplace"] = O["platform"].str.lower().isin(cfg["marketplaces"])
+    # строка заказа с источником маркетплейса и временем звонка: обращение маркетплейса (у заказа без строки звонка источник «Без обращения»/«Не засчитан» - такие не показываются)
+    O["ts"] = pd.to_datetime(O["ts_raw"], utc=True, errors="coerce")
+    prefixes = tuple(cfg.get("marketplace_src_prefixes") or ())
+    O["mp_call"] = (O["src"].str.startswith(prefixes) if prefixes else False) & O["has_contact"] & O["ts"].notna() & (O["p9"] != "")
+    return C, O, {"contact_rows_bad_time_or_phone": n_bad, "order_rows": n_rows, "orders_unique": len(O), "test_orders_excluded": n_test_orders}
+
+
+def tz_forward_calls(ringo_pm, cfg):
+    """Входящие звонки Ringostat на номер переадресации (звонки на номер сайта другого проекта): {телефон (9 цифр): [время]}."""
+    if ringo_pm is None or "dst" not in ringo_pm.columns:
+        return {}
+    f = ringo_pm[(ringo_pm["call_type"] == "in") & (ringo_pm["dst"].map(last9_) == cfg["forward_dst"])]
+    return {p: g["ts"].tolist() for p, g in f.groupby("p9")}
+
+
+def tz_forward_dups(C, ringo_pm, cfg):
+    """Звонки, которые Ringostat переадресовал с номера другого проекта (дубль): совпадение по телефону и времени.
+    (а) строки листов проектов, кроме получателя переадресации; (б) строки «Телефон» на листе самого получателя, если рядом есть строка того же звонка с другим источником."""
+    by = tz_forward_calls(ringo_pm, cfg)
+    if not by:
+        return pd.Series(False, index=C.index)
+    tol = pd.Timedelta(seconds=cfg["forward_tol_sec"])
+    target = cfg.get("forward_to_project")
+    real = C[(C["project_sheet"] == target) & (C["type"] == "звонок") & (C["src"] != "Телефон")]
+    sib = {p: g["ts"].tolist() for p, g in real.groupby("p9")}
+    flags = []
+    for p, t, typ, proj, src in zip(C["p9"], C["ts"], C["type"], C["project_sheet"], C["src"]):
+        fwd = typ == "звонок" and any(abs(t - x) <= tol for x in by.get(p, ()))
+        if not fwd:
+            flags.append(False)
+        elif proj != target:
+            flags.append(True)
+        else:
+            flags.append(src == "Телефон" and any(abs(t - x) <= tol for x in sib.get(p, ())))
+    return pd.Series(flags, index=C.index)
+
+
+def tz_unlabeled_calls(C, ringo_pm, cfg):
+    """Строки «Телефон»-звонок без метки на номер сайта проекта: по ТЗ это «Нет метки», а не «Телефон» (перезвон на номер менеджеров или СМС).
+    Условия: проект листа есть в cfg['unlabeled_call_campaigns'], utm_campaign строки в его списке меток «без метки», и звонок подтверждён Ringostat (входящий на номер переадресации
+    пула сайта в пределах cfg['unlabeled_tol_sec'], время строки CRM и звонка расходятся сильнее, чем у дубля). Без подтверждения (в том числе до начала данных Ringostat) строка остаётся «Телефон».
+    Возвращает (маска, число строк с нужной меткой, но без подтверждения)."""
+    rules = cfg.get("unlabeled_call_campaigns") or {}
+    by = tz_forward_calls(ringo_pm, cfg)
+    tol = pd.Timedelta(seconds=cfg["unlabeled_tol_sec"])
+    camp = C["campaign"].str.strip().str.lower()
+    base = [(src == "Телефон" and typ == "звонок" and not dup and proj in rules and c_ in rules[proj])
+            for src, typ, dup, proj, c_ in zip(C["src"], C["type"], C["dup_forward"], C["project_sheet"], camp)]
+    ok = [b_ and any(abs(t - x) <= tol for x in by.get(p, ())) for b_, p, t in zip(base, C["p9"], C["ts"])]
+    return pd.Series(ok, index=C.index), int(sum(base) - sum(ok))
+
+
+def last9_(x):
+    return p9(x)
+
+
+def tz_out_days(ringo):
+    """Исходящие звонки Ringostat: {телефон клиента (9 цифр): отсортированные даты}. Любой исходящий звонок считается следом (ТЗ, п. 4)."""
+    if ringo is None:
+        return {}
+    o = ringo[ringo["call_type"] == "out"]
+    key = o["dst9"] if "dst9" in o.columns else o["p9"]
+    days = o["ts"].dt.tz_convert(W).dt.date
+    res = {}
+    for k, d in zip(key, days):
+        if k:
+            res.setdefault(k, []).append(d)
+    return {k: sorted(v) for k, v in res.items()}
+
+
+def tz_nt_map(cfg):
+    """{отметка строчными: название как в конфиге} для нецелевых звонков."""
+    return {t.lower(): t for t in cfg["nontarget_tags"]}
+
+
+def tz_histories(C, O, out_days, gap=TZ_GAP, cfg=None):
+    """Строит истории обращений по ТЗ и привязывает к ним заказы. Возвращает (список историй, нецелевые звонки, журнал решений)."""
+    log = Counter()
+    nt_map = tz_nt_map(cfg or TZ_COMMON)
+    nt_tag = C["tag"].str.lower().isin(nt_map) & (C["type"] == "звонок")        # формы с такой отметкой остаются заявкой (схема - про звонки)
+    is_nc = nt_tag & (C["order"] == "")                                          # у звонка с заказом отметка принадлежит заказу, тега звонка нет (П-105): не гадаем
+    log["нецелевые звонки с отметкой у звонка с заказом: отметка заказа, не применена (Пробел, П-105)"] = int((nt_tag & ~is_nc).sum())
+    log["форма с отметкой нецелевого: остаётся заявкой"] = int((C["tag"].str.lower().isin(nt_map) & (C["type"] != "звонок")).sum())
+    # тест: отметка «Тест», известные тестовые номера и номера из не более чем двух разных цифр (111111122, 121212121 - не бывают настоящими)
+    # Признак «номер не более чем из двух разных цифр» - допущение скрипта, в ТЗ его нет. Отметка «Тест» и список известных тестовых номеров - прямые данные CRM и остаются.
+    # Признак не применяется, если обращение привязано к настоящему (не тестовому) заказу выгрузки: заказ в CRM - более сильное свидетельство, чем вид номера.
+    # Заказ с «Причина» = Тест из O уже убран, поэтому такие обращения остаются тестовыми.
+    explicit_test = C["tag"].str.lower().isin(TZ_TEST_TAGS) | C["p9"].isin(TEST_PHONES)
+    pattern_test = C["p9"].map(lambda x: len(set(x)) <= 2)
+    has_real_order = (C["order"] != "") & C["order"].isin(set(O["order"]))
+    is_test = explicit_test | (pattern_test & ~has_real_order)
+    log["номер из ≤2 цифр с настоящим заказом в CRM: не тест"] = int((pattern_test & has_real_order & ~explicit_test).sum())
+    nc = C[is_nc & ~is_test & ~C["dup_forward"]].copy()
+    nc["ntag"] = nc["tag"].str.lower().map(nt_map)
+    log["нецелевые звонки (не заявка, не обращение): " + "/".join(cfg["nontarget_tags"] if cfg else TZ_COMMON["nontarget_tags"])] = len(nc)
+    log["тестовые обращения"] = int(is_test.sum())
+    K = C[~is_nc & ~is_test & ~C["dup_forward"]].copy().reset_index(drop=True)
+    log["переадресация (дубль другого проекта)"] = int(C["dup_forward"].sum())
+
+    # проект для «Телефон»: проект последнего обращения не-«Телефон» за gap дней (ТЗ, п. 5); иначе лист, где строка стоит
+    K["project"] = K["project_sheet"]
+    K["pseudo"] = False
+    K["mp"], K["mp_rec"] = False, None
+    by_phone_nt = {p: list(zip(g["ts"], g["day"], g["project_sheet"])) for p, g in K[K["src"] != "Телефон"].groupby("p9")}
+    for i in K.index[K["src"] == "Телефон"]:
+        t, d_ = K.at[i, "ts"], K.at[i, "day"]
+        prev = [x for x in by_phone_nt.get(K.at[i, "p9"], ()) if x[0] <= t and (d_ - x[1]).days <= gap]
+        if prev and prev[-1][2] != K.at[i, "project"]:
+            K.at[i, "project"] = prev[-1][2]
+            log["«Телефон» перенесён в другой проект по последнему обращению"] += 1
+
+    real = O[~O["marketplace"]]
+    # заказ маркетплейса - обращение номера для истории; время заказа неизвестно, ставим конец дня (обращения сайта того же дня идут раньше) (как в листе «Все заказы» CRM: Facebook-форма через 2 дня после заказа Allegro остаётся в истории маркетплейса)
+    # (1) заказ маркетплейса со строкой звонка в «Все заказы» и источником «Маркетплейс ...»: обращение в момент звонка, источник строки = значение источника; заказ площадки
+    #     привязывается к истории (вкладка с marketplace_rows показывает строку, остальные вкладки - нет)
+    mc = O[O["mp_call"]].sort_values("marketplace", ascending=False, kind="mergesort").drop_duplicates(["p9", "ts", "src", "project"])
+    frames = []
+    if len(mc):
+        calls = pd.DataFrame({"ts": list(mc["ts"]), "day": list(mc["ts"].dt.tz_convert(W).dt.date), "p9": list(mc["p9"]), "phone": list(mc["phone"]), "src": list(mc["src"]),
+                              "type": list(mc["type"]), "campaign": list(mc["platform"]), "order": "", "tag": "", "project": list(mc["project"]), "pseudo": False, "mp": True,
+                              "mp_rec": [{**r, "mp_attached": True} if r["marketplace"] else None for r in mc.to_dict("records")]})
+        frames.append(calls)
+        log["обращения маркетплейса (строка звонка в «Все заказы»)"] = len(calls)
+    # (2) остальные заказы маркетплейса (источник «Без обращения»/«Не засчитан», времени звонка нет): обращение номера для истории, время неизвестно (конец дня),
+    #     история в вкладках не показывается, заказ в историю не привязывается (клиент такие не показывает)
+    mp = O[O["marketplace"] & ~O["mp_call"] & O["order_day"].notna() & (O["p9"] != "")]
+    if len(mp):
+        pseudo = pd.DataFrame({"ts": [pd.Timestamp(d_).tz_localize(W) + pd.Timedelta(hours=23, minutes=59) for d_ in mp["order_day"]], "day": mp["order_day"].values, "p9": mp["p9"].values,
+                               "phone": mp["phone"].values, "src": TZ_MP, "type": "заказ", "campaign": mp["platform"].values, "order": "", "tag": "", "project": mp["project"].values,
+                               "pseudo": True, "mp": False, "mp_rec": None})
+        frames.append(pseudo)
+        log["заказы маркетплейсов как начало истории"] = len(pseudo)
+    if frames:
+        K = pd.concat([K] + frames, ignore_index=True).sort_values("ts", kind="mergesort").reset_index(drop=True)
+    ords_by_phone = {}
+    for r in real.to_dict("records"):
+        ords_by_phone.setdefault(r["p9"], []).append(r)
+
+    def bought_before(p, project, day):
+        return any(o["kind"] == "sold" and o["project"] == project and o["sale_day"] and o["sale_day"] <= day for o in ords_by_phone.get(p, ()))
+
+    odays = dict(zip(real["order"], real["order_day"]))     # номер заказа сайта -> день создания
+    oproj = dict(zip(real["order"], real["project"]))       # проект заказа по колонке «Проект» листа «Все заказы» (так считает и клиент)
+    ophone = dict(zip(real["order"], real["p9"]))           # телефон заказа в «Все заказы»
+    oreason = dict(zip(real["order"], real["reason"]))      # тег заказа и комментарий менеджера
+    projects_known = set(K["project"])
+    mk_numbers = set(O.loc[O["marketplace"], "order"]) - set(odays)
+
+    def valid_link(c):
+        """Связь обращения с заказом в выгрузке CRM годится, если заказ создан не раньше чем за gap дней до обращения (иначе это звонок по старому заказу)."""
+        d_ = odays.get(c["order"]) if c["order"] else None
+        if d_ is not None and oproj.get(c["order"]) in projects_known and oproj[c["order"]] != c["project"]:
+            return False       # заказ другого проекта в историю этого проекта не попадает
+        return d_ is not None and (c["day"] - d_).days <= gap
+
+    def foreign_order(c):
+        """Звонок привязан к заказу, у которого другой телефон: заказ ему не принадлежит, исход берётся из тега заказа."""
+        return bool(c["order"]) and bool(ophone.get(c["order"])) and ophone[c["order"]] != c["p9"]
+
+    def has_new_order(p, project, day, c):
+        linked = c["order"] if (c["order"] in odays and odays[c["order"]] and odays[c["order"]] >= day - timedelta(days=1)) else ""
+        return bool(linked) or any(o["project"] == project and o["order_day"] and o["order_day"] >= day for o in ords_by_phone.get(p, ()))
+
+    hists, link = [], {}   # link: номер заказа -> (индекс истории, время обращения)
+    for (project, p), g in K.groupby(["project", "p9"], sort=False):
+        cur = None
+        for c in g.sort_values("ts", kind="mergesort").to_dict("records"):
+            if c["src"] == "Телефон" and c["order"] in mk_numbers:
+                log["«Телефон» по заказу маркетплейса: не обращение сайта"] += 1
+                continue
+            if cur is None and c["src"] == "Телефон":
+                # первое обращение номера в проекте - «Телефон», но заказ у номера уже был (заказ без обращения): та же логика, что при паузе (ТЗ, п. 3)
+                prior = [o for o in ords_by_phone.get(p, ()) if o["project"] == project and o["order_day"] and o["order_day"] < c["day"] and o["order"] != c["order"]]
+                if prior:
+                    if (c["day"] - max(o["order_day"] for o in prior)).days <= gap or not bought_before(p, project, c["day"]) or not has_new_order(p, project, c["day"], c):
+                        log["«Телефон» после заказа без обращения: заявку не считаем"] += 1
+                        continue
+            if cur is not None:
+                days = (c["day"] - cur["last_day"]).days
+                if days > gap:
+                    if c["src"] == "Телефон":
+                        if not bought_before(p, project, c["day"]):
+                            log["пауза>60, «Телефон», раньше не покупал: старая история"] += 1
+                        elif has_new_order(p, project, c["day"], c):
+                            log["пауза>60, «Телефон», раньше покупал, новый заказ: новая история «Телефон»"] += 1
+                            cur = None
+                        else:
+                            log["пауза>60, «Телефон», раньше покупал, заказа нет: заявку не считаем"] += 1
+                            continue
+                    else:
+                        cur = None
+            if cur is None:
+                cur = {"project": project, "p9": p, "phone": c["phone"], "kind": "contact", "contacts": [], "orders": [], "tags": [], "first_ts": c["ts"],
+                       "first_day": c["day"], "src": c["src"], "type": c["type"], "campaign": c["campaign"], "last_day": c["day"], "last_ts": c["ts"],
+                       "mp": bool(c["mp"])}
+                hists.append(cur)
+            cur["contacts"].append(c)
+            if isinstance(c.get("mp_rec"), dict):
+                cur["orders"].append(c["mp_rec"])
+                log["заказ маркетплейса привязан к истории (при начале истории)" if cur["mp"] and cur["first_ts"] == c["ts"] else "заказ маркетплейса привязан к истории сайта"] += 1
+            cur["last_day"], cur["last_ts"] = c["day"], c["ts"]
+            if c["tag"] and c["tag"] not in ("Продажа",):
+                cur["tags"].append(c["tag"])
+            elif not c["tag"] and foreign_order(c) and tz_tag(oreason.get(c["order"])) not in ("", "Продажа"):
+                cur["tags"].append(tz_tag(oreason[c["order"]]))
+                log["тег заказа другого номера как исход обращения"] += 1
+            if valid_link(c) and not foreign_order(c):
+                if c["order"] not in link or c["ts"] < link[c["order"]][1]:
+                    link[c["order"]] = (len(hists) - 1, c["ts"])
+    by_hist = {}
+    for i, h in enumerate(hists):
+        by_hist.setdefault((h["project"], h["p9"]), []).append(i)
+
+    # заказы -> истории
+    orphans = []
+    for o in sorted(real.to_dict("records"), key=lambda x: (x["order_day"] or date.min, x["order"])):
+        if o["order"] in link:
+            hists[link[o["order"]][0]]["orders"].append(o)
+            log["заказ привязан по строке обращения в CRM"] += 1
+            continue
+        day = o["order_day"]
+        if day is None:
+            log["заказ без даты: не учтён"] += 1
+            continue
+        # проект: последнее обращение не-«Телефон» за gap дней в любом проекте, иначе проект из выгрузки CRM
+        best = None
+        for proj in cfg_projects(K):
+            for hi in by_hist.get((proj, o["p9"]), ()):
+                for c in hists[hi]["contacts"]:
+                    if c["src"] != "Телефон" and c["day"] <= day and (day - c["day"]).days <= gap and (best is None or c["ts"] > best[0]):
+                        best = (c["ts"], proj)
+        project = o["project"] if o["project"] in projects_known else (best[1] if best else o["project"])   # проект заказа - по колонке «Проект» ВЗ
+        if best and best[1] != project:
+            log["заказ отнесён к другому проекту по последнему обращению"] += 1
+        pick = None
+        for hi in by_hist.get((project, o["p9"]), ()):
+            h = hists[hi]
+            if h["first_day"] <= day and (day - h["last_day"]).days <= gap and (pick is None or h["first_ts"] > hists[pick]["first_ts"]):
+                pick = hi
+        if pick is not None:
+            hists[pick]["orders"].append(o)
+            log["заказ привязан по дате (обращение за 60 дней до заказа)"] += 1
+        else:
+            orphans.append((project, o))
+    # заказы без обращения за 60 дней: «Телефон» (был наш исходящий) или «Без обращения» (следов нет); заказы в пределах 60 дней - одна история
+    last_orphan = {}
+    for project, o in orphans:
+        key = (project, o["p9"])
+        h = last_orphan.get(key)
+        if h is not None and (o["order_day"] - h["last_day"]).days <= gap:
+            h["orders"].append(o)
+            h["last_day"] = o["order_day"]
+            continue
+        outs = [d_ for d_ in out_days.get(o["p9"], ()) if 0 <= (o["order_day"] - d_).days <= gap]
+        src = "Телефон" if outs else "Без обращения"
+        log[f"заказ без обращения: источник «{src}»"] += 1
+        h = {"project": project, "p9": o["p9"], "phone": o["phone"], "kind": "order_phone" if outs else "order_none", "contacts": [], "orders": [o], "tags": [],
+             "first_ts": pd.Timestamp(o["order_day"]).tz_localize(W), "first_day": o["order_day"], "src": src, "type": "звонок" if outs else "",
+             "campaign": "", "last_day": o["order_day"], "last_ts": pd.Timestamp(o["order_day"]).tz_localize(W)}
+        hists.append(h)
+        last_orphan[key] = h
+    return hists, nc, log
+
+
+def cfg_projects(K):
+    return sorted(set(K["project"]))
+
+
+def tz_outcome(h, mp=True):
+    """Исход истории: заказ (продажа > предзаказ > отменён) или отметка звонка. mp=False - заказы маркетплейсов (mp_attached) не учитываются (вкладки без строк маркетплейсов)."""
+    kinds = {o["kind"] for o in h["orders"] if mp or not o.get("mp_attached")}
+    if "sold" in kinds:
+        return OUTCOME_SALE
+    if "pre" in kinds:
+        return OUTCOME_PRE
+    if "cancel" in kinds:
+        return OUTCOME_CANCEL
+    real_tags = [t for t in h["tags"] if t != "Не размечено"]
+    return real_tags[0] if real_tags else "Не размечено"
+
+
+def tz_helpers(h, upto=None):
+    """«Помогли»: источники остальных обращений истории (кроме источника истории), в порядке появления.
+    upto - день продажи: помощник - обращение не позже этого дня (определение клиента, восстановлено по его файлам 18.12)."""
+    seen = []
+    for c in h["contacts"]:
+        if upto is not None and c["day"] > upto:
+            continue
+        if c["src"] != h["src"] and c["src"] != TZ_MP and not c.get("mp") and c["src"] not in seen:
+            seen.append(c["src"])
+    return seen
+
+
+def tz_fmt_ts(t):
+    return f"{t.tz_convert(W):%d.%m.%Y, %H:%M}"
+
+
+def tz_tables(hists, nc, tab, d0, d1, cfg=None):
+    """Из историй - строки по колонкам вкладки и списки (как файлы клиента)."""
+    cfg = cfg or TZ_COMMON
+    nt_names = list(cfg["nontarget_tags"])
+    sources = tab["sources"]
+    mp_rows = bool(tab.get("marketplace_rows"))    # строки «Маркетплейс ...» отдельными строками вкладки (история начата обращением маркетплейса со строкой звонка)
+    HP = [h for h in hists if h["project"] == tab["project"]]
+    tab_has = lambda h: (h["src"] != TZ_MP and (mp_rows or not h.get("mp"))) if sources is None else h["src"] in sources
+    H = [h for h in HP if tab_has(h)]
+    for h in HP:
+        h["outcome"] = tz_outcome(h, mp=mp_rows)
+        h["is_lead"] = h["kind"] != "order_none"          # «Без обращения» - только продажа, заявки нет (ТЗ)
+        h["n_contacts"] = sum(1 for c in h["contacts"] if not c.get("pseudo"))
+        h["helpers"] = tz_helpers(h)
+    inp = lambda h: d0 <= h["first_day"] <= d1
+    lead_rows, sale_rows, pre_rows, cancel_rows, nt_rows, past_rows, help_rows = [], [], [], [], [], [], []
+    for h in HP:                      # заказы и «помощь» берутся по всем историям проекта (продажу с другого источника тоже может «помочь» источник вкладки)
+        in_tab = tab_has(h)
+        if in_tab and inp(h):
+            if h["is_lead"]:
+                lead_rows.append({"Дата заявки": tz_fmt_ts(h["first_ts"]) if h["kind"] == "contact" else f"{h['first_day']:%d.%m.%Y}", "Телефон": h["phone"],
+                                  "Обращение": h["type"] or "заказ по нашему звонку", "Источник": h["src"], "Кампания": h["campaign"],
+                                  "Обращений в истории": h["n_contacts"], "Последнее обращение": tz_fmt_ts(h["last_ts"]) if h["kind"] == "contact" else "",
+                                  "Исход": h["outcome"], "Заказы": ", ".join(o["order"] for o in h["orders"]), "Проект": h["project"],
+                                  "_first_day": h["first_day"], "_p9": h["p9"],
+                                  "_call_with_order": bool(h["contacts"]) and h["type"] == "звонок" and bool(h["contacts"][0].get("order"))})
+            if h["outcome"] == OUTCOME_CANCEL:
+                cancel_rows.append({"Дата заявки": f"{h['first_day']:%d.%m.%Y}", "Телефон": h["phone"], "Источник": h["src"], "Кампания": h["campaign"],
+                                    "Заказы": ", ".join(o["order"] for o in h["orders"]), "_first_day": h["first_day"], "_p9": h["p9"]})
+        for o in h["orders"]:
+            if o.get("mp_attached") and not mp_rows:
+                continue
+            row = {"Заказ": o["order"], "Статус": {"sold": "Продажа", "pre": "Предзаказ", "cancel": "Заказ отменён"}.get(o["kind"], "—"), "Площадка": o["platform"],
+                   "Дата заказа": f"{o['order_day']:%d.%m.%Y}" if o["order_day"] else "", "Дата покупки": f"{o['sale_day']:%d.%m.%Y}" if o["sale_day"] else "—",
+                   "Дата заявки": f"{h['first_day']:%d.%m.%Y}", "Телефон": o["phone"], "Источник продажи": h["src"], "Кампания": h["campaign"],
+                   "Помогли": ", ".join(tz_helpers(h, o["sale_day"]) if (o["kind"] == "sold" and o["sale_day"]) else h["helpers"]), "Источник в листе «Все заказы» (CRM)": o["src"], "Проект": h["project"]}
+            if in_tab and inp(h) and o["kind"] == "sold":
+                sale_rows.append(row)
+            if in_tab and inp(h) and o["kind"] == "pre":
+                pre_rows.append(row)
+            if in_tab and o["kind"] == "sold" and o["sale_day"] and d0 <= o["sale_day"] <= d1 and h["first_day"] < d0:
+                past_rows.append(row)
+            if o["kind"] == "sold" and inp(h):    # продажи историй из прошлых периодов в «Помог» не входят (определение клиента)
+                # помощник - только источник из набора вкладки (клиент: заказ 12-113 с единственным помощником «Google SEO» в «Помог» вкладки Ads + FB отсутствует)
+                hp = [x for x in row["Помогли"].split(", ") if x and (sources is None or x in sources)]
+                if hp:
+                    help_rows.append({**row, "Помогли": ", ".join(hp)})
+    ncs = nc[(nc["project_sheet"] == tab["project"]) & (nc["day"] >= d0) & (nc["day"] <= d1) & (nc["src"].isin(sources) if sources else True)]
+    nc_rows = [{"Дата заявки": tz_fmt_ts(r.ts), "Телефон": r.phone, "Обращение": "звонок", "Источник": r.src, "Кампания": r.campaign, "Тег": r.ntag, "Обращений в истории": 0,
+                "Последнее обращение": tz_fmt_ts(r.ts), "Исход": r.ntag, "Заказы": "", "Проект": r.project_sheet, "_first_day": r.day, "_p9": r.p9} for r in ncs.itertuples()]
+    helper_src = {x for r in help_rows for x in r["Помогли"].split(", ")}   # источник может только помогать (историй с ним нет): строка нужна, иначе «Помог» теряется
+    names = [s for s in TZ_SRC_ORDER if (sources is None and (any(h["src"] == s for h in H) or s in helper_src)) or (sources and s in sources)]
+    extra = sorted({h["src"] for h in H if inp(h)} - set(names))   # строки маркетплейсов («Маркетплейс Allegro TIG» ...) - только те, что есть в периоде
+    names += extra
+    cnt = lambda rows, s: sum(1 for r in rows if r["Источник" if "Источник" in r else "Источник продажи"] == s)
+    rows = []
+    for s in names:
+        Hs = [h for h in H if h["src"] == s and inp(h)]
+        leads = [h for h in Hs if h["is_lead"]]
+        row = {"Источник": s, "Заявки": len(leads), "Звонки": sum(h["type"] == "звонок" for h in leads), "Формы": sum(h["type"] == "форма" for h in leads),
+               "Продажи": cnt(sale_rows, s), "Предзаказы": cnt(pre_rows, s), "Заказ отменён": len([h for h in Hs if h["outcome"] == OUTCOME_CANCEL]),
+               "Нецелевые": cnt(nc_rows, s),
+               "Продажи из прошлых периодов": cnt(past_rows, s),
+               "Помог в продажах": sum(1 for r in help_rows if s in r["Помогли"].split(", "))}
+        for t_ in nt_names:
+            row["Нецелевые: " + t_] = sum(1 for r in nc_rows if r["Источник"] == s and r["Тег"] == t_)
+        row["Заявок с исходом «Продажа»"] = len([h for h in leads if h["outcome"] == OUTCOME_SALE])
+        row["Заявок с исходом «Предзаказ»"] = len([h for h in leads if h["outcome"] == OUTCOME_PRE])
+        rows.append(row)
+    S = pd.DataFrame(rows)
+    if len(S):
+        S = pd.concat([S, pd.DataFrame([{"Источник": "Итого", **S.drop(columns="Источник").sum().to_dict()}])], ignore_index=True)
+    lists = {"Заявки": lead_rows, "Продажи": sale_rows, "Предзаказы": pre_rows, "Заказ отменён": cancel_rows, "Нецелевые": nc_rows,
+             "Продажи из прошлых периодов": past_rows, "Помог в продажах": help_rows}
+    return S, {k: pd.DataFrame(v) for k, v in lists.items()}, H
+
+
+# ------------------------------------------------------------------ сравнение с файлами клиента (только чтение)
+TZ_FILE_PREFIX = {"Заявки": "Заявки_", "Продажи": "Продажи_Итого", "Предзаказы": "Предзаказы_", "Заказ отменён": "Заказ_отменён_", "Нецелевые": "Нецелевые_",
+                  "Продажи из прошлых периодов": "Продажи_из_прошлых_периодов_", "Помог в продажах": "Помог_в_продажах_"}
+
+
+def tz_read_client_files(folder):
+    res = {}
+    for name, pref in TZ_FILE_PREFIX.items():
+        hit = sorted(Path(folder).glob(pref + "*.xlsx"))
+        if hit:
+            res[name] = pd.read_excel(hit[0], dtype=str).fillna("")
+    return res
+
+
+def tz_compare(S, lists, client, d0, d1):
+    """Число строк по источникам: наше / файл клиента; и расхождения по номерам заказов (файлы заказов) или телефону+дню (файлы заявок)."""
+    out_rows, diffs = [], {}
+    for name, cf in client.items():
+        ours = lists[name]
+        col_c = "Источник продажи" if "Источник продажи" in cf.columns else "Источник"
+        col_o = "Источник продажи" if "Источник продажи" in ours.columns else "Источник"
+        if name == "Помог в продажах":      # здесь считается не источник продажи, а тот, кто помог
+            cf = cf.assign(**{"Помог": cf["Помогли"].str.split(", ")}).explode("Помог")
+            ours = ours.assign(**{"Помог": ours["Помогли"].str.split(", ")}).explode("Помог") if len(ours) else ours
+            col_c = col_o = "Помог"
+        for s in sorted(set(cf[col_c]) | (set(ours[col_o]) if len(ours) else set())):
+            out_rows.append({"Колонка": name, "Источник": s, "Наше": int((ours[col_o] == s).sum()) if len(ours) else 0, "Файл клиента": int((cf[col_c] == s).sum())})
+        if "Заказ" in cf.columns:
+            a_, b_ = set(ours["Заказ"]) if len(ours) else set(), set(cf["Заказ"])
+            diffs[name] = {"только у нас": sorted(a_ - b_), "только у клиента": sorted(b_ - a_)}
+        else:
+            kc = {(p9(r["Телефон"]), pd.to_datetime(r["Дата заявки"], dayfirst=True, errors="coerce").date()) for _, r in cf.iterrows()}
+            ko = {(r["_p9"], r["_first_day"]) for _, r in ours.iterrows()} if len(ours) else set()
+            diffs[name] = {"только у нас": sorted(ko - kc), "только у клиента": sorted(kc - ko)}
+    R = pd.DataFrame(out_rows)
+    R["Разница (наше - клиент)"] = R["Наше"] - R["Файл клиента"]
+    return R, diffs
+
+def tz_gap_calls(C, tab, d0, d1):
+    """Пробел П-105: звонки периода (проект и источники вкладки), привязанные к заказу. Тега звонка в выгрузке нет (в «Причине» - тег заказа), поэтому
+    нецелевой звонок среди них не отличить: они считаются обращением/заявкой, клиент часть из них (Сервис) в «Нецелевые» кладёт."""
+    m = (C["project_sheet"] == tab["project"]) & (C["type"] == "звонок") & (C["order"] != "") & (C["day"] >= d0) & (C["day"] <= d1) & ~C["dup_forward"]
+    if tab["sources"]:
+        m &= C["src"].isin(tab["sources"])
+    g = C[m]
+    return pd.DataFrame({"Дата": [tz_fmt_ts(t) for t in g["ts"]], "Телефон": list(g["phone"]), "Источник": list(g["src"]), "Кампания": list(g["campaign"]),
+                         "Заказ": list(g["order"]), "Причина в выгрузке (тег заказа, не звонка)": list(g["tag"]), "Статус": "Пробел П-105: тег звонка неизвестен, считается заявкой"})
+
+
+def tz_ph4(p):
+    return str(p9(p))[-4:]
+
+
+def tz_client_table(S, lists, client, tab_title, cfg, order_calls=frozenset()):
+    """Таблица «клиент / наш / сошлось / причина» по источникам вкладки. order_calls - {(телефон 9 цифр, день)} звонков с заказом в нашей выгрузке (для пометки Пробел П-105). Заявки, Звонки, Формы, Нецелевые - с разбором строк по телефону и дню (последние 4 цифры + дата);
+    остальные колонки - счёт и номера заказов только у нас / только у клиента. Расхождения со схемой «Заявки / Нецелевые» (решение 18.12) помечаются причиной."""
+    nt = {t.lower() for t in cfg["nontarget_tags"]}
+    lead_t = {t.lower() for t in cfg["lead_tags"]}
+    rows = []
+    day_ = lambda x: pd.to_datetime(x, dayfirst=True, errors="coerce").date()
+    key = lambda r: (p9(r["Телефон"]), day_(r["Дата заявки"]))
+    fmt = lambda k, extra="": f"{str(k[0])[-4:]} {k[1]:%d.%m}{extra}"
+    def add(col, s_, c, o, reason):
+        rows.append({"Вкладка": tab_title, "Колонка": col, "Источник": s_, "Клиент": c, "Наш": o, "Сошлось": "да" if c == o else "нет", "Причина": reason if c != o else ""})
+    cl_l, our_l = client.get("Заявки"), lists["Заявки"]
+    cl_n, our_n = client.get("Нецелевые"), lists["Нецелевые"]
+    srcs = sorted({*(S["Источник"][S["Источник"] != "Итого"] if len(S) else []), *(cl_l["Источник"] if cl_l is not None else []), *(cl_n["Источник"] if cl_n is not None else [])})
+    for s_ in srcs + ["Итого"]:
+        sel = (lambda df: df) if s_ == "Итого" else (lambda df, s_=s_: df[df["Источник"] == s_] if len(df) else df)
+        if cl_l is not None:
+            cl, ou = sel(cl_l), sel(our_l)
+            kc = {}
+            for _, r in cl.iterrows():
+                kc.setdefault(key(r), []).append(r)
+            ko = {}
+            for _, r in ou.iterrows():
+                ko.setdefault((r["_p9"], r["_first_day"]), []).append(r)
+            only_c = [(k, r) for k, v in kc.items() for r in v if k not in ko]
+            only_o = [(k, r) for k, v in ko.items() for r in v if k not in kc]
+            scheme = [(k, r) for k, r in only_c if str(r.get("Исход", "")).lower() in nt]
+            rest_c = [(k, r) for k, r in only_c if str(r.get("Исход", "")).lower() not in nt]
+            parts = []
+            if scheme:
+                parts.append(f"иное определение клиента (решение пользователя 18.12): в заявках клиента звонки с исходом из нецелевых тегов ({len(scheme)}), по схеме не заявка: "
+                             + "; ".join(fmt(k, f" {r['Исход']}") for k, r in scheme))
+            if rest_c:
+                parts.append(f"только у клиента, не из схемы ({len(rest_c)}): " + "; ".join(fmt(k, f" {r.get('Исход','')}") for k, r in rest_c))
+            if only_o:
+                p105 = [x for x in only_o if x[1].get("_call_with_order")]
+                other = [x for x in only_o if not x[1].get("_call_with_order")]
+                if p105:
+                    parts.append(f"только у нас, у первого звонка заказ - возможен скрытый тег клиента (Пробел П-105) ({len(p105)}): " + "; ".join(fmt(k, f" {r['Исход']}") for k, r in p105))
+                if other:
+                    parts.append(f"только у нас, причина не установлена ({len(other)}): " + "; ".join(fmt(k, f" {r['Исход']}") for k, r in other))
+            reason = " | ".join(parts) or ("телефон и день совпадают, различается число строк (повторные заявки одного номера в тот же день)" if len(cl) != len(ou) else "")
+            add("Заявки", s_, len(cl), len(ou), reason)
+            ct = lambda df, t: int((df["Обращение"] == t).sum()) if len(df) else 0
+            add("Звонки", s_, ct(cl, "звонок"), ct(ou, "звонок"), "те же строки, что в «Заявки» (разбор там)")
+            add("Формы", s_, ct(cl, "форма"), ct(ou, "форма"), "те же строки, что в «Заявки» (разбор там)")
+        if cl_n is not None:
+            cl, ou = sel(cl_n), sel(our_n)
+            tags_c = Counter(str(x) for x in cl["Исход"])
+            kc = {(p9(r["Телефон"]), day_(r["Дата заявки"])): str(r["Исход"]) for _, r in cl.iterrows()}
+            ko = {(r["_p9"], r["_first_day"]): r["Тег"] for _, r in ou.iterrows()} if len(ou) else {}
+            only_c = [(k, t) for k, t in kc.items() if k not in ko]
+            only_o = [(k, t) for k, t in ko.items() if k not in kc]
+            by_scheme = [(k, t) for k, t in only_c if t.lower() in lead_t]
+            rest_c = [(k, t) for k, t in only_c if t.lower() not in lead_t]
+            parts = []
+            if by_scheme:
+                parts.append(f"иное определение клиента (решение пользователя 18.12): у клиента в «Нецелевых» отметки Отказ/Нет модели/Не размечено ({len(by_scheme)}), по схеме заявка: " + "; ".join(fmt(k, f" {t}") for k, t in by_scheme))
+            if rest_c:
+                hid = [(k, t) for k, t in rest_c if k in order_calls]
+                oth = [(k, t) for k, t in rest_c if k not in order_calls]
+                if hid:
+                    parts.append(f"только у клиента, у нашего звонка есть заказ - тег звонка в выгрузке скрыт (Пробел П-105) ({len(hid)}): " + "; ".join(fmt(k, f" {t}") for k, t in hid))
+                if oth:
+                    parts.append(f"только у клиента, заказа у звонка нет - причина не установлена ({len(oth)}): " + "; ".join(fmt(k, f" {t}") for k, t in oth))
+            lead_out = {key(r): str(r.get("Исход", "")) for _, r in cl_l.iterrows()} if cl_l is not None else {}
+            sch_o = [(k, t) for k, t in only_o if lead_out.get(k, "").lower() in nt]
+            rest_o = [(k, t) for k, t in only_o if lead_out.get(k, "").lower() not in nt]
+            if sch_o:
+                parts.append(f"иное определение клиента (решение пользователя 18.12): у клиента этот звонок в «Заявках» с исходом из нецелевых тегов, по схеме нецелевой ({len(sch_o)}): " + "; ".join(fmt(k, f" {t}") for k, t in sch_o))
+            if rest_o:
+                parts.append(f"только у нас ({len(rest_o)}): " + "; ".join(fmt(k, f" {t}") for k, t in rest_o))
+            if not parts and len(cl) != len(ou):
+                parts.append("телефон и день совпадают, различается число строк (повторные звонки одного номера в тот же день)")
+            add("Нецелевые", s_, len(cl), len(ou), " | ".join(parts))
+        for name, cf in client.items():
+            if name in ("Заявки", "Нецелевые"):
+                continue
+            ours = lists[name]
+            col_c = "Источник продажи" if "Источник продажи" in cf.columns else "Источник"
+            col_o = "Источник продажи" if "Источник продажи" in ours.columns else "Источник"
+            if name == "Помог в продажах":
+                cf = cf.assign(**{"Помог": cf["Помогли"].str.split(", ")}).explode("Помог")
+                ours = ours.assign(**{"Помог": ours["Помогли"].str.split(", ")}).explode("Помог") if len(ours) else ours
+                col_c = col_o = "Помог"
+            cc = cf if s_ == "Итого" else cf[cf[col_c] == s_]
+            oo = ours if (s_ == "Итого" or not len(ours)) else ours[ours[col_o] == s_]
+            oc = set(oo["Заказ"]) if len(oo) and "Заказ" in oo.columns else set()
+            cs = set(cc["Заказ"]) if "Заказ" in cc.columns else set()
+            allc = set(cf["Заказ"]) if "Заказ" in cf.columns else set()
+            allo = set(ours["Заказ"]) if len(ours) and "Заказ" in ours.columns else set()
+            reason = ""
+            if "Заказ" in cf.columns:
+                oo_, cc_ = sorted(oc - allc), sorted(cs - allo)
+                reason = "не из схемы «Заявки / Нецелевые»; " + ("только у нас: " + ", ".join(oo_) if oo_ else "") + ("; " if oo_ and cc_ else "") + ("только у клиента: " + ", ".join(cc_) if cc_ else "")
+                if not oo_ and not cc_:
+                    reason = "не из схемы; те же заказы по другим источникам (источник заказа разный)"
+            else:
+                reason = "не из схемы"
+            add(name, s_, len(cc), len(oo), reason)
+    return pd.DataFrame(rows)
+
+
+def tz_run(a, cfg_client):
+    """Режим ТЗ: заявки и продажи по правилам истории обращений. Только чтение; пишет локальные файлы в --out, если он задан."""
+    cfg = dict(TZ_COMMON)
+    if a.marketplace_src:
+        cfg["marketplace_src_prefixes"] = list(a.marketplace_src)
+    if a.marketplaces:
+        cfg["marketplaces"] = {x.strip().lower() for x in a.marketplaces.split(",") if x.strip()}
+    tab_name = a.tab or TZ_DEFAULT_TAB[a.client]
+    tab = TZ_TABS[tab_name]
+    if not a.frm or not a.to:
+        sys.exit("Режим ТЗ: нужны --from и --to")
+    d0, d1 = pd.Timestamp(a.frm).date(), pd.Timestamp(a.to).date()
+    crm_src = a.crm or cfg["sheet_id"]
+    need_ea = tab["project"] == "Ekspertagro"
+    if a.cache and Path(a.cache).exists():
+        pack = pickle.load(open(a.cache, "rb"))
+        if not isinstance(pack, dict) or pack.get("kind") != "tz":
+            sys.exit(f"{a.cache}: кэш другого формата (старый режим); для режима ТЗ укажите другой путь")
+        crm, ringo_pm, ringo_ea = pack["crm"], pack["ringo_pm"], pack["ringo_ea"]
+    else:
+        crm, ringo_pm, ringo_ea = tz_read_crm(crm_src, cfg), fetch_ringostat_full(), None
+    refetched = False
+    if need_ea and ringo_ea is None:
+        ringo_ea, refetched = ringo_ea_fetch(), True      # свой аккаунт Ringostat EkspertAgro; ключ из конфига мониторинга, не печатается
+    if a.cache and (refetched or not Path(a.cache).exists()):
+        pickle.dump({"kind": "tz", "crm": crm, "ringo_pm": ringo_pm, "ringo_ea": ringo_ea}, open(a.cache, "wb"))
+    C, O, info = tz_prepare(crm, cfg)
+    if a.unlabeled_campaigns is not None:
+        cfg["unlabeled_call_campaigns"] = {pr: {x.strip().lower() for x in a.unlabeled_campaigns.split("|")} for pr in cfg["unlabeled_call_campaigns"]}
+    C["dup_forward"] = tz_forward_dups(C, ringo_pm, cfg)
+    unl, n_unl_no_proof = tz_unlabeled_calls(C, ringo_pm, cfg)
+    n_unl = int(unl.sum())
+    C.loc[unl, "src"] = "Нет метки"
+    out_days = tz_out_days(ringo_ea if need_ea else ringo_pm)
+    hists, nc, log = tz_histories(C, O, out_days, a.gap_days, cfg)
+    if n_unl or n_unl_no_proof:
+        log["звонок без метки на номер сайта (подтверждён Ringostat): «Телефон» -> «Нет метки»"] = n_unl
+        log["«Телефон»-звонок с меткой «без метки», но без звонка в Ringostat: остался «Телефон»"] = n_unl_no_proof
+    log["исходящих звонков Ringostat (номеров клиентов)"] = len(out_days)
+    S, lists, H = tz_tables(hists, nc, tab, d0, d1, cfg)
+
+    print(f"=== Режим ТЗ: клиент {a.client}, вкладка «{tab['title']}» ({tab_name}), заявки с {d0} по {d1} (дата первого обращения истории) ===")
+    print(f"Выгрузка CRM: {crm_src if Path(str(crm_src)).is_file() else 'Google-таблица ' + str(crm_src)[:6] + '...'}; обращений на листах сайтов {len(C)} "
+          f"(последнее {C['ts'].max().tz_convert(W):%Y-%m-%d %H:%M}), заказов на листе «{cfg['orders_sheet']}» {info['orders_unique']} из строк {info['order_rows']}; "
+          f"строк без времени/телефона отброшено {info['contact_rows_bad_time_or_phone']}; тестовых заказов («Причина» = Тест) исключено {info['test_orders_excluded']}.")
+    print(f"Окно: пауза больше {a.gap_days} календарных дней между соседними обращениями (варшавская дата) начинает новую историю.")
+    print("Журнал решений:", dict(log))
+    print(f"Историй всего {len(hists)}, во вкладке и в периоде {sum(1 for h in H if d0 <= h['first_day'] <= d1)}.")
+    n_mp_hidden = sum(1 for h in hists if h["project"] == tab["project"] and h["src"] == TZ_MP and d0 <= h["first_day"] <= d1)
+    print(f"Маркетплейсы: строки вкладки - источники, начинающиеся с {cfg['marketplace_src_prefixes']} (колонка «Источник (как в CRM)» листа «{cfg['orders_sheet']}», со временем звонка); "
+          f"историй, начатых заказом маркетплейса без строки звонка (клиент их не показывает), в периоде: {n_mp_hidden} - не показываются. "
+          f"Пробел: звонки на пулы маркетплейсов без заказа в выгрузке CRM (Ringostat) и теги «Сервис» у них не воспроизводятся.")
+    print("\n=== Итоговая таблица по источникам ===")
+    print(S.to_string(index=False))
+    # сверка с «Все заказы» CRM: источник по нашему расчёту против столбца «Источник» листа
+    sold = lists["Продажи"]
+    if len(sold):
+        print("\n=== Продажи периода: наш источник (строки) против столбца «Источник» листа «Все заказы» CRM (столбцы) ===")
+        print(pd.crosstab(sold["Источник продажи"], sold["Источник в листе «Все заказы» (CRM)"], margins=True, margins_name="Итого").to_string())
+    cmp_t, diffs, cl_t = None, {}, None
+    if a.client_files:
+        client = tz_read_client_files(a.client_files)
+        if client:
+            cmp_t, diffs = tz_compare(S, lists, client, d0, d1)
+            ocalls = {(r.p9, r.day) for r in C[(C["type"] == "звонок") & (C["order"] != "")].itertuples()}
+            cl_t = tz_client_table(S, lists, client, tab["title"], cfg, ocalls)
+            print(f"\n=== Сравнение с файлами клиента из {a.client_files}: файлы {', '.join(client)} ===")
+            print(cmp_t.to_string(index=False))
+            for k, v in diffs.items():
+                print(f"{k}: только у нас {len(v['только у нас'])}, только у клиента {len(v['только у клиента'])}")
+            print("\n=== Клиент / наш / сошлось / причина (схема «Заявки / Нецелевые» от 18.12; последние 4 цифры телефона + дата) ===")
+            with pd.option_context("display.max_colwidth", 400, "display.width", 250):
+                print(cl_t[cl_t["Колонка"].isin(["Заявки", "Звонки", "Формы", "Нецелевые"]) | (cl_t["Сошлось"] == "нет")].to_string(index=False))
+    gap_df = tz_gap_calls(C, tab, d0, d1)
+    print(f"\nПробел П-105: звонков периода (вкладка «{tab['title']}»), привязанных к заказу, - {len(gap_df)}: тега звонка в выгрузке нет, они считаются обращением/заявкой (список - лист «Пробел П-105» в xlsx).")
+    if a.out:
+        out = Path(a.out)
+        out.mkdir(parents=True, exist_ok=True)
+        xlsx = out / f"Заявки_и_продажи_ТЗ_{tab_name}_{d0}_{d1}.xlsx"
+        wb = openpyxl.Workbook()
+        wb.remove(wb.active)
+        notes = [f"Правила: {RULES_PAGE}. Окно {a.gap_days} дн. между соседними обращениями; источник и продажа - по первому обращению истории.",
+                 "Не обращение (не продлевает срок): звонок без заказа с отметкой " + " / ".join(cfg["nontarget_tags"]) + "; тестовые формы и номера; дубль Ringostat-переадресации на номер " + cfg["forward_dst"] + ".",
+                 "Тест: отметка «Тест», известные тестовые номера; номер из не более чем двух разных цифр - тест только если обращение не привязано к настоящему (не тестовому) заказу выгрузки (допущение скрипта, в ТЗ нет).",
+                 "Дубль переадресации внутри листа проекта-получателя (" + str(cfg.get("forward_to_project")) + "): строка «Телефон»-звонок, у которой есть переадресованный звонок Ringostat и рядом (до " + str(cfg["forward_tol_sec"]) + " с) строка звонка того же номера с другим источником - не считается.",
+                 "«Телефон»-звонок без метки на номер сайта (метки utm_campaign: " + "; ".join(f"{k}: {sorted(v)}" for k, v in (cfg.get("unlabeled_call_campaigns") or {}).items()) + ") с подтверждающим звонком Ringostat (номер переадресации " + cfg["forward_dst"] + ", до " + str(cfg["unlabeled_tol_sec"]) + " с) считается источником «Нет метки»; перезвоны по СМС и «Исходящие» остаются «Телефон» (ТЗ).",
+                 "Журнал решений: " + "; ".join(f"{k}: {v}" for k, v in log.items()),
+                 "В выгрузке CRM нет товаров: «Теплиц» и фильтр «Заказы с теплицами» не считаются. Заказ маркетплейса (площадки " + ", ".join(sorted(cfg["marketplaces"])) + ") - обращение номера; строкой вкладки он показывается "
+                 "только во вкладках с marketplace_rows (all) и только если в «Все заказы» у него есть время звонка и источник на «" + "», «".join(cfg["marketplace_src_prefixes"]) + "...»; "
+                 "истории, начатые заказом маркетплейса без строки звонка, не показываются. Пробел: звонки на пулы маркетплейсов без заказа в выгрузке CRM и теги «Сервис» у них не воспроизводятся.",
+                 "Схема «Заявки / Нецелевые» (решение пользователя 18.12): звонки с отметкой " + ", ".join(cfg["nontarget_tags"]) + " - не заявка и не обращение, идут в «Нецелевые» с разбивкой по тегам (колонка «Тег», столбцы «Нецелевые: <тег>»); "
+                 "отметки " + ", ".join(cfg["lead_tags"]) + " - заявка, в «Нецелевые» не входят. Отметка читается из «Причины» звонка без заказа; у звонка с заказом тега звонка в выгрузке нет (П-105) - такие звонки считаются заявкой, список на листе «Пробел П-105».",
+                 "Продажи / предзаказы - заказы с текущим статусом на момент выгрузки, в историях с первым обращением в периоде; «Продажи из прошлых периодов» - дата продажи в периоде, история раньше."]
+        add_sheet(wb, "Сводка", [(f"Вкладка «{tab['title']}», {d0} - {d1}", S), ("Допущения", notes)] + ([("Сравнение с файлами клиента", cmp_t)] if cmp_t is not None else []),
+                  [30, 10, 10, 10, 10, 11, 14, 11, 16, 12, 22, 14, 14])
+        if cl_t is not None:
+            add_sheet(wb, "Клиент-наш", [("Клиент / наш / сошлось / причина", cl_t)], [16, 22, 16, 9, 9, 9, 120])
+        add_sheet(wb, "Пробел П-105", [("Звонки с заказом: тега звонка в выгрузке нет", gap_df)], [18, 16, 14, 30, 16, 40, 50])
+        for name, df in lists.items():
+            add_sheet(wb, name[:31], [("", df.drop(columns=[c for c in df.columns if c.startswith("_")]) if len(df) else df)], [18, 14, 22, 14, 30, 12, 20, 16, 40, 12, 14, 20])
+        hist_rows = [{"Проект": h["project"], "Телефон": h["phone"], "Первое обращение": tz_fmt_ts(h["first_ts"]), "Последнее": tz_fmt_ts(h["last_ts"]), "Источник": h["src"],
+                      "Тип": h["type"], "Обращений": len(h["contacts"]), "Исход": h.get("outcome", ""), "Вид истории": h["kind"], "Заказы": ", ".join(o["order"] for o in h["orders"]),
+                      "Источники обращений по порядку": " > ".join(c["src"] for c in h["contacts"])} for h in H if d0 <= h["first_day"] <= d1]
+        add_sheet(wb, "Истории", [("", pd.DataFrame(hist_rows))], [12, 16, 18, 18, 14, 8, 10, 14, 14, 36, 60])
+        for k, v in diffs.items():
+            add_sheet(wb, ("Расхожд. " + k)[:31], [("только у нас", pd.DataFrame({"ключ": [str(x) for x in v["только у нас"]]})),
+                                                    ("только у клиента", pd.DataFrame({"ключ": [str(x) for x in v["только у клиента"]]}))], [40])
+        wb.save(xlsx)
+        print(f"\nExcel: {xlsx}")
+    print("\nЗапись в Google Таблицы / кабинеты не выполнялась (режим только чтение).")
+
+
+RULES_PAGE = "База_знаний/Паттерны/Правила-истории-обращений-60-дней-ТЗ-дашборд-ProfiMet.md"
+
+
+def ringo_ea_fetch():
+    return fetch_ringostat_ea("2025-08-01")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description="Продажи из дашборда клиента (xlsx) против выгрузки CRM по источникам. Только чтение.")
     ap.add_argument("--client", required=True, choices=sorted(CLIENTS))
-    ap.add_argument("--client-xlsx", required=True, help="файл продаж из дашборда клиента (читаются все листы)")
-    ap.add_argument("--from", dest="frm", required=True, help="дата продажи с, ГГГГ-ММ-ДД")
+    ap.add_argument("--client-xlsx", default=None, help="файл продаж из дашборда клиента (читаются все листы); обязателен в старом режиме (без --tab)")
+    ap.add_argument("--from", dest="frm", default=None, help="дата продажи с, ГГГГ-ММ-ДД (в режиме --tab: дата первого обращения с)")
     ap.add_argument("--to", dest="to", default=None, help="дата продажи по (по умолчанию — конец данных выгрузки CRM)")
     ap.add_argument("--out", default=None, help="папка результата (по умолчанию Клиенты/<клиент>/Работы/<сегодня>_сверка_продаж)")
     ap.add_argument("--fresh-days", type=int, default=3, help="продажи за последние N дней файла клиента помечать как возможную задержку")
@@ -465,8 +1231,23 @@ def main():
     ap.add_argument("--extra-xlsx", action="append", default=[], metavar="МЕТКА=ПУТЬ", help="другой файл продаж из дашборда клиента (можно повторять)")
     ap.add_argument("--main-label", default="основной", help="как называть файл из --client-xlsx в колонках про другие файлы")
     ap.add_argument("--orders", default="", help="номера заказов (или их начало) через запятую: напечатать, в каких файлах они стоят")
+    ap.add_argument("--tab", choices=sorted(TZ_TABS), default=None, help="режим ТЗ (история обращений 60 дней): набор вкладки дашборда клиента; нужны --from и --to")
+    ap.add_argument("--crm", default=None, help="режим ТЗ: id Google-таблицы выгрузки CRM или путь к её xlsx-копии (по умолчанию таблица продаж ProfiMet)")
+    ap.add_argument("--client-files", default=None, help="режим ТЗ: папка с файлами клиента (Заявки_*.xlsx, Продажи_*.xlsx и др.) для сравнения; только чтение")
+    ap.add_argument("--gap-days", type=int, default=TZ_GAP, help="режим ТЗ: пауза в днях, после которой начинается новая история (по ТЗ 60)")
+    ap.add_argument("--marketplace-src", action="append", default=None, metavar="НАЧАЛО",
+                    help="режим ТЗ: начало значения «Источник (как в CRM)» строк маркетплейсов (можно повторять; по умолчанию из TZ_COMMON['marketplace_src_prefixes'])")
+    ap.add_argument("--unlabeled-campaigns", default=None, metavar="a|b|c",
+                    help="режим ТЗ: значения utm_campaign (через |, пусто = пустая метка), по которым «Телефон»-звонок проектов из TZ_COMMON['unlabeled_call_campaigns'] считается звонком без метки («Нет метки»); "
+                         "по умолчанию список из TZ_COMMON")
+    ap.add_argument("--marketplaces", default=None, metavar="a,b,c", help="режим ТЗ: площадки заказов-маркетплейсов через запятую (по умолчанию TZ_COMMON['marketplaces'])")
     a = ap.parse_args()
     cfg = CLIENTS[a.client]
+    if a.tab:
+        tz_run(a, cfg)
+        return
+    if not a.client_xlsx or not a.frm:
+        ap.error("нужны --client-xlsx и --from (сверка с файлом клиента) либо --tab (режим ТЗ)")
     extra_paths = []
     for item in a.extra_xlsx:
         label, sep, value = item.partition("=")
