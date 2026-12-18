@@ -1,0 +1,15 @@
+channel,utm,pool,found,matched,ok
+"default [desktop]","default","+48222565341","222565341","222565341",True
+"default [mobile]","default","+48222565341","222565341","222565341",True
+"Search + Shopping (динамика), utm_campaign=test [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=test","+48225987216|+48579775271|+48579774294|+48739109802","739109802","739109802",True
+"Search + Shopping (динамика), utm_campaign=test [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=test","+48225987216|+48579775271|+48579774294|+48739109802","225987216","225987216",True
+"Shop Network: shop_pmax [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=shop_pmax","+48172508694","172508694","172508694",True
+"Shop Network: shop_pmax [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=shop_pmax","+48172508694","172508694","172508694",True
+"Shop Network: shop_demand_gen [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=shop_demand_gen_lal25","+48172508694","172508694","172508694",True
+"Shop Network: shop_demand_gen [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=shop_demand_gen_lal25","+48172508694","172508694","172508694",True
+"General Network: general_pmax_in_market [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_in_market","+48222572372","222572372","222572372",True
+"General Network: general_pmax_in_market [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_in_market","+48222572372","222572372","222572372",True
+"General Network: competitors (utm_term=competitors) [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_competitors;utm_term=competitors","+48222572372","222572372","222572372",True
+"General Network: competitors (utm_term=competitors) [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_competitors;utm_term=competitors","+48222572372","222572372","222572372",True
+"General Network: general_demand_gen [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_demand_gen_themes","+48222572372","222572372","222572372",True
+"General Network: general_demand_gen [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_demand_gen_themes","+48222572372","222572372","222572372",True

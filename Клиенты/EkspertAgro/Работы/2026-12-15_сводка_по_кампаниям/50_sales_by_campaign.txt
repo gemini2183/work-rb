@@ -1,0 +1,38 @@
+Выгрузка CRM: строк 2387, последняя строка 2026-12-14 19:16, последняя продажа 2026-12-14
+
+Период 2026-12-01 – 2026-12-15; расход аккаунта 3301; заказов 38
+
+=== Базис A: первая строка заказа — Google Ads ===
+                                       кампания  заказов  с датой продажи  из них отменён  чистых продаж  отменено без продажи  расход  расход / чистая продажа выше границы 131
+0  [не сопоставлено] general_demand_gen_lal25_c        1                1               0              1                     0       0                      NaN             None
+1    [не сопоставлено] general_pmax_competitors        2                1               0              1                     1       0                      NaN             None
+2      [не сопоставлено] general_pmax_in_market        4                0               0              0                     2       0                      NaN             None
+3        [не сопоставлено] general_search_brand        1                1               0              1                     0       0                      NaN             None
+4                [не сопоставлено] shop_network        2                0               0              0                     1       0                      NaN             None
+5                         general_pmax_rozmiary        1                0               0              0                     0      77                      NaN             None
+6                                     shop_tail        2                1               0              1                     1     703                    703.0             True
+Итого Google (A): расход 3301, чистых продаж 4, расход / продажа 825
+
+=== Базис C: в заказе есть строка Google Ads (кампания по первой такой строке) ===
+                                       кампания  заказов  с датой продажи  из них отменён  чистых продаж  отменено без продажи  расход  расход / чистая продажа выше границы 131
+0  [не сопоставлено] general_demand_gen_lal25_c        1                1               0              1                     0       0                      NaN             None
+1    [не сопоставлено] general_pmax_competitors        2                1               0              1                     1       0                      NaN             None
+2      [не сопоставлено] general_pmax_in_market        4                0               0              0                     2       0                      NaN             None
+3        [не сопоставлено] general_search_brand        2                2               0              2                     0       0                      NaN             None
+4                [не сопоставлено] shop_network        2                0               0              0                     1       0                      NaN             None
+5                 general / search / poliweglan        1                1               0              1                     0     256                    256.0             True
+6                         general_pmax_rozmiary        1                0               0              0                     0      77                      NaN             None
+7                                     shop_tail        2                1               0              1                     1     703                    703.0             True
+
+По типу создания заказа (звонок / форма), базис A:
+net                                                      нет  чистая продажа
+first_camp                                   first_type                     
+[не сопоставлено] general_demand_gen_lal25_c звонок        0               1
+[не сопоставлено] general_pmax_competitors   звонок        0               1
+                                             форма         1               0
+[не сопоставлено] general_pmax_in_market     звонок        3               0
+                                             форма         1               0
+[не сопоставлено] general_search_brand       звонок        0               1
+[не сопоставлено] shop_network               звонок        2               0
+general_pmax_rozmiary                        форма         1               0
+shop_tail                                    форма         1               1

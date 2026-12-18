@@ -1,0 +1,29 @@
+=== Состояние кампании «dg_search_intent_test» на 2026-12-17 11:00 (чтение) ===
+[1] id 24628971252; статус ENABLED; стратегия MAXIMIZE_CONVERSIONS; бюджет/день 30.00
+    сеть: Google Search=True, партнёры=True, контекст=True
+    шаблон отслеживания: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=dg_search_intent_test&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}; суффикс: —
+
+[2] Гео и расписание (критерии кампании):
+    LANGUAGE False
+    УСТРОЙСТВО DESKTOP модификатор 0.0
+    УСТРОЙСТВО MOBILE модификатор 0.0
+    УСТРОЙСТВО TABLET модификатор 0.0
+    УСТРОЙСТВО CONNECTED_TV модификатор 0.0
+    РАСПИСАНИЕ MONDAY 9-17 модификатор 0.0
+    РАСПИСАНИЕ TUESDAY 9-17 модификатор 0.0
+    РАСПИСАНИЕ WEDNESDAY 9-17 модификатор 0.0
+    РАСПИСАНИЕ THURSDAY 9-17 модификатор 0.0
+    РАСПИСАНИЕ FRIDAY 9-17 модификатор 0.0
+
+[3] Группы объявлений (статус, ставка):
+    intent_queries                     ENABLED  ставка $0.01  (id 206579125127)
+
+[4] Активы уровня КАМПАНИИ:
+
+[5] Активы уровня ГРУППЫ (по группам):
+
+[6] Активы уровня АККАУНТА (customer_asset):
+    CALL               CALL                   ENABLED  asset 406966393636: PL 579 773 187
+    IMAGE              BUSINESS_LOGO          ENABLED  asset 286986548910: logo_1x1_Nero_AI_Image_Upscaler_Photo_Face.png
+
+[7] Кампанийные минус-слова: число = 0

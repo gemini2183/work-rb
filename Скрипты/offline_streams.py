@@ -154,10 +154,11 @@ def ad_call_view_ids(df, client, cid, d_from, d_to, tz):
 
 # ---------------------------------------------------------------- статика по нажатиям
 def static_pairs(raw_taps, auth_key, d0, d1, tz, google_ids, ad_ids, d_from, d_to, serial_min=SERIAL_MIN, campaign_match="norm",
-                 static_numbers=None):
+                 static_numbers=None, networks=None):
     """Годные пары «нажатие -> звонок на статический пул».
     Пара годится: ровно одно нажатие на тот же номер за TC.MAIN_W с до звонка; кампания нажатия совпала с кампанией пула (campaign_match:
-    norm - без учёта регистра и «-»/«_», exact - дословно); звонок не из объявления; нажатие не тестовое; посетитель не серийный
+    norm - без учёта регистра и «-»/«_», exact - дословно); у номера сети (networks = leads_standard.parse_networks из guard_config.yaml,
+    метка shop_network и т. п.) вместо этого кампания нажатия должна принадлежать той же сети; звонок не из объявления; нажатие не тестовое; посетитель не серийный
     (нажатий у посетителя во всей таблице < serial_min); одно нажатие отдаётся только первому звонку; есть идентификатор клика.
     google_ids - id звонков Google Ads (счётчики - только по ним, в периоде d_from..d_to).
     -> {'clicks': {uniqueid: {gclid, wbraid, gbraid}}, 'static_ids': все звонки статических пулов, 'numbers', 'funnel', 'by_pool', 'extra'}."""
@@ -170,6 +171,10 @@ def static_pairs(raw_taps, auth_key, d0, d1, tz, google_ids, ad_ids, d_from, d_t
         return res
     calls["uniqueid"] = calls["uniqueid"].astype(str)
     res["numbers"] = TC.mark_static(calls, static_numbers)
+    if networks and not static_numbers:   # пулы сетей статические по построению, даже если в метках звонка нет «.*»
+        net_pool = calls["pool_name"].map(lambda p: L.static_network(networks, "", p) is not None).astype(bool)
+        calls.loc[net_pool, "static"] = True
+        res["numbers"] |= {TC.p9(x) for x in calls.loc[net_pool, "n_alias"] if TC.p9(x)}
     st = calls[calls["static"]].reset_index(drop=True)
     res["static_ids"] = set(st["uniqueid"])
     first = int(taps["ts_ms"].min())
@@ -209,15 +214,19 @@ def static_pairs(raw_taps, auth_key, d0, d1, tz, google_ids, ad_ids, d_from, d_t
                 or any(_low(tap.get(t)).startswith("test") for t in ("gclid", "gbraid", "wbraid", "click_key"))
                 or any(s in _low(tap.get("page_url")) for s in SERVICE_PAGES))
         exact, norm = bool(r[f"кампания_совпала_{w}с"]), bool(r[f"кампания_совпала_норм_{w}с"])
+        net = L.static_network(networks, r["utm_campaign"], pool)                       # номер сети: годится любая кампания этой сети
+        by_net = net is not None and L.network_of(networks, tap.get("utm_campaign")) is net
         if uid in google_ids and d_from <= day_of[uid] <= d_to:
             res["extra"]["однозначных пар: кампания совпала дословно"] += exact
             res["extra"]["однозначных пар: кампания совпала без учёта «-»/«_» и регистра"] += norm
             res["extra"]["однозначных пар всего"] += 1
+            if by_net:
+                res["extra"]["однозначных пар: номер сети, кампания нажатия из этой сети"] += 1
         if uid in ad_ids:
             why = STATIC_STAGES[5]
         elif test:
             why = STATIC_STAGES[6]
-        elif not (norm if campaign_match == "norm" else exact):
+        elif not (by_net or (norm if campaign_match == "norm" else exact)):
             why = STATIC_STAGES[7]
         elif r["нажатие60_всего_нажатий_у_посетителя"] >= serial_min:
             why = STATIC_STAGES[8]

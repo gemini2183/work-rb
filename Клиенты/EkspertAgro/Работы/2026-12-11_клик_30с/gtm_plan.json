@@ -1,0 +1,53 @@
+{
+  "account": "6326663960",
+  "container": "236673117",
+  "workspace_name": "rb tel 30s 2026-12-11",
+  "version_name": "Клик по номеру после 30 с (вторичная конверсия) 2026-12-11",
+  "version_notes": "Новые объекты: начало визита, фильтр клика tel (30 с, один раз за 30 дней на браузер), событие rb_tel_30s, конверсия Ads «Клик по номеру 30с». Старые теги не меняются.",
+  "triggers": [
+    {
+      "name": "CE rb_tel_30s",
+      "type": "customEvent",
+      "customEventFilter": [
+        {"type": "equals", "parameter": [
+          {"type": "template", "key": "arg0", "value": "{{_event}}"},
+          {"type": "template", "key": "arg1", "value": "rb_tel_30s"}
+        ]}
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "name": "RB - начало визита",
+      "type": "html",
+      "parameter": [
+        {"type": "template", "key": "html", "value": "<script>\n(function(){try{\n  var now=new Date().getTime();\n  var v=(localStorage.getItem('rb_visit')||'').split('|');\n  var start=+v[0]||0, last=+v[1]||0;\n  if(!start||now-last>1800000){start=now;}\n  localStorage.setItem('rb_visit',start+'|'+now);\n}catch(e){}})();\n</script>"},
+        {"type": "boolean", "key": "supportDocumentWrite", "value": "false"}
+      ],
+      "firingTriggerIds": ["2147479553"]
+    },
+    {
+      "name": "RB - клик tel после 30 с (фильтр)",
+      "type": "html",
+      "parameter": [
+        {"type": "template", "key": "html", "value": "<script>\n(function(){try{\n  var now=new Date().getTime();\n  var start=+((localStorage.getItem('rb_visit')||'').split('|')[0])||0;\n  if(!start||now-start<30000){return;}\n  var sent=+localStorage.getItem('rb_tel30_sent')||0;\n  if(sent&&now-sent<2592000000){return;}\n  localStorage.setItem('rb_tel30_sent',String(now));\n  window.dataLayer=window.dataLayer||[];\n  window.dataLayer.push({event:'rb_tel_30s'});\n}catch(e){}})();\n</script>"},
+        {"type": "boolean", "key": "supportDocumentWrite", "value": "false"}
+      ],
+      "firingTriggerIds": ["16"]
+    },
+    {
+      "name": "GADS - Клик по номеру 30с",
+      "type": "awct",
+      "parameter": [
+        {"type": "boolean", "key": "enableNewCustomerReporting", "value": "false"},
+        {"type": "boolean", "key": "enableConversionLinker", "value": "true"},
+        {"type": "boolean", "key": "enableProductReporting", "value": "false"},
+        {"type": "boolean", "key": "enableShippingData", "value": "false"},
+        {"type": "template", "key": "conversionId", "value": "17666942299"},
+        {"type": "template", "key": "conversionLabel", "value": "sdKRCLiK_skdENvKoOhB"},
+        {"type": "boolean", "key": "rdp", "value": "false"}
+      ],
+      "firingTriggerNames": ["CE rb_tel_30s"]
+    }
+  ]
+}

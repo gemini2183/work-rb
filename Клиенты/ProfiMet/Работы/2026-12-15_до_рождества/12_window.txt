@@ -1,0 +1,683 @@
+
+=== Search | Brand | Pl (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE         15 ч         9 ч    36.53      76     2.0  ПЕРЕХОДНЫЙ
+                                                               08:59 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros,t
+                                                               08:59 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-18  WED         15 ч        10 ч    54.87      82     4.0  ЧАСТИЧНЫЙ
+2026-11-19  THU         15 ч         9 ч    15.74      69     1.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI         15 ч         9 ч     7.89      59     1.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT         10 ч         9 ч     7.47      42     0.0  СОКРАЩЁННЫЙ (по расписанию, сравнивать только с такими же днями)
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON         15 ч        14 ч    18.69      87     3.0  ПЕРЕХОДНЫЙ
+                                                               16:14 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:14 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:14 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:14 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:14 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:14 infobox.anton: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               … и ещё 4 правок
+2026-11-24  TUE         15 ч        14 ч    45.07     209     5.0  ЧИСТЫЙ
+2026-11-25  WED         15 ч        15 ч    20.21     123     2.0  ЧИСТЫЙ
+2026-11-26  THU         15 ч        14 ч    15.91     124     5.0  ЧИСТЫЙ
+2026-11-27  FRI         15 ч        14 ч    58.02     177     3.0  ЧИСТЫЙ
+2026-11-28  SAT         10 ч         5 ч    10.19      39     1.0  ПЕРЕХОДНЫЙ
+                                                               13:18 infobox.anton: CAMPAIGN UPDATE status
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON         15 ч        14 ч    24.20      85     4.0  ПЕРЕХОДНЫЙ
+                                                               08:37 infobox.anton: CAMPAIGN UPDATE status
+2026-12-01  TUE         15 ч        12 ч    16.11      80     0.0  ЧИСТЫЙ
+2026-12-02  WED         15 ч        12 ч    17.00      84     0.0  ЧИСТЫЙ
+2026-12-03  THU         15 ч        12 ч     8.73      84     0.0  ЧИСТЫЙ
+2026-12-04  FRI         15 ч        14 ч    20.75      90     1.0  ЧИСТЫЙ
+2026-12-05  SAT         10 ч         7 ч     6.15      34     1.0  ЧАСТИЧНЫЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON         15 ч        15 ч    37.86      89     2.0  ЧИСТЫЙ
+2026-12-08  TUE         15 ч        14 ч    15.77     131     3.0  ЧИСТЫЙ
+2026-12-09  WED         15 ч        14 ч    29.56      80     2.0  ЧИСТЫЙ
+2026-12-10  THU         15 ч        11 ч    16.58      64     1.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI         15 ч        11 ч    16.09      40     1.0  ЧАСТИЧНЫЙ
+2026-12-12  SAT         10 ч         7 ч     7.22      44     0.0  ЧАСТИЧНЫЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON         15 ч        14 ч    41.91     101     2.0  ЧИСТЫЙ
+2026-12-15  TUE         15 ч         5 ч    17.33      20     0.0  НЕ ЗАКОНЧЕН
+
+=== Search | Poliweglan | Pl (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE         14 ч        14 ч    49.52     500     1.0  ПЕРЕХОДНЫЙ
+                                                               08:50 infobox.anton: CAMPAIGN UPDATE manual_cpc.enhanced_cpc_enabled,maximize
+                                                               08:50 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-18  WED         14 ч        14 ч    44.62     529     2.0  ЧИСТЫЙ
+2026-11-19  THU         14 ч        13 ч    86.99     925     1.0  ПЕРЕХОДНЫЙ
+                                                               09:12 infobox.anton: AD_GROUP UPDATE status
+                                                               09:12 infobox.anton: AD_GROUP UPDATE status
+                                                               09:12 infobox.anton: AD_GROUP UPDATE status
+                                                               09:13 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               09:13 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               09:13 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               … и ещё 97 правок
+2026-11-20  FRI         14 ч        14 ч    51.40     699     0.0  ЧИСТЫЙ
+2026-11-21  SAT          0 ч         7 ч    32.82     393     0.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON         14 ч        14 ч    98.06     881     3.0  ПЕРЕХОДНЫЙ
+                                                               11:55 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               11:55 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               11:55 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               11:55 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               11:55 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               11:55 infobox.anton: AD_GROUP UPDATE target_cpa_micros
+                                                               … и ещё 3 правок
+2026-11-24  TUE         14 ч        14 ч   101.51     800     4.0  ЧИСТЫЙ
+2026-11-25  WED         14 ч        14 ч    47.63    1024     0.0  ЧИСТЫЙ
+2026-11-26  THU         14 ч        14 ч    77.61    1034     3.0  ЧИСТЫЙ
+2026-11-27  FRI         14 ч        14 ч    50.13     655     1.0  ЧИСТЫЙ
+2026-11-28  SAT          0 ч         5 ч    24.93     303     0.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+                                                               13:18 infobox.anton: CAMPAIGN UPDATE status
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON         14 ч        13 ч    73.57     807     2.0  ПЕРЕХОДНЫЙ
+                                                               08:37 infobox.anton: CAMPAIGN UPDATE status
+2026-12-01  TUE         14 ч         7 ч    47.17     408     0.0  ПЕРЕХОДНЫЙ
+                                                               13:56 infobox.anton: CAMPAIGN UPDATE status
+                                                               14:02 infobox.anton: AD_GROUP UPDATE status
+2026-12-02  WED         14 ч         9 ч    21.35     411     1.0  ПЕРЕХОДНЫЙ
+                                                               12:10 infobox.anton: CAMPAIGN UPDATE status
+2026-12-03  THU         14 ч        14 ч    68.89     653     2.0  ПЕРЕХОДНЫЙ
+                                                               08:58 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+2026-12-04  FRI         14 ч        14 ч    37.93     508     0.0  ЧИСТЫЙ
+2026-12-05  SAT          0 ч         7 ч    19.65     329     1.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON         14 ч        14 ч    46.23     511     2.0  ЧИСТЫЙ
+2026-12-08  TUE         14 ч        14 ч    60.25     490     3.0  ЧИСТЫЙ
+2026-12-09  WED         14 ч        13 ч    22.04     266     2.0  ЧИСТЫЙ
+2026-12-10  THU         14 ч        13 ч    25.66     342     0.0  ЧИСТЫЙ
+2026-12-11  FRI         14 ч        13 ч     9.24     222     1.0  ЧИСТЫЙ
+2026-12-12  SAT          0 ч         6 ч     8.36     139     0.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+                                                               14:14 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON         14 ч        14 ч    55.61     586     0.0  ЧИСТЫЙ
+2026-12-15  TUE         14 ч         7 ч    39.02     288     0.0  НЕ ЗАКОНЧЕН
+
+=== dg_lookalike2 (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-25  WED          8 ч         2 ч     0.64     292     0.0  ПЕРЕХОДНЫЙ
+                                                               15:26 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               15:26 infobox.anton: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+                                                               16:46 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               16:46 infobox.anton: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+2026-11-26  THU          8 ч         4 ч    77.13   17689     0.0  ПЕРЕХОДНЫЙ
+                                                               09:30 adwhitemcc: CAMPAIGN UPDATE status
+                                                               09:32 infobox.anton: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+                                                               13:10 adwhitemcc: CAMPAIGN UPDATE status
+                                                               13:15 infobox.anton: CAMPAIGN UPDATE status
+                                                               14:00 infobox.anton: CAMPAIGN UPDATE status
+                                                               14:00 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               … и ещё 1 правок
+2026-11-27  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          8 ч         1 ч     0.00       3     0.0  ПЕРЕХОДНЫЙ
+                                                               09:22 infobox.anton: CAMPAIGN UPDATE status
+                                                               10:32 infobox.anton: CAMPAIGN UPDATE status
+2026-12-01  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-02  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE          8 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== dg_lookalike25 (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-25  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU          8 ч         7 ч     3.10    1139     0.0  ПЕРЕХОДНЫЙ
+                                                               11:50 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               14:01 infobox.anton: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+                                                               14:36 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-27  FRI          8 ч         6 ч   352.31  149704     2.0  ПЕРЕХОДНЫЙ
+                                                               11:58 adwhitemcc: CAMPAIGN UPDATE status
+                                                               14:36 infobox.anton: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+                                                               14:36 infobox.anton: CAMPAIGN UPDATE status
+                                                               14:37 adwhitemcc: CAMPAIGN UPDATE status
+                                                               14:39 adwhitemcc: CAMPAIGN UPDATE status
+                                                               18:11 infobox.anton: CAMPAIGN UPDATE status
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          8 ч         8 ч     0.98     207     0.0  ПЕРЕХОДНЫЙ
+                                                               08:38 infobox.anton: CAMPAIGN UPDATE status
+2026-12-01  TUE          8 ч         1 ч     0.03       8     0.0  ПЕРЕХОДНЫЙ
+                                                               09:11 infobox.anton: CAMPAIGN UPDATE status
+2026-12-02  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          8 ч         3 ч     0.02      25     0.0  ПЕРЕХОДНЫЙ
+                                                               13:57 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               13:57 infobox.anton: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+                                                               13:57 infobox.anton: CAMPAIGN UPDATE status
+2026-12-09  WED          8 ч         8 ч    38.22   20805     0.0  ЧИСТЫЙ
+2026-12-10  THU          8 ч         8 ч    19.30    9566     1.0  ЧИСТЫЙ
+2026-12-11  FRI          8 ч         8 ч    16.13    9416     0.0  ЧИСТЫЙ
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          8 ч         8 ч     2.30    1423     0.0  ЧИСТЫЙ
+2026-12-15  TUE          8 ч         5 ч     3.85    1480     0.0  НЕ ЗАКОНЧЕН
+
+=== dg_lookalike3 (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU          9 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-25  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU          9 ч         3 ч    19.30    5968     0.0  ПЕРЕХОДНЫЙ
+                                                               17:29 adwhitemcc: CAMPAIGN UPDATE status
+2026-11-27  FRI          8 ч         1 ч    30.14   15332     0.0  ПЕРЕХОДНЫЙ
+                                                               09:20 adwhitemcc: CAMPAIGN UPDATE status
+                                                               09:51 adwhitemcc: CAMPAIGN UPDATE status
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          8 ч         5 ч    25.86    6436     0.0  ПЕРЕХОДНЫЙ
+                                                               08:34 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-01  TUE          8 ч         1 ч     8.85    2996     0.0  ПЕРЕХОДНЫЙ
+                                                               09:11 infobox.anton: CAMPAIGN UPDATE status
+2026-12-02  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          9 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU          9 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE          8 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== dg_montaz_warm_lal (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU          9 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE          8 ч         5 ч     3.45     971     0.0  ПЕРЕХОДНЫЙ
+                                                               11:47 adwhitemcc: CAMPAIGN_BUDGET CREATE amount_micros,delivery_method,explicitly
+                                                               11:47 adwhitemcc: CAMPAIGN CREATE advertising_channel_type,campaign_budget
+                                                               11:47 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               11:47 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               11:47 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               11:47 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               … и ещё 8 правок
+2026-11-25  WED          8 ч         8 ч   188.40   66182     2.0  ПЕРЕХОДНЫЙ
+                                                               09:31 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               11:02 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               11:57 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               12:45 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               13:38 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               14:55 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               … и ещё 2 правок
+2026-11-26  THU          9 ч         9 ч    53.51    5509     1.0  ПЕРЕХОДНЫЙ
+                                                               09:02 infobox.anton: CAMPAIGN UPDATE status
+                                                               09:03 adwhitemcc: CAMPAIGN UPDATE status
+                                                               09:09 adwhitemcc: CAMPAIGN UPDATE status
+2026-11-27  FRI          8 ч         8 ч    47.05    5485     0.0  ЧИСТЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+                                                               13:18 infobox.anton: CAMPAIGN UPDATE status
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          8 ч         8 ч    31.99    3434     1.0  ПЕРЕХОДНЫЙ
+                                                               08:38 infobox.anton: CAMPAIGN UPDATE status
+2026-12-01  TUE          8 ч         4 ч    32.06    4640     0.0  ПЕРЕХОДНЫЙ
+                                                               12:02 infobox.anton: CAMPAIGN UPDATE status
+2026-12-02  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          9 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          8 ч         4 ч     1.72     862     0.0  ПЕРЕХОДНЫЙ
+                                                               13:54 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               13:54 infobox.anton: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+                                                               13:54 infobox.anton: CAMPAIGN UPDATE status
+2026-12-09  WED          8 ч         8 ч    23.54    4276     1.0  ЧИСТЫЙ
+2026-12-10  THU          9 ч         9 ч     4.99    1585     0.0  ЧИСТЫЙ
+2026-12-11  FRI          8 ч         8 ч     7.54    1569     0.0  ПЕРЕХОДНЫЙ
+                                                               09:46 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               09:46 infobox.anton: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          8 ч         8 ч     3.74    1247     0.0  ЧИСТЫЙ
+2026-12-15  TUE          8 ч         5 ч     0.93     583     0.0  НЕ ЗАКОНЧЕН
+
+=== dg_test (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-25  WED          8 ч         3 ч    10.98     477     0.0  ПЕРЕХОДНЫЙ
+                                                               09:52 infobox.anton: AD_GROUP UPDATE status
+                                                               10:07 infobox.anton: AD_GROUP_CRITERION REMOVE ad_group,audience.audience,criterion_id,
+                                                               12:47 infobox.anton: CAMPAIGN UPDATE status
+2026-11-26  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-01  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-02  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE          8 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== dspl_rtg_basket (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          7 ч         7 ч     1.36     646     0.0  ПЕРЕХОДНЫЙ
+                                                               10:37 infobox.anton: CAMPAIGN UPDATE target_spend.cpc_bid_ceiling_micros
+2026-11-18  WED          7 ч         7 ч     3.60     820     0.0  ЧИСТЫЙ
+2026-11-19  THU          7 ч         7 ч     2.01     801     0.0  ЧИСТЫЙ
+2026-11-20  FRI          7 ч         7 ч     2.67     888     0.0  ЧИСТЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          7 ч         7 ч     0.90     530     0.0  ПЕРЕХОДНЫЙ
+                                                               14:11 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               14:12 infobox.anton: CAMPAIGN UPDATE target_spend.cpc_bid_ceiling_micros
+2026-11-24  TUE          7 ч         6 ч     2.08     765     0.0  ПЕРЕХОДНЫЙ
+                                                               14:04 infobox.anton: CAMPAIGN UPDATE status
+2026-11-25  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-01  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-02  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI          7 ч         0 ч     0.00       0     0.0  ПЕРЕХОДНЫЙ
+                                                               09:53 infobox.anton: CAMPAIGN UPDATE status
+                                                               09:54 infobox.anton: CAMPAIGN UPDATE target_spend.cpc_bid_ceiling_micros
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          7 ч         6 ч     0.00      12     0.0  ЧИСТЫЙ
+2026-12-15  TUE          7 ч         2 ч     0.00       5     0.0  НЕ ЗАКОНЧЕН
+
+=== dspl_rtg_engage_mid (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-25  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-01  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-02  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI          7 ч         7 ч     9.75    2931     0.0  ПЕРЕХОДНЫЙ
+                                                               09:54 infobox.anton: CAMPAIGN UPDATE status
+                                                               09:55 infobox.anton: CAMPAIGN UPDATE target_spend.cpc_bid_ceiling_micros
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          7 ч         7 ч    18.21    6073     0.0  ЧИСТЫЙ
+2026-12-15  TUE          7 ч         2 ч     2.63    1263     0.0  НЕ ЗАКОНЧЕН
+                                                               10:19 adwhitemcc: CAMPAIGN UPDATE status
+
+=== pmax01_competitors (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU          7 ч         7 ч    14.66    2579     0.0  ПЕРЕХОДНЫЙ
+                                                               09:48 infobox.anton: CAMPAIGN_ASSET CREATE status
+                                                               10:00 infobox.anton: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               10:00 infobox.anton: CAMPAIGN_ASSET CREATE status
+                                                               10:01 infobox.anton: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               10:01 infobox.anton: CAMPAIGN_ASSET CREATE status
+                                                               10:01 infobox.anton: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               … и ещё 18 правок
+2026-11-20  FRI          7 ч         7 ч     7.31    1384     0.0  ЧИСТЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          7 ч         7 ч     8.20    1126     0.0  ПЕРЕХОДНЫЙ
+                                                               16:25 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-24  TUE          7 ч         7 ч     2.52     825     0.0  ПЕРЕХОДНЫЙ
+                                                               19:01 infobox.anton: CAMPAIGN UPDATE status
+2026-11-25  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-01  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-02  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE          7 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== pmax1_test (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          7 ч         5 ч    81.22   31290     2.0  ПЕРЕХОДНЫЙ
+                                                               08:52 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               08:52 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               08:59 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-18  WED          7 ч         5 ч    98.18   37052     3.0  ПЕРЕХОДНЫЙ
+                                                               12:51 adwhitemcc: CAMPAIGN UPDATE status
+                                                               13:26 adwhitemcc: CAMPAIGN UPDATE status
+2026-11-19  THU          7 ч         7 ч   161.45   72446     4.0  ПЕРЕХОДНЫЙ
+                                                               09:08 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               09:09 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:09 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:09 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:09 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:09 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               … и ещё 7 правок
+2026-11-20  FRI          7 ч         7 ч    92.65   50375     2.0  ЧИСТЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          7 ч         7 ч   107.84   35646     5.0  ЧИСТЫЙ
+2026-11-24  TUE          7 ч         7 ч    98.63   37024     4.0  ПЕРЕХОДНЫЙ
+                                                               10:45 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               10:45 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               10:45 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-25  WED          7 ч         7 ч   122.13   53514     4.0  ЧИСТЫЙ
+2026-11-26  THU          7 ч         7 ч    98.59   27632     6.0  ЧИСТЫЙ
+2026-11-27  FRI          7 ч         7 ч   121.99   43779     5.0  ЧИСТЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+                                                               13:18 infobox.anton: CAMPAIGN UPDATE status
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          7 ч         7 ч   113.02   17713     6.0  ПЕРЕХОДНЫЙ
+                                                               08:37 infobox.anton: CAMPAIGN UPDATE status
+2026-12-01  TUE          7 ч         5 ч   122.73   51522     2.0  ПЕРЕХОДНЫЙ
+                                                               13:56 infobox.anton: CAMPAIGN UPDATE status
+2026-12-02  WED          7 ч         6 ч    53.77    8198     2.0  ПЕРЕХОДНЫЙ
+                                                               10:09 infobox.anton: CAMPAIGN UPDATE status
+                                                               11:36 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               11:36 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               12:24 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               15:01 infobox.anton: CAMPAIGN UPDATE status
+                                                               15:52 infobox.anton: CAMPAIGN UPDATE status
+2026-12-03  THU          7 ч         7 ч    53.98   17388     3.0  ПЕРЕХОДНЫЙ
+                                                               16:05 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-12-04  FRI          7 ч         7 ч    79.51   27837     7.0  ПЕРЕХОДНЫЙ
+                                                               09:19 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               13:01 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               18:37 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          7 ч         7 ч    99.32   39788     4.0  ПЕРЕХОДНЫЙ
+                                                               15:48 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-12-08  TUE          7 ч         7 ч    93.28   42878     1.0  ПЕРЕХОДНЫЙ
+                                                               09:41 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               09:41 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               13:53 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-12-09  WED          7 ч         7 ч    39.03   12665     1.0  ЧИСТЫЙ
+2026-12-10  THU          7 ч         7 ч    50.14   24986     0.0  ПЕРЕХОДНЫЙ
+                                                               15:38 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-11  FRI          7 ч         7 ч    30.30    5989     2.0  ПЕРЕХОДНЫЙ
+                                                               08:38 adwhitemcc: CAMPAIGN UPDATE status
+                                                               08:38 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               09:48 infobox.anton: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               09:48 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          7 ч         7 ч    57.45   22036     2.0  ЧИСТЫЙ
+2026-12-15  TUE          7 ч         5 ч    37.24   15767     1.0  НЕ ЗАКОНЧЕН
+
+=== search / montaz (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE         14 ч         4 ч     2.51      10     0.0  ПЕРЕХОДНЫЙ
+                                                               08:58 infobox.anton: CAMPAIGN UPDATE target_spend.cpc_bid_ceiling_micros
+                                                               08:58 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               10:28 infobox.anton: CAMPAIGN UPDATE network_settings.target_search_network
+                                                               10:29 infobox.anton: CAMPAIGN UPDATE target_spend.cpc_bid_ceiling_micros
+2026-11-18  WED         14 ч         5 ч     3.19      14     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU         14 ч         9 ч     3.54      23     1.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI         14 ч         5 ч     2.98      15     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          0 ч         2 ч     2.15       6     0.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON         14 ч         7 ч     3.90      24     0.0  ПЕРЕХОДНЫЙ
+                                                               16:20 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-24  TUE         14 ч         9 ч    14.63      32     1.0  ЧАСТИЧНЫЙ
+2026-11-25  WED         14 ч         8 ч    11.59      32     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU         14 ч        13 ч    30.70      87     0.0  ЧИСТЫЙ
+2026-11-27  FRI         14 ч        11 ч    17.30      44     1.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          0 ч         4 ч    10.14      16     0.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+                                                               13:18 infobox.anton: CAMPAIGN UPDATE status
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON         14 ч         7 ч    12.04      36     0.0  ПЕРЕХОДНЫЙ
+                                                               08:37 infobox.anton: CAMPAIGN UPDATE status
+2026-12-01  TUE         14 ч         5 ч     7.50      23     0.0  ЧАСТИЧНЫЙ
+2026-12-02  WED         14 ч         8 ч    11.46      54     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU         14 ч         6 ч     1.90      18     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI         14 ч         8 ч     5.13      36     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         4 ч     1.55      11     0.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON         14 ч         3 ч     0.00       3     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE         14 ч         6 ч    14.14      16     1.0  ЧАСТИЧНЫЙ
+2026-12-09  WED         14 ч        11 ч    22.97      43     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU         14 ч         7 ч     9.37      18     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI         14 ч         5 ч     2.93      16     0.0  ЧАСТИЧНЫЙ
+2026-12-12  SAT          0 ч         5 ч    16.64      18     0.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+                                                               14:14 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON         14 ч         7 ч    10.57      22     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE         14 ч         3 ч    17.10       7     0.0  НЕ ЗАКОНЧЕН
+
+=== search / szklarnia/tunel (excl. poliweglan) (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON         12 ч         5 ч     6.71     261     0.0  ПЕРЕХОДНЫЙ
+                                                               14:08 infobox.anton: CAMPAIGN UPDATE status
+                                                               16:13 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:13 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:13 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:13 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               16:13 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               … и ещё 6 правок
+2026-11-24  TUE         12 ч        12 ч    23.64     571     0.0  ПЕРЕХОДНЫЙ
+                                                               12:51 infobox.anton: CAMPAIGN UPDATE target_spend.cpc_bid_ceiling_micros
+                                                               19:02 infobox.anton: CAMPAIGN UPDATE status
+2026-11-25  WED         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-01  TUE         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-02  WED         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          7 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI         12 ч        10 ч    12.64     273     0.0  ПЕРЕХОДНЫЙ
+                                                               09:53 infobox.anton: CAMPAIGN UPDATE status
+2026-12-12  SAT          7 ч         6 ч    21.41     459     0.0  ПЕРЕХОДНЫЙ
+                                                               14:09 infobox.anton: CAMPAIGN UPDATE status
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON         12 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE         12 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== yt_cold (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          8 ч         1 ч    32.64   16905     1.0  ПЕРЕХОДНЫЙ
+                                                               08:46 adwhitemcc: CAMPAIGN UPDATE status
+                                                               08:48 adwhitemcc: CAMPAIGN UPDATE status
+                                                               08:58 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               08:58 infobox.anton: CAMPAIGN UPDATE status
+                                                               10:08 adwhitemcc: CAMPAIGN UPDATE status
+2026-11-18  WED          8 ч         6 ч     4.15    1762     0.0  ПЕРЕХОДНЫЙ
+                                                               10:25 adwhitemcc: CAMPAIGN UPDATE target_cpa.target_cpa_micros
+                                                               10:30 infobox.anton: CAMPAIGN UPDATE status
+2026-11-19  THU          8 ч         8 ч    77.78   39778     6.0  ПЕРЕХОДНЫЙ
+                                                               09:10 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-20  FRI          8 ч         8 ч    50.67   23175     1.0  ЧИСТЫЙ
+2026-11-21  SAT          0 ч         2 ч    43.35   19143     0.0  ПОКАЗЫ ВНЕ РАСПИСАНИЯ
+                                                               11:06 infobox.anton: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               11:06 infobox.anton: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               12:14 infobox.anton: CAMPAIGN UPDATE status
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          8 ч         8 ч   133.28   25024     0.0  ПЕРЕХОДНЫЙ
+                                                               08:34 infobox.anton: CAMPAIGN UPDATE status
+                                                               09:29 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:29 infobox.anton: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:30 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               12:03 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               16:05 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+2026-11-24  TUE          8 ч         8 ч   421.58  209407     3.0  ПЕРЕХОДНЫЙ
+                                                               08:52 adwhitemcc: CAMPAIGN UPDATE status
+                                                               08:54 infobox.anton: CAMPAIGN UPDATE status
+                                                               08:54 adwhitemcc: CAMPAIGN UPDATE status
+                                                               09:04 infobox.anton: CAMPAIGN UPDATE status
+                                                               12:10 adwhitemcc: CAMPAIGN UPDATE status
+                                                               12:12 infobox.anton: CAMPAIGN UPDATE status
+                                                               … и ещё 6 правок
+2026-11-25  WED          8 ч         4 ч   146.35   71464     3.0  ПЕРЕХОДНЫЙ
+                                                               08:30 adwhitemcc: CAMPAIGN UPDATE status
+                                                               08:38 infobox.anton: CAMPAIGN UPDATE status
+                                                               08:40 adwhitemcc: CAMPAIGN UPDATE status
+                                                               08:47 adwhitemcc: CAMPAIGN UPDATE status
+                                                               09:44 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               11:59 infobox.anton: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               … и ещё 1 правок
+2026-11-26  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-01  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-02  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE          8 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== yt_warm (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-11-17  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-18  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-19  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-20  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-21  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-22  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-23  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-24  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-25  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-26  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-27  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-11-28  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-29  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-11-30  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-01  TUE          8 ч         2 ч    27.38      99     0.0  ПЕРЕХОДНЫЙ
+                                                               09:16 infobox.anton: CAMPAIGN UPDATE status
+                                                               10:42 infobox.anton: CAMPAIGN UPDATE status
+2026-12-02  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-03  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-04  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-05  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-06  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-07  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-08  TUE          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-09  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-10  THU          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-11  FRI          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-14  MON          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE          8 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+Считать цену заявки и тренды — по ЧИСТЫМ дням (или одинаковым дням недели). ПЕРЕХОДНЫЕ, ЧАСТИЧНЫЕ, ВЫХОДНЫЕ называть вслух и не смешивать с чистыми.

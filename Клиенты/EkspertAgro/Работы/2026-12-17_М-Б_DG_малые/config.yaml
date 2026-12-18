@@ -1,0 +1,65 @@
+# Скрипты/gads_dg_product_builder.py: EkspertAgro, М-Б, товарный Demand Gen «малые теплицы», in-market (30_план.md, 17.12.2026).
+# Запуск из папки Скрипты: python gads_dg_product_builder.py --config "<этот файл>" [--execute | --read-back <id>]
+# Лимит 390 zł - это сторож (guard_config.yaml), здесь не задаётся.
+
+customer_id: "8826134558"
+client_folder: EkspertAgro
+campaign_name: "shop_demand_gen / small_inmarket"
+budget_per_day: 50                      # PLN, решение пользователя 17.12
+bidding: {strategy: MAXIMIZE_CONVERSIONS}   # без целевой цены (волна 1, 11.12)
+
+merchant_id: 5690794627
+feed_label: null
+product_filter:                         # малые теплицы: Kompakt 2,5x2; NORDIS 2,5x2 и 2,5x4; 3x2 (оба профиля)
+  dimension: product_item_id
+  select:
+    statuses: [ELIGIBLE]
+    any_of:
+      - {title_contains: "Kompakt Ekspert Tunel 40x20 2,5x2m"}
+      - {title_contains: "NORDIS 2,5x2m"}
+      - {title_contains: "NORDIS 2,5x4m"}
+      - {title_contains: " 3x2m "}
+  export_csv: файлы/товары_фильтра.csv
+
+ad_group:
+  name: small_g1
+  status: ENABLED                       # показы держит пауза кампании
+  optimized_targeting: false
+
+channels:                               # Maps через API не задаётся (П-051): проверить в интерфейсе
+  youtube_in_feed: true
+  youtube_shorts: false
+  discover: true
+  youtube_in_stream: false
+  gmail: false
+  display: false
+
+audience:
+  include:
+    user_interests: [80896, 80501]      # in-market: Lawn Care & Gardening Supplies, Outdoor Items (Паспорт, gads_audiences_audit 24.11)
+  exclude:
+    user_lists: [9475706784]            # уже купившие (CRM)
+  description: "EA shop_demand_gen / small_inmarket: in-market 80896 + 80501, исключены купившие (9475706784)"
+
+geo_ids: [2616]
+geo_mode: PRESENCE
+languages: [1030, 1000]
+schedule:
+  - {days: [MON, TUE, WED, THU, FRI], start: "9:00", end: "17:00"}
+
+ad:
+  name: small ad products
+  headline: "Szklarnie – płacisz przy odbiorze"
+  description: "Darmowa dostawa w 3–7 dni. Bez przedpłat. 4 prezenty przy zamówieniu szklarni."
+  business_name: "Ekspert Agro"
+  logo_asset_id: 315822292116
+  final_url: https://ekspertagro.pl/
+  path1: szklarnie
+  call_to_action: SHOP_NOW
+
+tracking_url_template: "{lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=shop_demand_gen_small_inmarket&utm_content=prod_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}"
+
+goals:
+  "on": [SUBMIT_LEAD_FORM:WEBSITE, PHONE_CALL_LEAD:WEBSITE, PHONE_CALL_LEAD:CALL_FROM_ADS]
+  "off": [PURCHASE:WEBSITE, ADD_TO_CART:WEBSITE, CONTACT:WEBSITE]
+snapshot_dir: Клиенты/EkspertAgro/Статистика

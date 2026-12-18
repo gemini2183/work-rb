@@ -1,0 +1,4 @@
+без даты начала, конец 13.12 -> ОШИБКА [('The error code is not in this version.', 'request_error: UNKNOWN', 'end_date_time')]
+начало 11.12 12:00, конец 13.12 -> ОШИБКА [('The error code is not in this version.', 'request_error: UNKNOWN', 'end_date_time')]
+без даты начала, конец 14.12 -> validate_only OK, 335 операций, ничего не создано
+начало 12.12, конец 14.12 -> ОШИБКА [('The error code is not in this version.', 'request_error: UNKNOWN', 'end_date_time')]

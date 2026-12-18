@@ -1,0 +1,46 @@
+# Пулы номеров Ringostat для ekspertagro.pl. По API не читаются: ведётся по скринам кабинета и проверкам на сайте.
+# 16.12: пользователь заменил номера в трёх пулах (сообщение в чате); прежние: 225987216/579775271/579774294/739109802, 172508694, 222572372.
+# 11.12: пользователь переделал каналы и пулы; названия, типы и номера - по скрину и сообщению пользователя 11.12.
+# Проверка: PYTHONUTF8=1 python Скрипты/phone_swap_check.py --client-folder EkspertAgro --short-pool
+
+url: "https://ekspertagro.pl/"
+
+# номер сайта по умолчанию (Паспорт.md); ни в одном пуле не состоит
+default: "+48222565341"
+
+# NIP, REGON, KRS и счёт на главной - не телефоны, из проверки исключены
+ignore_numbers: ["000000147", "000880084", "011018125", "388061908"]
+
+# Условия utm_campaign, предложенные 11.12 (в кабинете после правки не читались):
+# А (Search + Shopping): ^(?!.*(shop_network|shop_pmax|shop_demand_gen|general_network|general_pmax|general_demand_gen)).*$
+# Б (Shop Network):      ^(?=.*(shop_network|shop_pmax|shop_demand_gen)).*$
+# В (General Network):   ^(?=.*(general_network|general_pmax|general_demand_gen)).*$
+
+# Пул «Google CPC - calls from ads» (статический, без канала): +48225987224 - номер звонкового ассета, на сайте не показывается.
+channels:
+  # пул «Google/FB: Search + Shopping (динамика)», 4 номера (рекомендовано 5)
+  - name: "Search + Shopping (динамика), utm_campaign=test"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: test}
+    pool: ["+48225987521", "+48608670026", "+48784160219", "+48602670211"]
+
+  # пул «Google Shop Network (PMax + Demand Gen)», статический
+  - name: "Shop Network: shop_pmax"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: shop_pmax}
+    pool: ["+48225987514"]
+
+  - name: "Shop Network: shop_demand_gen"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: shop_demand_gen_lal25}
+    pool: ["+48225987514"]
+
+  # пул «Google General Network (PMax + Demand Gen)», статический
+  - name: "General Network: general_pmax_in_market"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: general_pmax_in_market}
+    pool: ["+48225987479"]
+
+  - name: "General Network: competitors (utm_term=competitors)"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: general_pmax_competitors, utm_term: competitors}
+    pool: ["+48225987479"]
+
+  - name: "General Network: general_demand_gen"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: general_demand_gen_themes}
+    pool: ["+48225987479"]

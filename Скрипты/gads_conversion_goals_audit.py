@@ -123,8 +123,9 @@ def call_setup(c, q, d_from, d_to):
         print("  нет конверсий по этим действиям")
 
 
-def read_actions(c, q):
-    """{resource_name: dict} всех не удалённых конверсионных действий аккаунта."""
+def read_actions(c, q, include_removed=False):
+    """{resource_name: dict} всех не удалённых конверсионных действий аккаунта. include_removed=True - и удалённых
+    (проверка занятости имени в gads_create_webpage_conversion.py)."""
     out = {}
     for r in q("SELECT conversion_action.resource_name, conversion_action.id, conversion_action.name, conversion_action.type, conversion_action.status, "
                "conversion_action.category, conversion_action.origin, conversion_action.primary_for_goal, conversion_action.include_in_conversions_metric, "
@@ -132,7 +133,7 @@ def read_actions(c, q):
                "conversion_action.value_settings.default_value, conversion_action.value_settings.always_use_default_value, "
                "conversion_action.attribution_model_settings.attribution_model, conversion_action.owner_customer, "
                "conversion_action.google_analytics_4_settings.event_name, conversion_action.tag_snippets "
-               "FROM conversion_action WHERE conversion_action.status != 'REMOVED'"):
+               "FROM conversion_action" + ("" if include_removed else " WHERE conversion_action.status != 'REMOVED'")):
         x = r.conversion_action
         out[x.resource_name] = {
             "resource_name": x.resource_name, "id": x.id, "name": x.name,
@@ -315,6 +316,21 @@ def print_account(c, q, actions, custom_goals):
     return configs
 
 
+def action_rows(q, rn, d_from, d_to, hourly=False):
+    """Строки одного действия за период по кампаниям и датам (hourly - ещё по часу): [dict campaign_id, campaign, date, hour,
+    conversions, all, by_conv_date]. Для by_conv_date дата и час - момент конверсии, для остальных - клика. Переиспользует
+    offline_reconcile.py."""
+    out = []
+    hour = "segments.hour, " if hourly else ""
+    for r in q(f"SELECT campaign.id, campaign.name, segments.date, {hour}segments.conversion_action, metrics.conversions, metrics.all_conversions, "
+               f"metrics.all_conversions_by_conversion_date FROM campaign WHERE segments.date BETWEEN '{d_from}' AND '{d_to}' "
+               f"AND segments.conversion_action = '{rn}'"):
+        out.append({"campaign_id": r.campaign.id, "campaign": r.campaign.name, "date": r.segments.date,
+                    "hour": r.segments.hour if hourly else None, "conversions": r.metrics.conversions,
+                    "all": r.metrics.all_conversions, "by_conv_date": r.metrics.all_conversions_by_conversion_date})
+    return out
+
+
 def action_breakdown(c, q, ids, actions, d_from, d_to):
     """Разрез по выбранным действиям: по кампаниям, по датам, диагностика офлайн-загрузок."""
     by_id = {str(a["id"]): rn for rn, a in actions.items()}
@@ -325,12 +341,11 @@ def action_breakdown(c, q, ids, actions, d_from, d_to):
             continue
         print(f"\n===== Действие {action_line(actions[rn])}")
         camp, days = {}, {}
-        for r in q("SELECT campaign.id, campaign.name, segments.date, segments.conversion_action, metrics.conversions, metrics.all_conversions, metrics.all_conversions_by_conversion_date "
-                   f"FROM campaign WHERE segments.date BETWEEN '{d_from}' AND '{d_to}' AND segments.conversion_action = '{rn}'"):
-            for v in (camp.setdefault((r.campaign.id, r.campaign.name), [0.0, 0.0, 0.0]), days.setdefault(r.segments.date, [0.0, 0.0, 0.0])):
-                v[0] += r.metrics.conversions
-                v[1] += r.metrics.all_conversions
-                v[2] += r.metrics.all_conversions_by_conversion_date
+        for r in action_rows(q, rn, d_from, d_to):
+            for v in (camp.setdefault((r["campaign_id"], r["campaign"]), [0.0, 0.0, 0.0]), days.setdefault(r["date"], [0.0, 0.0, 0.0])):
+                v[0] += r["conversions"]
+                v[1] += r["all"]
+                v[2] += r["by_conv_date"]
         print(f"  по кампаниям {d_from}…{d_to}: conversions / all_conversions (по дате клика) / all_conversions по дате конверсии")
         for k, v in sorted(camp.items(), key=lambda kv: -kv[1][1]):
             print(f"    {k[0]} {k[1]}: " + " / ".join(str(round(x, 2)) for x in v))

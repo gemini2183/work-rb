@@ -1,0 +1,259 @@
+
+===== Кампания 24397252446 «shop_tail» | PAUSED | SHOPPING
+== Настройка целей кампании
+  стратегия TARGET_ROAS | цель по CPA: не задана | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: нет
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (категория/origin)
+    7412458214 Ringostat_calls (категория/origin)
+    7461371247 Calls from ads (категория/origin)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  нет конверсий ни по одному действию
+  Расход 101.22, кликов 29, «Конверсии» всего 0
+
+===== Кампания 24230255260 «shop_pmax» | PAUSED | PERFORMANCE_MAX
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: не задана | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  7928309887 Ringostat Static Matched: 0.0 / 2.0 (2.0)
+  7448690615 Клик по номеру: 0.0 / 2.0 (2.0)
+  7939786040 Клик по номеру 30с: 2.0 / 2.0 (2.0) | в ставках
+  Расход 261.46, кликов 984, «Конверсии» всего 2.0, расход на конверсию 130.73
+
+===== Кампания 24610529446 «general_pmax / themes» | ENABLED | PERFORMANCE_MAX
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: не задана | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  7461371247 Calls from ads: 1.0 / 1.0 (1.0) | в ставках
+  7928309887 Ringostat Static Matched: 0.0 / 2.0 (2.0)
+  7448690615 Клик по номеру: 0.0 / 4.0 (4.0)
+  7939786040 Клик по номеру 30с: 2.0 / 2.0 (2.0) | в ставках
+  Расход 141.87, кликов 132, «Конверсии» всего 3.0, расход на конверсию 47.29
+
+===== Кампания 24604858955 «shop_demand_gen / lal25» | PAUSED | DEMAND_GEN
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: не задана | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  нет конверсий ни по одному действию
+  Расход 100.57, кликов 193, «Конверсии» всего 0
+
+===== Кампания 24624469560 «general_pmax_rozmiary_cpa130» | PAUSED | PERFORMANCE_MAX
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: 130.0 | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  7407240462 addToCart_web: 0.0 / 1.0 (1.0)
+  7406963665 form_submit_web: 1.0 / 1.0 (1.0) | в ставках
+  7448690615 Клик по номеру: 0.0 / 1.0 (1.0)
+  7939786040 Клик по номеру 30с: 1.0 / 1.0 (1.0) | в ставках
+  Расход 176.01, кликов 513, «Конверсии» всего 2.0, расход на конверсию 88.0
+
+===== Кампания 24360520273 «general_pmax_rozmiary» | PAUSED | PERFORMANCE_MAX
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: не задана | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  7407240462 addToCart_web: 0.0 / 1.99 (1.99)
+  7406963665 form_submit_web: 2.0 / 2.0 (2.0) | в ставках
+  Расход 194.04, кликов 249, «Конверсии» всего 2.0, расход на конверсию 97.02
+
+===== Кампания 24628997426 «general_demand_gen / competitors» | PAUSED | DEMAND_GEN
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: не задана | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  нет конверсий ни по одному действию
+  Расход 155.13, кликов 176, «Конверсии» всего 0
+
+===== Кампания 24629110931 «shop_pmax / 40x20» | PAUSED | PERFORMANCE_MAX
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: не задана | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  нет конверсий ни по одному действию
+  Расход 153.51, кликов 356, «Конверсии» всего 0
+
+===== Кампания 24629034209 «general_search / competitors» | PAUSED | SEARCH
+== Настройка целей кампании
+  стратегия TARGET_SPEND | цель по CPA: не задана | бюджет в день 50.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  7412458214 Ringostat_calls: 1.0 / 1.0 (1.0) | в ставках
+  7407240462 addToCart_web: 0.0 / 1.0 (1.0)
+  7406963665 form_submit_web: 1.0 / 1.0 (1.0) | в ставках
+  7448690615 Клик по номеру: 0.0 / 1.0 (1.0)
+  7939786040 Клик по номеру 30с: 1.0 / 1.0 (1.0) | в ставках
+  Расход 116.93, кликов 41, «Конверсии» всего 3.0, расход на конверсию 38.98
+
+===== Кампания 24479597485 «general_pmax / in_market» | ENABLED | PERFORMANCE_MAX
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: 48.0 | бюджет в день 160.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460440574 «RB формы + звонки + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  7461371247 Calls from ads: 1.0 / 1.0 (1.0) | в ставках
+  7928309962 Ringostat — уникальный звонок (офлайн, gclid): 0.0 / 1.0 (1.0)
+  7412458214 Ringostat_calls: 1.91 / 1.91 (1.91) | в ставках
+  7407240462 addToCart_web: 0.0 / 2.01 (2.01)
+  7406963665 form_submit_web: 2.0 / 2.0 (2.0) | в ставках
+  7448690615 Клик по номеру: 0.0 / 2.0 (2.0)
+  7939786040 Клик по номеру 30с: 1.0 / 1.0 (1.0) | в ставках
+  Расход 226.27, кликов 436, «Конверсии» всего 5.91, расход на конверсию 38.31
+
+===== Кампания 24544024282 «general_search / brand» | ENABLED | SEARCH
+== Настройка целей кампании
+  стратегия TARGET_SPEND | цель по CPA: не задана | бюджет в день 100.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: 6460457690 «RB бренд: прежний набор + клик 30с» (ENABLED)
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: False
+  PHONE_CALL_LEAD / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (пользовательская цель)
+    7407240462 addToCart_web (пользовательская цель)
+    7412458214 Ringostat_calls (пользовательская цель)
+    7461371247 Calls from ads (пользовательская цель)
+    7789557786 PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid) (пользовательская цель)
+    7939786040 Клик по номеру 30с (пользовательская цель, второстепенное)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  нет конверсий ни по одному действию
+  Расход 18.26, кликов 7, «Конверсии» всего 0
+
+===== Кампания 24210390946 «shop_search / rozmiary» | ENABLED | SHOPPING
+== Настройка целей кампании
+  стратегия MANUAL_CPC | цель по CPA: не задана | бюджет в день 300.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: нет
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    7406963665 form_submit_web (категория/origin)
+    7412458214 Ringostat_calls (категория/origin)
+    7461371247 Calls from ads (категория/origin)
+
+== Конверсии кампании по действиям 2026-12-14…2026-12-17 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  нет конверсий ни по одному действию
+  Расход 72.83, кликов 31, «Конверсии» всего 0

@@ -1,0 +1,14 @@
+=== План (было -> станет) ===
+аккаунт: 8826134558
+кампания «general_search / weekend»: было нет -> новая, ПАУЗА
+бюджет/день: 50 | стратегия: maximize_clicks | потолок клика 3.5
+гео: [2616] | языки: [1030, 1000] | расписание: FRI 12-24; SAT 0-24; SUN 0-24
+исключаемые аудитории: [9475706784] | минус-слов: 260
+посадочная: https://ekspertagro.pl/szklarni | суффикс UTM: задан
+группа «4x8 i 4x10»: ключей 12 (szklarnia 4x8 [E], szklarnia z poliwęglanu 4x8 [E], tunel z poliwęglanu 4x8 [E], tunel ogrodowy 4x8 [E], szklarnia 4x10 [E], szklarnia z poliwęglanu 4x10 [E], szklarnia 4x8 [P], szklarnia z poliwęglanu 4x8 [P], tunel z poliwęglanu 4x8 [P], tunel ogrodowy 4x8 [P], szklarnia 4x10 [P], szklarnia z poliwęglanu 4x10 [P]) | заголовков 11, описаний 4 | URL https://ekspertagro.pl/szklarnia-ekspert-tunel-tytan
+группа «3x8»: ключей 8 (szklarnia 3x8 [E], szklarnia z poliwęglanu 3x8 [E], tunel z poliwęglanu 3x8 [E], tunel ogrodowy 3x8 [E], szklarnia 3x8 [P], szklarnia z poliwęglanu 3x8 [P], tunel z poliwęglanu 3x8 [P], tunel ogrodowy 3x8 [P]) | заголовков 11, описаний 4 | URL https://ekspertagro.pl/szklarnia-ekspert-tunel-40-20
+группа «2,5x4»: ключей 10 (szklarnia 2.5x4 [E], szklarnia z poliwęglanu 2.5x4 [E], tunel z poliwęglanu 2.5x4 [E], szklarnia 2 5x4 [E], szklarnia z poliwęglanu 2 5x4 [E], szklarnia 2.5x4 [P], szklarnia z poliwęglanu 2.5x4 [P], tunel z poliwęglanu 2.5x4 [P], szklarnia 2 5x4 [P], szklarnia z poliwęglanu 2 5x4 [P]) | заголовков 11, описаний 4 | URL https://ekspertagro.pl/szklarnia-kompakt-ekspert-tunel
+группа «domek»: ключей 8 (szklarnia domek [E], szklarnia domek z poliwęglanu [E], szklarnia z poliwęglanu domek [E], szklarnia typu domek [E], szklarnia domek [P], szklarnia domek z poliwęglanu [P], szklarnia z poliwęglanu domek [P], szklarnia typu domek [P]) | заголовков 11, описаний 4 | URL https://ekspertagro.pl/szklarnia-domek-nordis-40-20
+сайтлинков 4, уточнений 6
+партнёры/КМС: выкл | AI Max и автотексты: выкл | статус: PAUSED
+Проверка пройдена (335 операций). НИЧЕГО не создано (validate_only).

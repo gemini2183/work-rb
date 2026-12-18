@@ -1,0 +1,22 @@
+# План замены номеров в звонковых ассетах EkspertAgro (аккаунт 8826134558), составлен 2026-12-16.
+# id кампаний прочитаны из аккаунта: gads_call_asset_swap.py --list (16.12).
+# Поисковые кампании (general_search / brand, general_search / competitors, general / search / *) не включены: номер для них не решён.
+# Проверка: PYTHONUTF8=1 python gads_call_asset_swap.py --customer-id 8826134558 --client-folder EkspertAgro \
+#   --plan "Клиенты/EkspertAgro/Работы/2026-12-16_замена_номеров_визиток/call_plan.yaml"
+country_code: PL
+swaps:
+  # General Network
+  - new_number: "+48225987479"
+    campaign_ids:
+      - 24360520273   # general_pmax_rozmiary
+      - 24479597485   # general_pmax / in_market
+      - 24610529446   # general_pmax / themes
+      - 24624469560   # general_pmax_rozmiary_cpa130
+      - 24544208764   # general_pmax / competitors
+  # Shop Network
+  - new_number: "+48225987514"
+    campaign_ids:
+      - 24230255260   # shop_pmax
+      - 24629110931   # shop_pmax / 40x20
+      - 24611986318   # shop_pmax / v2
+      - 24617615018   # shop_pmax / v3

@@ -1,0 +1,593 @@
+customer_id: 8826134558
+campaign_name: general_search / competitors
+rsa_texts_file: rsa_competitors.yaml
+budget: 50
+strategy: maximize_clicks
+cpc_ceiling: 3.5
+schedule:
+- days: MON-FRI
+  start: 8
+  end: 18
+geo:
+- 2616
+languages:
+- pl
+- en
+exclude_user_lists:
+- 9475706784
+landing_url: https://ekspertagro.pl/
+final_url_suffix: utm_source=google&utm_medium=cpc&utm_campaign=general_search_competitors&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}
+match_types:
+- EXACT
+- PHRASE
+groups:
+- name: konkurenci
+  url: https://ekspertagro.pl/
+  keywords:
+  - ekoszklarnia
+  - szklarnie online
+  - szklarnie24
+  - ekotunele
+  - e-szklarnia
+  - agroszklarnia
+  - poliszklarnia
+  - wm szklarnia
+  - wesoły rolnik szklarnia
+  - focus garden szklarnia
+sitelinks:
+- text: Wszystkie szklarnie
+  d1: Tunele i domki od producenta
+  d2: Wybierz rozmiar i poliwęglan
+  url: https://ekspertagro.pl/szklarni
+- text: Dostawa i płatność
+  d1: Płatność przy odbiorze towaru
+  d2: Transport na terenie Polski
+  url: https://ekspertagro.pl/wysylka-i-platnosc
+- text: Pomoc w wyborze
+  d1: Doradca pomoże dobrać szklarnię
+  d2: Zostaw numer, oddzwonimy
+  url: https://ekspertagro.pl/kontakt
+- text: O producencie
+  d1: Produkcja szklarni od 2008 roku
+  d2: Poznaj naszą firmę
+  url: https://ekspertagro.pl/o-sklepie
+callouts:
+- 4 prezenty gratis
+- Płatność przy odbiorze
+- Bez przedpłaty
+- Darmowa dostawa w 3–7 dni
+- Producent od 2008 roku
+- Faktura VAT
+negatives:
+- text: home
+  match: BROAD
+- text: garden
+  match: BROAD
+- text: forum
+  match: BROAD
+- text: huk
+  match: BROAD
+- text: alu
+  match: BROAD
+- text: aluminium
+  match: BROAD
+- text: importer
+  match: BROAD
+- text: bar
+  match: BROAD
+- text: halls
+  match: BROAD
+- text: english
+  match: BROAD
+- text: diy
+  match: BROAD
+- text: uzywane
+  match: BROAD
+- text: simulator
+  match: BROAD
+- text: farming
+  match: BROAD
+- text: balance
+  match: BROAD
+- text: igloo
+  match: BROAD
+- text: iglo
+  match: BROAD
+- text: menu
+  match: BROAD
+- text: sims
+  match: BROAD
+- text: catering
+  match: BROAD
+- text: temperatura
+  match: BROAD
+- text: islandia
+  match: BROAD
+- text: angielsku
+  match: BROAD
+- text: balkon
+  match: BROAD
+- text: angielskiego
+  match: BROAD
+- text: piece
+  match: BROAD
+- text: folia
+  match: BROAD
+- text: biznes
+  match: BROAD
+- text: myc
+  match: BROAD
+- text: hiszpania
+  match: BROAD
+- text: holandia
+  match: BROAD
+- text: zdrowie
+  match: BROAD
+- text: czechy
+  match: BROAD
+- text: angielski
+  match: BROAD
+- text: eng
+  match: BROAD
+- text: elementy
+  match: BROAD
+- text: budowy
+  match: BROAD
+- text: budowa
+  match: BROAD
+- text: tłumaczenie
+  match: BROAD
+- text: tłumacz
+  match: BROAD
+- text: automatyczne
+  match: BROAD
+- text: slownik
+  match: BROAD
+- text: instrukcja
+  match: BROAD
+- text: dzieci
+  match: BROAD
+- text: kalida
+  match: BROAD
+- text: uprawa
+  match: BROAD
+- text: co to jest
+  match: BROAD
+- text: złączki
+  match: BROAD
+- text: szkło
+  match: BROAD
+- text: niemieckie
+  match: BROAD
+- text: hiszpańskie
+  match: BROAD
+- text: angielskie
+  match: BROAD
+- text: zrób to sam
+  match: BROAD
+- text: holenderskie
+  match: BROAD
+- text: używane
+  match: BROAD
+- text: aranżacje
+  match: BROAD
+- text: metalowe
+  match: BROAD
+- text: balkonowe
+  match: BROAD
+- text: wynajem
+  match: BROAD
+- text: drewna
+  match: BROAD
+- text: złożyć
+  match: BROAD
+- text: holenderska
+  match: BROAD
+- text: marihuany
+  match: BROAD
+- text: zakładanie
+  match: BROAD
+- text: drewniane
+  match: BROAD
+- text: hiszpanii
+  match: BROAD
+- text: montaż
+  match: BROAD
+- text: youtube
+  match: BROAD
+- text: flanc
+  match: BROAD
+- text: rybnik
+  match: BROAD
+- text: konstrukcja
+  match: BROAD
+- text: aluminiowe
+  match: BROAD
+- text: drewniany
+  match: BROAD
+- text: szklane
+  match: BROAD
+- text: szkła
+  match: BROAD
+- text: synonim
+  match: BROAD
+- text: używana
+  match: BROAD
+- text: uzywana
+  match: BROAD
+- text: drewniana
+  match: BROAD
+- text: automatyczna
+  match: BROAD
+- text: wady
+  match: BROAD
+- text: jak zrobić
+  match: BROAD
+- text: siechnice
+  match: BROAD
+- text: działa
+  match: BROAD
+- text: wynajęcia
+  match: BROAD
+- text: szkodliwy
+  match: BROAD
+- text: kosmosu
+  match: BROAD
+- text: bananowa
+  match: BROAD
+- text: balkonowa
+  match: BROAD
+- text: początkujących
+  match: BROAD
+- text: do samodzielnego montażu
+  match: BROAD
+- text: farmerama
+  match: BROAD
+- text: samoróbka
+  match: BROAD
+- text: przyścienna
+  match: BROAD
+- text: stalowe
+  match: BROAD
+- text: szkło hartowane
+  match: BROAD
+- text: antracyt
+  match: BROAD
+- text: płyty z poliwęglanu
+  match: PHRASE
+- text: rosyjska
+  match: BROAD
+- text: aluminiowa
+  match: BROAD
+- text: rurki
+  match: BROAD
+- text: angielskim
+  match: BROAD
+- text: mocowanie
+  match: BROAD
+- text: niemiecka
+  match: BROAD
+- text: siechnicach
+  match: BROAD
+- text: duńskie
+  match: BROAD
+- text: angielska
+  match: BROAD
+- text: w szklarni
+  match: PHRASE
+- text: jak zamontowac
+  match: BROAD
+- text: łuki
+  match: BROAD
+- text: botaniczny
+  match: BROAD
+- text: poliwęglan do szklarni
+  match: BROAD
+- text: co sadzić
+  match: BROAD
+- text: poliwęglan na szklarnie
+  match: PHRASE
+- text: aluminiową
+  match: BROAD
+- text: mularski
+  match: BROAD
+- text: jak złożyć
+  match: BROAD
+- text: szklana
+  match: BROAD
+- text: nadmuchowe
+  match: BROAD
+- text: odmiana
+  match: BROAD
+- text: w tunelu
+  match: PHRASE
+- text: akcesoria do szklarni
+  match: BROAD
+- text: płyty poliwęglanowe do szklarni
+  match: BROAD
+- text: hydroponiczna
+  match: BROAD
+- text: botanicznym
+  match: BROAD
+- text: poliwęglan na szklarnię
+  match: PHRASE
+- text: płyty poliwęglanowe na szklarnie
+  match: PHRASE
+- text: hydroponiczne
+  match: BROAD
+- text: jako biznes
+  match: BROAD
+- text: do szklarni
+  match: PHRASE
+- text: automatycznymi
+  match: BROAD
+- text: na szklarnie
+  match: PHRASE
+- text: mularscy
+  match: BROAD
+- text: fundament pod
+  match: PHRASE
+- text: do tunel
+  match: PHRASE
+- text: szklarnia jakie warzywa
+  match: BROAD
+- text: szklarnia ogród botaniczny
+  match: BROAD
+- text: szklarnia w ogrodzie botanicznym
+  match: BROAD
+- text: szklarni aluminiowych
+  match: PHRASE
+- text: do tunelu
+  match: PHRASE
+- text: jaki poliwęglan
+  match: PHRASE
+- text: ppuh bartex
+  match: PHRASE
+- text: co siać
+  match: BROAD
+- text: na tunel
+  match: PHRASE
+- text: folien
+  match: BROAD
+- text: folio
+  match: BROAD
+- text: folie
+  match: BROAD
+- text: foliengewächshaus
+  match: BROAD
+- text: foli
+  match: BROAD
+- text: foliowe
+  match: BROAD
+- text: foliekas
+  match: BROAD
+- text: folientunnel
+  match: BROAD
+- text: folii
+  match: BROAD
+- text: foliowy
+  match: BROAD
+- text: foliovník
+  match: BROAD
+- text: foliowym
+  match: BROAD
+- text: foliovnik
+  match: BROAD
+- text: folią
+  match: BROAD
+- text: foliovniky
+  match: BROAD
+- text: foliaki
+  match: BROAD
+- text: foliarex
+  match: BROAD
+- text: folietunnel
+  match: BROAD
+- text: foliowa
+  match: BROAD
+- text: foliak
+  match: BROAD
+- text: folię
+  match: BROAD
+- text: foliovníky
+  match: BROAD
+- text: foliac
+  match: BROAD
+- text: foliowych
+  match: BROAD
+- text: agrofolia
+  match: BROAD
+- text: foliówka
+  match: BROAD
+- text: tunelefoliowe
+  match: BROAD
+- text: folienbeet
+  match: BROAD
+- text: foliaky
+  match: BROAD
+- text: foliowego
+  match: BROAD
+- text: foliowiec
+  match: BROAD
+- text: foliownik
+  match: BROAD
+- text: foliówki
+  match: BROAD
+- text: foliowce
+  match: BROAD
+- text: foliowej
+  match: BROAD
+- text: foliówkę
+  match: BROAD
+- text: tunelfoliowy
+  match: BROAD
+- text: foliok
+  match: BROAD
+- text: foliaka
+  match: BROAD
+- text: foliow
+  match: BROAD
+- text: foliaj
+  match: BROAD
+- text: foliowka
+  match: BROAD
+- text: foliowki
+  match: BROAD
+- text: foliaczek
+  match: BROAD
+- text: foliiwy
+  match: BROAD
+- text: foliaa
+  match: BROAD
+- text: foliarnia
+  match: BROAD
+- text: foliuwka
+  match: BROAD
+- text: foliaku
+  match: BROAD
+- text: castorama
+  match: BROAD
+- text: leroy
+  match: BROAD
+- text: obi
+  match: BROAD
+- text: allegro
+  match: BROAD
+- text: olx
+  match: BROAD
+- text: bricomarche
+  match: BROAD
+- text: bricomarché
+  match: BROAD
+- text: bricoman
+  match: BROAD
+- text: mrówka
+  match: BROAD
+- text: jysk
+  match: BROAD
+- text: action
+  match: BROAD
+- text: biedronka
+  match: BROAD
+- text: lidl
+  match: BROAD
+- text: ceneo
+  match: BROAD
+- text: erli
+  match: BROAD
+- text: amazon
+  match: BROAD
+- text: profimet
+  match: BROAD
+- text: namiot
+  match: BROAD
+- text: namioty
+  match: BROAD
+- text: mocna szklarnia
+  match: PHRASE
+- text: profi met
+  match: PHRASE
+- text: rzecznik
+  match: BROAD
+- text: rzecznika
+  match: BROAD
+- text: rzecznikiem
+  match: BROAD
+- text: konsument
+  match: BROAD
+- text: konsumenta
+  match: BROAD
+- text: konsumentów
+  match: BROAD
+- text: konsumentow
+  match: BROAD
+- text: konsumencka
+  match: BROAD
+- text: konsumenckie
+  match: BROAD
+- text: konsumencki
+  match: BROAD
+- text: konsumenckiej
+  match: BROAD
+- text: konsumenckich
+  match: BROAD
+- text: konsumersi
+  match: BROAD
+- text: dlakonsumentow
+  match: BROAD
+- text: reklamacja
+  match: BROAD
+- text: reklamacje
+  match: BROAD
+- text: reklamacji
+  match: BROAD
+- text: reklamację
+  match: BROAD
+- text: odstąpienie
+  match: BROAD
+- text: odstąpieniu
+  match: BROAD
+- text: odstąpienia
+  match: BROAD
+- text: odstąpić
+  match: BROAD
+- text: odstapienie
+  match: BROAD
+- text: rękojmia
+  match: BROAD
+- text: rekojmia
+  match: BROAD
+- text: rękojmi
+  match: BROAD
+- text: rekojmi
+  match: BROAD
+- text: zwrot
+  match: BROAD
+- text: zwrotu
+  match: BROAD
+- text: zwroty
+  match: BROAD
+- text: zwrotów
+  match: BROAD
+- text: uokik
+  match: BROAD
+- text: eccnet
+  match: BROAD
+- text: infolinia
+  match: BROAD
+- text: skarga
+  match: BROAD
+- text: skargi
+  match: BROAD
+- text: zażalenia
+  match: BROAD
+- text: oszustwo
+  match: BROAD
+- text: anulowanie
+  match: BROAD
+- text: prawa kupującego
+  match: PHRASE
+- text: prawo klienta
+  match: PHRASE
+- text: urząd ochrony klienta
+  match: PHRASE
+- text: niezgodność towaru
+  match: PHRASE
+- text: towar niezgodny
+  match: PHRASE
+- text: wadliwy towar
+  match: PHRASE
+- text: nie dostałem towaru
+  match: PHRASE
+- text: mocna szklarnia
+  match: PHRASE
+- text: mocnaszklarnia
+  match: PHRASE
+- text: profimet
+  match: PHRASE
+- text: rzecznik praw konsumenta
+  match: PHRASE
+- text: odstąpienie od umowy
+  match: PHRASE
+- text: zwrot towaru
+  match: PHRASE

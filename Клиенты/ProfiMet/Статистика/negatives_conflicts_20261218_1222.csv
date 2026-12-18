@@ -1,0 +1,19 @@
+source,group,keyword,blocked,blockers
+кандидат,alistan,alistan,False,
+кандидат,alistan,alistan agro,False,
+кандидат,alistan,alistan shop,False,
+кандидат,cultivo,cultivo,False,
+кандидат,cultivo,cultivo tunel,False,
+кандидат,etl,etl group,True,список «Из запросов»: «etl» [BROAD]
+кандидат,etl,etl szklarnie,True,список «Конкуренты»: «etl szklarnie» [BROAD] | список «Из запросов»: «etl» [BROAD]
+кандидат,wesolyrolnik,wesoly rolnik,True,список «Из запросов»: «rolnik» [BROAD]
+кандидат,wesolyrolnik,wesolyrolnik,False,
+кандидат,tunelefoliowe,tunelefoliowe,True,список «Из запросов»: «tunelefoliowe» [BROAD]
+кандидат,szklarnie24,szklarnie24,True,список «Конкуренты»: «szklarnie24» [EXACT]
+кандидат,bartex,bartex tunele,False,
+кандидат,ekotunele,ekotunele,True,список «Из запросов»: «ekotunele» [BROAD]
+кандидат,krosagro,krosagro,False,
+кандидат,poliszklarnia,poliszklarnia,True,список «Конкуренты»: «poliszklarnia» [BROAD] | список «Из запросов»: «poliszklarnia» [BROAD]
+кандидат,szklarnie-online,szklarnie online,False,
+кандидат,nowaszklarnia,nowaszklarnia,False,
+кандидат,nowaszklarnia,tgagroculture,False,

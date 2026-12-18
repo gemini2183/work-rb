@@ -1,0 +1,15 @@
+channel,utm,pool,found,matched,ok
+"default [desktop]","default","+48222565341","222565341","222565341",True
+"default [mobile]","default","+48222565341","222565341","222565341",True
+"Search + Shopping (динамика), utm_campaign=test [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=test","+48225987521|+48608670026|+48784160219|+48602670211","608670026","608670026",True
+"Search + Shopping (динамика), utm_campaign=test [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=test","+48225987521|+48608670026|+48784160219|+48602670211","225987521","225987521",True
+"Shop Network: shop_pmax [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=shop_pmax","+48225987514","225987514","225987514",True
+"Shop Network: shop_pmax [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=shop_pmax","+48225987514","225987514","225987514",True
+"Shop Network: shop_demand_gen [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=shop_demand_gen_lal25","+48225987514","225987514","225987514",True
+"Shop Network: shop_demand_gen [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=shop_demand_gen_lal25","+48225987514","225987514","225987514",True
+"General Network: general_pmax_in_market [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_in_market","+48225987479","225987479","225987479",True
+"General Network: general_pmax_in_market [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_in_market","+48225987479","225987479","225987479",True
+"General Network: competitors (utm_term=competitors) [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_competitors;utm_term=competitors","+48225987479","225987479","225987479",True
+"General Network: competitors (utm_term=competitors) [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_competitors;utm_term=competitors","+48225987479","225987479","225987479",True
+"General Network: general_demand_gen [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_demand_gen_themes","+48225987479","225987479","225987479",True
+"General Network: general_demand_gen [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_demand_gen_themes","+48225987479","225987479","225987479",True

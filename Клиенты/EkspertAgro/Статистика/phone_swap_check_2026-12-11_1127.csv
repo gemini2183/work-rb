@@ -1,0 +1,15 @@
+channel,utm,pool,found,matched,ok
+"default [desktop]","default","+48222565341","000000147|000880084|011018125|222565341|388061908","222565341",False
+"default [mobile]","default","+48222565341","000000147|000880084|011018125|222565341|388061908","222565341",False
+"Search + Shopping (динамика), utm_campaign=test [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=test","+48225987216|+48225987224|+48579774294|+48579775271|+48739109802","000000147|000880084|011018125|388061908|579774294","579774294",False
+"Search + Shopping (динамика), utm_campaign=test [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=test","+48225987216|+48225987224|+48579774294|+48579775271|+48739109802","000000147|000880084|011018125|388061908|739109802","739109802",False
+"Shop Network: shop_pmax [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=shop_pmax","+48172508694","000000147|000880084|011018125|172508694|388061908","172508694",False
+"Shop Network: shop_pmax [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=shop_pmax","+48172508694","000000147|000880084|011018125|172508694|388061908","172508694",False
+"Shop Network: shop_demand_gen [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=shop_demand_gen_lal25","+48172508694","000000147|000880084|011018125|172508694|388061908","172508694",False
+"Shop Network: shop_demand_gen [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=shop_demand_gen_lal25","+48172508694","000000147|000880084|011018125|222565341|388061908","",False
+"General Network: general_pmax_in_market [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_in_market","+48222572372","000000147|000880084|011018125|222572372|388061908","222572372",False
+"General Network: general_pmax_in_market [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_in_market","+48222572372","000000147|000880084|011018125|222565341|388061908","",False
+"General Network: competitors (utm_term=competitors) [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_competitors;utm_term=competitors","+48222572372","000000147|000880084|011018125|222572372|388061908","222572372",False
+"General Network: competitors (utm_term=competitors) [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_pmax_competitors;utm_term=competitors","+48222572372","000000147|000880084|011018125|222565341|388061908","",False
+"General Network: general_demand_gen [desktop]","utm_source=google;utm_medium=cpc;utm_campaign=general_demand_gen_themes","+48222572372","000000147|000880084|011018125|222572372|388061908","222572372",False
+"General Network: general_demand_gen [mobile]","utm_source=google;utm_medium=cpc;utm_campaign=general_demand_gen_themes","+48222572372","000000147|000880084|011018125|222572372|388061908","222572372",False

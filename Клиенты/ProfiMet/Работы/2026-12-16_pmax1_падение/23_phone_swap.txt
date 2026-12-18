@@ -1,0 +1,19 @@
+Клиент: ProfiMet | сайт: https://mocnaszklarnia.pl/ | случаев: 3
+[OK] Реальная: PMax pmax1_test (pmax1_23775369828_) -> Google CPC_dyn [desktop] {'utm_source': 'google', 'utm_medium': 'cpc', 'utm_campaign': 'pmax1_23775369828_'} -> пул 26 номеров, нашли ['579774026']
+[OK] Реальная: PMax pmax1_test (pmax1_23775369828_) -> Google CPC_dyn [mobile] {'utm_source': 'google', 'utm_medium': 'cpc', 'utm_campaign': 'pmax1_23775369828_'} -> пул 26 номеров, нашли ['579773043']
+[OK] Контроль: pmax01 не в начале utm_campaign (должен уйти в dyn) [desktop] {'utm_source': 'google', 'utm_medium': 'cpc', 'utm_campaign': 'test_pmax01_notprefix'} -> пул 26 номеров, нашли ['579772689']
+[MISMATCH] Контроль: pmax01 не в начале utm_campaign (должен уйти в dyn) [mobile] {'utm_source': 'google', 'utm_medium': 'cpc', 'utm_campaign': 'test_pmax01_notprefix'} -> пул 26 номеров, нашли ['579773189']
+    !! не из пула ['579773189']: tel section=rec2905989103 class=- href=tel:+48579773189 text='+48 579 773 189' скрыт
+    !! не из пула ['579773189']: tel section=rec2905989103 class=tn-atom href=tel:+48579773189 text='+48579773189' видим
+    !! не из пула ['579773189']: tel section=rec2907495403 class=- href=tel:+48579773189 text='+48 579 773 189' скрыт
+    !! не из пула ['579773189']: tel section=rec2907495403 class=tn-atom href=tel:+48579773189 text='+48579773189' видим
+    !! не из пула ['579773189']: tel section=rec2940700303 class=t-menu__link-item href=tel:+48579773189 text='+48 579 773 189' видим
+    !! не из пула ['579773189']: tel section=rec2906074503 class=- href=tel:+48579773189 text='+48 579 773 189' видим
+    !! не из пула ['579773189']: tel section=accordion7_2907392403 class=- href=tel:+48579773189 text='+48 579 773 189' скрыт
+    !! не из пула ['579773189']: tel section=rec2907407503 class=- href=tel:+48579773189 text='+48 579 773 189' видим
+[OK] Google CPC_pmax (pmax01_competitors, пул пуст, номер сайта) [desktop] {'utm_source': 'google', 'utm_medium': 'cpc', 'utm_campaign': 'pmax01_competitors'} -> пул 1 номеров, нашли ['794771451']
+[OK] Google CPC_pmax (pmax01_competitors, пул пуст, номер сайта) [mobile] {'utm_source': 'google', 'utm_medium': 'cpc', 'utm_campaign': 'pmax01_competitors'} -> пул 1 номеров, нашли ['794771451']
+
+Сохранено: D:\GitHub\work-rb\Клиенты\ProfiMet\Статистика\phone_swap_check_2026-12-16_1300.csv
+
+1 из 6 случаев НЕ прошли проверку.

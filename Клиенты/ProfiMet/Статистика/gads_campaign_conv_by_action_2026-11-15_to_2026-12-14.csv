@@ -1,0 +1,70 @@
+Campaign,Status,Channel,Action,All_conv,Conv
+Search | Brand | Pl,ENABLED,SEARCH,"Ringostat — уникальный звонок (офлайн, gclid)",26.0,0.0
+Search | Brand | Pl,ENABLED,SEARCH,addToCart_gtm,83.0,0.0
+Search | Brand | Pl,ENABLED,SEARCH,form_submit_gtm,15.0,15.0
+Search | Brand | Pl,ENABLED,SEARCH,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,25.0,25.0
+Search | Brand | Pl,ENABLED,SEARCH,mocnaszklarnia.pl - GA4 (web) addToCart_session,63.46,0.0
+Search | Brand | Pl,ENABLED,SEARCH,mocnaszklarnia.pl - GA4 (web) form_submit,11.29,0.0
+Search | Brand | Pl,ENABLED,SEARCH,Звонки по объявлениям,7.0,7.0
+Search | Brand | Pl,ENABLED,SEARCH,Клик по номеру,40.0,0.0
+Search | Poliweglan | Pl,ENABLED,SEARCH,"Ringostat — уникальный звонок (офлайн, gclid)",18.0,0.0
+Search | Poliweglan | Pl,ENABLED,SEARCH,addToCart_gtm,82.0,0.0
+Search | Poliweglan | Pl,ENABLED,SEARCH,form_submit_gtm,8.0,8.0
+Search | Poliweglan | Pl,ENABLED,SEARCH,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,12.0,12.0
+Search | Poliweglan | Pl,ENABLED,SEARCH,mocnaszklarnia.pl - GA4 (web) addToCart_session,67.23,0.0
+Search | Poliweglan | Pl,ENABLED,SEARCH,mocnaszklarnia.pl - GA4 (web) form_submit,7.14,0.0
+Search | Poliweglan | Pl,ENABLED,SEARCH,Звонки по объявлениям,9.0,9.0
+Search | Poliweglan | Pl,ENABLED,SEARCH,Клик по номеру,25.0,0.0
+dg_lookalike2,PAUSED,DEMAND_GEN,"Ringostat — уникальный звонок (офлайн, gclid)",1.0,0.0
+dg_lookalike2,PAUSED,DEMAND_GEN,addToCart_gtm,6.0,0.0
+dg_lookalike2,PAUSED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) addToCart_session,5.0,0.0
+dg_lookalike2,PAUSED,DEMAND_GEN,Клик по номеру,2.0,0.0
+dg_lookalike25,ENABLED,DEMAND_GEN,"Ringostat — уникальный звонок (офлайн, gclid)",5.0,0.0
+dg_lookalike25,ENABLED,DEMAND_GEN,addToCart_gtm,20.0,0.0
+dg_lookalike25,ENABLED,DEMAND_GEN,form_submit_gtm,2.0,2.0
+dg_lookalike25,ENABLED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,1.0,1.0
+dg_lookalike25,ENABLED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) addToCart_session,9.95,0.0
+dg_lookalike25,ENABLED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) form_submit,1.0,0.0
+dg_lookalike25,ENABLED,DEMAND_GEN,Клик по номеру,33.0,0.0
+dg_lookalike3,PAUSED,DEMAND_GEN,"Ringostat — уникальный звонок (офлайн, gclid)",1.0,0.0
+dg_lookalike3,PAUSED,DEMAND_GEN,addToCart_gtm,2.0,0.0
+dg_lookalike3,PAUSED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) addToCart_session,2.0,0.0
+dg_lookalike3,PAUSED,DEMAND_GEN,Клик по номеру,7.0,0.0
+dg_montaz_warm_lal,ENABLED,DEMAND_GEN,"Ringostat — уникальный звонок (офлайн, gclid)",15.0,0.0
+dg_montaz_warm_lal,ENABLED,DEMAND_GEN,addToCart_gtm,51.0,0.0
+dg_montaz_warm_lal,ENABLED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,5.0,5.0
+dg_montaz_warm_lal,ENABLED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) addToCart_session,7.0,0.0
+dg_montaz_warm_lal,ENABLED,DEMAND_GEN,Клик по номеру,28.0,0.0
+dg_test,PAUSED,DEMAND_GEN,addToCart_gtm,1.0,0.0
+dg_test,PAUSED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) addToCart_session,1.26,0.0
+dspl_rtg_basket,ENABLED,DISPLAY,addToCart_gtm,4.0,0.0
+dspl_rtg_basket,ENABLED,DISPLAY,mocnaszklarnia.pl - GA4 (web) addToCart_session,1.0,0.0
+dspl_rtg_engage_mid,PAUSED,DISPLAY,addToCart_gtm,1.0,0.0
+dspl_rtg_engage_mid,PAUSED,DISPLAY,mocnaszklarnia.pl - GA4 (web) addToCart_session,1.0,0.0
+pmax01_competitors,PAUSED,PERFORMANCE_MAX,addToCart_gtm,3.0,0.0
+pmax01_competitors,PAUSED,PERFORMANCE_MAX,Клик по номеру,4.0,0.0
+pmax1_test,ENABLED,PERFORMANCE_MAX,"Ringostat — уникальный звонок (офлайн, gclid)",73.0,0.0
+pmax1_test,ENABLED,PERFORMANCE_MAX,addToCart_gtm,466.0,0.0
+pmax1_test,ENABLED,PERFORMANCE_MAX,form_submit_gtm,10.0,10.0
+pmax1_test,ENABLED,PERFORMANCE_MAX,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,55.0,55.0
+pmax1_test,ENABLED,PERFORMANCE_MAX,mocnaszklarnia.pl - GA4 (web) addToCart_session,53.15,0.0
+pmax1_test,ENABLED,PERFORMANCE_MAX,mocnaszklarnia.pl - GA4 (web) form_submit,3.5,0.0
+pmax1_test,ENABLED,PERFORMANCE_MAX,Звонки по объявлениям,6.0,6.0
+pmax1_test,ENABLED,PERFORMANCE_MAX,Клик по номеру,134.0,0.0
+search / montaz,ENABLED,SEARCH,"Ringostat — уникальный звонок (офлайн, gclid)",6.0,0.0
+search / montaz,ENABLED,SEARCH,addToCart_gtm,14.0,0.0
+search / montaz,ENABLED,SEARCH,form_submit_gtm,1.0,1.0
+search / montaz,ENABLED,SEARCH,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,3.0,3.0
+search / montaz,ENABLED,SEARCH,mocnaszklarnia.pl - GA4 (web) addToCart_session,10.0,0.0
+search / montaz,ENABLED,SEARCH,Клик по номеру,7.0,1.0
+search / szklarnia/tunel (excl. poliweglan),PAUSED,SEARCH,addToCart_gtm,4.0,0.0
+search / szklarnia/tunel (excl. poliweglan),PAUSED,SEARCH,mocnaszklarnia.pl - GA4 (web) addToCart_session,3.0,0.0
+yt_cold,PAUSED,DEMAND_GEN,"Ringostat — уникальный звонок (офлайн, gclid)",39.0,0.0
+yt_cold,PAUSED,DEMAND_GEN,addToCart_gtm,52.0,0.0
+yt_cold,PAUSED,DEMAND_GEN,form_submit_gtm,2.0,2.0
+yt_cold,PAUSED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,12.0,12.0
+yt_cold,PAUSED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) addToCart_session,33.55,0.0
+yt_cold,PAUSED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) form_submit,1.0,0.0
+yt_cold,PAUSED,DEMAND_GEN,Клик по номеру,56.0,0.0
+yt_warm,PAUSED,DEMAND_GEN,addToCart_gtm,1.0,0.0
+yt_warm,PAUSED,DEMAND_GEN,mocnaszklarnia.pl - GA4 (web) addToCart_session,1.0,0.0

@@ -1,0 +1,29 @@
+=== Состояние кампании «general_pmax_rozmiary» на 2026-12-14 09:44 (чтение) ===
+[1] id 24360520273; статус PAUSED; стратегия MAXIMIZE_CONVERSIONS; бюджет/день 120.00
+    сеть: Google Search=True, партнёры=True, контекст=True
+    шаблон отслеживания: —; суффикс: utm_source=google&utm_medium=cpc&utm_campaign=general_pmax_rozmiary
+
+[2] Гео и расписание (критерии кампании):
+    LANGUAGE False
+    LANGUAGE False
+    УСТРОЙСТВО DESKTOP модификатор 0.0
+    УСТРОЙСТВО MOBILE модификатор 0.0
+    УСТРОЙСТВО TABLET модификатор 0.0
+    УСТРОЙСТВО CONNECTED_TV модификатор 0.0
+    РАСПИСАНИЕ MONDAY 8-18 модификатор 0.0
+    РАСПИСАНИЕ TUESDAY 8-18 модификатор 0.0
+    РАСПИСАНИЕ WEDNESDAY 8-18 модификатор 0.0
+    РАСПИСАНИЕ THURSDAY 8-18 модификатор 0.0
+    РАСПИСАНИЕ FRIDAY 8-18 модификатор 0.0
+
+[3] Группы объявлений (статус, ставка):
+
+[4] Активы уровня КАМПАНИИ:
+    IMAGE              LOGO                   ENABLED  asset 315822292116: logo-1.png
+    TEXT               BUSINESS_NAME          ENABLED  asset 314556660604: 
+
+[5] Активы уровня ГРУППЫ (по группам):
+
+[6] Активы уровня АККАУНТА (customer_asset):
+
+[7] Кампанийные минус-слова: число = 0

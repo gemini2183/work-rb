@@ -1,0 +1,7 @@
+{
+ "name": "shop_pmax",
+ "status": "PAUSED",
+ "strategy": "MAXIMIZE_CONVERSIONS",
+ "target_cpa": 104.0,
+ "cpc_ceiling": 0.0
+}

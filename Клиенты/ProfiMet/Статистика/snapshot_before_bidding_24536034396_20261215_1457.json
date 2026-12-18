@@ -1,0 +1,7 @@
+{
+ "name": "dg_montaz_warm_lal",
+ "status": "ENABLED",
+ "strategy": "TARGET_CPA",
+ "target_cpa": 30.0,
+ "cpc_ceiling": 0.0
+}

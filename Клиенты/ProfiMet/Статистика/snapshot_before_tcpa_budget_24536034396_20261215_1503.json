@@ -1,0 +1,8 @@
+{
+  "name": "dg_montaz_warm_lal",
+  "status": "ENABLED",
+  "strategy": "TARGET_CPA",
+  "tcpa": 0.0,
+  "budget": 75.0,
+  "budget_resource": "customers/7552781705/campaignBudgets/16101038072"
+}

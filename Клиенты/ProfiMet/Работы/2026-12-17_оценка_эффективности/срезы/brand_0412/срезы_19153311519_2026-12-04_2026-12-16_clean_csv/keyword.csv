@@ -1,0 +1,12 @@
+﻿Группа,Ключ,Соотв.,Статус,imp,clk,cost,conv,mark
+profimet [phrase],profimet,PHRASE,ENABLED,157,35,56.144,0.0,РАСХОД БЕЗ КОНВ.
+profimet [phrase],firma profimet,PHRASE,ENABLED,87,17,42.0049,0.0,
+szklarnie profimet,profimet pl szklarnie,PHRASE,ENABLED,73,31,36.0371,3.0,
+profimet [phrase],profimet pl,PHRASE,ENABLED,65,16,33.1455,2.0,
+profimet [exact],profimet,EXACT,ENABLED,174,54,24.44,5.0,дешевле допустимой (95 %)
+szklarnie profimet,profi met szklarnie,PHRASE,ENABLED,86,34,20.926,2.0,
+profimet [exact],profi met,EXACT,ENABLED,14,5,20.01,0.0,
+profimet [phrase],profi met,PHRASE,ENABLED,76,25,16.26,1.0,
+szklarnie profimet,szklarnie profimet,PHRASE,ENABLED,74,21,9.1707,0.0,
+profimet [exact],profimetpl,EXACT,ENABLED,12,4,3.2393,1.0,
+profimet [exact],profimet pl,EXACT,ENABLED,14,6,1.72,0.0,

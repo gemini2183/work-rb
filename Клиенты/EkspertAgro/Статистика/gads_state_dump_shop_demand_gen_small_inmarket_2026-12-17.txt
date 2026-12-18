@@ -1,0 +1,28 @@
+=== Состояние кампании «shop_demand_gen / small_inmarket» на 2026-12-17 11:03 (чтение) ===
+[1] id 24640053728; статус ENABLED; стратегия MAXIMIZE_CONVERSIONS; бюджет/день 50.00
+    сеть: Google Search=True, партнёры=True, контекст=True
+    шаблон отслеживания: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=shop_demand_gen_small_inmarket&utm_content=prod_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}; суффикс: —
+
+[2] Гео и расписание (критерии кампании):
+    LANGUAGE False
+    LANGUAGE False
+    УСТРОЙСТВО DESKTOP модификатор 0.0
+    УСТРОЙСТВО MOBILE модификатор 0.0
+    УСТРОЙСТВО TABLET модификатор 0.0
+    УСТРОЙСТВО CONNECTED_TV модификатор 0.0
+    РАСПИСАНИЕ MONDAY 9-17 модификатор 0.0
+    РАСПИСАНИЕ TUESDAY 9-17 модификатор 0.0
+    РАСПИСАНИЕ WEDNESDAY 9-17 модификатор 0.0
+    РАСПИСАНИЕ THURSDAY 9-17 модификатор 0.0
+    РАСПИСАНИЕ FRIDAY 9-17 модификатор 0.0
+
+[3] Группы объявлений (статус, ставка):
+    small_g1                           ENABLED  ставка $0.01  (id 203348481496)
+
+[4] Активы уровня КАМПАНИИ:
+
+[5] Активы уровня ГРУППЫ (по группам):
+
+[6] Активы уровня АККАУНТА (customer_asset):
+
+[7] Кампанийные минус-слова: число = 0

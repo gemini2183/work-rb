@@ -1,0 +1,97 @@
+groups:
+  4x8 i 4x10:
+    path1: szklarnie
+    path2: 4x8
+    headlines:
+    - text: Szklarnia 4x8 m z poliwęglanu
+      pin: 1
+    - text: Tunel z poliwęglanu 4x8 m
+      pin: 1
+    - text: Szklarnia 4x8 lub 4x10 m
+      pin: 1
+    - text: Tytan 4x8 m od 3 399 zł
+    - text: 4 drzwi i 4 okienka
+    - text: Profil stalowy 40x20 mm
+    - text: 4 prezenty przy zamówieniu
+    - text: Płatność przy odbiorze
+    - text: Darmowa dostawa w 3–7 dni
+    - text: Producent od 2008 roku
+    - text: Poliwęglan 4 lub 6 mm
+    descriptions:
+    - text: 'Szeroka szklarnia Tytan 4 m: długość od 4 do 14 m, profil stalowy 40x20 mm.'
+      pin: 1
+    - text: Płacisz przy odbiorze, bez przedpłaty na stronie. Darmowa dostawa w 3–7 dni.
+    - text: Kup szklarnię i odbierz 4 prezenty. Produkujemy szklarnie od 2008 roku.
+    - text: Cztery drzwi i cztery okienka. Poliwęglan 4 lub 6 mm. Zobacz ceny i rozmiary.
+  3x8:
+    path1: szklarnie
+    path2: 3x8
+    headlines:
+    - text: Szklarnia 3x8 m z poliwęglanu
+      pin: 1
+    - text: Tunel z poliwęglanu 3x8 m
+      pin: 1
+    - text: Szklarnia 3x8 m od 2 549 zł
+      pin: 1
+    - text: 2 drzwi i 2 okienka
+    - text: Profil stalowy 40x20 mm
+    - text: Faktura VAT
+    - text: 4 prezenty przy zamówieniu
+    - text: Płatność przy odbiorze
+    - text: Darmowa dostawa w 3–7 dni
+    - text: Producent od 2008 roku
+    - text: Poliwęglan 4 lub 6 mm
+    descriptions:
+    - text: 'Ekspert Tunel 3x8 m: profil stalowy 40x20 mm, poliwęglan 4 lub 6 mm.'
+      pin: 1
+    - text: Płacisz przy odbiorze, bez przedpłaty na stronie. Darmowa dostawa w 3–7 dni.
+    - text: Kup szklarnię i odbierz 4 prezenty. Produkujemy szklarnie od 2008 roku.
+    - text: Drzwi i okienka z przodu i z tyłu. Zobacz ceny i wybierz swoją szklarnię.
+  2,5x4:
+    path1: szklarnie
+    path2: 2-5x4
+    headlines:
+    - text: Szklarnia 2,5x4 z poliwęglanu
+      pin: 1
+    - text: Tunel 2,5x4 m z poliwęglanu
+      pin: 1
+    - text: Szklarnia 2,5x4 m
+      pin: 1
+    - text: Kompakt 2,5x4 m od 1 779 zł
+    - text: 2 drzwi i 2 okienka
+    - text: Profil stalowy 40x20 mm
+    - text: 4 prezenty przy zamówieniu
+    - text: Płatność przy odbiorze
+    - text: Darmowa dostawa w 3–7 dni
+    - text: Producent od 2008 roku
+    - text: Poliwęglan 4 lub 6 mm
+    descriptions:
+    - text: 'Kompakt Ekspert Tunel 2,5x4 m: profil stalowy 40x20 mm, poliwęglan 4 lub 6 mm.'
+      pin: 1
+    - text: Płacisz przy odbiorze, bez przedpłaty na stronie. Darmowa dostawa w 3–7 dni.
+    - text: Kup szklarnię i odbierz 4 prezenty. Produkujemy szklarnie od 2008 roku.
+    - text: Drzwi i okienka z przodu i z tyłu. Zobacz ceny i wybierz swoją szklarnię.
+  domek:
+    path1: szklarnie
+    path2: domek
+    headlines:
+    - text: Szklarnia domek z poliwęglanu
+      pin: 1
+    - text: Szklarnia typu domek
+      pin: 1
+    - text: Szklarnia domek NORDIS
+      pin: 1
+    - text: Domek NORDIS od 1 949 zł
+    - text: Wysokość 2,2 m
+    - text: 2 drzwi i 2 okienka
+    - text: 4 prezenty przy zamówieniu
+    - text: Płatność przy odbiorze
+    - text: Darmowa dostawa w 3–7 dni
+    - text: Producent od 2008 roku
+    - text: Poliwęglan 4 lub 6 mm
+    descriptions:
+    - text: 'Szklarnia domek NORDIS: szerokość 2,5 m, wysokość 2,2 m, profil 40x20 mm.'
+      pin: 1
+    - text: Płacisz przy odbiorze, bez przedpłaty na stronie. Darmowa dostawa w 3–7 dni.
+    - text: Kup szklarnię i odbierz 4 prezenty. Produkujemy szklarnie od 2008 roku.
+    - text: Poliwęglan 4 lub 6 mm, drzwi i okienka z przodu i z tyłu. Zobacz ceny.

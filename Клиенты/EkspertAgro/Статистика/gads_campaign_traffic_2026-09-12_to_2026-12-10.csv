@@ -1,0 +1,29 @@
+Campaign,Status,Channel,Impr,Clicks,Cost
+Performance Max-1,PAUSED,PERFORMANCE_MAX,0,0,0.0
+general / search / poliweglan,ENABLED,SEARCH,1284,132,642.89
+general / search / rozmiary / katalog,PAUSED,SEARCH,3919,358,661.98
+general / search / szklarnia/tunel,PAUSED,SEARCH,0,0,0.0
+general_demand_gen / inmarket,PAUSED,DEMAND_GEN,35373,69,402.35
+general_demand_gen / lal25_a,PAUSED,DEMAND_GEN,8253,132,263.74
+general_demand_gen / lal25_b,PAUSED,DEMAND_GEN,14729,507,558.41
+general_demand_gen / lal25_c,PAUSED,DEMAND_GEN,8878,242,126.36
+general_demand_gen / lal25_d,PAUSED,DEMAND_GEN,3212,90,49.84
+general_demand_gen / lal5_a,PAUSED,DEMAND_GEN,7,0,0.05
+general_demand_gen / themes,PAUSED,DEMAND_GEN,6126,117,216.07
+general_pmax,PAUSED,PERFORMANCE_MAX,224296,11253,6165.96
+general_pmax / competitors,ENABLED,PERFORMANCE_MAX,52094,1616,1110.39
+general_pmax / in_market,ENABLED,PERFORMANCE_MAX,252404,3185,3028.35
+general_pmax / themes,PAUSED,PERFORMANCE_MAX,792,69,42.64
+general_pmax_rozmiary,PAUSED,PERFORMANCE_MAX,104891,3274,1398.1
+general_search / brand,ENABLED,SEARCH,128,27,53.63
+shop / pm,PAUSED,PERFORMANCE_MAX,0,0,0.0
+shop / pmax,REMOVED,PERFORMANCE_MAX,0,0,0.0
+shop1 /search,PAUSED,SHOPPING,0,0,0.0
+shop2 / search,PAUSED,SHOPPING,0,0,0.0
+shop_demand_gen / lal25,PAUSED,DEMAND_GEN,3539,115,16.67
+shop_pmax,PAUSED,PERFORMANCE_MAX,157797,4353,1792.98
+shop_pmax / garden_plants,PAUSED,PERFORMANCE_MAX,26371,695,329.67
+shop_pmax / v2,ENABLED,PERFORMANCE_MAX,2171,55,20.85
+shop_pmax / v3,ENABLED,PERFORMANCE_MAX,0,0,0.0
+shop_search / rozmiary,ENABLED,SHOPPING,116180,2491,4108.31
+shop_tail,PAUSED,SHOPPING,32279,756,1498.76

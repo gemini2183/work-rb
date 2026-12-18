@@ -1,0 +1,87 @@
+среда claude-test-v24 id 44 на версии 24; живая версия 23; контейнер GTM-5FBCZLMC; согласие: ['none']
+
+=== desktop
+  клик 1 на +5.1 с от загрузки, клик, видимых элементов 4: sdKRCLiK_skdENvKoOhB=0 (ждали 0); ojnTCLf_598bENvKoOhB=1 (ждали 1)
+      ojnTCLf_598bENvKoOhB: GET fetch www.googleadservices.com/pagead/conversion/17666942299/ random=1796977739159 fst=1796977739159 gcs=
+      ojnTCLf_598bENvKoOhB: POST fetch www.googleadservices.com/ccm/conversion/17666942299/ random=1796977739159 fst=1796977739159 gcs=
+      localStorage rb_visit: [9 с назад]|[9 с назад]
+      localStorage rb_tel30_sent: нет
+      dataLayer rb_tel_30s на этой загрузке: 0
+  клик 2 на +38.0 с от загрузки, клик, видимых элементов 4: sdKRCLiK_skdENvKoOhB=1 (ждали 1); ojnTCLf_598bENvKoOhB=1 (ждали 1)
+      ojnTCLf_598bENvKoOhB: GET fetch www.googleadservices.com/pagead/conversion/17666942299/ random=1796977772099 fst=1796977772099 gcs=
+      ojnTCLf_598bENvKoOhB: POST fetch www.googleadservices.com/ccm/conversion/17666942299/ random=1796977772099 fst=1796977772099 gcs=
+      sdKRCLiK_skdENvKoOhB: GET fetch www.googleadservices.com/pagead/conversion/17666942299/ random=1796977772110 fst=1796977772110 gcs=
+      sdKRCLiK_skdENvKoOhB: POST fetch www.googleadservices.com/ccm/conversion/17666942299/ random=1796977772110 fst=1796977772110 gcs=
+      localStorage rb_visit: [42 с назад]|[42 с назад]
+      localStorage rb_tel30_sent: [4 с назад]
+      dataLayer rb_tel_30s на этой загрузке: 1
+  клик 3 на +43.0 с от загрузки, клик, видимых элементов 4: sdKRCLiK_skdENvKoOhB=0 (ждали 0); ojnTCLf_598bENvKoOhB=1 (ждали 1)
+      ojnTCLf_598bENvKoOhB: GET fetch www.googleadservices.com/pagead/conversion/17666942299/ random=1796977777096 fst=1796977777096 gcs=
+      ojnTCLf_598bENvKoOhB: POST fetch www.googleadservices.com/ccm/conversion/17666942299/ random=1796977777096 fst=1796977777096 gcs=
+      localStorage rb_visit: [47 с назад]|[47 с назад]
+      localStorage rb_tel30_sent: [9 с назад]
+      dataLayer rb_tel_30s на этой загрузке: 1
+  отдана версия контейнера (из gtm.js): ['24'], ждали 24
+  метка sdKRCLiK_skdENvKoOhB: всего запросов 2, адреса: {'www.googleadservices.com/pagead/conversion/17666942299/': 1, 'www.googleadservices.com/ccm/conversion/17666942299/': 1}
+  метка ojnTCLf_598bENvKoOhB: всего запросов 6, адреса: {'www.googleadservices.com/pagead/conversion/17666942299/': 3, 'www.googleadservices.com/ccm/conversion/17666942299/': 3}
+  события GA4 перехвачены: {'page_view': 1, '?': 1}
+  запросов в Supabase перехвачено (не отправлены): 3: {'POST expertagro_tel_clicks': 3}
+  отвечено самими (адрес: раз): {'script.ringostat.com/v4/aa/aa8895e420be3d15cdab89772d6e6dfcf44f9033.js': 1, 'www.google.com/ccm/collect': 2, 'ad.doubleclick.net/ccm/s/collect': 1, 'www.google.es/ads/ga-audiences': 1, 'stat.tildaapi.one/event/': 1, 'www.googleadservices.com/pagead/conversion/17666942299/': 4, 'www.googleadservices.com/ccm/conversion/17666942299/': 4}
+  оборваны (хост: раз): {'neo.tildaapi.one': 1, 'connect.facebook.net': 1, 'mc.yandex.ru': 1, 'store.tildaapi.one': 3, 'store2.tildaapi.one': 1}
+  ошибки JS на странице: 8
+      console: Can't get filters in storepart = 351289590684 x1
+      console: Error type [error]. Please, try again later. x2
+      console: Can't get filters in storepart = 552334043164 x1
+      console: Fetch error: TypeError: Failed to fetch
+    at https://static.tildacdn.net/js/tilda-cart-1.1.min.js:3:38809
+    at _catch$b (https://static.tildacdn.net/js/tilda-cart-1.1.min.js:3:36734)
+    at t (htt x2
+      console: Initial fetch failed, retrying with fallback URL: TypeError: Failed to fetch
+    at https://static.tildacdn.net/js/tilda-cart-1.1.min.js:3:38809
+    at _catch$b (https://static.tildacdn.net/js/tilda-c x1
+      console: Can't load active discounts with error: TypeError: Failed to fetch x1
+
+=== mobile
+  клик 1 на +5.1 с от загрузки, tap, видимых элементов 1: sdKRCLiK_skdENvKoOhB=0 (ждали 0); ojnTCLf_598bENvKoOhB=1 (ждали 1)
+      ojnTCLf_598bENvKoOhB: GET fetch www.googleadservices.com/pagead/conversion/17666942299/ random=1796977789879 fst=1796977789879 gcs=
+      ojnTCLf_598bENvKoOhB: POST fetch www.googleadservices.com/ccm/conversion/17666942299/ random=1796977789879 fst=1796977789879 gcs=
+      localStorage rb_visit: [9 с назад]|[9 с назад]
+      localStorage rb_tel30_sent: нет
+      dataLayer rb_tel_30s на этой загрузке: 0
+  клик 2 на +38.0 с от загрузки, tap, видимых элементов 1: sdKRCLiK_skdENvKoOhB=1 (ждали 1); ojnTCLf_598bENvKoOhB=1 (ждали 1)
+      ojnTCLf_598bENvKoOhB: GET fetch www.googleadservices.com/pagead/conversion/17666942299/ random=1796977822859 fst=1796977822859 gcs=
+      ojnTCLf_598bENvKoOhB: POST fetch www.googleadservices.com/ccm/conversion/17666942299/ random=1796977822859 fst=1796977822859 gcs=
+      sdKRCLiK_skdENvKoOhB: GET fetch www.googleadservices.com/pagead/conversion/17666942299/ random=1796977822864 fst=1796977822864 gcs=
+      sdKRCLiK_skdENvKoOhB: POST fetch www.googleadservices.com/ccm/conversion/17666942299/ random=1796977822864 fst=1796977822864 gcs=
+      localStorage rb_visit: [42 с назад]|[42 с назад]
+      localStorage rb_tel30_sent: [4 с назад]
+      dataLayer rb_tel_30s на этой загрузке: 1
+  клик 3 на +43.0 с от загрузки, tap, видимых элементов 1: sdKRCLiK_skdENvKoOhB=0 (ждали 0); ojnTCLf_598bENvKoOhB=1 (ждали 1)
+      ojnTCLf_598bENvKoOhB: GET fetch www.googleadservices.com/pagead/conversion/17666942299/ random=1796977827860 fst=1796977827860 gcs=
+      ojnTCLf_598bENvKoOhB: POST fetch www.googleadservices.com/ccm/conversion/17666942299/ random=1796977827860 fst=1796977827860 gcs=
+      localStorage rb_visit: [47 с назад]|[47 с назад]
+      localStorage rb_tel30_sent: [9 с назад]
+      dataLayer rb_tel_30s на этой загрузке: 1
+  отдана версия контейнера (из gtm.js): ['24'], ждали 24
+  метка sdKRCLiK_skdENvKoOhB: всего запросов 2, адреса: {'www.googleadservices.com/pagead/conversion/17666942299/': 1, 'www.googleadservices.com/ccm/conversion/17666942299/': 1}
+  метка ojnTCLf_598bENvKoOhB: всего запросов 6, адреса: {'www.googleadservices.com/pagead/conversion/17666942299/': 3, 'www.googleadservices.com/ccm/conversion/17666942299/': 3}
+  события GA4 перехвачены: {'page_view': 1, '?': 1, 'scroll': 1}
+  запросов в Supabase перехвачено (не отправлены): 3: {'POST expertagro_tel_clicks': 3}
+  отвечено самими (адрес: раз): {'script.ringostat.com/v4/aa/aa8895e420be3d15cdab89772d6e6dfcf44f9033.js': 1, 'www.google.com/ccm/collect': 2, 'ad.doubleclick.net/ccm/s/collect': 1, 'www.google.es/ads/ga-audiences': 1, 'stat.tildaapi.one/event/': 1, 'www.googleadservices.com/pagead/conversion/17666942299/': 4, 'www.googleadservices.com/ccm/conversion/17666942299/': 4}
+  оборваны (хост: раз): {'neo.tildaapi.one': 1, 'connect.facebook.net': 1, 'mc.yandex.ru': 1, 'store.tildaapi.one': 3, 'store2.tildaapi.one': 1}
+  ошибки JS на странице: 8
+      console: Can't get filters in storepart = 351289590684 x1
+      console: Error type [error]. Please, try again later. x2
+      console: Can't get filters in storepart = 552334043164 x1
+      console: Fetch error: TypeError: Failed to fetch
+    at https://static.tildacdn.net/js/tilda-cart-1.1.min.js:3:38809
+    at _catch$b (https://static.tildacdn.net/js/tilda-cart-1.1.min.js:3:36734)
+    at t (htt x2
+      console: Initial fetch failed, retrying with fallback URL: TypeError: Failed to fetch
+    at https://static.tildacdn.net/js/tilda-cart-1.1.min.js:3:38809
+    at _catch$b (https://static.tildacdn.net/js/tilda-c x1
+      console: Can't load active discounts with error: TypeError: Failed to fetch x1
+
+среда 44 удалена
+
+ИТОГ: все ожидания совпали

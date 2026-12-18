@@ -1,0 +1,354 @@
+# RSA PL для search / competitors (builder: gads_search_campaign_builder.py). Источник и цитаты: ..\25_тексты.md. Не запускалось.
+groups:
+  alistan:
+    path1: szklarnie
+    path2: od-producenta
+    headlines:
+    - n: 1
+      text: Szklarnie od producenta
+      pin: 1
+    - n: 2
+      text: Producent, bez pośredników
+    - n: 3
+      text: Płatność przy odbiorze
+    - n: 4
+      text: Zamówienie bez zobowiązań
+    - n: 5
+      text: Darmowa dostawa od 1200 zł
+    - n: 6
+      text: Dostawa w 3-7 dni roboczych
+    - n: 7
+      text: 4 prezenty do zamówienia
+    - n: 8
+      text: 16 lat produkcji szklarni
+    - n: 9
+      text: Ponad 250 opinii, ocena 4,9
+    - n: 10
+      text: 2 lata gwarancji na ramę
+    - n: 11
+      text: 5 lat gwarancji na poliwęglan
+    - n: 12
+      text: Ocynkowana rama stalowa
+    - n: 13
+      text: Montaż bez spawania
+    - n: 14
+      text: Montaż szklarni pod klucz
+    - n: 15
+      text: Zobacz katalog szklarni
+    descriptions:
+    - n: 1
+      text: Szklarnie z poliwęglanu prosto od producenta. Płacisz dopiero przy odbiorze.
+    - n: 2
+      text: 'Darmowa dostawa od 1200 zł w 3-7 dni. Gwarancja: rama 2 lata, poliwęglan 5 lat.'
+    - n: 3
+      text: Zamów szklarnię i odbierz 4 prezenty. Bez przedpłaty i bez zobowiązań.
+    - n: 4
+      text: Produkujemy od 16 lat, klienci oceniają nas na 4,9. Zobacz katalog szklarni.
+  cultivo:
+    path1: szklarnie
+    path2: od-producenta
+    headlines:
+    - n: 1
+      text: Tunel z poliwęglanu
+      pin: 1
+    - n: 2
+      text: Szklarnia tunelowa MOCNA
+    - n: 3
+      text: Płatność przy odbiorze
+    - n: 4
+      text: Zamówienie bez zobowiązań
+    - n: 5
+      text: Darmowa dostawa od 1200 zł
+    - n: 6
+      text: Dostawa w 3-7 dni roboczych
+    - n: 7
+      text: 4 prezenty do zamówienia
+    - n: 8
+      text: 16 lat produkcji szklarni
+    - n: 9
+      text: Ponad 250 opinii, ocena 4,9
+    - n: 10
+      text: 2 lata gwarancji na ramę
+    - n: 11
+      text: 5 lat gwarancji na poliwęglan
+    - n: 12
+      text: Ocynkowana rama stalowa
+    - n: 13
+      text: Montaż bez spawania
+    - n: 14
+      text: Montaż szklarni pod klucz
+    - n: 15
+      text: Zobacz katalog szklarni
+    descriptions:
+    - n: 1
+      text: Szklarnie z poliwęglanu prosto od producenta. Płacisz dopiero przy odbiorze.
+    - n: 2
+      text: 'Darmowa dostawa od 1200 zł w 3-7 dni. Gwarancja: rama 2 lata, poliwęglan 5 lat.'
+    - n: 3
+      text: Zamów szklarnię i odbierz 4 prezenty. Bez przedpłaty i bez zobowiązań.
+    - n: 4
+      text: Produkujemy od 16 lat, klienci oceniają nas na 4,9. Zobacz katalog szklarni.
+  etl:
+    path1: szklarnie
+    path2: od-producenta
+    headlines:
+    - n: 1
+      text: Szklarnie od producenta
+      pin: 1
+    - n: 2
+      text: Własne warsztaty i magazyny
+    - n: 3
+      text: Płatność przy odbiorze
+    - n: 4
+      text: Zamówienie bez zobowiązań
+    - n: 5
+      text: Darmowa dostawa od 1200 zł
+    - n: 6
+      text: Dostawa w 3-7 dni roboczych
+    - n: 7
+      text: 4 prezenty do zamówienia
+    - n: 8
+      text: 16 lat produkcji szklarni
+    - n: 9
+      text: Ponad 250 opinii, ocena 4,9
+    - n: 10
+      text: 2 lata gwarancji na ramę
+    - n: 11
+      text: 5 lat gwarancji na poliwęglan
+    - n: 12
+      text: Ocynkowana rama stalowa
+    - n: 13
+      text: Montaż bez spawania
+    - n: 14
+      text: Montaż szklarni pod klucz
+    - n: 15
+      text: Zobacz katalog szklarni
+    descriptions:
+    - n: 1
+      text: Szklarnie z poliwęglanu prosto od producenta. Płacisz dopiero przy odbiorze.
+    - n: 2
+      text: 'Darmowa dostawa od 1200 zł w 3-7 dni. Gwarancja: rama 2 lata, poliwęglan 5 lat.'
+    - n: 3
+      text: Zamów szklarnię i odbierz 4 prezenty. Bez przedpłaty i bez zobowiązań.
+    - n: 4
+      text: Produkujemy od 16 lat, klienci oceniają nas na 4,9. Zobacz katalog szklarni.
+  wesoly rolnik:
+    path1: szklarnie
+    path2: od-producenta
+    headlines:
+    - n: 1
+      text: Szklarnia z poliwęglanu
+      pin: 1
+    - n: 2
+      text: Wybierz z 10 modeli
+    - n: 3
+      text: Płatność przy odbiorze
+    - n: 4
+      text: Zamówienie bez zobowiązań
+    - n: 5
+      text: Darmowa dostawa od 1200 zł
+    - n: 6
+      text: Dostawa w 3-7 dni roboczych
+    - n: 7
+      text: 4 prezenty do zamówienia
+    - n: 8
+      text: 16 lat produkcji szklarni
+    - n: 9
+      text: Ponad 250 opinii, ocena 4,9
+    - n: 10
+      text: 2 lata gwarancji na ramę
+    - n: 11
+      text: 5 lat gwarancji na poliwęglan
+    - n: 12
+      text: Ocynkowana rama stalowa
+    - n: 13
+      text: Montaż bez spawania
+    - n: 14
+      text: Montaż szklarni pod klucz
+    - n: 15
+      text: Zobacz katalog szklarni
+    descriptions:
+    - n: 1
+      text: Szklarnie z poliwęglanu prosto od producenta. Płacisz dopiero przy odbiorze.
+    - n: 2
+      text: 'Darmowa dostawa od 1200 zł w 3-7 dni. Gwarancja: rama 2 lata, poliwęglan 5 lat.'
+    - n: 3
+      text: Zamów szklarnię i odbierz 4 prezenty. Bez przedpłaty i bez zobowiązań.
+    - n: 4
+      text: Produkujemy od 16 lat, klienci oceniają nas na 4,9. Zobacz katalog szklarni.
+  ekotunele:
+    path1: szklarnie
+    path2: od-producenta
+    headlines:
+    - n: 1
+      text: Tunel z poliwęglanu
+      pin: 1
+    - n: 2
+      text: Poliwęglan 4 mm lub 6 mm z UV
+    - n: 3
+      text: Płatność przy odbiorze
+    - n: 4
+      text: Zamówienie bez zobowiązań
+    - n: 5
+      text: Darmowa dostawa od 1200 zł
+    - n: 6
+      text: Dostawa w 3-7 dni roboczych
+    - n: 7
+      text: 4 prezenty do zamówienia
+    - n: 8
+      text: 16 lat produkcji szklarni
+    - n: 9
+      text: Ponad 250 opinii, ocena 4,9
+    - n: 10
+      text: 2 lata gwarancji na ramę
+    - n: 11
+      text: 5 lat gwarancji na poliwęglan
+    - n: 12
+      text: Ocynkowana rama stalowa
+    - n: 13
+      text: Montaż bez spawania
+    - n: 14
+      text: Montaż szklarni pod klucz
+    - n: 15
+      text: Zobacz katalog szklarni
+    descriptions:
+    - n: 1
+      text: Szklarnie z poliwęglanu prosto od producenta. Płacisz dopiero przy odbiorze.
+    - n: 2
+      text: 'Darmowa dostawa od 1200 zł w 3-7 dni. Gwarancja: rama 2 lata, poliwęglan 5 lat.'
+    - n: 3
+      text: Zamów szklarnię i odbierz 4 prezenty. Bez przedpłaty i bez zobowiązań.
+    - n: 4
+      text: Produkujemy od 16 lat, klienci oceniają nas na 4,9. Zobacz katalog szklarni.
+  krosagro:
+    path1: szklarnie
+    path2: od-producenta
+    headlines:
+    - n: 1
+      text: Szklarnia z poliwęglanu
+      pin: 1
+    - n: 2
+      text: Zestaw z instrukcją montażu
+    - n: 3
+      text: Płatność przy odbiorze
+    - n: 4
+      text: Zamówienie bez zobowiązań
+    - n: 5
+      text: Darmowa dostawa od 1200 zł
+    - n: 6
+      text: Dostawa w 3-7 dni roboczych
+    - n: 7
+      text: 4 prezenty do zamówienia
+    - n: 8
+      text: 16 lat produkcji szklarni
+    - n: 9
+      text: Ponad 250 opinii, ocena 4,9
+    - n: 10
+      text: 2 lata gwarancji na ramę
+    - n: 11
+      text: 5 lat gwarancji na poliwęglan
+    - n: 12
+      text: Ocynkowana rama stalowa
+    - n: 13
+      text: Montaż bez spawania
+    - n: 14
+      text: Montaż szklarni pod klucz
+    - n: 15
+      text: Zobacz katalog szklarni
+    descriptions:
+    - n: 1
+      text: Szklarnie z poliwęglanu prosto od producenta. Płacisz dopiero przy odbiorze.
+    - n: 2
+      text: 'Darmowa dostawa od 1200 zł w 3-7 dni. Gwarancja: rama 2 lata, poliwęglan 5 lat.'
+    - n: 3
+      text: Zamów szklarnię i odbierz 4 prezenty. Bez przedpłaty i bez zobowiązań.
+    - n: 4
+      text: Produkujemy od 16 lat, klienci oceniają nas na 4,9. Zobacz katalog szklarni.
+  poliszklarnia:
+    path1: szklarnie
+    path2: od-producenta
+    headlines:
+    - n: 1
+      text: Szklarnie od producenta
+      pin: 1
+    - n: 2
+      text: Ceny producenta
+    - n: 3
+      text: Płatność przy odbiorze
+    - n: 4
+      text: Zamówienie bez zobowiązań
+    - n: 5
+      text: Darmowa dostawa od 1200 zł
+    - n: 6
+      text: Dostawa w 3-7 dni roboczych
+    - n: 7
+      text: 4 prezenty do zamówienia
+    - n: 8
+      text: 16 lat produkcji szklarni
+    - n: 9
+      text: Ponad 250 opinii, ocena 4,9
+    - n: 10
+      text: 2 lata gwarancji na ramę
+    - n: 11
+      text: 5 lat gwarancji na poliwęglan
+    - n: 12
+      text: Ocynkowana rama stalowa
+    - n: 13
+      text: Montaż bez spawania
+    - n: 14
+      text: Montaż szklarni pod klucz
+    - n: 15
+      text: Zobacz katalog szklarni
+    descriptions:
+    - n: 1
+      text: Szklarnie z poliwęglanu prosto od producenta. Płacisz dopiero przy odbiorze.
+    - n: 2
+      text: 'Darmowa dostawa od 1200 zł w 3-7 dni. Gwarancja: rama 2 lata, poliwęglan 5 lat.'
+    - n: 3
+      text: Zamów szklarnię i odbierz 4 prezenty. Bez przedpłaty i bez zobowiązań.
+    - n: 4
+      text: Produkujemy od 16 lat, klienci oceniają nas na 4,9. Zobacz katalog szklarni.
+  other:
+    path1: szklarnie
+    path2: od-producenta
+    headlines:
+    - n: 1
+      text: Szklarnie od producenta
+      pin: 1
+    - n: 2
+      text: Tunel z poliwęglanu
+    - n: 3
+      text: Płatność przy odbiorze
+    - n: 4
+      text: Zamówienie bez zobowiązań
+    - n: 5
+      text: Darmowa dostawa od 1200 zł
+    - n: 6
+      text: Dostawa w 3-7 dni roboczych
+    - n: 7
+      text: 4 prezenty do zamówienia
+    - n: 8
+      text: 16 lat produkcji szklarni
+    - n: 9
+      text: Ponad 250 opinii, ocena 4,9
+    - n: 10
+      text: 2 lata gwarancji na ramę
+    - n: 11
+      text: 5 lat gwarancji na poliwęglan
+    - n: 12
+      text: Ocynkowana rama stalowa
+    - n: 13
+      text: Montaż bez spawania
+    - n: 14
+      text: Montaż szklarni pod klucz
+    - n: 15
+      text: Zobacz katalog szklarni
+    descriptions:
+    - n: 1
+      text: Szklarnie z poliwęglanu prosto od producenta. Płacisz dopiero przy odbiorze.
+    - n: 2
+      text: 'Darmowa dostawa od 1200 zł w 3-7 dni. Gwarancja: rama 2 lata, poliwęglan 5 lat.'
+    - n: 3
+      text: Zamów szklarnię i odbierz 4 prezenty. Bez przedpłaty i bez zobowiązań.
+    - n: 4
+      text: Produkujemy od 16 lat, klienci oceniają nas na 4,9. Zobacz katalog szklarni.

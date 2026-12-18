@@ -1,0 +1,38 @@
+﻿id;name;date;action_id;action_name;conv;allconv
+24557553490;general_demand_gen / lal25_c;2026-12-02;7412458214;Ringostat_calls;1.0;1.0
+24557553490;general_demand_gen / lal25_c;2026-12-02;7928309962;Ringostat — уникальный звонок (офлайн, gclid);0.0;1.0
+24544208764;general_pmax / competitors;2026-12-03;7448690615;Клик по номеру;1.0;1.0
+24544208764;general_pmax / competitors;2026-12-04;7448690615;Клик по номеру;1.0;1.0
+24544208764;general_pmax / competitors;2026-12-11;7406963665;form_submit_web;1.0;1.0
+24544208764;general_pmax / competitors;2026-12-11;7407240462;addToCart_web;0.0;1.0
+24544208764;general_pmax / competitors;2026-12-12;7448690615;Клик по номеру;0.0;7.0
+24544208764;general_pmax / competitors;2026-12-12;7939786040;Клик по номеру 30с;6.0;6.0
+24479597485;general_pmax / in_market;2026-12-03;7406963665;form_submit_web;1.0;1.0
+24479597485;general_pmax / in_market;2026-12-03;7407240462;addToCart_web;0.0;1.0
+24479597485;general_pmax / in_market;2026-12-03;7448690615;Клик по номеру;4.0;4.0
+24479597485;general_pmax / in_market;2026-12-04;7461371247;Calls from ads;1.0;1.0
+24479597485;general_pmax / in_market;2026-12-08;7448690615;Клик по номеру;0.997605;0.997605
+24479597485;general_pmax / in_market;2026-12-08;7461371247;Calls from ads;1.0;1.0
+24479597485;general_pmax / in_market;2026-12-08;7928309887;Ringostat Static Matched;0.0;0.996858
+24479597485;general_pmax / in_market;2026-12-09;7448690615;Клик по номеру;3.0;3.0
+24479597485;general_pmax / in_market;2026-12-09;7461371247;Calls from ads;2.0;2.0
+24479597485;general_pmax / in_market;2026-12-11;7448690615;Клик по номеру;0.0;1.0
+24479597485;general_pmax / in_market;2026-12-11;7461371247;Calls from ads;1.0;1.0
+24479597485;general_pmax / in_market;2026-12-14;7412458214;Ringostat_calls;1.0;1.0
+24479597485;general_pmax / in_market;2026-12-14;7461371247;Calls from ads;1.0;1.0
+24479597485;general_pmax / in_market;2026-12-14;7928309962;Ringostat — уникальный звонок (офлайн, gclid);0.0;1.0
+24610529446;general_pmax / themes;2026-12-08;7461371247;Calls from ads;3.0;3.0
+24610529446;general_pmax / themes;2026-12-09;7448690615;Клик по номеру;0.0;1.0
+24610529446;general_pmax / themes;2026-12-09;7461371247;Calls from ads;1.0;1.0
+24544024282;general_search / brand;2026-12-08;7412458214;Ringostat_calls;3.0;3.0
+24544024282;general_search / brand;2026-12-08;7448690615;Клик по номеру;3.0;3.0
+24544024282;general_search / brand;2026-12-08;7928309962;Ringostat — уникальный звонок (офлайн, gclid);0.0;1.0
+24544024282;general_search / brand;2026-12-11;7928309962;Ringostat — уникальный звонок (офлайн, gclid);0.0;1.0
+24230255260;shop_pmax;2026-12-14;7448690615;Клик по номеру;0.0;2.0
+24230255260;shop_pmax;2026-12-14;7928309887;Ringostat Static Matched;0.0;1.0
+24230255260;shop_pmax;2026-12-14;7939786040;Клик по номеру 30с;2.0;2.0
+24468399750;shop_pmax / garden_plants;2026-12-01;7412458214;Ringostat_calls;1.0;1.0
+24397252446;shop_tail;2026-12-01;7406963665;form_submit_web;1.0;1.0
+24397252446;shop_tail;2026-12-01;7407240462;addToCart_web;0.0;1.0
+24397252446;shop_tail;2026-12-08;7406963665;form_submit_web;1.0;1.0
+24397252446;shop_tail;2026-12-08;7407240462;addToCart_web;0.0;1.0

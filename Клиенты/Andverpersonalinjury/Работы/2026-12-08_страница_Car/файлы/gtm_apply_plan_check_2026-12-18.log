@@ -1,0 +1,7 @@
+# 2026-12-18T12:18:51 | ПЛАН (без записи) | gtm_apply_plan.py --plan D:/GitHub/work-rb/Клиенты/Andverpersonalinjury/Работы/2026-12-08_страница_Car/файлы/gtm_plan_situation_select_2026-12-18.json --log-file D:/GitHub/work-rb/Клиенты/Andverpersonalinjury/Работы/2026-12-08_страница_Car/файлы/gtm_apply_plan_check_2026-12-18.log
+Живая версия до: 17 «topic pages: триггер формы + ldv-moto-form (Motorcycle)», тегов 35, триггеров 26
+
+План: переменных 1, триггеров 1, новых тегов 1, правок тегов 0
+  + тег GA4 - situation_select <- ['ldv event situation_select']
+
+Проверка пройдена. Ничего не изменено (нужен --execute).

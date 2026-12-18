@@ -1,0 +1,14 @@
+
+=== shop_pmax (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-11  FRI         10 ч         6 ч     7.50     260     0.0  ПЕРЕХОДНЫЙ
+                                                               11:19 infobox.anton: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               11:40 adwhitemcc: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               11:46 infobox.anton: CAMPAIGN_ASSET CREATE status
+                                                               11:52 infobox.anton: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               11:52 infobox.anton: CAMPAIGN_ASSET CREATE status
+                                                               12:29 infobox.anton: CAMPAIGN UPDATE status
+2026-12-12  SAT          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+2026-12-13  SUN          0 ч         0 ч     0.00       0     0.0  ВЫХОДНОЙ
+
+Считать цену заявки и тренды — по ЧИСТЫМ дням (или одинаковым дням недели). ПЕРЕХОДНЫЕ, ЧАСТИЧНЫЕ, ВЫХОДНЫЕ называть вслух и не смешивать с чистыми.

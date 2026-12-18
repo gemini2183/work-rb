@@ -1,0 +1,17 @@
+{
+  "account": "6326663960",
+  "container": "236673117",
+  "workspace_name": "rb ads remarketing 2026-12-11",
+  "version_name": "Тег Google Ads AW-17666942299 на всех страницах 2026-12-11",
+  "version_notes": "Новый тег Google (AW-17666942299) на всех страницах, чтобы наполнялись списки ремаркетинга. Старые теги не меняются.",
+  "tags": [
+    {
+      "name": "Тег Google AW-17666942299",
+      "type": "googtag",
+      "parameter": [
+        {"type": "template", "key": "tagId", "value": "AW-17666942299"}
+      ],
+      "firingTriggerIds": ["2147479573"]
+    }
+  ]
+}

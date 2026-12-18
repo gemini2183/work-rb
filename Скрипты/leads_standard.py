@@ -22,6 +22,12 @@
         длительности и статусу (только call_type=in, источник Google, уникальность 60 дней по номеру, excluded_campaigns); у call_view
         номера звонящего нет, уникальность по номеру к нему не применима (повторные звонящие не отсекаются).
 
+Сетевые кампании с одним статическим номером на сеть (2026-12-11): необязательный ключ `network_calls` в guard_config.yaml клиента
+(since, click_action, networks: name / label / pool / campaigns = префиксы имён и меток / plan_row). Это ЕДИНСТВЕННЫЙ список сетей:
+его читают сторож, этот стандарт и поток static офлайн-выгрузки (offline_streams.py). С `since` звонки сайта по сетевым кампаниям
+кампании не приписываются (даже с покампанийной меткой) и идут строкой сети («Shop Network»), плановый проект - из plan_row.
+Звонки пула «calls from ads» сетью не считаются. Нет ключа - поведение прежнее.
+
 Запуск (из папки Скрипты):  PYTHONUTF8=1 python leads_standard.py --client ProfiMet [--from 2026-11-01] [--daily] [--calls-from-ads call_view]
 Модуль: month_leads(folder, d0=None) → dict, его читает state_digest.py (раздел [4]).
 """
@@ -58,9 +64,89 @@ def _gads_client():
     return GoogleAdsClient.load_from_storage(str(p if p.is_absolute() else HERE / p))
 
 
+# ---------- сетевые кампании: один статический номер на сеть (2026-12-11) ----------
+def _norm_label(x):
+    """'general_pmax / in_market' и метка 'general_pmax_in_market' -> один ключ."""
+    return re.sub(r"[\s/+_\-]+", "_", str(x or "").strip().lower()).strip("_")
+
+
+def parse_networks(guard_cfg):
+    """Ключ `network_calls` из guard_config.yaml -> {since, click_action, list} или None, если ключа нет."""
+    raw = (guard_cfg or {}).get("network_calls")
+    if not raw:
+        return None
+    nets = []
+    for n in raw.get("networks") or []:
+        prefixes = [_norm_label(x) for x in (n.get("campaigns") or []) if _norm_label(x)]
+        if not n.get("name") or not prefixes:
+            raise ValueError("guard_config network_calls: у каждой сети нужны name и campaigns")
+        nets.append({"name": str(n["name"]), "label": _norm_label(n.get("label")), "prefixes": prefixes,
+                     "pool": str(n.get("pool") or "").strip().lower(), "plan_row": n.get("plan_row")})
+    if not nets:
+        raise ValueError("guard_config network_calls: список networks пуст")
+    return {"since": date.fromisoformat(str(raw.get("since") or "2000-01-01")), "click_action": str(raw.get("click_action") or ""),
+            "list": nets}
+
+
+def load_networks(folder):
+    """Сети клиента по имени папки; нет guard_config.yaml или ключа - None."""
+    path = HERE.parent / "Клиенты" / folder / "guard_config.yaml"
+    return parse_networks(yaml.safe_load(path.read_text(encoding="utf-8"))) if path.exists() else None
+
+
+def network_of(nets, value):
+    """Сеть по имени кампании или метке utm_campaign (метка сети или префикс кампаний сети) -> dict или None."""
+    v = _norm_label(value)
+    if not nets or not v:
+        return None
+    for n in nets["list"]:
+        if (n["label"] and v == n["label"]) or any(v == p or v.startswith(p + "_") for p in n["prefixes"]):
+            return n
+    return None
+
+
+def call_network(nets, utm_campaign, camp, pool, day):
+    """Имя сети для звонка сайта Ringostat или ''. Звонковый пул объявлений сетью не считается; раньше `since` - тоже."""
+    pool_l = str(pool or "").lower()
+    if not nets or day < nets["since"] or ADS_POOL_MARK in pool_l:
+        return ""
+    for n in nets["list"]:
+        if n["pool"] and n["pool"] in pool_l:
+            return n["name"]
+    n = network_of(nets, utm_campaign) or network_of(nets, camp)
+    return n["name"] if n else ""
+
+
+def static_network(nets, call_label, call_pool):
+    """Звонок на статический номер сети: метка звонка = метка сети или имя пула содержит `pool` сети -> dict или None."""
+    pool_l, v = str(call_pool or "").lower(), _norm_label(call_label)
+    for n in (nets or {}).get("list", []):
+        if (n["label"] and v == n["label"]) or (n["pool"] and n["pool"] in pool_l):
+            return n
+    return None
+
+
+def network_clicks(ga, cid, nets, d0):
+    """Клики по номеру на сайте (конверсия `click_action`) по сетевым кампаниям: {(день, кампания): штук}. Действие второстепенное,
+    поэтому all_conversions по самому действию; день - как в отчётах Ads (по дате клика по объявлению)."""
+    start = max(pd.Timestamp(d0).date(), nets["since"])
+    out = {}
+    if not nets["click_action"] or start > date.today():
+        return out
+    q = ("SELECT campaign.name, segments.date, segments.conversion_action, metrics.all_conversions FROM campaign "
+         f"WHERE segments.date BETWEEN '{start.isoformat()}' AND '{date.today().isoformat()}' "
+         f"AND segments.conversion_action = 'customers/{cid}/conversionActions/{nets['click_action']}'")
+    for r in ga.search(customer_id=cid, query=q):
+        if network_of(nets, r.campaign.name):
+            k = (r.segments.date, r.campaign.name)
+            out[k] = out.get(k, 0.0) + r.metrics.all_conversions
+    return {k: int(round(v)) for k, v in out.items()}
+
+
 # ---------- Ringostat ----------
-def ringostat_google_calls(cfg, m, id_to_name):
-    """Уникальные звонки Google Ads: DataFrame [ts (Варшава), day, camp, pool]. Логика `calls_by_day` сторожа, но по звонкам."""
+def ringostat_google_calls(cfg, m, id_to_name, nets=None):
+    """Уникальные звонки Google Ads: DataFrame [ts (Варшава), day, camp, pool, net]. Логика `calls_by_day` сторожа, но по звонкам.
+    nets (parse_networks): у звонка сайта по сети camp и net = имя сети; без nets net пустой."""
     rs = cfg["ringostat"]
     today = date.today()
     google_keywords = list(rs.get("source_filter", {}).get("include_keywords", ["google", "dspl", "kms"]))
@@ -77,7 +163,7 @@ def ringostat_google_calls(cfg, m, id_to_name):
     resp.raise_for_status()
     df = pd.DataFrame(resp.json())
     if df.empty:
-        return pd.DataFrame(columns=["ts", "day", "camp", "pool"])
+        return pd.DataFrame(columns=["ts", "day", "camp", "pool", "net"])
     for c in ("utm_source", "utm_medium", "utm_campaign", "pool_name"):
         df[c] = df[c].fillna("")
     # векторный разбор вместо построчного `m._parse_local_date` (12 с на 52 тыс. звонков ProfiMet; результат идентичен, проверено 05.11)
@@ -102,12 +188,14 @@ def ringostat_google_calls(cfg, m, id_to_name):
     cl = m._mark_new_calls(chain, int(rs.get("unique_window_days", 60)))
     cl = cl[(cl["category"] == m.GOOGLE_ADS) & (cl["call_type_unique"] == "unique")].copy()
     if cl.empty:
-        return pd.DataFrame(columns=["ts", "day", "camp", "pool"])
+        return pd.DataFrame(columns=["ts", "day", "camp", "pool", "net"])
     static = rs.get("pmax_static_name", "")
     cl["camp"] = cl.apply(lambda r: m._resolve_campaign_name(r, id_to_name, UNRESOLVED, regex, kw, static), axis=1)
+    cl["net"] = [call_network(nets, u, c, p, d) for u, c, p, d in zip(cl["utm_campaign"], cl["camp"], cl["pool_name"], cl["date_only"])]
+    cl.loc[cl["net"] != "", "camp"] = cl.loc[cl["net"] != "", "net"]
     cl["ts"] = pd.to_datetime(cl["calldate"], utc=True).dt.tz_convert(WARSAW).dt.tz_localize(None)
     return pd.DataFrame({"ts": cl["ts"].values, "day": cl["date_only"].values, "camp": cl["camp"].values,
-                         "pool": cl["pool_name"].values}).reset_index(drop=True)
+                         "pool": cl["pool_name"].values, "net": cl["net"].values}).reset_index(drop=True)
 
 
 def call_view_rows(ga, cid, d0):
@@ -126,7 +214,7 @@ def attach_call_view(calls, cv):
     calls["via_call_view"] = False
     used, mismatch = set(), 0
     for i, r in calls.iterrows():
-        if cv.empty or "_dyn" in str(r["pool"]).lower():
+        if cv.empty or "_dyn" in str(r["pool"]).lower() or r.get("net"):   # звонок на номер сети со строками объявлений не связывается
             continue
         d = (cv["t"] - r["ts"]).abs().dt.total_seconds()
         cand = d[(d <= MATCH_SEC) & ~d.index.isin(used)]
@@ -169,7 +257,7 @@ def attach_call_view_as_leads(calls, cv):
             keep.append(i)
     add = cv.loc[keep]
     new = pd.DataFrame({"ts": add["t"].values, "day": add["t"].dt.date.values, "camp": add["camp"].values,
-                        "pool": "call_view", "via_call_view": True})
+                        "pool": "call_view", "net": "", "via_call_view": True})
     out = pd.concat([other, new], ignore_index=True).sort_values("ts").reset_index(drop=True)
     return out, {"ads_removed": n_ads, "cv_total": len(cv), "cv_added": len(add), "dup_other": dup_other, "dup_dyn": dup_dyn,
                  "dup_wide180": dup_wide, "cv_added_dur0": int((add["dur"] == 0).sum()), "mismatch": mismatch}
@@ -251,17 +339,27 @@ def ads_month(ga, cid, d0, d1, form_action, ad_call_actions):
 
 
 # ---------- живые карты для сторожа ----------
-def live_maps(cfg, m_r, m_s, ga, cid, id_to_name, days=12):
+def live_maps(cfg, m_r, m_s, ga, cid, id_to_name, days=12, nets=None):
     """Для такта сторожа: счёт заявок по единому стандарту за последние `days` дней.
     → {'calls': {(день, кампания): звонки по метке Ringostat}, 'adcalls': {(день, кампания): звонки из объявлений по call_view},
        'forms': {(день, кампания): формы Google}, 'unattributed_today': формы Google без кампании сегодня,
-       'ok': {'ringostat': bool, 'supabase': bool, 'call_view': bool}}. Источник, который не прочитался, даёт None в своём ключе."""
+       'ok': {'ringostat': bool, 'supabase': bool, 'call_view': bool}}. Источник, который не прочитался, даёт None в своём ключе.
+    С nets (сетевые кампании) ещё 'network': {(день, сеть): звонки сайта, кампаниям не приписаны}, 'clicks': {(день, кампания):
+    клики по номеру из Google Ads} и ok['ads_clicks']."""
     d0 = (date.today() - timedelta(days=days)).isoformat()
     out = {"calls": None, "adcalls": None, "forms": None, "unattributed_today": 0,
            "ok": {"ringostat": True, "supabase": True, "call_view": True}}
     calls = cv = None
+    if nets:
+        out.update({"network": None, "clicks": None})
+        out["ok"]["ads_clicks"] = True
+        try:
+            out["clicks"] = network_clicks(ga, cid, nets, d0)
+        except Exception as ex:   # noqa: BLE001
+            out["ok"]["ads_clicks"] = False
+            print(f"  клики по номеру (Google Ads): ошибка {type(ex).__name__}: {str(ex)[:100]}")
     try:
-        calls = ringostat_google_calls(cfg, m_r, id_to_name)
+        calls = ringostat_google_calls(cfg, m_r, id_to_name, nets)
         calls = calls[calls["day"] >= pd.Timestamp(d0).date()].reset_index(drop=True)
     except Exception as ex:   # noqa: BLE001
         out["ok"]["ringostat"] = False
@@ -276,13 +374,19 @@ def live_maps(cfg, m_r, m_s, ga, cid, id_to_name, days=12):
             calls, _orph, _mm = attach_call_view(calls, cv)
         else:
             calls["via_call_view"] = False
-        cm, am = {}, {}
+        cm, am, netm = {}, {}, {}
         for _, r in calls.iterrows():
+            if r.get("net"):
+                k = (r["day"].isoformat(), r["net"])
+                netm[k] = netm.get(k, 0) + 1
+                continue
             if r["camp"] in (UNRESOLVED, "(без кампании)"):
                 continue
             k = (r["day"].isoformat(), r["camp"])
             (am if r["via_call_view"] else cm)[k] = (am if r["via_call_view"] else cm).get(k, 0) + 1
         out["calls"], out["adcalls"] = cm, (am if cv is not None else None)
+        if nets:
+            out["network"] = netm
     try:
         forms = supabase_forms(cfg, m_r, m_s, id_to_name, d0)
         g = forms[forms["src"] == "google"]
@@ -312,7 +416,8 @@ def month_leads(folder, d0=None, d1=None, calls_from_ads="ringostat"):
     ga = _gads_client().get_service("GoogleAdsService")
     id_to_name = G.all_campaign_names(ga, cid)
     name_to_id = {v: k for k, v in id_to_name.items()}
-    calls = ringostat_google_calls(cfg, m_r, id_to_name)
+    nets = parse_networks(gc)
+    calls = ringostat_google_calls(cfg, m_r, id_to_name, nets)
     calls = calls[(calls["day"] >= pd.Timestamp(d0).date()) & (calls["day"] <= pd.Timestamp(d1).date())].reset_index(drop=True)
     cv = call_view_rows(ga, cid, d0)
     cv_stats = None
@@ -329,11 +434,12 @@ def month_leads(folder, d0=None, d1=None, calls_from_ads="ringostat"):
     default_row = gc.get("default_plan_row")
     return {"folder": folder, "d0": d0, "d1": d1, "calls": calls, "forms": forms, "cv_orphans": cv_orphans, "cv_mismatch": cv_mismatch, "cv_total": len(cv), "cv_stats": cv_stats, "calls_from_ads": calls_from_ads, "cost": cost,
             "ads_primary": prim, "ads_forms": f_ads, "ads_adcalls": c_ads, "id_to_name": id_to_name, "name_to_id": name_to_id,
-            "plan_row_of": plan_row_of, "default_row": default_row, "guard_cfg": gc}
+            "plan_row_of": plan_row_of, "default_row": default_row, "guard_cfg": gc,
+            "net_rows": {n["name"]: n["plan_row"] for n in (nets or {}).get("list", [])}}
 
 
 def by_plan_row(res):
-    """{строка плана: {'attributed': заявки с кампанией, 'cost': расход}} + '__unassigned__' — заявки Google без кампании."""
+    """{строка плана: {'attributed': заявки с кампанией или сетью, 'cost': расход}} + '__unassigned__' — заявки Google без кампании."""
     out, n2i = {}, res["name_to_id"]
     def row_of(cid_):
         return res["plan_row_of"].get(cid_) or res["default_row"] or "__single__"
@@ -344,6 +450,8 @@ def by_plan_row(res):
         cid_ = n2i.get(camp)
         if cid_:
             out.setdefault(row_of(cid_), {"attributed": 0, "cost": 0.0})["attributed"] += 1
+        elif camp in res.get("net_rows", {}):   # звонок на номер сети: кампания неизвестна, проект известен
+            out.setdefault(res["net_rows"][camp] or res["default_row"] or "__single__", {"attributed": 0, "cost": 0.0})["attributed"] += 1
         else:
             un += 1
     out["__unassigned__"] = un
@@ -358,13 +466,13 @@ def report(res, daily=False):
     def row(k):
         return rows.setdefault(k, {"dyn": 0, "adc": 0, "forms": 0})
     for _, r in calls.iterrows():
-        k = n2i.get(r["camp"])
+        k = n2i.get(r["camp"]) or (r["camp"] if r["camp"] in res.get("net_rows", {}) else None)
         (row(k) if k else row("__none__"))["adc" if r["via_call_view"] else "dyn"] += 1
     g = forms[forms["src"] == "google"]
     for _, r in g.iterrows():
         k = n2i.get(r["camp"])
         row(k if k else "__none__")["forms"] += 1
-    ids = sorted(set(rows) | {k for k, v in res["cost"].items() if v > 0}, key=lambda x: (x == "__none__", i2n.get(x, "")))
+    ids = sorted(set(rows) | {k for k, v in res["cost"].items() if v > 0}, key=lambda x: (x == "__none__", i2n.get(x, x)))
     print(f"\n{'кампания':38} {'расход':>8} {'звонки':>7} {'из объявл.':>10} {'формы':>6} {'ИТОГО':>6} {'цена':>7} | {'Ads основн.':>11} {'Ads ф+зв':>8}")
     tot = {"cost": 0.0, "dyn": 0, "adc": 0, "forms": 0, "prim": 0.0, "fa": 0.0}
     for k in ids:

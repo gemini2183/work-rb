@@ -42,6 +42,26 @@ def read_nodes(ga, cid, ag):
     return out
 
 
+def filter_rn(cid, ag, i):
+    return f"customers/{cid}/assetGroupListingGroupFilters/{ag}~{i}"
+
+
+def fill_listing_node(client, n, cid, ag, tmp_id, typ, parent=None, item=None, catch_all=False):
+    """Заполняет create-операцию узла дерева по item_id. Общая функция: её же использует gads_pmax_feed_builder.py.
+    ag - id группы ассетов (или временный отрицательный id при создании вместе с группой)."""
+    n.asset_group = f"customers/{cid}/assetGroups/{ag}"
+    n.resource_name = filter_rn(cid, ag, tmp_id)
+    n.id = tmp_id
+    n.type_ = typ
+    n.listing_source = client.enums.ListingGroupFilterListingSourceEnum.SHOPPING
+    if parent is not None:
+        n.parent_listing_group_filter = filter_rn(cid, ag, parent)
+        if item:
+            n.case_value.product_item_id.value = item
+        elif catch_all:
+            n.case_value.product_item_id.SetInParent()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--customer-id", required=True)
@@ -65,22 +85,8 @@ def main():
     snap.write_text(json.dumps(nodes, ensure_ascii=False, indent=1), encoding="utf-8")
     print("Снимок «до»:", snap)
 
-    def rn(i):
-        return f"customers/{cid}/assetGroupListingGroupFilters/{ag}~{i}"
-
     def node(op_create, tmp_id, typ, parent=None, item=None, catch_all=False):
-        n = op_create
-        n.asset_group = f"customers/{cid}/assetGroups/{ag}"
-        n.resource_name = rn(tmp_id)
-        n.id = tmp_id
-        n.type_ = typ
-        n.listing_source = client.enums.ListingGroupFilterListingSourceEnum.SHOPPING
-        if parent is not None:
-            n.parent_listing_group_filter = rn(parent)
-            if item:
-                n.case_value.product_item_id.value = item
-            elif catch_all:
-                n.case_value.product_item_id.SetInParent()
+        fill_listing_node(client, op_create, cid, ag, tmp_id, typ, parent, item, catch_all)
 
     T = client.enums.ListingGroupFilterTypeEnum
     ops = []

@@ -1,0 +1,10 @@
+Campaign,Ad_group,List_id,Impr,Clicks,Cost,Conv,All_conv
+general_demand_gen / inmarket,inmarket_g1,,35373,69,402.35,0.0,0.0
+general_demand_gen / lal25_a,lal25_a_g1,9509955865,8253,132,263.74,0.0,0.0
+general_demand_gen / lal25_b,lal25_b_g1,9509955865,14729,507,558.41,0.0,1.0
+general_demand_gen / lal25_c,lal25_a_g1,9509955865,8878,242,126.36,2.0,4.0
+general_demand_gen / lal25_d,lal25_a_g1,9509955865,3212,90,49.84,0.0,0.0
+general_demand_gen / lal5_a,lal5_a_g1,9509968495,7,0,0.05,0.0,0.0
+general_demand_gen / themes,search_themes_g1,,6126,117,216.07,0.0,0.0
+shop1 /search,Группа объявлений 1,,0,0,0.0,0.0,0.0
+shop_demand_gen / lal25,feed_g1,9509955865,3539,115,16.67,0.0,0.0

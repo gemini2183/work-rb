@@ -1,0 +1,62 @@
+# ЧЕРНОВИК конфига Search «по названиям конкурентов» ProfiMet для Скрипты/gads_search_campaign_builder.py (18.12.2026).
+# НЕ ЗАПУЩЕН: нет файла текстов RSA (rsa_texts_competitors.yaml), его делает ad-copywriter, fact-checker проверяет.
+# Проверка без записи (после появления текстов), из D:\GitHub\work-rb\Скрипты:
+#   python gads_search_campaign_builder.py --config "<этот файл>"
+customer_id: 7552781705
+campaign_name: "search / competitors"
+rsa_texts_file: rsa_texts_competitors.yaml   # ЕЩЁ НЕТ
+budget: 30                                   # EUR/день (валюта аккаунта - допущение, GAQL не читал)
+strategy: maximize_clicks
+cpc_ceiling: 1.20                            # EUR; допущение: верх страницы по Planner 0,56-2,00, PMax по таким запросам платил ~0,84 за клик
+schedule:
+  - {days: MON-FRI, start: 7, end: 17}       # допущение: как у генерик-сборщика ProfiMet (ПН-ПТ 7-17); у Poliweglan не читал
+geo: [2616]
+languages: [pl, en]
+exclude_user_lists: [9441800617]             # Profimet - уже купившие (gads_search_generic_builder.py, строка 37)
+landing_url: "https://mocnaszklarnia.pl/"
+# Шаблон ProfiMet: utm_campaign=s_{campaignid}_search подхватывает динамический пул Ringostat (gads_search_generic_builder.py, строки 38-42)
+final_url_suffix: "utm_source=google&utm_medium=cpc&utm_campaign=s_{campaignid}_{ifsearch:search}{ifcontent:context}&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}"
+match_types: [EXACT, PHRASE]
+# Минусы уровня кампании: свои бренды и поиск работы. Общие списки «Конкуренты» и «Из запросов» НЕ подключать (они режут 7 из 18 фраз).
+negatives:
+  - profimet
+  - "profi met"
+  - profimetpl
+  - "mocna szklarnia"
+  - mocnaszklarnia
+  - praca
+  - "oferty pracy"
+groups:
+  - name: "alistan"
+    keywords:
+      exact: [alistan, alistan agro, alistan shop]
+      phrase: [alistan, alistan agro, alistan shop]
+  - name: "cultivo"
+    keywords:
+      exact: [cultivo, cultivo tunel]
+      phrase: [cultivo, cultivo tunel]
+  - name: "etl"
+    keywords:
+      exact: [etl group, etl szklarnie]
+      phrase: [etl group, etl szklarnie]
+  - name: "wesoly rolnik"
+    keywords:
+      exact: [wesoly rolnik, wesolyrolnik]
+      phrase: [wesoly rolnik, wesolyrolnik]
+  - name: "ekotunele"
+    keywords:
+      exact: [ekotunele]
+      phrase: [ekotunele]
+  - name: "krosagro"
+    keywords:
+      exact: [krosagro]
+      phrase: [krosagro]
+  - name: "poliszklarnia"
+    keywords:
+      exact: [poliszklarnia]
+      phrase: [poliszklarnia]
+  - name: "other"
+    keywords:
+      exact: [szklarnie24, tunelefoliowe, bartex tunele, szklarnie online]
+      phrase: [szklarnie24, tunelefoliowe, bartex tunele, szklarnie online]
+# Не включены (решение пользователя нужно): nowaszklarnia (бывший клиент агентства, 110 поисков/мес), tgagroculture (его юрлицо, 40).

@@ -1,0 +1,193 @@
+{
+ "plan": {
+  "campaign": "search / montaz",
+  "new_groups": [
+   {
+    "name": "montaz bez z montazem",
+    "bid": 0.01,
+    "copy_ad_from": "szklarnia z montażem",
+    "status": "PAUSED",
+    "keywords": [
+     {
+      "text": "montaż szklarni",
+      "match": "PHRASE"
+     },
+     {
+      "text": "złożenie szklarni",
+      "match": "PHRASE"
+     },
+     {
+      "text": "montaż szklarni poliwęglanowej",
+      "match": "PHRASE"
+     }
+    ]
+   }
+  ]
+ },
+ "groups": {
+  "szklarnia z montażem": {
+   "rn": "customers/7552781705/adGroups/201364263559",
+   "bid": 0.01,
+   "tcpa": 0.0,
+   "status": "ENABLED"
+  },
+  "wymiary z montażem": {
+   "rn": "customers/7552781705/adGroups/202697034952",
+   "bid": 0.01,
+   "tcpa": 0.0,
+   "status": "ENABLED"
+  },
+  "poliwęglan z montażem": {
+   "rn": "customers/7552781705/adGroups/203637133642",
+   "bid": 0.01,
+   "tcpa": 0.0,
+   "status": "ENABLED"
+  },
+  "tunel z montażem": {
+   "rn": "customers/7552781705/adGroups/203637134762",
+   "bid": 0.01,
+   "tcpa": 0.0,
+   "status": "ENABLED"
+  }
+ },
+ "keywords": {
+  "szklarnia z montażem | szklarnia z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~358000470643",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "szklarnia z montażem | szklarnie ogrodowe z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~410411925102",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "szklarnia z montażem | szklarnie z montażem | EXACT": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~651974844622",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "szklarnia z montażem | szklarnia z montażem | EXACT": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~707428119098",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "szklarnia z montażem | szklarnie ogrodowe z montazem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~947734521291",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "szklarnia z montażem | szklarnie z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~1197974179330",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "szklarnia z montażem | szklarnia z montazem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~1595309259089",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "szklarnia z montażem | szklarnia z montazem | EXACT": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~1595309263849",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "szklarnia z montażem | szklarnia ogrodowa z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/201364263559~1596220143597",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "wymiary z montażem | szklarnia z poliwęglanu 3x6m z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/202697034952~1595309259769",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "wymiary z montażem | szklarnia z poliwęglanu 3x6 z montażem | EXACT": {
+   "rn": "customers/7552781705/adGroupCriteria/202697034952~1635970551978",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "wymiary z montażem | szklarnia z poliwęglanu 3x6 z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/202697034952~1675750156489",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "wymiary z montażem | szklarnia z poliwęglanu 3x4 z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/202697034952~2008507871745",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "wymiary z montażem | szklarnia z poliwęglanu 3x4 z montażem | EXACT": {
+   "rn": "customers/7552781705/adGroupCriteria/202697034952~2159607132672",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "poliwęglan z montażem | szklarnie z poliwęglanu z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/203637133642~410411932542",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "poliwęglan z montażem | szklarnia z poliwęglanu z montażem | EXACT": {
+   "rn": "customers/7552781705/adGroupCriteria/203637133642~873844526290",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "poliwęglan z montażem | szklarnie z poliwęglanu z montażem | EXACT": {
+   "rn": "customers/7552781705/adGroupCriteria/203637133642~1006562917651",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "poliwęglan z montażem | szklarnia z poliwęglanu z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/203637133642~1129645211734",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "poliwęglan z montażem | szklarnia poliwęglan z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/203637133642~1196415437202",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "poliwęglan z montażem | szklarnia poliwęglanowa z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/203637133642~1869384835592",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "poliwęglan z montażem | szklarnie poliwęglanowe z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/203637133642~2510136039005",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "tunel z montażem | tunel z poliwęglanu z montażem | PHRASE": {
+   "rn": "customers/7552781705/adGroupCriteria/203637134762~1198274824544",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  },
+  "tunel z montażem | tunel z poliwęglanu z montażem | EXACT": {
+   "rn": "customers/7552781705/adGroupCriteria/203637134762~1661889119256",
+   "status": "ENABLED",
+   "bid": 0.0,
+   "effective_bid": 0.01
+  }
+ }
+}

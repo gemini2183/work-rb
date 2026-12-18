@@ -1,0 +1,103 @@
+=== разрез: аккаунт 7552781705, 2026-12-17 - 2026-12-18; кампаний 1, типы: DEMAND_GEN x1 ===
+
+[placement] Площадки (DEMAND_GEN):
+  group_placement_view (покрытие ниже 100 % = API отдаёт площадки не по всему инвентарю):
+
+  -- dg_search_intent_test (24628971252), group_placement_view:
+  покрытие: расход 35.91 из 50.59 (70.98%), показы 13883 из 19695 (70.49%), клики 74 из 98, просмотры 5 из 7
+  строк 234; крупнейшая - 12.81% расхода кампании, топ-10 - 54.90%; показаны топ-15
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | type | placement | name
+      6.48 18.04%    3934     10    0.25% [0.14%-0.47%]   0.65   1.65      0      0.00% [0.00%-0.10%]    -    -   0.0    0.0  ниже / не отличается | WEBSITE | onet.pl | onet.pl
+      5.36 14.92%     147      6    4.08% [1.88%-8.62%]   0.89  36.43      0      0.00% [0.00%-2.55%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | taboolanews.com | taboolanews.com
+      3.94 10.96%    2831      5    0.18% [0.08%-0.41%]   0.79   1.39      0     0.00% [-0.00%-0.14%]    -    -   0.0    0.0  ниже / не отличается | WEBSITE | wp.pl | wp.pl
+      2.45  6.83%     570      3    0.53% [0.18%-1.54%]   0.82   4.30      0      0.00% [0.00%-0.67%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | olx.pl | olx.pl
+      2.42  6.75%      13      2  15.38% [4.33%-42.23%]   1.21 186.44      0     0.00% [0.00%-22.81%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | lsmagazineimg.com | lsmagazineimg.com
+      2.28  6.36%      49      2   4.08% [1.13%-13.71%]   1.14  46.59      0      0.00% [0.00%-7.27%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | paul-kaik.ai | paul-kaik.ai
+      1.50  4.19%      95      2    2.11% [0.58%-7.35%]   0.75  15.83      1      1.05% [0.19%-5.72%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | defence24.pl | defence24.pl
+      1.24  3.45%     236      2    0.85% [0.23%-3.04%]   0.62   5.25      0     0.00% [-0.00%-1.60%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | pudelek.pl | pudelek.pl
+      1.06  2.96%       2      1  50.00% [9.45%-90.55%]   1.06 531.71      0     0.00% [0.00%-65.76%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | lifestylisher.com | lifestylisher.com
+      1.03  2.88%     240      3    1.25% [0.43%-3.61%]   0.34   4.31      0      0.00% [0.00%-1.58%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | niezalezna.pl | niezalezna.pl
+      0.87  2.41%     176      2    1.14% [0.31%-4.05%]   0.43   4.92      0      0.00% [0.00%-2.14%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | money.pl | money.pl
+      0.86  2.39%     500      2    0.40% [0.11%-1.45%]   0.43   1.71      0      0.00% [0.00%-0.76%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | tvn24.pl | tvn24.pl
+      0.69  1.91%       3      1  33.33% [6.15%-79.23%]   0.69 229.20      0     0.00% [0.00%-56.15%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | thrilltrek.com | thrilltrek.com
+      0.60  1.66%      19      2  10.53% [2.94%-31.39%]   0.30  31.36      0     0.00% [0.00%-16.82%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | econozi.com | econozi.com
+      0.57  1.58%      86      1    1.16% [0.21%-6.30%]   0.57   6.60      0      0.00% [0.00%-4.28%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | weather.com | weather.com
+  итого: расход 35.91, показы 13883, клики 74, CTR 0.53%, просмотры 5, доля просмотров 0.04%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_group_placement_view_2026-12-17_2026-12-18.csv)
+  detail_placement_view (покрытие ниже 100 % = API отдаёт площадки не по всему инвентарю):
+
+  -- dg_search_intent_test (24628971252), detail_placement_view:
+  покрытие: расход 35.91 из 50.59 (70.98%), показы 9183 из 19695 (46.63%), клики 74 из 98, просмотры 5 из 7
+  ВНИМАНИЕ: строки содержат почти все клики, но не все показы - CTR и доли просмотров этого разреза смещены вверх, с кампанией их не сравнивать; пометки «выше/ниже» здесь ненадёжны.
+  строк 448; крупнейшая - 7.80% расхода кампании, топ-10 - 32.88%; показаны топ-15
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | type | placement | name
+      3.95 10.99%       1      1 100.00% [20.65%-100.00%]   3.95 3946.20      0     0.00% [0.00%-79.35%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | atlas.taboolanews.com/new-summary-page/3431583544022340344 | atlas.taboolanews.com/new-summary-page/3431583544022340344
+      2.11  5.88%       2      1  50.00% [9.45%-90.55%]   2.11 1054.88      0     0.00% [0.00%-65.76%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | contents.lsmagazineimg.com/ls-vendor-18/cdo-activity/general-resources/lockscreen/template/116/72f043b5-b48f-455e-be76-e26fb5c59f0a/index-1796006611.html | contents.lsmagazineimg.com/ls-vendor-18/cdo-activity/general-resources/lockscreen/template/116/72f043b5-b48f-455e-be76-e26fb5c59f0a/index-1796006611.html
+      2.11  5.88%       2      1  50.00% [9.45%-90.55%]   2.11 1054.88      0     0.00% [0.00%-65.76%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | paul-kaik.ai/articles/smakosze.pl/be37731a-d6fa-46f2-b4ee-fbab1560eda1 | paul-kaik.ai/articles/smakosze.pl/be37731a-d6fa-46f2-b4ee-fbab1560eda1
+      1.75  4.88%       1      1 100.00% [20.65%-100.00%]   1.75 1751.11      0     0.00% [0.00%-79.35%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | www.olx.pl/d/oferta/felgi-aluminiowe-mercedes-komplet-8jx18-5x112-ml-gl-r-kl-a251-401-1102-CID5-ID1bZRiM.html | www.olx.pl/d/oferta/felgi-aluminiowe-mercedes-komplet-8jx18-5x112-ml-gl-r-kl-a251-401-1102-CID5-ID1bZRiM.html
+      1.28  3.56%       3      1  33.33% [6.15%-79.23%]   1.28 425.68      0     0.00% [0.00%-56.15%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | defence24.pl/przemysl/mesko-celuje-w-przyszlosc-stawka-jest-nasze-bezpieczenstwo | defence24.pl/przemysl/mesko-celuje-w-przyszlosc-stawka-jest-nasze-bezpieczenstwo
+      1.24  3.45%      11      2  18.18% [5.14%-47.70%]   0.62 112.58      0     0.00% [0.00%-25.88%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | www.pudelek.pl/maria-debska-olsniewa-w-przeswitujacej-sukience-ecru-na-premierze-filmu-przez-sciane-zdjecia-7361627418556896g | www.pudelek.pl/maria-debska-olsniewa-w-przeswitujacej-sukience-ecru-na-premierze-filmu-przez-sciane-zdjecia-7361627418556896g
+      1.23  3.42%       5      1  20.00% [3.62%-62.45%]   1.23 245.76      0     0.00% [0.00%-43.45%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | przegladsportowy.onet.pl/siatkowka/wyjechal-po-latach-z-polski-do-berlina-dlatego-teskni-za-naszym-krajem/me19py0 | przegladsportowy.onet.pl/siatkowka/wyjechal-po-latach-z-polski-do-berlina-dlatego-teskni-za-naszym-krajem/me19py0
+      1.06  2.96%       2      1  50.00% [9.45%-90.55%]   1.06 531.71      0     0.00% [0.00%-65.76%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | www.lifestylisher.com/LifestylisherPage/details.html | www.lifestylisher.com/LifestylisherPage/details.html
+      0.97  2.69%    1406      1    0.07% [0.01%-0.40%]   0.97   0.69      0      0.00% [0.00%-0.27%]    -    -   0.0    0.0  ниже / не отличается | WEBSITE | www.onet.pl | www.onet.pl
+      0.94  2.61%      18      1   5.56% [0.99%-25.76%]   0.94  52.14      0     0.00% [0.00%-17.59%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | wiadomosci.wp.pl/tluste-koty-pis-nie-chca-dac-dobrego-przykladu-idea-piekna-kompletnie-niewykonalna-7361821263648800a | wiadomosci.wp.pl/tluste-koty-pis-nie-chca-dac-dobrego-przykladu-idea-piekna-kompletnie-niewykonalna-7361821263648800a
+      0.94  2.61%       2      1  50.00% [9.45%-90.55%]   0.94 469.22      0     0.00% [0.00%-65.76%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | sportowefakty.wp.pl/skoki-narciarskie | sportowefakty.wp.pl/skoki-narciarskie
+      0.91  2.53%       5      1  20.00% [3.62%-62.45%]   0.91 181.88      0     0.00% [0.00%-43.45%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | www.onet.pl/informacje/onetwiadomosci/karol-nawrocki-na-szczycie-g20-ekspert-lezenie-rejtanem-nie-mialo-sensu/cq76egt,79cfc278 | www.onet.pl/informacje/onetwiadomosci/karol-nawrocki-na-szczycie-g20-ekspert-lezenie-rejtanem-nie-mialo-sensu/cq76egt,79cfc278
+      0.83  2.30%       5      1  20.00% [3.62%-62.45%]   0.83 165.44      0     0.00% [0.00%-43.45%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | sportowefakty.wp.pl/pilka-reczna/1289757/zwyciestwo-ani-przez-moment-nie-bylo-zagrozone-szwedzi-bezlitosni-po-meczu-z-pol | sportowefakty.wp.pl/pilka-reczna/1289757/zwyciestwo-ani-przez-moment-nie-bylo-zagrozone-szwedzi-bezlitosni-po-meczu-z-pol
+      0.82  2.28%       6      1  16.67% [3.01%-56.35%]   0.82 136.24      0     0.00% [0.00%-39.03%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | wiadomosci.onet.pl/kraj/ulaskawienia-za-wplaty-na-fundacje-politycy-koalicji-o-porazajacych-zeznaniach/bh9f0p9 | wiadomosci.onet.pl/kraj/ulaskawienia-za-wplaty-na-fundacje-politycy-koalicji-o-porazajacych-zeznaniach/bh9f0p9
+      0.79  2.21%      54      1    1.85% [0.33%-9.77%]   0.79  14.68      0      0.00% [0.00%-6.64%]    -    -   0.0    0.0  мало показов / мало показов | WEBSITE | sportowefakty.wp.pl/pilka-nozna/1289799/bayern-monachium-reaguje-na-slowa-roberta-lewandowskiego | sportowefakty.wp.pl/pilka-nozna/1289799/bayern-monachium-reaguje-na-slowa-roberta-lewandowskiego
+  итого: расход 35.91, показы 9183, клики 74, CTR 0.81%, просмотры 5, доля просмотров 0.05%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_detail_placement_view_2026-12-17_2026-12-18.csv)
+
+[format] Формат показа и ролики (DEMAND_GEN):
+
+  -- dg_search_intent_test (24628971252), format:
+  покрытие: расход 50.59 из 50.59 (100.00%), показы 19694 из 19695 (99.99%), клики 98 из 98, просмотры 7 из 7
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | format
+     50.58 99.98%   19682     98    0.50% [0.41%-0.61%]   0.52   2.57      0      0.00% [0.00%-0.02%]   0%   0%   0.0    0.0  мало показов / мало показов | UNKNOWN
+      0.01  0.01%       9      0   0.00% [0.00%-29.91%]      -   0.62      7   77.78% [45.26%-93.68%] 100%  78%   0.0    0.0  мало показов / мало показов | INSTREAM_SKIPPABLE
+      0.00  0.01%       3      0   0.00% [0.00%-56.15%]      -   1.07      0     0.00% [0.00%-56.15%]  67%   0%   0.0    0.0  мало показов / мало показов | INFEED
+  итого: расход 50.59, показы 19694, клики 98, CTR 0.50%, просмотры 7, доля просмотров 0.04%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_format_2026-12-17_2026-12-18.csv)
+
+  Внимание: клик и «просмотр» в разных форматах возникают по-разному (в in-feed доля просмотров и квартили считаются на другой базе) - форматы между собой сравнивать с этой оговоркой.
+
+  -- dg_search_intent_test (24628971252), video:
+  покрытие: расход 0.01 из 50.59 (0.02%), показы 12 из 19695 (0.06%), клики 0 из 98, просмотры 7 из 7
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | video_id | video_title
+      0.00 35.77%       3      0   0.00% [0.00%-56.15%]      -   1.05      1    33.33% [6.15%-79.23%]  67%  33%   0.0    0.0  мало показов / мало показов | u1-s39GYNyU | Bez skręcania szklarni samemu
+      0.00 34.42%       5      0   0.00% [0.00%-43.45%]      -   0.61      3   60.00% [23.07%-88.24%] 100%  60%   0.0    0.0  мало показов / мало показов | uSb81oet_s8 | Szklarnia gotowa pod klucz
+      0.00 28.53%       3      0   0.00% [0.00%-56.15%]      -   0.84      3 100.00% [43.85%-100.00%] 100% 100%   0.0    0.0  мало показов / мало показов | wVM6lZMk3pE | Bez skręcania szklarni samemu
+      0.00  1.28%       1      0   0.00% [0.00%-79.35%]      -   0.11      0     0.00% [0.00%-79.35%] 100%   0%   0.0    0.0  мало показов / мало показов | bV1BBGlv_IQ | Szklarnia z montażem
+  итого: расход 0.01, показы 12, клики 0, CTR 0.00%, просмотры 7, доля просмотров 58.33%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_video_2026-12-17_2026-12-18.csv)
+
+  -- dg_search_intent_test (24628971252), format_x_video:
+  покрытие: расход 0.01 из 50.59 (0.02%), показы 12 из 19695 (0.06%), клики 0 из 98, просмотры 7 из 7
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | format | video_id | video_title
+      0.00 28.53%       3      0   0.00% [0.00%-56.15%]      -   0.84      3 100.00% [43.85%-100.00%] 100% 100%   0.0    0.0  мало показов / мало показов | INSTREAM_SKIPPABLE | wVM6lZMk3pE | Bez skręcania szklarni samemu
+      0.00 24.00%       1      0   0.00% [0.00%-79.35%]      -   2.11      0     0.00% [0.00%-79.35%] 100%   0%   0.0    0.0  мало показов / мало показов | INFEED | uSb81oet_s8 | Szklarnia gotowa pod klucz
+      0.00 23.40%       1      0   0.00% [0.00%-79.35%]      -   2.06      1 100.00% [20.65%-100.00%] 100% 100%   0.0    0.0  мало показов / мало показов | INSTREAM_SKIPPABLE | u1-s39GYNyU | Bez skręcania szklarni samemu
+      0.00 12.37%       2      0   0.00% [0.00%-65.76%]      -   0.54      0     0.00% [0.00%-65.76%]  50%   0%   0.0    0.0  мало показов / мало показов | INFEED | u1-s39GYNyU | Bez skręcania szklarni samemu
+      0.00 10.41%       4      0   0.00% [0.00%-48.99%]      -   0.23      3   75.00% [30.06%-95.44%] 100%  75%   0.0    0.0  мало показов / мало показов | INSTREAM_SKIPPABLE | uSb81oet_s8 | Szklarnia gotowa pod klucz
+      0.00  1.28%       1      0   0.00% [0.00%-79.35%]      -   0.11      0     0.00% [0.00%-79.35%] 100%   0%   0.0    0.0  мало показов / мало показов | INSTREAM_SKIPPABLE | bV1BBGlv_IQ | Szklarnia z montażem
+  итого: расход 0.01, показы 12, клики 0, CTR 0.00%, просмотры 7, доля просмотров 58.33%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_format_x_video_2026-12-17_2026-12-18.csv)
+
+  -- dg_search_intent_test (24628971252), format_x_device:
+  покрытие: расход 50.59 из 50.59 (100.00%), показы 19695 из 19695 (100.00%), клики 98 из 98, просмотры 7 из 7
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | format | device
+     32.19 63.63%    9113     75    0.82% [0.66%-1.03%]   0.43   3.53      0      0.00% [0.00%-0.04%]   0%   0%   0.0    0.0  выше / не отличается | UNKNOWN | MOBILE
+     18.02 35.63%   10354     22    0.21% [0.14%-0.32%]   0.82   1.74      0      0.00% [0.00%-0.04%]   0%   0%   0.0    0.0  ниже / не отличается | UNKNOWN | DESKTOP
+      0.36  0.72%     214      1    0.47% [0.08%-2.60%]   0.36   1.69      0      0.00% [0.00%-1.76%]   0%   0%   0.0    0.0  мало показов / мало показов | UNKNOWN | TABLET
+      0.00  0.01%       7      0   0.00% [0.00%-35.43%]      -   0.57      6   85.71% [48.69%-97.43%] 100%  86%   0.0    0.0  мало показов / мало показов | INSTREAM_SKIPPABLE | MOBILE
+      0.00  0.01%       3      0   0.00% [0.00%-56.15%]      -   1.07      0     0.00% [0.00%-56.15%]  67%   0%   0.0    0.0  мало показов / мало показов | INFEED | MOBILE
+      0.00  0.00%       2      0   0.00% [0.00%-65.76%]      -   0.80      1    50.00% [9.45%-90.55%] 100%  50%   0.0    0.0  мало показов / мало показов | INSTREAM_SKIPPABLE | DESKTOP
+      0.00  0.00%       2      0   0.00% [0.00%-65.76%]      -   0.00      0     0.00% [0.00%-65.76%]   0%   0%   0.0    0.0  мало показов / мало показов | UNKNOWN | CONNECTED_TV
+  итого: расход 50.59, показы 19695, клики 98, CTR 0.50%, просмотры 7, доля просмотров 0.04%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_format_x_device_2026-12-17_2026-12-18.csv)
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_coverage_2026-12-17_2026-12-18.csv)
+
+=== Итог по разрезам ===
+  placement (DEMAND_GEN): ok
+  format (DEMAND_GEN): ok

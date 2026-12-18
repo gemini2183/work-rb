@@ -1,0 +1,126 @@
+﻿time;user;client;type;op;campaign;fields;old;new
+2026-12-01 09:05:28.449893;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_search / brand;status;status=PAUSED;status=ENABLED
+2026-12-01 09:05:33.575677;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / garden_plants;status;status=PAUSED;status=ENABLED
+2026-12-01 09:05:38.420514;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-01 09:05:49.784991;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;shop_pmax / garden_plants;amount_micros;budget=350.0;budget=100.0
+2026-12-01 09:06:03.788178;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / garden_plants;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-01 09:06:18.592926;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_search / rozmiary;status;status=PAUSED;status=ENABLED
+2026-12-01 09:07:01.655647;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;general_pmax / in_market;amount_micros;budget=350.0;budget=100.0
+2026-12-01 09:07:10.089775;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;general_pmax / competitors;amount_micros;budget=300.0;budget=100.0
+2026-12-01 09:07:23.782555;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / competitors;status;status=PAUSED;status=ENABLED
+2026-12-01 09:07:46.083563;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / in_market;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-01 09:08:02.166141;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / in_market;status;status=PAUSED;status=ENABLED
+2026-12-01 09:09:21.381983;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;general_demand_gen / lal25_c;amount_micros;budget=1000.0;budget=130.0
+2026-12-01 09:09:24.984194;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_demand_gen / lal25_d;status;status=ENABLED;status=PAUSED
+2026-12-01 09:09:38.387975;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_demand_gen / lal25_c;target_cpa.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-01 09:09:47.318946;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_demand_gen / lal25_c;status;status=PAUSED;status=ENABLED
+2026-12-01 11:19:29.966628;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / competitors;status;status=ENABLED;status=PAUSED
+2026-12-01 11:19:29.966628;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / in_market;status;status=ENABLED;status=PAUSED
+2026-12-01 16:42:45.34359;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_search / rozmiary;status;status=ENABLED;status=PAUSED
+2026-12-02 10:15:25.441083;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_demand_gen / lal25_c;status;status=ENABLED;status=PAUSED
+2026-12-02 10:16:08.202207;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;general_pmax / in_market;amount_micros;budget=100.0;budget=80.0
+2026-12-02 10:16:13.436968;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / in_market;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-02 10:16:43.759551;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;general_pmax / competitors;amount_micros;budget=100.0;budget=80.0
+2026-12-02 10:17:03.817671;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / competitors;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-02 12:24:01.226189;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-03 09:06:11.550439;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / in_market;status;status=PAUSED;status=ENABLED
+2026-12-03 12:23:17.481445;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-03 12:23:31.303538;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_search / rozmiary;status;status=PAUSED;status=ENABLED
+2026-12-03 12:25:12.443641;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-03 12:32:05.553682;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-03 14:45:45.499497;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_search / rozmiary;status;status=ENABLED;status=PAUSED
+2026-12-03 16:19:12.847688;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / competitors;status;status=PAUSED;status=ENABLED
+2026-12-03 17:08:20.150612;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_pmax / competitors;status;status=ENABLED;status=PAUSED
+2026-12-04 09:19:10.340176;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_pmax / competitors;status;status=PAUSED;status=ENABLED
+2026-12-05 18:14:10.008957;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / competitors;status;status=ENABLED;status=PAUSED
+2026-12-05 18:14:10.008957;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-05 18:14:10.008957;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / in_market;status;status=ENABLED;status=PAUSED
+2026-12-07 08:58:03.00571;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / themes;final_url_suffix;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 09:03:14.698594;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / themes;status;status=PAUSED;status=ENABLED
+2026-12-07 10:53:16.737529;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_search / rozmiary;manual_cpc.enhanced_cpc_enabled,target_spend.cpc_bid_ceiling_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 10:53:52.490887;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_search / rozmiary;name;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 10:55:12.212213;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_search / rozmiary;status;status=PAUSED;status=ENABLED
+2026-12-07 10:56:06.890273;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_search / rozmiary;final_url_suffix;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 11:02:00.793996;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;ai_max_setting.enable_ai_max,asset_automation_settings;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 11:02:21.732347;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;manual_cpc.enhanced_cpc_enabled;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 11:02:47.706175;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;shop_tail;amount_micros;budget=300.0;budget=100.0
+2026-12-07 12:02:25.156582;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-07 12:02:37.252244;adwhitemcc@gmail.com;6;CAMPAIGN_BUDGET;CREATE;shop_demand_gen / lal25;amount_micros,delivery_method,explicitly_shared,id,name,resource_name;budget=0.0;budget=50.0
+2026-12-07 12:02:37.252244;adwhitemcc@gmail.com;6;CAMPAIGN;CREATE;shop_demand_gen / lal25;advertising_channel_type,campaign_budget,contains_eu_political_advertising,demand_gen_campaign_settings.upgraded_targeting,geo_target_type_setting.negative_geo_target_type,geo_target_type_setting.positive_geo_target_type,id,name,resource_name,shopping_setting.merchant_id,status,target_cpa.target_cpa_micros,tracking_url_template;status=UNSPECIFIED;status=PAUSED
+2026-12-07 12:14:38.435332;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_demand_gen / lal25;tracking_url_template;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 12:15:21.228561;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_demand_gen / lal25;name;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 12:21:11.655062;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_demand_gen / lal25;name,tracking_url_template;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 12:22:39.996765;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / garden_plants;status;status=ENABLED;status=PAUSED
+2026-12-07 12:25:18.328263;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_demand_gen / lal25;status;status=PAUSED;status=ENABLED
+2026-12-07 12:27:00.380788;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general / search / poliweglan;status;status=PAUSED;status=ENABLED
+2026-12-07 12:27:33.982314;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general / search / poliweglan;manual_cpc.enhanced_cpc_enabled;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 14:10:35.804236;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-07 16:42:04.974287;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;shop_tail;amount_micros;budget=100.0;budget=70.0
+2026-12-07 16:44:02.134623;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;shop_tail;amount_micros;budget=70.0;budget=50.0
+2026-12-07 16:53:45.160008;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / v2;asset_automation_settings;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 16:54:01.521658;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / v2;final_url_suffix;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 17:10:16.067491;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / v2;status;status=PAUSED;status=ENABLED
+2026-12-07 17:12:12.274821;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / v2;campaign_group;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-07 17:22:32.468466;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / in_market;status;status=PAUSED;status=ENABLED
+2026-12-07 17:29:31.31942;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-07 17:29:58.866216;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-07 17:47:19.966495;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;general / search / poliweglan;amount_micros;budget=120.0;budget=80.0
+2026-12-08 11:48:00.211919;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;shop_tail;amount_micros;budget=50.0;budget=35.0
+2026-12-08 11:48:10.936948;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-08 12:19:47.050659;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general / search / poliweglan;status;status=ENABLED;status=PAUSED
+2026-12-08 12:47:51.10938;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general / search / poliweglan;status;status=PAUSED;status=ENABLED
+2026-12-08 13:43:02.101921;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-08 13:50:28.385092;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;shop_tail;amount_micros;budget=35.0;budget=50.0
+2026-12-08 13:50:32.640517;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-08 13:52:08.180501;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-08 13:58:23.695043;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-09 12:16:15.422045;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-09 12:56:20.203682;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general / search / poliweglan;status;status=ENABLED;status=PAUSED
+2026-12-10 09:27:00.043776;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-10 09:27:03.237465;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general / search / poliweglan;status;status=PAUSED;status=ENABLED
+2026-12-10 09:43:19.128025;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;shop_pmax / v2;amount_micros;budget=50.0;budget=70.0
+2026-12-10 09:43:21.744445;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-10 09:46:17.472245;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;target_spend.cpc_bid_ceiling_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 10:13:09.915163;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / v2;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 10:13:17.255877;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;shop_pmax / v2;amount_micros;budget=70.0;budget=100.0
+2026-12-10 10:17:34.229663;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;general_pmax / in_market;amount_micros;budget=80.0;budget=160.0
+2026-12-10 10:18:37.63835;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / themes;status;status=ENABLED;status=PAUSED
+2026-12-10 10:22:20.026467;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / competitors;status;status=PAUSED;status=ENABLED
+2026-12-10 10:31:01.334683;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;target_roas.target_roas,target_spend.cpc_bid_ceiling_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 10:48:55.551616;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / competitors;asset_automation_settings;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 10:53:50.848875;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / in_market;asset_automation_settings;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 10:55:27.133498;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;target_roas.target_roas;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 10:55:33.332708;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-10 11:13:33.07514;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_demand_gen / lal25;status;status=ENABLED;status=PAUSED
+2026-12-10 11:20:28.197573;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / v3;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 11:20:38.866756;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / v3;;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 11:21:08.898808;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax / v3;asset_automation_settings;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-10 11:22:29.088591;infobox.anton@gmail.com;2;CAMPAIGN_BUDGET;UPDATE;general_pmax / competitors;amount_micros;budget=80.0;budget=110.0
+2026-12-10 16:04:09.06626;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=ENABLED;status=PAUSED
+2026-12-11 11:40:44.482818;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_pmax;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-11 11:41:16.534658;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_pmax / v2;status;status=ENABLED;status=PAUSED
+2026-12-11 11:41:30.538858;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_pmax / v3;status;status=ENABLED;status=PAUSED
+2026-12-11 12:29:52.480534;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;shop_pmax;status;status=PAUSED;status=ENABLED
+2026-12-12 14:11:28.958477;infobox.anton@gmail.com;2;CAMPAIGN;UPDATE;general_pmax / competitors;status;status=ENABLED;status=PAUSED
+2026-12-13 12:48:54.177753;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_tail;status;status=PAUSED;status=ENABLED
+2026-12-14 09:53:35.370569;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_demand_gen / lal25;;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-14 09:55:59.863112;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_demand_gen / lal25;status;status=PAUSED;status=ENABLED
+2026-12-14 09:56:25.877368;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_pmax_rozmiary;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-14 09:56:26.290703;adwhitemcc@gmail.com;6;CAMPAIGN_BUDGET;UPDATE;general_pmax_rozmiary;amount_micros;budget=120.0;budget=50.0
+2026-12-14 09:56:59.352572;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_pmax_rozmiary;status;status=PAUSED;status=ENABLED
+2026-12-14 09:58:46.327703;adwhitemcc@gmail.com;6;CAMPAIGN_BUDGET;CREATE;general_demand_gen / competitors;amount_micros,delivery_method,explicitly_shared,id,name,resource_name;budget=0.0;budget=50.0
+2026-12-14 09:58:46.327703;adwhitemcc@gmail.com;6;CAMPAIGN;CREATE;general_demand_gen / competitors;advertising_channel_type,campaign_budget,contains_eu_political_advertising,demand_gen_campaign_settings.upgraded_targeting,geo_target_type_setting.negative_geo_target_type,geo_target_type_setting.positive_geo_target_type,id,name,resource_name,status;status=UNSPECIFIED;status=PAUSED
+2026-12-14 10:02:24.696404;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_demand_gen / competitors;status;status=PAUSED;status=ENABLED
+2026-12-14 10:03:53.265462;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_pmax / themes;maximize_conversions.target_cpa_micros;status=UNSPECIFIED;status=UNSPECIFIED
+2026-12-14 10:03:54.222255;adwhitemcc@gmail.com;6;CAMPAIGN_BUDGET;UPDATE;general_pmax / themes;amount_micros;budget=80.0;budget=50.0
+2026-12-14 10:07:11.023301;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_pmax / themes;status;status=PAUSED;status=ENABLED
+2026-12-14 10:08:56.873173;adwhitemcc@gmail.com;6;CAMPAIGN_BUDGET;CREATE;general_search / competitors;amount_micros,delivery_method,explicitly_shared,id,name,resource_name;budget=0.0;budget=50.0
+2026-12-14 10:08:56.873173;adwhitemcc@gmail.com;6;CAMPAIGN;CREATE;general_search / competitors;advertising_channel_type,ai_max_setting.enable_ai_max,asset_automation_settings,campaign_budget,contains_eu_political_advertising,final_url_suffix,geo_target_type_setting.negative_geo_target_type,geo_target_type_setting.positive_geo_target_type,id,name,network_settings.target_content_network,network_settings.target_google_search,network_settings.target_search_network,resource_name,status,target_spend.cpc_bid_ceiling_micros;status=UNSPECIFIED;status=PAUSED
+2026-12-14 10:11:32.054851;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_search / competitors;status;status=PAUSED;status=ENABLED
+2026-12-14 10:16:00.905104;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general / search / poliweglan;status;status=ENABLED;status=PAUSED
+2026-12-14 10:26:32.694181;adwhitemcc@gmail.com;6;CAMPAIGN_BUDGET;CREATE;shop_pmax / 40x20;amount_micros,delivery_method,explicitly_shared,id,name,resource_name;budget=0.0;budget=50.0
+2026-12-14 10:26:32.694181;adwhitemcc@gmail.com;6;CAMPAIGN;CREATE;shop_pmax / 40x20;advertising_channel_type,asset_automation_settings,brand_guidelines_enabled,campaign_budget,contains_eu_political_advertising,final_url_suffix,geo_target_type_setting.negative_geo_target_type,geo_target_type_setting.positive_geo_target_type,id,name,resource_name,shopping_setting.merchant_id,status;status=UNSPECIFIED;status=PAUSED
+2026-12-14 10:26:50.476316;adwhitemcc@gmail.com;6;CAMPAIGN_BUDGET;CREATE;general_pmax_rozmiary_cpa130;amount_micros,delivery_method,explicitly_shared,id,name,resource_name;budget=0.0;budget=50.0
+2026-12-14 10:26:50.476316;adwhitemcc@gmail.com;6;CAMPAIGN;CREATE;general_pmax_rozmiary_cpa130;advertising_channel_type,asset_automation_settings,brand_guidelines_enabled,campaign_budget,contains_eu_political_advertising,final_url_suffix,geo_target_type_setting.negative_geo_target_type,geo_target_type_setting.positive_geo_target_type,id,maximize_conversions.target_cpa_micros,name,resource_name,status;status=UNSPECIFIED;status=PAUSED
+2026-12-14 10:30:29.932081;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;general_pmax_rozmiary_cpa130;status;status=PAUSED;status=ENABLED
+2026-12-14 10:30:41.261692;adwhitemcc@gmail.com;6;CAMPAIGN;UPDATE;shop_pmax / 40x20;status;status=PAUSED;status=ENABLED

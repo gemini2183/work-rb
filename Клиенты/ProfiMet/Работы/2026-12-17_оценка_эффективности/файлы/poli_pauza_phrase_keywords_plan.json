@@ -1,0 +1,8 @@
+{
+ "campaign": "Search | Poliweglan | Pl",
+ "pause_keywords": [
+  {"group": "szklarnie z poliwęglanu [phrase]", "text": "szklarnie ogrodowe z poliwęglanu", "match": "PHRASE"},
+  {"group": "szklarnie z poliwęglanu [phrase]", "text": "szklarnie z poliweglanu", "match": "PHRASE"},
+  {"group": "szklarnie z poliwęglanu [phrase]", "text": "szklarnie poliweglanowe", "match": "PHRASE"}
+ ]
+}

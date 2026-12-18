@@ -1,0 +1,7 @@
+{
+ "name": "shop_search / rozmiary",
+ "status": "ENABLED",
+ "strategy": "MANUAL_CPC",
+ "target_cpa": 0.0,
+ "cpc_ceiling": 0.0
+}

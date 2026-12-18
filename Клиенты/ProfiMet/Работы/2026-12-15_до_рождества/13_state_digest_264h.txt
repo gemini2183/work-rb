@@ -1,0 +1,114 @@
+=== Сводка изменений за 264 ч (с 2026-12-04 14:20, Варшава), клиент ProfiMet ===
+
+[1] События сторожа:
+  2026-12-04T18:37:17  pmax1_test: БЮДЖЕТ 72 → 60 €: вечерний возврат к базовому  [расход дня 77.52 €, заявок 1]
+  2026-12-06T17:47:21  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-07T14:09:30  pmax1_test: ПРЕДУПРЕЖДЕНИЕ: расход 79.26 = 90% допустимого 88.00 (заявок 2)  [расход дня 79.26 €, заявок 0]
+  2026-12-07T15:48:13  pmax1_test: БЮДЖЕТ 60 → 72 €: люфт: заявок 5, цена 18.0 € ≤ 100% цели, расход 90.0 ≥ 85% бюджета  [расход дня 89.98 €, заявок 2]
+  2026-12-07T16:57:19  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 93.92 €, заявок 2]
+  2026-12-07T17:03:43  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 94.03 €, заявок 2]
+  2026-12-07T17:08:03  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-07T17:08:16  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 94.28 €, заявок 2]
+  2026-12-07T17:22:55  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-07T17:36:30  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 94.6 €, заявок 2]
+  2026-12-07T17:45:28  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-08T09:41:46  pmax1_test: БЮДЖЕТ 72 → 60 €: утро: возврат к базовому бюджету (откат люфта); БЮДЖЕТ 60 → 72 €: базовый шаг: 3 дня подряд цена ≤ 22 € и расход ≥ 80% бюджета, шаг +20%  [расход дня 2.42 €, заявок 0]
+  2026-12-08T13:54:52  pmax1_test: ВМЕШАТЕЛЬСТВО (не сторож): бюджет 72.0 → 90.0  [расход дня 65.37 €, заявок 0]
+  2026-12-08T13:55:03  dg_montaz_warm_lal: ВМЕШАТЕЛЬСТВО (не сторож): бюджет 350.0 → 60.0; статус ПАУЗА → ВКЛ; стратегия ставок / цель TARGET_CPA, tCPA 33 → TARGET_CPA, tCPA 25  [расход дня 0.0 €, заявок 0]
+  2026-12-08T13:57:28  dg_lookalike25: ВМЕШАТЕЛЬСТВО (не сторож): бюджет 420.0 → 40.0; стратегия ставок / цель TARGET_CPA, tCPA 33 → TARGET_CPA, tCPA 25  [расход дня 0.0 €, заявок 0]
+  2026-12-08T13:59:51  dg_lookalike25: ВМЕШАТЕЛЬСТВО (не сторож): статус ПАУЗА → ВКЛ  [расход дня 0.0 €, заявок 0]
+  2026-12-10T14:50:34  pmax1_test: ПРЕДУПРЕЖДЕНИЕ: расход 39.80 = 90% допустимого 44.00 (заявок 0)  [расход дня 39.8 €, заявок 0]
+  2026-12-10T15:38:34  pmax1_test: ПАУЗА цена заявки: расход 44.03 ≥ допустимого 44.00 = (2+0)×22  [расход дня 44.03 €, заявок 0]
+  2026-12-11T08:38:08  pmax1_test: УТРЕННЕЕ ВОЗОБНОВЛЕНИЕ: пауза сторожа 2026-12-10 по причине «цена заявки», новых правок кампании человеком нет, вторых пауз за 3 дня нет; БЮДЖЕТ 90 → 60 €: базовый шаг: вчера расход 50 € при 0 заявках — выше допустимого  [расход дня 0.0 €, заявок 0]
+  2026-12-11T09:47:00  dg_montaz_warm_lal: ВМЕШАТЕЛЬСТВО (не сторож): бюджет 60.0 → 75.0  [расход дня 0.2 €, заявок 0]
+  2026-12-11T09:49:16  pmax1_test: ВМЕШАТЕЛЬСТВО (не сторож): бюджет 60.0 → 73.76; стратегия ставок / цель MAXIMIZE_CONVERSIONS, tCPA 21.1 → MAXIMIZE_CONVERSIONS, tCPA 23.21 [adwhitemcc@gmail.com через GOOGLE_ADS_API, 08:38]  [расход дня 1.07 €, заявок 0]
+  2026-12-11T09:49:30  dg_montaz_warm_lal: ВМЕШАТЕЛЬСТВО (не сторож): стратегия ставок / цель TARGET_CPA, tCPA 25 → TARGET_CPA, tCPA 30  [расход дня 0.2 €, заявок 0]
+  2026-12-11T09:54:12  dspl_rtg_engage_mid: ВМЕШАТЕЛЬСТВО (не сторож): статус ПАУЗА → ВКЛ  [расход дня 0.0 €, заявок 0]
+  2026-12-11T09:54:15  dspl_rtg_basket: ВМЕШАТЕЛЬСТВО (не сторож): статус ПАУЗА → ВКЛ  [расход дня 0.0 €, заявок 0]
+  2026-12-11T09:54:25  search / szklarnia/tunel (excl. poliweglan): ВМЕШАТЕЛЬСТВО (не сторож): статус ПАУЗА → ВКЛ  [расход дня 0.0 €, заявок 0]
+  2026-12-11T15:42:05  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T15:47:05  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T15:47:10  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 22.15 €, заявок 1]
+  2026-12-11T15:58:58  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T15:59:00  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 23.2 €, заявок 1]
+  2026-12-11T16:07:12  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T16:13:51  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T16:34:07  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T16:43:21  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T16:43:22  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 26.27 €, заявок 1]
+  2026-12-11T16:51:13  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T16:51:13  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 26.64 €, заявок 1]
+  2026-12-11T16:56:21  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T16:56:22  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 26.81 €, заявок 1]
+  2026-12-11T17:08:07  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T17:13:25  pmax01_call_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 0.0 €, заявок 0]
+  2026-12-11T17:25:00  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 29.44 €, заявок 1]
+  2026-12-11T21:33:49  pmax1_test: бюджет: ошибка ResourceExhausted: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v23.errors.Goog  [расход дня 30.21 €, заявок 1]
+  2026-12-12T14:10:00  search / szklarnia/tunel (excl. poliweglan): ВМЕШАТЕЛЬСТВО (не сторож): статус ВКЛ → ПАУЗА  [расход дня 18.47 €, заявок 0]
+  2026-12-12T14:14:51  search / montaz: ВМЕШАТЕЛЬСТВО (не сторож): расписание показов 6 интервалов → 5 интервалов  [расход дня 15.91 €, заявок 0]
+  2026-12-14T16:31:46  dspl_rtg_engage_mid: ПРЕДУПРЕЖДЕНИЕ: расход 18.21 = 91% допустимого 20.00 (заявок 0)  [расход дня 18.21 €, заявок 0]
+  2026-12-15T10:19:20  dspl_rtg_engage_mid: ПАУЗА расход без заявок подряд: 30.16 ≥ 3× цели 10 = 30.00 (до сегодня 27.96 + сегодня 2.20), заявок сегодня 0  [расход дня 2.2 €, заявок 0]
+  (рутина: «без изменений» 20, ошибок чтения 3404)
+
+[2] Изменения в кабинете (история изменений Google Ads):
+  2026-12-15 10:19:22  dspl_rtg_engage_mid: CAMPAIGN UPDATE статус ENABLED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-12 14:09:35  search / szklarnia/tunel (excl. poliweglan): CAMPAIGN UPDATE статус ENABLED → PAUSED  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: status]
+  2026-12-11 09:55:09  dspl_rtg_engage_mid: CAMPAIGN UPDATE  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: target_spend.cpc_bid_ceiling_micros]
+  2026-12-11 09:54:44  dspl_rtg_basket: CAMPAIGN UPDATE  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: target_spend.cpc_bid_ceiling_micros]
+  2026-12-11 09:54:10  dspl_rtg_engage_mid: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: status]
+  2026-12-11 09:53:47  dspl_rtg_basket: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: status]
+  2026-12-11 09:53:40  search / szklarnia/tunel (excl. poliweglan): CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: status]
+  2026-12-11 09:48:13  pmax1_test: CAMPAIGN UPDATE  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: maximize_conversions.target_cpa_micros]
+  2026-12-11 09:48:13  pmax1_test: CAMPAIGN_BUDGET UPDATE бюджет 60.00 → 73.76  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: amount_micros]
+  2026-12-11 09:46:51  dg_montaz_warm_lal: CAMPAIGN UPDATE  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: target_cpa.target_cpa_micros]
+  2026-12-11 09:46:26  dg_montaz_warm_lal: CAMPAIGN_BUDGET UPDATE бюджет 60.00 → 75.00  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: amount_micros]
+  2026-12-11 08:38:12  pmax1_test: CAMPAIGN_BUDGET UPDATE бюджет 90.00 → 60.00  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: amount_micros]
+  2026-12-11 08:38:09  pmax1_test: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-10 15:38:37  pmax1_test: CAMPAIGN UPDATE статус ENABLED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-08 13:57:36  dg_lookalike25: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: status]
+  2026-12-08 13:57:10  dg_lookalike25: CAMPAIGN_BUDGET UPDATE бюджет 420.00 → 40.00  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: amount_micros]
+  2026-12-08 13:57:10  dg_lookalike25: CAMPAIGN UPDATE  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: target_cpa.target_cpa_micros]
+  2026-12-08 13:54:53  dg_montaz_warm_lal: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: status]
+  2026-12-08 13:54:44  dg_montaz_warm_lal: CAMPAIGN UPDATE  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: target_cpa.target_cpa_micros]
+  2026-12-08 13:54:23  dg_montaz_warm_lal: CAMPAIGN_BUDGET UPDATE бюджет 350.00 → 60.00  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: amount_micros]
+  2026-12-08 13:53:55  pmax1_test: CAMPAIGN_BUDGET UPDATE бюджет 72.00 → 90.00  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: amount_micros]
+  2026-12-08 09:41:55  pmax1_test: CAMPAIGN_BUDGET UPDATE бюджет 60.00 → 72.00  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: amount_micros]
+  2026-12-08 09:41:53  pmax1_test: CAMPAIGN_BUDGET UPDATE бюджет 72.00 → 60.00  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: amount_micros]
+  2026-12-07 15:48:17  pmax1_test: CAMPAIGN_BUDGET UPDATE бюджет 60.00 → 72.00  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: amount_micros]
+  2026-12-04 18:37:21  pmax1_test: CAMPAIGN_BUDGET UPDATE бюджет 72.00 → 60.00  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: amount_micros]
+  Прочие объекты (счётчики):
+    CAMPAIGN_CRITERION REMOVE: 2  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com]
+
+[3] Состояние сейчас:
+  ENABLED  Search | Brand | Pl: бюджет 200 €, расход сегодня 17.33 €, показы 20, клики 7
+  ENABLED  Search | Poliweglan | Pl: бюджет 350 €, расход сегодня 39.02 €, показы 288, клики 33
+  ENABLED  dg_lookalike25: бюджет 40 €, расход сегодня 3.85 €, показы 1480, клики 85
+  ENABLED  dg_montaz_warm_lal: бюджет 75 €, расход сегодня 0.93 €, показы 583, клики 11
+  ENABLED  dspl_rtg_basket: бюджет 50 €, расход сегодня 0.00 €, показы 5, клики 0
+  ENABLED  pmax1_test: бюджет 74 €, расход сегодня 37.24 €, показы 15767, клики 355
+  ENABLED  search / montaz: бюджет 300 €, расход сегодня 17.10 €, показы 7, клики 3
+  PAUSED   dspl_rtg_engage_mid: бюджет 20 €, расход сегодня 2.63 €, показы 1263, клики 17
+  ВНИМАНИЕ: на паузе, но с расходом сегодня (остановлены в течение дня): dspl_rtg_engage_mid
+
+[4] Темп бюджета против плана месяца:
+  --- ProfiMet Теплицы Польша (все кампании аккаунта) ---
+  план месяца (Декабрь 26, строка «ProfiMet Теплицы Польша»): бюджет 6000, заявок 200, цена заявки 30
+  срез: расход по завершённым дням 1–14: 1688; сегодня на сейчас 118; заявок по стандарту (звонки Ringostat + формы Supabase, Google Ads) за месяц 71; для сравнения основные конверсии Ads 53.0
+  расход: 1688 из 2710 по линейному плану на 14 дн. (62%) -> ОТСТАЁМ; недобор 1022
+  среднее в день: последние 3 дня 116, 7 дней 145; нужно в день на остаток (17 дн. с сегодня), чтобы выйти на 6000: 254
+  заявки: 71.0 из 200; нужная цена заявки на остаток = (6000 - 1688) / 129.0 = 33 (план 30)
+  упирается ли в бюджет (7 дн., Search):
+    Search | Brand | Pl: дневной бюджет 200, доля показов 90%, потеряно по бюджету 0%, по рейтингу 10% (средневзвешено по расходу)
+    Search | Poliweglan | Pl: дневной бюджет 350, доля показов 51%, потеряно по бюджету 0%, по рейтингу 49% (средневзвешено по расходу)
+    search / montaz: дневной бюджет 300, доля показов 99%, потеряно по бюджету 0%, по рейтингу 1% (средневзвешено по расходу)
+    сумма дневных бюджетов Search: 850/день -> потолок на месяц ~25840 (Google тратит до 2x в день, но не больше 30,4x дневного бюджета за месяц)
+    Если «потеряно по бюджету» ~0, повышение бюджета расход не поднимет: тормозят ставки, рейтинг, охват.
+  плашки статуса и упор в бюджет (14 дн.; «ограничено бюджетом» = BUDGET_CONSTRAINED из API):
+    Search | Brand | Pl: статус LIMITED, причины: причина не расшифрована API (код 1); бюджет 200, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 12, макс. расход 42 (21%)
+    Search | Poliweglan | Pl: статус LIMITED, причины: причина не расшифрована API (код 1); бюджет 350, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 12, макс. расход 69 (20%)
+    pmax1_test: статус LIMITED, причины: ОГРАНИЧЕНО БЮДЖЕТОМ; бюджет 74, рекомендация по бюджету ЕСТЬ, дней ≥ 90% бюджета 4 из 10, макс. расход 123 (166%)  <-- БЮДЖЕТ
+    search / montaz: статус LIMITED, причины: причина не расшифрована API (код 1); бюджет 300, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 11, макс. расход 23 (8%)
+    dg_montaz_warm_lal: статус LEARNING, причины: обучение стратегии; бюджет 75, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 6, макс. расход 32 (43%)
+    dg_lookalike25: статус LEARNING, причины: обучение стратегии; бюджет 40, рекомендация по бюджету нет, дней ≥ 90% бюджета 1 из 6, макс. расход 38 (96%)
+
+Это чтение. Что значимо — внести в Журнал_изменений/Решения и в задачи.
