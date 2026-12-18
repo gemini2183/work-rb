@@ -48,17 +48,21 @@ def load_sheet(sheet_id, worksheet):
     return df
 
 
-def fetch_ringostat(date_from):
+def fetch_ringostat(date_from, fields=None, date_to=None):
+    """Звонки аккаунта EkspertAgro с date_from по date_to (по умолчанию по сегодня). `fields` - свой список полей API
+    (должен включать utm_source, utm_medium, utm_campaign, pool_name, unique_call, caller, dst, calldate); без него прежний набор."""
     key = yaml.safe_load(open(MONITORING_CONFIG, encoding="utf-8"))["ringostat"]["auth_key"]
     r = requests.get(
         "https://api.ringostat.net/calls/list",
         params={"export_type": "json", "from": f"{date_from} 00:00:00",
-                "to": pd.Timestamp.now().strftime("%Y-%m-%d 23:59:59"),
-                "fields": "calldate,caller,dst,disposition,billsec,call_type,uniqueid,utm_source,utm_medium,"
-                          "utm_campaign,pool_name,unique_call"},
+                "to": f"{date_to} 23:59:59" if date_to else pd.Timestamp.now().strftime("%Y-%m-%d 23:59:59"),
+                "fields": fields or "calldate,caller,dst,disposition,billsec,call_type,uniqueid,utm_source,utm_medium,"
+                                    "utm_campaign,pool_name,unique_call"},
         headers={"Auth-key": key, "Content-Type": "application/json; charset=utf-8"}, timeout=300)
     r.raise_for_status()
     df = pd.DataFrame(r.json())
+    if df.empty:   # за отрезок без звонков API отдаёт пустой список
+        return df
     for c in ("utm_source", "utm_medium", "utm_campaign", "pool_name"):
         df[c] = df[c].fillna("")
     df["ts"] = pd.to_datetime(df["calldate"], errors="coerce", utc=True)

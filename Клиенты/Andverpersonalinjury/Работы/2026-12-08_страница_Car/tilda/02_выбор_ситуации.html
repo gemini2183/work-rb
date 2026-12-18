@@ -67,11 +67,32 @@
   .lv-root .lv-card-panel{padding:0 24px 24px}
 }
 
+.lv-root .lv-cbslot .t-rec{padding:0!important;margin:0!important;background:none!important;display:block}
+.lv-root .lv-cbslot .t-container{display:block;margin:0;padding:0;max-width:none;width:auto}
+.lv-root .lv-cbslot .t-col{float:none;display:block;width:100%!important;max-width:none;margin:0!important;padding:0!important}
+.lv-root .lv-cbslot .t-input-group{margin:0 0 12px}
+.lv-root .lv-cbslot .t-input-title{display:block;margin:0 0 5px;padding:0;font:700 12.5px/1.3 var(--lv-font)!important;color:var(--lv-text2)!important}
+.lv-root .lv-cbslot .t-input-block{margin:0}
+.lv-root .lv-cbslot .t-input{display:block;width:100%;height:48px;padding:0 14px;border:1px solid var(--lv-line2)!important;border-radius:10px!important;background:#fff!important;color:var(--lv-text)!important;font:500 16px/1.2 var(--lv-font)!important;box-shadow:none}
+.lv-root .lv-cbslot .t-input-phonemask__wrap{display:flex!important;align-items:center!important;flex-wrap:nowrap!important}
+.lv-root .lv-cbslot .t-input-phonemask__wrap .t-input-phonemask__select{width:auto!important;flex:0 0 auto!important;position:static!important}
+.lv-root .lv-cbslot .t-input-phonemask__wrap input.t-input-phonemask{flex:1 1 auto;width:auto!important;min-width:0;height:100%!important;padding:0 0 0 6px!important;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}
+.lv-root .lv-cbslot .t-input::placeholder{color:var(--lv-muted)!important;opacity:1!important}
+.lv-root .lv-cbslot .t-form__submit{margin:14px 0 0}
+.lv-root .lv-cbslot .t-submit{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;height:auto;padding:12px 20px;border-radius:10px!important;background:var(--lv-gold)!important;color:#fff!important;font:800 16px/1.25 var(--lv-font)!important;cursor:pointer}
+.lv-root .lv-cbslot .t-submit:hover{background:var(--lv-gold-dark)!important}
+.lv-root .lv-cbslot .t-input-error{margin:4px 0 0;color:#c0392b;font:600 12.5px/1.3 var(--lv-font)}
+.lv-root .lv-cbslot .t-form__successbox{padding:18px;border-radius:10px;background:#e3eee5;color:#17242b;font:600 15px/1.55 var(--lv-font)}
+.lv-root .lv-cbslot .t-form__errorbox-wrapper{margin:8px 0 0;font:600 13px/1.4 var(--lv-font);color:#c0392b}
+.lv-root .lv-cbslot{margin-top:16px;padding:20px;border-radius:14px;background:var(--lv-cream);border:1px solid var(--lv-line);max-width:480px}
+.lv-root .lv-cbslot[hidden]{display:none!important}
+.lv-root .lv-cb-title{margin:0 0 14px;font:800 18px/1.3 var(--lv-font);color:var(--lv-text)}
+
 </style>
 <div class="lv-root" id="lv-b02">
 <section class="lv-sec lv-sec-cream" id="lv-situation"><div class="lv-in lv-narrow">
 <h2>Not ready to call yet?</h2>
-<p class="lv-sub">Pick what's closest to your situation. See what a free review can tell you.</p>
+<p class="lv-sub">If you or someone in your car was hurt, pick what's closest to your situation and see what a free review can tell you.</p>
 <div class="lv-cards" id="lv-cards">
 <div class="lv-card" data-situation="offer">
 <button type="button" class="lv-card-btn" aria-expanded="false" aria-controls="lv-a-offer"><span>I got a settlement offer</span><i class="lv-arr" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
@@ -80,7 +101,7 @@
 <p class="lv-ans-text">Once you sign, the claim may be closed before the full medical picture is known.</p>
 <p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
 <ul class="lv-ans-list"><li>what an early offer may leave out: future treatment, lost income, lasting limitations</li><li>what to avoid before you answer the insurer</li><li>whether a lawyer can help you. Hiring one is your choice.</li></ul>
-<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#lv-callback" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
 
 </div></div>
 <div class="lv-card" data-situation="insurer">
@@ -90,7 +111,7 @@
 <p class="lv-ans-text">First check who is calling and which insurer they represent: what you must do can differ for your own insurer and the other side's. Asked for a recorded statement and unsure? Call us before you agree.</p>
 <p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
 <ul class="lv-ans-list"><li>what applies to you with this insurer</li><li>what not to do, so you don't lose compensation</li><li>your next steps, in plain language</li></ul>
-<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#lv-callback" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
 
 </div></div>
 <div class="lv-card" data-situation="need_lawyer">
@@ -100,7 +121,7 @@
 <p class="lv-ans-text">The first review is free, with no obligation to hire the firm. If you do hire, there are no upfront costs, and the attorney fee is paid out of what is recovered. If nothing is recovered, you owe no attorney fee. We cover case costs and collect only when we win.</p>
 <p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
 <ul class="lv-ans-list"><li>what applies to your case, not general advice</li><li>how the fee works, before you sign anything</li><li>your next steps. Hire now, later, or not at all.</li></ul>
-<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#lv-callback" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
 
 </div></div>
 <div class="lv-card" data-situation="case_worth">
@@ -110,7 +131,7 @@
 <p class="lv-ans-text">The value depends on the facts, your injuries, the evidence, who was at fault and the insurance coverage.</p>
 <p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
 <ul class="lv-ans-list"><li>which facts move the value of a case like yours</li><li>where your case stands, based on what you tell us</li><li>what not to do, so you don't lose compensation</li></ul>
-<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#lv-callback" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
 
 </div></div>
 <div class="lv-card" data-situation="have_case">
@@ -120,7 +141,7 @@
 <p class="lv-ans-text">If you were injured, a free case review can tell you whether a lawyer can help. Partial responsibility does not automatically mean there is no claim, though compensation can be reduced by your share of fault.</p>
 <p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
 <ul class="lv-ans-list"><li>whether a lawyer can help you</li><li>how shared fault can affect a claim</li><li>your next steps, in plain language</li></ul>
-<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#lv-callback" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
 
 </div></div>
 <div class="lv-card" data-situation="other">
@@ -130,7 +151,7 @@
 <p class="lv-ans-text">Rear-end or intersection crash, multi-vehicle collision, DUI or wrong-way driver, rideshare or work vehicle, or you were hit while walking or cycling. You don't need documents yet.</p>
 <p class="lv-ans-lead">In your free review, an attorney can tell you:</p>
 <ul class="lv-ans-list"><li>what applies to your kind of crash, not general advice</li><li>what not to do, so you don't lose compensation</li><li>your next steps, in plain language</li></ul>
-<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#accident-case-review" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
+<div class="lv-ans-actions"><a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="situation_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a><a class="lv-btn lv-btn-secondary" href="#lv-callback" data-ldv-cta="situation_form" data-leave>Call me back</a></div>
 
 </div></div>
 </div>
@@ -144,21 +165,60 @@
 (function(){
   var root=document.getElementById("lv-b02"); if(!root) return;
 
-  var POP='#accident-case-review';
+  /* "Call me back" in an answer opens the native form (T678) placed RIGHT AFTER this block, inside the open answer */
+  var formRec=null, marker=null, slot=null;
   function setSit(v){
     try{
-      var f=document.querySelector('[data-tooltip-hook="'+POP+'"] input[name="situation"]')||document.querySelector('input[name="situation"]');
+      if(!formRec) return;
+      var f=formRec.querySelector('input[name="situation"]');
       if(f){ f.value=v; }
     }catch(e){}
   }
-  function bindPopupLinks(scope, valueFn){
-    Array.prototype.forEach.call(scope.querySelectorAll('a[href="'+POP+'"]'), function(a){
-      a.addEventListener('click', function(){
-        var v = valueFn ? valueFn(a) : '';
-        setSit(v); setTimeout(function(){ setSit(v); }, 300);
-      });
-    });
+  function initCb(){
+    var rec0 = root.closest ? (root.closest('.t-rec') || root.closest('[id^="rec"]')) : null;
+    var n = rec0 ? rec0.nextElementSibling : null;
+    if (n && n.querySelector && n.querySelector('form.t-form')) { formRec = n; }
+    if (!formRec) {
+      Array.prototype.forEach.call(root.querySelectorAll('a[data-leave]'), function(a){ a.style.display='none'; });
+      if (window.console) { console.warn('lv: callback form (T678) must be the record right after block 02; Call me back hidden'); }
+      return;
+    }
+    marker = document.createElement('span');
+    marker.style.display = 'none';
+    formRec.parentNode.insertBefore(marker, formRec);
+    formRec.style.display = 'none';
+    try {
+      var lbls = formRec.querySelectorAll('.t-input-title');
+      if (lbls[0]) lbls[0].textContent = 'Your name';
+      if (lbls[1]) lbls[1].textContent = 'Phone number';
+      var nm = formRec.querySelector('input[name="name"], input[name="Name"]'); if (nm) nm.setAttribute('placeholder','Enter your name');
+      var bt = formRec.querySelector('.t-btnflex__text, .t-submit'); if (bt) bt.textContent = 'Get My Free Case Review';
+    } catch(e) {}
+    slot = document.createElement('div');
+    slot.className = 'lv-cbslot';
+    slot.hidden = true;
+    slot.innerHTML = '<p class="lv-cb-title">Prefer we call you? Leave your number.</p>';
   }
+  function parkCb(){
+    if (!formRec) return;
+    slot.hidden = true;
+    if (slot.parentNode) { slot.parentNode.removeChild(slot); }
+    if (marker.parentNode) { marker.parentNode.insertBefore(formRec, marker.nextSibling); }
+    formRec.style.display = 'none';
+  }
+  function openCb(card, a){
+    if (!formRec) return;
+    var wasHere = slot.parentNode && card.contains(slot) && !slot.hidden;
+    parkCb();
+    if (wasHere) return;
+    var actions = a.closest('.lv-ans-actions');
+    actions.parentNode.insertBefore(slot, actions.nextSibling);
+    slot.appendChild(formRec);
+    formRec.style.display = '';
+    slot.hidden = false;
+    setSit(card.getAttribute('data-situation'));
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initCb); } else { initCb(); }
 
   window.dataLayer = window.dataLayer || [];
   var cardsBox = root.querySelector('.lv-cards');
@@ -173,6 +233,7 @@
       o.querySelector('.lv-card-panel').hidden = true;
     });
     cardsBox.classList.remove('lv-has-open');
+    parkCb();
     noText.hidden = true; noBtn.setAttribute('aria-expanded','false');
     current = '';
   }
@@ -210,10 +271,13 @@
       }
     });
   });
-  /* "Call me back" inside an answer: the form gets the chosen situation; call buttons need nothing */
-  bindPopupLinks(root, function(a){
-    var card = a.closest ? a.closest('.lv-card') : null;
-    return card ? card.getAttribute('data-situation') : '';
+  /* "Call me back": form under the answer; the form gets the chosen situation; call buttons need nothing */
+  Array.prototype.forEach.call(root.querySelectorAll('a[data-leave]'), function(a){
+    a.addEventListener('click', function(ev){
+      ev.preventDefault();
+      var card = a.closest('.lv-card');
+      if (card) { openCb(card, a); }
+    });
   });
 
 })();

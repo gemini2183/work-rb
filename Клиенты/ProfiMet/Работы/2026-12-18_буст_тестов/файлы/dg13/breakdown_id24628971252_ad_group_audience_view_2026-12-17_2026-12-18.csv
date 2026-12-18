@@ -1,0 +1,2 @@
+﻿campaign_id,campaign,ad_group,type,segment,cost,cost_share,impressions,clicks,ctr,ctr_lo95,ctr_hi95,cpc,cpm,video_views,view_rate,view_rate_lo95,view_rate_hi95,p25,p50,p75,p100,conversions,all_conversions,cost_per_conv_lo95,cost_per_conv_hi95,ctr_vs_rest,view_rate_vs_rest
+24628971252,dg_search_intent_test,intent_queries,CUSTOM_AUDIENCE,Целевые запросы,50.59,1.0,19691,98,0.004977,0.004086,0.006061,0.516175,2.568946,7,0.000355,0.000172,0.000734,0.916667,0.666667,0.583333,0.583333,0.0,0.0,13.712868,,мало показов,мало показов

@@ -1,0 +1,6 @@
+# 2026-12-18T12:31:35 | EXECUTE | gtm_publish_version.py --account 6353362488 --container 261134482 --version 18 --execute --log-file D:/GitHub/work-rb/Клиенты/Andverpersonalinjury/Работы/2026-12-08_страница_Car/файлы/gtm_publish_v18_2026-12-18.log
+сейчас живая: версия 17 «topic pages: триггер формы + ldv-moto-form (Motorcycle)»: тегов 35, переменных 19, триггеров 26
+будет опубликована: версия 18 «situation_select: GA4 событие выбора ситуации (копия Car), без публикации»: тегов 36, переменных 20, триггеров 27
+после публикации живая: версия 18 «situation_select: GA4 событие выбора ситуации (копия Car), без публикации»: тегов 36, переменных 20, триггеров 27
+ОК
+откат: --version 17 --execute

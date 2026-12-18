@@ -53,6 +53,11 @@ channels:
     utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: s_19153311519_search}
     pool: *dyn_pool
 
+  # Добавлено 2026-12-18: Search competitors (сценарий проверки; живая проверка 18.12 12:58 вернула номер пула Google CPC_dyn).
+  - name: "Реальная: Search competitors (s_24650576338_search) -> Google CPC_dyn"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: s_24650576338_search}
+    pool: *dyn_pool
+
   - name: "Реальная: PMax pmax1_test (pmax1_23775369828_) -> Google CPC_dyn"
     utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: pmax1_23775369828_}
     pool: *dyn_pool

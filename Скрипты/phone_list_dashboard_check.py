@@ -24,6 +24,13 @@
 звонка), «Относим к <канал>» (Да / Под вопросом / Нет / —) и «Почему». Порядок: обращение клиента за окно до звонка -> Нет;
 продажа до звонка -> Нет; нечего относить -> —; сомнения в метке или данных -> Под вопросом; иначе Да.
 
+Режим `--history` (2026-12-11, тоже только чтение; код в `phone_history.py`): по списку телефонов одна полная хронология каждого
+номера - Ringostat обоих проектов (ProfiMet и Ekspertagro), все листы CRM, Tilda и Supabase обоих проектов; переадресованные
+звонки EA связаны с ногой ProfiMet. Не требует --utm-prefix / --from / --to / --db-*; колонка телефона по умолчанию «Телефон»,
+история с 2024-01-01. Выход `numlist_<name>_хронология.{md,csv}`.
+    PYTHONUTF8=1 python phone_list_dashboard_check.py --client ProfiMet --history --phones-file <список.csv> \
+        --out-dir "../Клиенты/<Имя>/Работы/<папка>" --name спорные [--cache путь_вне_вики.pkl]
+
 Переиспользует: `crm_utm_cohort` (load_sources, build_records, cluster, order_info, CLIENTS),
 `profimet_ringostat_full_export.fetch` (расширенные поля API). Вердикты учёта есть только для клиентов, у которых есть
 дашборд в этом коде (проверен ProfiMet).
@@ -1548,7 +1555,7 @@ def main():
     ap.add_argument("--phones-sheet-id", help="id Google-таблицы со списком номеров")
     ap.add_argument("--phones-tab", help="лист со списком")
     ap.add_argument("--phones-file", help="вместо таблицы: CSV/TSV с колонками номера и id либо по номеру в строке")
-    ap.add_argument("--phone-header", default="Номер", help="название колонки с номером")
+    ap.add_argument("--phone-header", default=None, help="название колонки с номером (по умолчанию «Номер», с --history «Телефон»)")
     ap.add_argument("--id-header", default="№", help="название колонки с порядковым номером")
     ap.add_argument("--comment-header", default="Комментарий", help="колонка комментария: строки с непустым не получают нового текста")
     ap.add_argument("--date-header", default=None, help="колонка списка с датой обращения ДД.ММ: сверить с найденной")
@@ -1558,11 +1565,16 @@ def main():
     ap.add_argument("--db-phone-header", default="Телефон")
     ap.add_argument("--db-label", default=None, help="как называть дашборд в колонках (по умолчанию --db-tab)")
     ap.add_argument("--channel-label", default="YT", help="короткое имя канала в названии колонки про исходящий")
-    ap.add_argument("--utm-prefix", required=True, help="префикс utm_campaign, например yt_")
-    ap.add_argument("--from", dest="date_from", required=True, help="начало периода обращений с меткой ГГГГ-ММ-ДД")
-    ap.add_argument("--to", dest="date_to", required=True, help="конец периода ГГГГ-ММ-ДД включительно")
+    ap.add_argument("--utm-prefix", help="префикс utm_campaign, например yt_ (обязателен без --history)")
+    ap.add_argument("--from", dest="date_from", help="начало периода обращений с меткой ГГГГ-ММ-ДД (обязательно без --history)")
+    ap.add_argument("--to", dest="date_to", help="конец периода ГГГГ-ММ-ДД включительно (обязательно без --history)")
     ap.add_argument("--window-days", type=int, default=60, help="окно нового учёта")
-    ap.add_argument("--history-from", default="2025-08-01", help="начало истории старого учёта")
+    ap.add_argument("--history-from", default=None, help="начало истории старого учёта (2025-08-01); с --history - с какой даты читать источники (2024-01-01)")
+    ap.add_argument("--history", action="store_true", help="только хронология по номерам: оба Ringostat, все листы CRM, формы (phone_history.py)")
+    ap.add_argument("--touch-header", default="Первое касание", help="--history: колонка списка с временем спорного касания ДД.ММ.ГГГГ ЧЧ:ММ")
+    ap.add_argument("--order-header", default="Заказ в дашборде", help="--history: колонка списка с номером заказа (первое слово)")
+    ap.add_argument("--fwd-min", type=float, default=3, help="--history: допуск пары «звонок EA - нога переадресации в ProfiMet», минут")
+    ap.add_argument("--max-rows", type=int, default=22, help="--history: строк таблицы на номер в md (всё остальное - в CSV)")
     ap.add_argument("--skip-ids", default="", help="id через запятую: не готовить им текст (их комментарии не трогать)")
     ap.add_argument("--redo-ids", default="", help="id через запятую или all: готовить текст и при непустом комментарии (для замены своих "
                     "прошлых текстов; защита ручных правок - в gsheet_fill_empty_cells.py --replace-from)")
@@ -1585,6 +1597,17 @@ def main():
     a = ap.parse_args()
     if not a.phones_file and not (a.phones_sheet_id and a.phones_tab):
         ap.error("нужен список: --phones-sheet-id и --phones-tab или --phones-file")
+    a.phone_header = a.phone_header or ("Телефон" if a.history else "Номер")
+    a.history_from = a.history_from or ("2024-01-01" if a.history else "2025-08-01")
+    if a.history:
+        import phone_history
+        out_dir = Path(a.out_dir) if a.out_dir else client_stats_dir(CLIENTS[a.client]["folder"])
+        out_dir.mkdir(parents=True, exist_ok=True)
+        phone_history.run(a, read_phones(a), API_FIELDS, out_dir)
+        return
+    missing = [flag for flag, v in (("--utm-prefix", a.utm_prefix), ("--from", a.date_from), ("--to", a.date_to)) if v is None]
+    if missing:
+        ap.error("the following arguments are required: " + ", ".join(missing))
     if not a.db_file and not (a.db_sheet_id or a.phones_sheet_id):
         ap.error("нужен дашборд: --db-sheet-id или --db-file")
     a.db_label = a.db_label or a.db_tab

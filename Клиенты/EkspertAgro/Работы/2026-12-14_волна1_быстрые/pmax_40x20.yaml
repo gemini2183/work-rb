@@ -1,0 +1,59 @@
+# Скрипты/gads_pmax_feed_builder.py: EkspertAgro, PMax с фидом, только теплицы с профилем 40x20 (М2 из 30_план.md, 14.12.2026).
+# Запуск из папки Скрипты: python gads_pmax_feed_builder.py --config "<этот файл>" [--execute | --read-back]
+# Цели ставок здесь НЕ задаются (gads_set_campaign_custom_goal.py), общий лимит расхода - в guard_config.yaml (отдельным «да»).
+
+customer_id: "8826134558"
+client_folder: EkspertAgro
+campaign_name: "shop_pmax / 40x20"
+budget_per_day: 50                      # PLN
+bidding: {strategy: MAXIMIZE_CONVERSIONS}   # без tCPA
+
+merchant_id: 5690794627
+feed_label: null                        # в фиде 14.12 один feed label (PL)
+product_filter:                         # теплицы с профилем 40x20 в названии; фундаменты и аксессуары не проходят по началу названия
+  dimension: product_item_id            # item_id берутся из фида при каждом запуске
+  select:
+    statuses: [ELIGIBLE]
+    any_of:
+      - {title_starts_with: Szklarni, title_contains: "40x20"}
+      - {title_starts_with: Szklarni, title_contains: "40×20"}   # в фиде 12 названий со знаком «×» (Ekspert Tunel 40×20)
+  export_csv: файлы/pmax_40x20_товары.csv
+
+asset_group:
+  name: "40x20"
+  final_url: https://ekspertagro.pl/
+  path1: szklarnie
+
+brand:                                  # уровень кампании, те же ассеты, что у shop_pmax
+  logo_asset_id: 315822292116
+  business_name_asset_id: 314556660604  # «TIG»
+
+call_asset_id: 447767440762             # +48172508694, пул Shop Network (схема номеров 11.12)
+
+audience:                               # сигнал, не ограничение
+  include:
+    user_lists: [9475706784]            # CRM-покупатели
+    user_interests: [80501, 80896]      # in-market Outdoor Items, Lawn Care & Gardening
+  description: "CRM 9475706784 + in-market 80501, 80896"
+
+exclude_user_lists: [9475706784]        # уже купившие (CRM), как в shop_pmax; решение сессии 14.12
+
+geo_ids: [2616]                         # Польша
+geo_mode: PRESENCE
+languages: [1030, 1000]                 # pl, en
+schedule:
+  - {days: [MON, TUE, WED, THU, FRI], start: "8:00", end: "18:00"}
+
+negative_keywords:
+  match: PHRASE
+  texts:
+    - rzecznik praw konsumenta
+    - reklamacja
+    - odstąpienie od umowy
+    - zwrot towaru
+    - infolinia
+    - skarga
+
+final_url_suffix: "utm_source=google&utm_medium=cpc&utm_campaign=shop_pmax_40x20"
+
+forbidden_texts: ["249 zł", "249zl", "249 PLN"]

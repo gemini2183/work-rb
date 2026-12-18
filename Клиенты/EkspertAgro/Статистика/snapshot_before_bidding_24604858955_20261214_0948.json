@@ -1,0 +1,7 @@
+{
+ "name": "shop_demand_gen / lal25",
+ "status": "PAUSED",
+ "strategy": "TARGET_CPA",
+ "target_cpa": 100.0,
+ "cpc_ceiling": 0.0
+}

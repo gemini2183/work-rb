@@ -1,0 +1,5 @@
+﻿campaign_id,campaign,video_id,video_title,cost,cost_share,impressions,clicks,ctr,ctr_lo95,ctr_hi95,cpc,cpm,video_views,view_rate,view_rate_lo95,view_rate_hi95,p25,p50,p75,p100,conversions,all_conversions,cost_per_conv_lo95,cost_per_conv_hi95,ctr_vs_rest,view_rate_vs_rest
+24628971252,dg_search_intent_test,u1-s39GYNyU,Bez skręcania szklarni samemu,0.0,0.35767,3,0,0.0,0.0,0.561497,,1.05,1,0.333333,0.061492,0.79234,0.666667,0.666667,0.333333,0.333333,0.0,0.0,0.000854,,мало показов,мало показов
+24628971252,dg_search_intent_test,uSb81oet_s8,Szklarnia gotowa pod klucz,0.0,0.344158,5,0,0.0,0.0,0.434482,,0.6062,3,0.6,0.230724,0.882379,1.0,0.6,0.6,0.6,0.0,0.0,0.000822,,мало показов,мало показов
+24628971252,dg_search_intent_test,wVM6lZMk3pE,Bez skręcania szklarni samemu,0.0,0.285341,3,0,0.0,0.0,0.561497,,0.837667,3,1.0,0.438503,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.000681,,мало показов,мало показов
+24628971252,dg_search_intent_test,bV1BBGlv_IQ,Szklarnia z montażem,0.0,0.012831,1,0,0.0,0.0,0.793451,,0.113,0,0.0,0.0,0.793451,1.0,0.0,0.0,0.0,0.0,0.0,3.1e-05,,мало показов,мало показов

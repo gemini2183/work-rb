@@ -1,0 +1,107 @@
+План: D:\GitHub\work-rb\Клиенты\EkspertAgro\Работы\2026-12-16_замена_номеров_визиток\call_plan.yaml; страна номеров PL; режим: ЗАПИСЬ
+
+=== Номер +48225987479: кампаний 5 ===
+  заменяемый ассет 447664805216 PL +48-222-572-372 (привязок в плане 4): reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION; conversion_action=customers/8826134558/conversionActions/179; расписание: без расписания (круглосуточно)
+  заменяемый ассет 447767699377 PL +48-222-572-372 (привязок в плане 1): reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION; conversion_action=customers/8826134558/conversionActions/179; расписание: без расписания (круглосуточно)
+  настройки заменяемых ассетов одинаковы
+  СТАНЕТ: НОВЫЙ ассет PL +48225987479 с настройками ассета 447664805216: reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION; conversion_action=customers/8826134558/conversionActions/179; расписание: без расписания (круглосуточно)
+
+=== Номер +48225987514: кампаний 4 ===
+  заменяемый ассет 447767440762 PL +48-172-508-694 (привязок в плане 2): reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION; conversion_action=customers/8826134558/conversionActions/179; расписание: без расписания (круглосуточно)
+  заменяемый ассет 315700577477 PL +48-225-987-224 (привязок в плане 2): reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION; conversion_action=customers/8826134558/conversionActions/179; расписание: без расписания (круглосуточно)
+  настройки заменяемых ассетов одинаковы
+  СТАНЕТ: НОВЫЙ ассет PL +48225987514 с настройками ассета 447767440762: reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION; conversion_action=customers/8826134558/conversionActions/179; расписание: без расписания (круглосуточно)
+
+БЫЛО -> СТАНЕТ по кампаниям:
+  24360520273 «general_pmax_rozmiary» (PAUSED, PERFORMANCE_MAX)
+      было:   447664805216 PL +48-222-572-372 [ENABLED]
+      станет: новый PL +48225987479
+  24479597485 «general_pmax / in_market» (ENABLED, PERFORMANCE_MAX)
+      было:   447664805216 PL +48-222-572-372 [ENABLED]
+      станет: новый PL +48225987479
+  24610529446 «general_pmax / themes» (ENABLED, PERFORMANCE_MAX)
+      было:   447664805216 PL +48-222-572-372 [ENABLED]
+      станет: новый PL +48225987479
+  24624469560 «general_pmax_rozmiary_cpa130» (PAUSED, PERFORMANCE_MAX)
+      было:   447664805216 PL +48-222-572-372 [ENABLED]
+      станет: новый PL +48225987479
+  24544208764 «general_pmax / competitors» (PAUSED, PERFORMANCE_MAX)
+      было:   447767699377 PL +48-222-572-372 [ENABLED]
+      станет: новый PL +48225987479
+  24230255260 «shop_pmax» (PAUSED, PERFORMANCE_MAX)
+      было:   447767440762 PL +48-172-508-694 [ENABLED]
+      станет: новый PL +48225987514
+  24629110931 «shop_pmax / 40x20» (PAUSED, PERFORMANCE_MAX)
+      было:   447767440762 PL +48-172-508-694 [ENABLED]
+      станет: новый PL +48225987514
+  24611986318 «shop_pmax / v2» (PAUSED, PERFORMANCE_MAX)
+      было:   315700577477 PL +48-225-987-224 [ENABLED]
+      станет: новый PL +48225987514
+  24617615018 «shop_pmax / v3» (PAUSED, PERFORMANCE_MAX)
+      было:   315700577477 PL +48-225-987-224 [ENABLED]
+      станет: новый PL +48225987514
+
+CALL уровня аккаунта (не меняется): нет
+Заменяемые ассеты привязаны ещё и здесь (не меняется):
+  315700577477 PL +48-225-987-224: кампания 23337339547 «general / search / poliweglan»
+  315700577477 PL +48-225-987-224: кампания 23353591877 «general / search / szklarnia/tunel»
+  315700577477 PL +48-225-987-224: кампания 24544024282 «general_search / brand»
+  315700577477 PL +48-225-987-224: кампания 24629034209 «general_search / competitors»
+Кампании с CALL-привязкой вне плана (не меняются):
+  23337339547 «general / search / poliweglan» (PAUSED): 315700577477 PL +48-225-987-224
+  23353591877 «general / search / szklarnia/tunel» (PAUSED): 315700577477 PL +48-225-987-224
+  24544024282 «general_search / brand» (ENABLED): 315700577477 PL +48-225-987-224
+  24629034209 «general_search / competitors» (PAUSED): 315700577477 PL +48-225-987-224
+
+Снимок «до»: D:\GitHub\work-rb\Клиенты\EkspertAgro\Статистика\snapshot_before_call_asset_20261216_175557.csv
+Операций: 20 (создать ассет 2, отвязать 9, привязать 9)
+
+ЗАПИСАНО: создан ассет 449197673301 (+48225987479).
+
+ЗАПИСАНО: создан ассет 449027228297 (+48225987514).
+
+СТАЛО (чтение обратно):
+
+Откат (сначала вернуть старый номер, потом снять новый; без --execute - проверка):
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24360520273 --field-type CALL --link-assets 447664805216 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24360520273 --field-type CALL --unlink-assets 449197673301 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24479597485 --field-type CALL --link-assets 447664805216 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24479597485 --field-type CALL --unlink-assets 449197673301 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24610529446 --field-type CALL --link-assets 447664805216 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24610529446 --field-type CALL --unlink-assets 449197673301 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24624469560 --field-type CALL --link-assets 447664805216 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24624469560 --field-type CALL --unlink-assets 449197673301 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24544208764 --field-type CALL --link-assets 447767699377 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24544208764 --field-type CALL --unlink-assets 449197673301 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24230255260 --field-type CALL --link-assets 447767440762 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24230255260 --field-type CALL --unlink-assets 449027228297 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24629110931 --field-type CALL --link-assets 447767440762 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24629110931 --field-type CALL --unlink-assets 449027228297 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24611986318 --field-type CALL --link-assets 315700577477 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24611986318 --field-type CALL --unlink-assets 449027228297 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24617615018 --field-type CALL --link-assets 315700577477 --execute
+  python gads_campaign_asset_link.py --customer-id 8826134558 --client-folder EkspertAgro --campaign-id 24617615018 --field-type CALL --unlink-assets 449027228297 --execute
+
+  кампания 24360520273: как в плане
+    449197673301 PL +48225987479 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  кампания 24479597485: как в плане
+    449197673301 PL +48225987479 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  кампания 24610529446: как в плане
+    449197673301 PL +48225987479 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  кампания 24624469560: как в плане
+    449197673301 PL +48225987479 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  кампания 24544208764: как в плане
+    449197673301 PL +48225987479 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  кампания 24230255260: как в плане
+    449027228297 PL +48225987514 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  кампания 24629110931: как в плане
+    449027228297 PL +48225987514 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  кампания 24611986318: как в плане
+    449027228297 PL +48225987514 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  кампания 24617615018: как в плане
+    449027228297 PL +48225987514 [ENABLED] primary_status=PENDING ['ASSET_UNDER_REVIEW']
+  ассет 449197673301 +48225987479: approval_status=UNSPECIFIED, review_status=REVIEW_IN_PROGRESS, policy: замечаний нет
+    reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION; conversion_action=customers/8826134558/conversionActions/179; расписание: без расписания (круглосуточно)
+  ассет 449027228297 +48225987514: approval_status=UNSPECIFIED, review_status=REVIEW_IN_PROGRESS, policy: замечаний нет
+    reporting_state=USE_ACCOUNT_LEVEL_CALL_CONVERSION_ACTION; conversion_action=customers/8826134558/conversionActions/179; расписание: без расписания (круглосуточно)
+Результат совпадает с планом.

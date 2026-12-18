@@ -1,0 +1,7 @@
+{
+ "name": "pmax1_test",
+ "status": "ENABLED",
+ "strategy": "MAXIMIZE_CONVERSIONS",
+ "target_cpa": 23.21,
+ "cpc_ceiling": 0.0
+}

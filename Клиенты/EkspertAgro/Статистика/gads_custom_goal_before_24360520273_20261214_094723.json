@@ -1,0 +1,69 @@
+{
+  "customer_id": "8826134558",
+  "created_at": "2026-12-14 09:47:23",
+  "executed": false,
+  "goal_name": "RB формы + звонки + клик 30с",
+  "goal_resource_name": "customers/8826134558/customConversionGoals/6460440574",
+  "goal_created_by_this_run": false,
+  "action_resource_names": [
+    "customers/8826134558/conversionActions/7406963665",
+    "customers/8826134558/conversionActions/7412458214",
+    "customers/8826134558/conversionActions/7461371247",
+    "customers/8826134558/conversionActions/7939786040"
+  ],
+  "keep_goals": [],
+  "campaigns": [
+    {
+      "campaign_id": 24360520273,
+      "campaign": "general_pmax_rozmiary",
+      "status": "PAUSED",
+      "channel": "PERFORMANCE_MAX",
+      "strategy": "MAXIMIZE_CONVERSIONS",
+      "portfolio": "",
+      "target_cpa": 40.0,
+      "target_roas": null,
+      "budget": 120.0,
+      "config_resource_name": "customers/8826134558/conversionGoalCampaignConfigs/24360520273",
+      "level": "CAMPAIGN",
+      "custom_goal": "",
+      "goals": [
+        {
+          "resource_name": "customers/8826134558/campaignConversionGoals/24360520273~PURCHASE~WEBSITE",
+          "category": "PURCHASE",
+          "origin": "WEBSITE",
+          "biddable": false
+        },
+        {
+          "resource_name": "customers/8826134558/campaignConversionGoals/24360520273~ADD_TO_CART~WEBSITE",
+          "category": "ADD_TO_CART",
+          "origin": "WEBSITE",
+          "biddable": false
+        },
+        {
+          "resource_name": "customers/8826134558/campaignConversionGoals/24360520273~PHONE_CALL_LEAD~WEBSITE",
+          "category": "PHONE_CALL_LEAD",
+          "origin": "WEBSITE",
+          "biddable": false
+        },
+        {
+          "resource_name": "customers/8826134558/campaignConversionGoals/24360520273~PHONE_CALL_LEAD~CALL_FROM_ADS",
+          "category": "PHONE_CALL_LEAD",
+          "origin": "CALL_FROM_ADS",
+          "biddable": true
+        },
+        {
+          "resource_name": "customers/8826134558/campaignConversionGoals/24360520273~SUBMIT_LEAD_FORM~WEBSITE",
+          "category": "SUBMIT_LEAD_FORM",
+          "origin": "WEBSITE",
+          "biddable": true
+        },
+        {
+          "resource_name": "customers/8826134558/campaignConversionGoals/24360520273~CONTACT~WEBSITE",
+          "category": "CONTACT",
+          "origin": "WEBSITE",
+          "biddable": false
+        }
+      ]
+    }
+  ]
+}

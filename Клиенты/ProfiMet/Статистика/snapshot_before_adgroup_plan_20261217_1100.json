@@ -1,0 +1,17 @@
+{
+ "plan": {
+  "campaign": "dg_search_intent_test",
+  "enable_groups": [
+   "intent_queries"
+  ]
+ },
+ "groups": {
+  "intent_queries": {
+   "rn": "customers/7552781705/adGroups/206579125127",
+   "bid": 0.01,
+   "tcpa": 0.0,
+   "status": "PAUSED"
+  }
+ },
+ "keywords": {}
+}

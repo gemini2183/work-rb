@@ -1,0 +1,19 @@
+
+=== pmax1_test ===
+Asset Group (7): сохранено в D:\GitHub\work-rb\Клиенты\ProfiMet\Статистика\gads_pmax_asset_groups_list_pmax1_test.csv
+ Asset_group_id                             Asset_group  Status
+     6704435019 зп - садовые навксы и уличные постройки ENABLED
+     6704435145                           search themes ENABLED
+     6704461081                             competitors  PAUSED
+     6704461255                               no signal ENABLED
+     6704461273                             remarketing  PAUSED
+     6704461276                      ци - целевые ключи  PAUSED
+     6753581516                     search themes_copy1  PAUSED
+
+Метрики по дням: сохранено в D:\GitHub\work-rb\Клиенты\ProfiMet\Статистика\gads_pmax_asset_groups_daily_pmax1_test_2026-12-01_to_2026-12-15.csv (33 строк)
+
+Итого за период по группе:
+                            Asset_group  Clicks   Cost  Conversions       CPA    CVR_%
+                              no signal    7492 414.97         14.0 29.640714 0.186866
+                          search themes    2041 254.14          9.0 28.237778 0.440960
+зп - садовые навксы и уличные постройки    1009  65.64          4.0 16.410000 0.396432

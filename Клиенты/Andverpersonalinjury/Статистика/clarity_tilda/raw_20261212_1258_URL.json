@@ -1,0 +1,74 @@
+[
+ {
+  "metricName": "DeadClickCount",
+  "information": []
+ },
+ {
+  "metricName": "ExcessiveScroll",
+  "information": []
+ },
+ {
+  "metricName": "RageClickCount",
+  "information": []
+ },
+ {
+  "metricName": "QuickbackClick",
+  "information": []
+ },
+ {
+  "metricName": "ScriptErrorCount",
+  "information": []
+ },
+ {
+  "metricName": "ErrorClickCount",
+  "information": []
+ },
+ {
+  "metricName": "ScrollDepth",
+  "information": []
+ },
+ {
+  "metricName": "Traffic",
+  "information": [
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://gtm-msr.appspot.com/render?id=GTM-KVLHDKJJ"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/motorcycle-accident-lawyer-california?utm_source=google&utm_medium=cpc&utm_campaign=24331208797_search&utm_content=rb_cid_24331208797_search%7Cgid_204102632520%7Caid_829858102713%7Cpos_%7Cdev_c%7Cplc_%7Cregion_id_%7Ctargetid_%7Cgclid_&utm_term=motorcycle%20accident%20lawyer%20los%20angeles#ldv-attorney"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/california-car-truck-accident?utm_source=google&utm_medium=cpc&utm_campaign=24331208797_search&utm_content=rb_cid_24331208797_search%7Cgid_196130859330%7Caid_827196760550%7Cpos_%7Cdev_c%7Cplc_%7Cregion_id_%7Ctargetid_%7Cgclid_&utm_term=car%20accident%20lawyer#ldv-why-landver"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/motorcycle-accident-lawyer-california?utm_source=google&utm_medium=cpc&utm_campaign=24331208797_search&utm_content=rb_cid_24331208797_search%7Cgid_204102632520%7Caid_829858102713%7Cpos_%7Cdev_c%7Cplc_%7Cregion_id_%7Ctargetid_%7Cgclid_&utm_term=motorcycle%20accident%20lawyer%20los%20angeles#ldv-form-section"
+   },
+   {
+    "totalSessionCount": 0,
+    "totalBotSessionCount": 1,
+    "distinctUserCount": 0,
+    "pagesPerSessionPercentage": null,
+    "Url": "https://landverpersonalinjury.tilda.ws/abogado-accidentes-auto-lawyer-california"
+   }
+  ]
+ },
+ {
+  "metricName": "EngagementTime",
+  "information": []
+ }
+]

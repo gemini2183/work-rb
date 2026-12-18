@@ -1,0 +1,4 @@
+﻿campaign_id,campaign,format,cost,cost_share,impressions,clicks,ctr,ctr_lo95,ctr_hi95,cpc,cpm,video_views,view_rate,view_rate_lo95,view_rate_hi95,p25,p50,p75,p100,conversions,all_conversions,cost_per_conv_lo95,cost_per_conv_hi95,ctr_vs_rest,view_rate_vs_rest
+24628971252,dg_search_intent_test,UNKNOWN,50.58,0.999826,19682,98,0.004979,0.004088,0.006064,0.516085,2.569673,0,0.0,0.0,0.000195,0.0,0.0,0.0,0.0,0.0,0.0,13.710481,,мало показов,мало показов
+24628971252,dg_search_intent_test,INSTREAM_SKIPPABLE,0.01,0.000111,9,0,0.0,0.0,0.299145,,0.622667,7,0.777778,0.452589,0.936775,1.0,0.777778,0.777778,0.777778,0.0,0.0,0.001519,,мало показов,мало показов
+24628971252,dg_search_intent_test,INFEED,0.0,6.3e-05,3,0,0.0,0.0,0.561497,,1.067667,0,0.0,0.0,0.561497,0.666667,0.333333,0.0,0.0,0.0,0.0,0.000868,,мало показов,мало показов

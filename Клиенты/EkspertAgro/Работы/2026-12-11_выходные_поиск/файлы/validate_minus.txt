@@ -1,0 +1,312 @@
+Объект | Действие | Было → Станет
+general_pmax / in_market | минус-слово BROAD «rzecznik» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «rzecznika» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «rzecznikiem» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsument» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumenta» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumentów» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumentow» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumencka» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumenckie» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumencki» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumenckiej» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumenckich» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «konsumersi» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «dlakonsumentow» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «reklamacja» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «reklamacje» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «reklamacji» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «reklamację» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «odstąpienie» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «odstąpieniu» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «odstąpienia» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «odstąpić» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «odstapienie» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «rękojmia» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «rekojmia» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «rękojmi» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «rekojmi» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «zwrot» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «zwrotu» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «zwroty» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «zwrotów» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «uokik» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «eccnet» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «infolinia» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «skarga» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «skargi» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «zażalenia» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «oszustwo» | нет → добавить
+general_pmax / in_market | минус-слово BROAD «anulowanie» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 39
+Объект | Действие | Было → Станет
+general_pmax / in_market | минус-слово PHRASE «prawa kupującego» | нет → добавить
+general_pmax / in_market | минус-слово PHRASE «prawo klienta» | нет → добавить
+general_pmax / in_market | минус-слово PHRASE «urząd ochrony klienta» | нет → добавить
+general_pmax / in_market | минус-слово PHRASE «niezgodność towaru» | нет → добавить
+general_pmax / in_market | минус-слово PHRASE «towar niezgodny» | нет → добавить
+general_pmax / in_market | минус-слово PHRASE «wadliwy towar» | нет → добавить
+general_pmax / in_market | минус-слово PHRASE «nie dostałem towaru» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 7
+Объект | Действие | Было → Станет
+general_pmax / competitors | минус-слово BROAD «rzecznik» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «rzecznika» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «rzecznikiem» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsument» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumenta» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumentów» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumentow» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumencka» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumenckie» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumencki» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumenckiej» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumenckich» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «konsumersi» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «dlakonsumentow» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «reklamacja» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «reklamacje» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «reklamacji» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «reklamację» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «odstąpienie» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «odstąpieniu» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «odstąpienia» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «odstąpić» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «odstapienie» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «rękojmia» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «rekojmia» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «rękojmi» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «rekojmi» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «zwrot» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «zwrotu» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «zwroty» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «zwrotów» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «uokik» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «eccnet» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «infolinia» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «skarga» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «skargi» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «zażalenia» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «oszustwo» | нет → добавить
+general_pmax / competitors | минус-слово BROAD «anulowanie» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 39
+Объект | Действие | Было → Станет
+general_pmax / competitors | минус-слово PHRASE «prawa kupującego» | нет → добавить
+general_pmax / competitors | минус-слово PHRASE «prawo klienta» | нет → добавить
+general_pmax / competitors | минус-слово PHRASE «urząd ochrony klienta» | нет → добавить
+general_pmax / competitors | минус-слово PHRASE «niezgodność towaru» | нет → добавить
+general_pmax / competitors | минус-слово PHRASE «towar niezgodny» | нет → добавить
+general_pmax / competitors | минус-слово PHRASE «wadliwy towar» | нет → добавить
+general_pmax / competitors | минус-слово PHRASE «nie dostałem towaru» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 7
+Объект | Действие | Было → Станет
+general_pmax | минус-слово BROAD «rzecznik» | нет → добавить
+general_pmax | минус-слово BROAD «rzecznika» | нет → добавить
+general_pmax | минус-слово BROAD «rzecznikiem» | нет → добавить
+general_pmax | минус-слово BROAD «konsument» | нет → добавить
+general_pmax | минус-слово BROAD «konsumenta» | нет → добавить
+general_pmax | минус-слово BROAD «konsumentów» | нет → добавить
+general_pmax | минус-слово BROAD «konsumentow» | нет → добавить
+general_pmax | минус-слово BROAD «konsumencka» | нет → добавить
+general_pmax | минус-слово BROAD «konsumenckie» | нет → добавить
+general_pmax | минус-слово BROAD «konsumencki» | нет → добавить
+general_pmax | минус-слово BROAD «konsumenckiej» | нет → добавить
+general_pmax | минус-слово BROAD «konsumenckich» | нет → добавить
+general_pmax | минус-слово BROAD «konsumersi» | нет → добавить
+general_pmax | минус-слово BROAD «dlakonsumentow» | нет → добавить
+general_pmax | минус-слово BROAD «reklamacja» | нет → добавить
+general_pmax | минус-слово BROAD «reklamacje» | нет → добавить
+general_pmax | минус-слово BROAD «reklamacji» | нет → добавить
+general_pmax | минус-слово BROAD «reklamację» | нет → добавить
+general_pmax | минус-слово BROAD «odstąpienie» | нет → добавить
+general_pmax | минус-слово BROAD «odstąpieniu» | нет → добавить
+general_pmax | минус-слово BROAD «odstąpienia» | нет → добавить
+general_pmax | минус-слово BROAD «odstąpić» | нет → добавить
+general_pmax | минус-слово BROAD «odstapienie» | нет → добавить
+general_pmax | минус-слово BROAD «rękojmia» | нет → добавить
+general_pmax | минус-слово BROAD «rekojmia» | нет → добавить
+general_pmax | минус-слово BROAD «rękojmi» | нет → добавить
+general_pmax | минус-слово BROAD «rekojmi» | нет → добавить
+general_pmax | минус-слово BROAD «zwrot» | нет → добавить
+general_pmax | минус-слово BROAD «zwrotu» | нет → добавить
+general_pmax | минус-слово BROAD «zwroty» | нет → добавить
+general_pmax | минус-слово BROAD «zwrotów» | нет → добавить
+general_pmax | минус-слово BROAD «uokik» | нет → добавить
+general_pmax | минус-слово BROAD «eccnet» | нет → добавить
+general_pmax | минус-слово BROAD «infolinia» | нет → добавить
+general_pmax | минус-слово BROAD «skarga» | нет → добавить
+general_pmax | минус-слово BROAD «skargi» | нет → добавить
+general_pmax | минус-слово BROAD «zażalenia» | нет → добавить
+general_pmax | минус-слово BROAD «oszustwo» | нет → добавить
+general_pmax | минус-слово BROAD «anulowanie» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 39
+Объект | Действие | Было → Станет
+general_pmax | минус-слово PHRASE «prawa kupującego» | нет → добавить
+general_pmax | минус-слово PHRASE «prawo klienta» | нет → добавить
+general_pmax | минус-слово PHRASE «urząd ochrony klienta» | нет → добавить
+general_pmax | минус-слово PHRASE «niezgodność towaru» | нет → добавить
+general_pmax | минус-слово PHRASE «towar niezgodny» | нет → добавить
+general_pmax | минус-слово PHRASE «wadliwy towar» | нет → добавить
+general_pmax | минус-слово PHRASE «nie dostałem towaru» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 7
+Объект | Действие | Было → Станет
+general_pmax / themes | минус-слово BROAD «rzecznik» | нет → добавить
+general_pmax / themes | минус-слово BROAD «rzecznika» | нет → добавить
+general_pmax / themes | минус-слово BROAD «rzecznikiem» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsument» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumenta» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumentów» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumentow» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumencka» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumenckie» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumencki» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumenckiej» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumenckich» | нет → добавить
+general_pmax / themes | минус-слово BROAD «konsumersi» | нет → добавить
+general_pmax / themes | минус-слово BROAD «dlakonsumentow» | нет → добавить
+general_pmax / themes | минус-слово BROAD «reklamacja» | нет → добавить
+general_pmax / themes | минус-слово BROAD «reklamacje» | нет → добавить
+general_pmax / themes | минус-слово BROAD «reklamacji» | нет → добавить
+general_pmax / themes | минус-слово BROAD «reklamację» | нет → добавить
+general_pmax / themes | минус-слово BROAD «odstąpienie» | нет → добавить
+general_pmax / themes | минус-слово BROAD «odstąpieniu» | нет → добавить
+general_pmax / themes | минус-слово BROAD «odstąpienia» | нет → добавить
+general_pmax / themes | минус-слово BROAD «odstąpić» | нет → добавить
+general_pmax / themes | минус-слово BROAD «odstapienie» | нет → добавить
+general_pmax / themes | минус-слово BROAD «rękojmia» | нет → добавить
+general_pmax / themes | минус-слово BROAD «rekojmia» | нет → добавить
+general_pmax / themes | минус-слово BROAD «rękojmi» | нет → добавить
+general_pmax / themes | минус-слово BROAD «rekojmi» | нет → добавить
+general_pmax / themes | минус-слово BROAD «zwrot» | нет → добавить
+general_pmax / themes | минус-слово BROAD «zwrotu» | нет → добавить
+general_pmax / themes | минус-слово BROAD «zwroty» | нет → добавить
+general_pmax / themes | минус-слово BROAD «zwrotów» | нет → добавить
+general_pmax / themes | минус-слово BROAD «uokik» | нет → добавить
+general_pmax / themes | минус-слово BROAD «eccnet» | нет → добавить
+general_pmax / themes | минус-слово BROAD «infolinia» | нет → добавить
+general_pmax / themes | минус-слово BROAD «skarga» | нет → добавить
+general_pmax / themes | минус-слово BROAD «skargi» | нет → добавить
+general_pmax / themes | минус-слово BROAD «zażalenia» | нет → добавить
+general_pmax / themes | минус-слово BROAD «oszustwo» | нет → добавить
+general_pmax / themes | минус-слово BROAD «anulowanie» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 39
+Объект | Действие | Было → Станет
+general_pmax / themes | минус-слово PHRASE «prawa kupującego» | нет → добавить
+general_pmax / themes | минус-слово PHRASE «prawo klienta» | нет → добавить
+general_pmax / themes | минус-слово PHRASE «urząd ochrony klienta» | нет → добавить
+general_pmax / themes | минус-слово PHRASE «niezgodność towaru» | нет → добавить
+general_pmax / themes | минус-слово PHRASE «towar niezgodny» | нет → добавить
+general_pmax / themes | минус-слово PHRASE «wadliwy towar» | нет → добавить
+general_pmax / themes | минус-слово PHRASE «nie dostałem towaru» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 7
+Объект | Действие | Было → Станет
+shop_pmax / v2 | минус-слово BROAD «rzecznik» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «rzecznika» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «rzecznikiem» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsument» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumenta» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumentów» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumentow» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumencka» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumenckie» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumencki» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumenckiej» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumenckich» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «konsumersi» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «dlakonsumentow» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «reklamacja» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «reklamacje» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «reklamacji» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «reklamację» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «odstąpienie» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «odstąpieniu» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «odstąpienia» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «odstąpić» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «odstapienie» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «rękojmia» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «rekojmia» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «rękojmi» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «rekojmi» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «zwrot» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «zwrotu» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «zwroty» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «zwrotów» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «uokik» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «eccnet» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «infolinia» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «skarga» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «skargi» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «zażalenia» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «oszustwo» | нет → добавить
+shop_pmax / v2 | минус-слово BROAD «anulowanie» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 39
+Объект | Действие | Было → Станет
+shop_pmax / v2 | минус-слово PHRASE «prawa kupującego» | нет → добавить
+shop_pmax / v2 | минус-слово PHRASE «prawo klienta» | нет → добавить
+shop_pmax / v2 | минус-слово PHRASE «urząd ochrony klienta» | нет → добавить
+shop_pmax / v2 | минус-слово PHRASE «niezgodność towaru» | нет → добавить
+shop_pmax / v2 | минус-слово PHRASE «towar niezgodny» | нет → добавить
+shop_pmax / v2 | минус-слово PHRASE «wadliwy towar» | нет → добавить
+shop_pmax / v2 | минус-слово PHRASE «nie dostałem towaru» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 7
+Объект | Действие | Было → Станет
+shop_pmax / v3 | минус-слово BROAD «rzecznik» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «rzecznika» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «rzecznikiem» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsument» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumenta» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumentów» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumentow» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumencka» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumenckie» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumencki» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumenckiej» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumenckich» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «konsumersi» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «dlakonsumentow» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «reklamacja» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «reklamacje» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «reklamacji» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «reklamację» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «odstąpienie» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «odstąpieniu» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «odstąpienia» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «odstąpić» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «odstapienie» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «rękojmia» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «rekojmia» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «rękojmi» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «rekojmi» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «zwrot» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «zwrotu» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «zwroty» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «zwrotów» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «uokik» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «eccnet» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «infolinia» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «skarga» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «skargi» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «zażalenia» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «oszustwo» | нет → добавить
+shop_pmax / v3 | минус-слово BROAD «anulowanie» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 39
+Объект | Действие | Было → Станет
+shop_pmax / v3 | минус-слово PHRASE «prawa kupującego» | нет → добавить
+shop_pmax / v3 | минус-слово PHRASE «prawo klienta» | нет → добавить
+shop_pmax / v3 | минус-слово PHRASE «urząd ochrony klienta» | нет → добавить
+shop_pmax / v3 | минус-слово PHRASE «niezgodność towaru» | нет → добавить
+shop_pmax / v3 | минус-слово PHRASE «towar niezgodny» | нет → добавить
+shop_pmax / v3 | минус-слово PHRASE «wadliwy towar» | нет → добавить
+shop_pmax / v3 | минус-слово PHRASE «nie dostałem towaru» | нет → добавить
+validate_only: ОК, ничего не изменено
+После (чтение обратно): минус-слов всего 7; из добавляемых на месте: 0 из 7

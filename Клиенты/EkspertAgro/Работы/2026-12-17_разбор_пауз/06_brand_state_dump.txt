@@ -1,0 +1,31 @@
+=== Состояние кампании «general_search / brand» на 2026-12-17 09:42 (чтение) ===
+[1] id 24544024282; статус ENABLED; стратегия TARGET_SPEND; бюджет/день 100.00
+    сеть: Google Search=True, партнёры=False, контекст=False
+    шаблон отслеживания: —; суффикс: utm_source=google&utm_medium=cpc&utm_campaign=general_search_brand&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}
+
+[2] Гео и расписание (критерии кампании):
+    LANGUAGE False
+    LANGUAGE False
+    УСТРОЙСТВО DESKTOP модификатор 0.0
+    УСТРОЙСТВО MOBILE модификатор 0.0
+    УСТРОЙСТВО TABLET модификатор 0.0
+    РАСПИСАНИЕ MONDAY 8-18 модификатор 0.0
+    РАСПИСАНИЕ TUESDAY 8-18 модификатор 0.0
+    РАСПИСАНИЕ WEDNESDAY 8-18 модификатор 0.0
+    РАСПИСАНИЕ THURSDAY 8-18 модификатор 0.0
+    РАСПИСАНИЕ FRIDAY 8-18 модификатор 0.0
+
+[3] Группы объявлений (статус, ставка):
+    brand ekspertagro                  ENABLED  ставка $0.01  (id 200109085817)
+    tig                                ENABLED  ставка $0.01  (id 207974928648)
+
+[4] Активы уровня КАМПАНИИ:
+    CALL               CALL                   ENABLED  asset 315700577477: PL +48-225-987-224
+
+[5] Активы уровня ГРУППЫ (по группам):
+    [brand ekspertagro] IMAGE              AD_IMAGE               ENABLED  asset 445373626869: 
+    [tig] IMAGE              AD_IMAGE               ENABLED  asset 445373626869: 
+
+[6] Активы уровня АККАУНТА (customer_asset):
+
+[7] Кампанийные минус-слова: число = 7

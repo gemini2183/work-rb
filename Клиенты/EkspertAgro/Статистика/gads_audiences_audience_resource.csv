@@ -12,4 +12,14 @@ Audience_id,Name,Status,Description
 362371630,ExpertAgro сигнал 20261014: CRM-покупатели + in-market,ENABLED,"Список 9475706784 (CRM, 540 дн.) + in-market Lawn Care & Gardening, Outdoor Items (гипотеза ProfiMet)"
 364835571,AssetGroupPersona_6774334868_2026-11-17T08:37:48.410542Z,ENABLED,
 364837701,AssetGroupPersona_6774341939_2026-11-17T08:57:17.583367Z,ENABLED,
+365457513,AssetGroupPersona_6776814745_2026-11-23T14:31:25.512574Z,ENABLED,
+365646642,general_demand_gen / lal25_a аудитория 20261125_111235,ENABLED,"EA general_demand_gen / lal25_a: look-alike 2.5% PL (9509955865), исключены купившие (9475706784)"
 366337234,yt_cold_search_segment аудитория 20261123_113544,ENABLED,"EA yt_cold_search_segment: сегмент SEARCH (искали теплицы); исключены CRM-покупатели, конвертировавшие, корзина"
+366434863,general_demand_gen / inmarket аудитория 20261124_102325,ENABLED,"EA general_demand_gen / inmarket: in-market (Lawn Care & Gardening Supplies, Outdoor Items, Tools), исключены CRM-покупатели"
+366475919,general_demand_gen / lal5_a аудитория 20261127_152141,ENABLED,"EA general_demand_gen / lal5_a: look-alike 5% PL (9509968495), исключены купившие (9475706784)"
+366553231,general_demand_gen / lal25_b lal25_b_g1 20261125_111351,ENABLED,"EA general_demand_gen / lal25_b: look-alike 2.5% PL (9509955865), исключены купившие (9475706784)"
+367096302,AssetGroupPersona_6783705808_2026-12-10T09:58:52.685675Z,ENABLED,
+367420064,AssetGroupPersona_6782447027_2026-12-07T15:51:31.828084Z,ENABLED,
+367692433,AssetGroupPersona_6782366637_2026-12-07T07:43:51.305141Z,ENABLED,
+367693624,cold_search_segment,ENABLED,
+367713577,general_demand_gen / feed audience 20261207_120233,ENABLED,"EA general_demand_gen / feed: look-alike 2.5% PL (9509955865), исключены купившие (9475706784)"

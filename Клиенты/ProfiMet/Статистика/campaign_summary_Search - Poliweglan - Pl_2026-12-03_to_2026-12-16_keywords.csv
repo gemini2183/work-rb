@@ -1,0 +1,25 @@
+﻿group,keyword,match,status,impr,clicks,cost,conv
+szklarnie z poliwęglanu [exact],szklarnia z poliwęglanu,EXACT,ENABLED,1222,95,68.14,3.0
+wymiary | poliwęglan 3х4,szklarnia z poliwęglanu 3x4m,PHRASE,ENABLED,77,14,30.53,2.0
+tunele z poliwęglanu,tunele ogrodowe z poliwęglanu,PHRASE,ENABLED,165,27,23.42,2.0
+szklarnie z poliwęglanu [phrase],szklarnie ogrodowe poliwęglan,PHRASE,ENABLED,405,53,47.85,1.0
+tunele z poliwęglanu,tunele z poliwęglanu,PHRASE,ENABLED,326,41,39.59,1.0
+szklarnie z poliwęglanu [exact],szklarnie poliweglanowe,EXACT,ENABLED,244,28,19.8,1.0
+wymiary | poliwęglan 4х6,szklarnie z poliwęglanu 4x6,PHRASE,ENABLED,133,20,10.67,1.0
+tunele z poliwęglanu,tunele poliwęglanowe,PHRASE,ENABLED,144,17,9.24,1.0
+tunele z poliwęglanu,tunele ogrodowe poliwęglanowe,PHRASE,ENABLED,68,7,4.25,1.0
+szklarnie z poliwęglanu [phrase],szklarnie ogrodowe z poliwęglanu,PHRASE,ENABLED,647,71,85.66,0.0
+szklarnie z poliwęglanu [phrase],szklarnie z poliweglanu,PHRASE,ENABLED,577,52,42.53,0.0
+szklarnie z poliwęglanu [phrase],szklarnie poliweglanowe,PHRASE,ENABLED,485,46,34.88,0.0
+tunele z poliwęglanu,tunele ogrodnicze z poliwęglanu,PHRASE,ENABLED,170,19,13.28,0.0
+wymiary | poliwęglan 3х4,szklarnie z poliwęglanu 3x4,PHRASE,ENABLED,66,6,3.67,0.0
+szklarnie z poliwęglanu producent,szklarnie z poliwęglanu producent,PHRASE,ENABLED,17,2,2.07,0.0
+wymiary | poliwęglan 3х4,tunele z poliwęglanu 3x4,PHRASE,ENABLED,21,5,1.93,0.0
+wymiary | poliwęglan 3х6,szklarnie poliwęglanowe 3x6,PHRASE,ENABLED,5,2,0.91,0.0
+wymiary | poliwęglan 3х6,szklarnia z poliwęglanu 3x6m,PHRASE,ENABLED,22,1,0.53,0.0
+wymiary | poliwęglan 2х4,szklarnie z poliwęglanu 2x4,PHRASE,ENABLED,52,1,0.47,0.0
+wymiary | poliwęglan 4х8,szklarnie z poliwęglanu 4x8,PHRASE,ENABLED,23,1,0.44,0.0
+wymiary | poliwęglan 3х6,tunele z poliwęglanu 3x6,PHRASE,ENABLED,6,1,0.31,0.0
+wymiary | poliwęglan 3х6,szklarnie z poliwęglanu 3x6,PHRASE,ENABLED,19,0,0.0,0.0
+cieplarnie z poliwęglanu,cieplarnie z poliwęglanu,PHRASE,ENABLED,8,0,0.0,0.0
+wymiary | poliwęglan 2х4,szklarnia z poliwęglanu 2x4m,PHRASE,ENABLED,3,0,0.0,0.0

@@ -1,0 +1,100 @@
+{
+ "account": "6353362488",
+ "container": "261134482",
+ "workspace_name": "situation-select-2026-12-18",
+ "version_name": "situation_select: GA4 событие выбора ситуации (копия Car), без публикации",
+ "version_notes": "18.12, черновик gtm-checker (план, не применён). Новые объекты: переменная dlv situation, триггер ldv event situation_select, тег GA4 - situation_select. Старые объекты не правятся. Откат: не публиковать; если опубликовано, опубликовать версию 17.",
+ "variables": [
+  {
+   "name": "dlv situation",
+   "type": "v",
+   "parameter": [
+    {
+     "type": "integer",
+     "key": "dataLayerVersion",
+     "value": "2"
+    },
+    {
+     "type": "boolean",
+     "key": "setDefaultValue",
+     "value": "false"
+    },
+    {
+     "type": "template",
+     "key": "name",
+     "value": "situation"
+    }
+   ]
+  }
+ ],
+ "triggers": [
+  {
+   "name": "ldv event situation_select",
+   "type": "customEvent",
+   "customEventFilter": [
+    {
+     "type": "equals",
+     "parameter": [
+      {
+       "type": "template",
+       "key": "arg0",
+       "value": "{{_event}}"
+      },
+      {
+       "type": "template",
+       "key": "arg1",
+       "value": "situation_select"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "name": "GA4 - situation_select",
+   "type": "gaawe",
+   "parameter": [
+    {
+     "type": "boolean",
+     "key": "sendEcommerceData",
+     "value": "false"
+    },
+    {
+     "type": "template",
+     "key": "eventName",
+     "value": "situation_select"
+    },
+    {
+     "type": "template",
+     "key": "measurementIdOverride",
+     "value": "G-JPLC4Q41PS"
+    },
+    {
+     "type": "list",
+     "key": "eventSettingsTable",
+     "list": [
+      {
+       "type": "map",
+       "map": [
+        {
+         "type": "template",
+         "key": "parameter",
+         "value": "situation"
+        },
+        {
+         "type": "template",
+         "key": "parameterValue",
+         "value": "{{dlv situation}}"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "firingTriggerNames": [
+    "ldv event situation_select"
+   ]
+  }
+ ]
+}

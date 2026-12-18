@@ -1,0 +1,174 @@
+
+=== general / search / poliweglan (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         2 ч    28.77       6     0.0  ПЕРЕХОДНЫЙ
+                                                               10:16 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-15  TUE         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-16  WED         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== general_demand_gen / competitors (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON          8 ч         7 ч     0.94     134     0.0  ПЕРЕХОДНЫЙ
+                                                               09:58 adwhitemcc: CAMPAIGN_BUDGET CREATE amount_micros,delivery_method,explicitly
+                                                               09:58 adwhitemcc: CAMPAIGN CREATE advertising_channel_type,campaign_budget
+                                                               09:58 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:58 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:58 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               09:58 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               … и ещё 5 правок
+2026-12-15  TUE          8 ч         6 ч    99.77    1372     0.0  ЧАСТИЧНЫЙ
+2026-12-16  WED          8 ч         3 ч    54.41    2395     0.0  ПЕРЕХОДНЫЙ
+                                                               11:32 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-17  THU          8 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== general_pmax / competitors (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-16  WED         10 ч         0 ч     0.00       0     0.0  ПЕРЕХОДНЫЙ
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== general_pmax / in_market (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч        10 ч    48.41    4106     2.9  ЧИСТЫЙ
+2026-12-15  TUE         10 ч        10 ч    58.18    6636     1.0  ПЕРЕХОДНЫЙ
+                                                               14:04 adwhitemcc: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+2026-12-16  WED         10 ч        10 ч   111.11   14420     2.0  ПЕРЕХОДНЫЙ
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         2 ч     8.57    1453     0.0  НЕ ЗАКОНЧЕН
+
+=== general_pmax / themes (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         8 ч     7.21     362     0.0  ПЕРЕХОДНЫЙ
+                                                               10:03 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+                                                               10:03 adwhitemcc: CAMPAIGN_CRITERION REMOVE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:03 adwhitemcc: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               10:03 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               10:07 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-15  TUE         10 ч         8 ч   100.15    1308     3.0  ПЕРЕХОДНЫЙ
+                                                               15:38 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-16  WED         10 ч         7 ч    30.34    4824     0.0  ПЕРЕХОДНЫЙ
+                                                               11:35 adwhitemcc: CAMPAIGN UPDATE status
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         2 ч     4.04    1660     0.0  НЕ ЗАКОНЧЕН
+
+=== general_pmax_rozmiary (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         6 ч    70.96    4454     1.0  ПЕРЕХОДНЫЙ
+                                                               09:56 adwhitemcc: CAMPAIGN UPDATE maximize_conversions.target_cpa_micros
+                                                               09:56 adwhitemcc: CAMPAIGN_BUDGET UPDATE amount_micros
+                                                               09:56 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-15  TUE         10 ч        10 ч    32.03     263     0.0  ЧИСТЫЙ
+2026-12-16  WED         10 ч         2 ч    91.05    1027     1.0  ПЕРЕХОДНЫЙ
+                                                               10:09 adwhitemcc: CAMPAIGN UPDATE status
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== general_pmax_rozmiary_cpa130 (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         5 ч    64.95    5385     0.0  ПЕРЕХОДНЫЙ
+                                                               10:26 adwhitemcc: CAMPAIGN_BUDGET CREATE amount_micros,delivery_method,explicitly
+                                                               10:26 adwhitemcc: CAMPAIGN CREATE advertising_channel_type,asset_automatio
+                                                               10:26 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:26 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:26 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:26 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               … и ещё 2 правок
+2026-12-15  TUE         10 ч         2 ч    69.48    6555     2.0  ЧАСТИЧНЫЙ
+2026-12-16  WED         10 ч         2 ч    41.58    4427     0.0  ПЕРЕХОДНЫЙ
+                                                               09:23 adwhitemcc: CAMPAIGN UPDATE status
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== general_search / brand (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         4 ч    13.52      14     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE         10 ч         6 ч     4.74      10     0.0  ЧАСТИЧНЫЙ
+2026-12-16  WED         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== general_search / competitors (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         8 ч     7.34      46     0.0  ПЕРЕХОДНЫЙ
+                                                               10:08 adwhitemcc: CAMPAIGN_BUDGET CREATE amount_micros,delivery_method,explicitly
+                                                               10:08 adwhitemcc: CAMPAIGN CREATE advertising_channel_type,ai_max_setting.
+                                                               10:08 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:08 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:08 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:08 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               … и ещё 24 правок
+2026-12-15  TUE         10 ч         9 ч     6.51      41     0.0  ЧИСТЫЙ
+2026-12-16  WED         10 ч         8 ч   103.08     342     3.0  ПЕРЕХОДНЫЙ
+                                                               15:57 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== shop_demand_gen / lal25 (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON          8 ч         2 ч     0.46     202     0.0  ПЕРЕХОДНЫЙ
+                                                               09:55 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-15  TUE          8 ч         8 ч   100.11    9215     0.0  ПЕРЕХОДНЫЙ
+                                                               17:57 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-16  WED          8 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-17  THU          8 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== shop_pmax (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч        10 ч    98.96   13546     2.0  ЧИСТЫЙ
+2026-12-15  TUE         10 ч        10 ч    62.07    8116     0.0  ПЕРЕХОДНЫЙ
+                                                               14:01 adwhitemcc: CAMPAIGN UPDATE status
+                                                               14:16 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-16  WED         10 ч         8 ч   100.43   21874     0.0  ПЕРЕХОДНЫЙ
+                                                               16:42 adwhitemcc: CAMPAIGN UPDATE status
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== shop_pmax / 40x20 (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         7 ч     0.24     139     0.0  ПЕРЕХОДНЫЙ
+                                                               10:26 adwhitemcc: CAMPAIGN_BUDGET CREATE amount_micros,delivery_method,explicitly
+                                                               10:26 adwhitemcc: CAMPAIGN CREATE advertising_channel_type,asset_automatio
+                                                               10:26 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:26 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:26 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               10:26 adwhitemcc: CAMPAIGN_CRITERION CREATE ad_schedule.day_of_week,ad_schedule.end_
+                                                               … и ещё 2 правок
+2026-12-15  TUE         10 ч        10 ч    99.52   13792     0.0  ЧИСТЫЙ
+2026-12-16  WED         10 ч         7 ч    53.75    3180     0.0  ПЕРЕХОДНЫЙ
+                                                               14:42 adwhitemcc: CAMPAIGN UPDATE status
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== shop_pmax / v2 (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-16  WED         10 ч         0 ч     0.00       0     0.0  ПЕРЕХОДНЫЙ
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== shop_pmax / v3 (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-15  TUE         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-16  WED         10 ч         0 ч     0.00       0     0.0  ПЕРЕХОДНЫЙ
+                                                               17:55 adwhitemcc: CAMPAIGN_ASSET REMOVE asset,campaign,field_type,resource_name,
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+=== shop_search / rozmiary (ENABLED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч        10 ч     9.63     343     0.0  ЧИСТЫЙ
+2026-12-15  TUE         10 ч        10 ч    25.17     418     0.0  ЧИСТЫЙ
+2026-12-16  WED         10 ч        10 ч    30.53     369     0.0  ЧИСТЫЙ
+2026-12-17  THU         10 ч         2 ч     7.50      43     0.0  НЕ ЗАКОНЧЕН
+
+=== shop_tail (PAUSED) ===
+дата        день  по расписанию  с показами   расход  показы  заявки  вердикт / правки
+2026-12-14  MON         10 ч        10 ч    51.89    1137     0.0  ЧИСТЫЙ
+2026-12-15  TUE         10 ч         2 ч    49.33      89     0.0  ПЕРЕХОДНЫЙ
+                                                               09:50 adwhitemcc: CAMPAIGN UPDATE status
+2026-12-16  WED         10 ч         0 ч     0.00       0     0.0  ЧАСТИЧНЫЙ
+2026-12-17  THU         10 ч         0 ч     0.00       0     0.0  НЕ ЗАКОНЧЕН
+
+Считать цену заявки и тренды — по ЧИСТЫМ дням (или одинаковым дням недели). ПЕРЕХОДНЫЕ, ЧАСТИЧНЫЕ, ВЫХОДНЫЕ называть вслух и не смешивать с чистыми.

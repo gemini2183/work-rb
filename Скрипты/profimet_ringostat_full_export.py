@@ -40,6 +40,8 @@ def fetch(d0, fields=FIELDS, d1=None):
     except ValueError:
         raise RuntimeError(f"Ringostat вернул не JSON: {r.text[:200]}")
     df = pd.DataFrame(data)
+    if df.empty:   # за отрезок без звонков API отдаёт пустой список
+        return df
     for c in ("utm_source", "utm_medium", "utm_campaign", "pool_name"):
         df[c] = df[c].fillna("")
     df["ts"] = pd.to_datetime(df["calldate"], errors="coerce", utc=True)

@@ -20,8 +20,17 @@
     python gads_pmax_ekspertagro_size_builder.py --customer-id 8826134558             # проверка
     python gads_pmax_ekspertagro_size_builder.py --customer-id 8826134558 --execute   # запись (на паузе)
     python gads_pmax_ekspertagro_size_builder.py --customer-id 8826134558 --read-back-only
+
+Копия с другими параметрами (с 2026-12-14; без этих аргументов поведение прежнее):
+    --campaign-name  имя кампании; от него зависят бюджет, utm_campaign в суффиксе, защита от дубля и read-back
+    --budget         дневной бюджет, zł (по умолчанию 110)
+    --target-cpa     цель CPA, zł (по умолчанию не задаётся)
+    --schedule       "MON-FRI 8-18" или несколько через запятую (по умолчанию ПН-ПТ 7-17 и СБ 9-18)
+    --call-asset-id  звонковый ассет (по умолчанию 426265129071; после перестройки пулов 11.12 его номер в пуле Search + Shopping)
+    --exclude-user-list  id списка, исключаемого на уровне кампании (по умолчанию никого; у действующей 1А - 9475706784)
 """
 import argparse
+import re
 from datetime import datetime
 
 from google.ads.googleads.client import GoogleAdsClient
@@ -45,6 +54,64 @@ IMAGES = [(334849195421, "SQUARE_MARKETING_IMAGE"), (334938661390, "SQUARE_MARKE
           (334849355174, "PORTRAIT_MARKETING_IMAGE"), (334938554638, "PORTRAIT_MARKETING_IMAGE")]
 CAMPAIGN_ASSETS = [(315822292116, "LOGO"), (314556660604, "BUSINESS_NAME"), (426265129071, "CALL")]
 SHORT_DESCRIPTION = "Płatność przy odbiorze. Darmowa dostawa po Polsce."   # <= 60 знаков (требование PMax)
+DEFAULT_NAME = CAMPAIGN_NAME
+TARGET_CPA_PLN = None
+EXCLUDE_LIST_ID = None
+FORBIDDEN = re.compile(r"249\s*(zł|zl|pln)", re.I)   # отменённая акция: такого текста в кампании быть не должно
+DAY_NAMES = ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"]
+
+
+def parse_schedule(text):
+    """"MON-FRI 8-18,SAT 9-18" -> [("MONDAY", 8, 18), ...]."""
+    short = [d[:3] for d in DAY_NAMES]
+    out = []
+    for part in text.split(","):
+        m = re.fullmatch(r"\s*([A-Za-z]{3})(?:-([A-Za-z]{3}))?\s+(\d{1,2})-(\d{1,2})\s*", part)
+        if not m or m[1].upper() not in short or (m[2] and m[2].upper() not in short) or not 0 <= int(m[3]) < int(m[4]) <= 24:
+            raise SystemExit(f"--schedule: не понимаю «{part}», формат: MON-FRI 8-18")
+        first, last = short.index(m[1].upper()), short.index((m[2] or m[1]).upper())
+        if last < first:
+            raise SystemExit(f"--schedule: дни в обратном порядке «{part}»")
+        out += [(DAY_NAMES[i], int(m[3]), int(m[4])) for i in range(first, last + 1)]
+    return out
+
+
+def apply_args(a):
+    global CAMPAIGN_NAME, BUDGET_PLN, TARGET_CPA_PLN, FINAL_URL_SUFFIX, SCHEDULE, CAMPAIGN_ASSETS, EXCLUDE_LIST_ID
+    EXCLUDE_LIST_ID = a.exclude_user_list
+    if a.campaign_name:
+        if "claude" in a.campaign_name.lower() or not re.fullmatch(r"[A-Za-z0-9_.-]+", a.campaign_name):
+            raise SystemExit("--campaign-name: латиница, цифры, _ . - (имя идёт в utm_campaign); без слова «claude»")
+        CAMPAIGN_NAME = a.campaign_name
+        FINAL_URL_SUFFIX = f"utm_source=google&utm_medium=cpc&utm_campaign={CAMPAIGN_NAME}"
+    if a.budget is not None:
+        if a.budget <= 0:
+            raise SystemExit("--budget должен быть больше 0")
+        BUDGET_PLN = a.budget
+    if a.target_cpa is not None:
+        if a.target_cpa <= 0:
+            raise SystemExit("--target-cpa должен быть больше 0")
+        TARGET_CPA_PLN = a.target_cpa
+    if a.schedule:
+        SCHEDULE = parse_schedule(a.schedule)
+    if a.call_asset_id:
+        CAMPAIGN_ASSETS = [(a.call_asset_id if ft == "CALL" else aid, ft) for aid, ft in CAMPAIGN_ASSETS]
+
+
+def forbidden_check(ga, cid, ops):
+    """Новые тексты запроса + существующие привязываемые ассеты (название бизнеса) на «249 zł»."""
+    texts = [op.asset_operation.create.text_asset.text for op in ops if op.WhichOneof("operation") == "asset_operation"]
+    ids = ", ".join(str(aid) for aid, _ in CAMPAIGN_ASSETS)
+    for r in ga.search(customer_id=cid, query=(
+            f"SELECT asset.id, asset.text_asset.text, asset.call_asset.phone_number FROM asset WHERE asset.id IN ({ids})")):
+        if r.asset.text_asset.text:
+            texts.append(r.asset.text_asset.text)
+        if r.asset.call_asset.phone_number:
+            print(f"звонковый ассет {r.asset.id}: {r.asset.call_asset.phone_number}")
+    hits = [t for t in texts if FORBIDDEN.search(t)]
+    print(f"тексты с «249 zł»: {len(hits)} из {len(texts)} проверенных {hits}")
+    if hits:
+        raise SystemExit("СТОП: в текстах есть «249 zł»")
 
 
 def sizes():
@@ -100,7 +167,7 @@ def build_operations(client, cid):
     b = new_op().campaign_budget_operation.create
     b.resource_name = budget_rn
     b.name = f"{CAMPAIGN_NAME} budget {ts}"
-    b.amount_micros = BUDGET_PLN * 1_000_000
+    b.amount_micros = int(round(BUDGET_PLN * 1_000_000))
     b.delivery_method = E.BudgetDeliveryMethodEnum.STANDARD
     b.explicitly_shared = False
 
@@ -111,6 +178,8 @@ def build_operations(client, cid):
     c.advertising_channel_type = E.AdvertisingChannelTypeEnum.PERFORMANCE_MAX
     c.campaign_budget = budget_rn
     client.copy_from(c.maximize_conversions, client.get_type("MaximizeConversions"))   # без цели CPA
+    if TARGET_CPA_PLN:
+        c.maximize_conversions.target_cpa_micros = int(round(TARGET_CPA_PLN * 1_000_000))
     c.brand_guidelines_enabled = True
     c.final_url_suffix = FINAL_URL_SUFFIX
     c.geo_target_type_setting.positive_geo_target_type = E.PositiveGeoTargetTypeEnum.PRESENCE_OR_INTEREST
@@ -138,6 +207,12 @@ def build_operations(client, cid):
         cc.ad_schedule.end_hour = h2
         cc.ad_schedule.end_minute = E.MinuteOfHourEnum.ZERO
 
+    if EXCLUDE_LIST_ID:
+        cc = new_op().campaign_criterion_operation.create
+        cc.campaign = campaign_rn
+        cc.negative = True
+        cc.user_list.user_list = f"customers/{cid}/userLists/{EXCLUDE_LIST_ID}"
+
     for aid, ft in CAMPAIGN_ASSETS:
         ca = new_op().campaign_asset_operation.create
         ca.campaign = campaign_rn
@@ -149,6 +224,8 @@ def build_operations(client, cid):
     au = new_op().audience_operation.create
     au.resource_name = aud_rn
     au.name = f"ExpertAgro сигнал {ts[:8]}: CRM-покупатели + in-market"
+    if CAMPAIGN_NAME != DEFAULT_NAME:   # имя Audience в аккаунте уникально
+        au.name += f" ({CAMPAIGN_NAME} {ts[9:]})"
     au.description = "Список 9475706784 (CRM, 540 дн.) + in-market Lawn Care & Gardening, Outdoor Items (гипотеза ProfiMet)"
     dim = au.dimensions.add()
     seg = dim.audience_segments.segments.add()
@@ -262,6 +339,14 @@ def read_back(client, cid, campaign_id):
         k = (E.CriterionTypeEnum.CriterionType.Name(r.campaign_criterion.type_), r.campaign_criterion.negative)
         crit[k] = crit.get(k, 0) + 1
     print("критерии кампании:", crit)
+    sched = []
+    for r in ga.search(customer_id=cid, query=(
+            "SELECT campaign.id, campaign_criterion.ad_schedule.day_of_week, campaign_criterion.ad_schedule.start_hour, "
+            "campaign_criterion.ad_schedule.end_hour FROM campaign_criterion "
+            f"WHERE campaign.id = {campaign_id} AND campaign_criterion.type = AD_SCHEDULE")):
+        s = r.campaign_criterion.ad_schedule
+        sched.append(f"{E.DayOfWeekEnum.DayOfWeek.Name(s.day_of_week)[:3]} {s.start_hour}-{s.end_hour}")
+    print("расписание:", sched)
 
 
 def main():
@@ -269,11 +354,20 @@ def main():
     ap.add_argument("--customer-id", required=True)
     ap.add_argument("--execute", action="store_true")
     ap.add_argument("--read-back-only", action="store_true")
+    ap.add_argument("--campaign-name", help=f"имя кампании и utm_campaign (по умолчанию {DEFAULT_NAME})")
+    ap.add_argument("--budget", type=float, help=f"бюджет в день, zł (по умолчанию {BUDGET_PLN})")
+    ap.add_argument("--target-cpa", type=float, help="цель CPA, zł (по умолчанию не задаётся)")
+    ap.add_argument("--schedule", help='например "MON-FRI 8-18" (по умолчанию ПН-ПТ 7-17, СБ 9-18)')
+    ap.add_argument("--call-asset-id", type=int, help="id звонкового ассета (по умолчанию 426265129071)")
+    ap.add_argument("--exclude-user-list", type=int, help="id списка аудитории для исключения (по умолчанию нет)")
     a = ap.parse_args()
+    apply_args(a)
     cid = a.customer_id.replace("-", "").strip()
     client = GoogleAdsClient.load_from_storage(GOOGLE_ADS_YAML)
     ga = client.get_service("GoogleAdsService")
     if a.read_back_only:
+        if not campaign_exists(ga, cid):
+            print(f"кампании «{CAMPAIGN_NAME}» в аккаунте нет")
         for camp_id in campaign_exists(ga, cid):
             read_back(client, cid, camp_id)
         return
@@ -283,7 +377,12 @@ def main():
         print(f"СТОП: кампания «{CAMPAIGN_NAME}» уже есть (id {existing}); повторная запись создала бы дубль.")
         raise SystemExit(1)
     try:
+        print(f"план: {CAMPAIGN_NAME} | ПАУЗА | бюджет {BUDGET_PLN:g} zł | tCPA {TARGET_CPA_PLN or 'не задан'} | "
+              f"расписание {[f'{d[:3]} {h1}-{h2}' for d, h1, h2 in SCHEDULE]} | исключён список {EXCLUDE_LIST_ID or 'нет'} | "
+              f"суффикс {FINAL_URL_SUFFIX}")
+        print(f"было: кампаний с этим именем {len(existing)} {existing}")
         ops = build_operations(client, cid)
+        forbidden_check(ga, cid, ops)
         req = client.get_type("MutateGoogleAdsRequest")
         req.customer_id = cid
         req.mutate_operations.extend(ops)

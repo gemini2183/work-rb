@@ -1,0 +1,15 @@
+﻿id;name;status;primary_for_goal;category
+7406963665;form_submit_web;ENABLED;True;SUBMIT_LEAD_FORM
+7407087497;ekspertagro.pl (web) close_convert_lead;HIDDEN;False;PAGE_VIEW
+7407087500;ekspertagro.pl (web) qualify_lead;HIDDEN;False;PAGE_VIEW
+7407237099;ekspertagro.pl (web) purchase;HIDDEN;False;PURCHASE
+7407237102;ekspertagro.pl (web) form_submit;HIDDEN;False;SUBMIT_LEAD_FORM
+7407237105;ekspertagro.pl (web) addToCart;HIDDEN;False;DEFAULT
+7407240462;addToCart_web;ENABLED;True;ADD_TO_CART
+7412458214;Ringostat_calls;ENABLED;True;PHONE_CALL_LEAD
+7448690615;Клик по номеру;ENABLED;True;CONTACT
+7461371247;Calls from ads;ENABLED;True;PHONE_CALL_LEAD
+7789557786;PROFIMET ekspertagro.pl — Отгружено (офлайн, gclid);ENABLED;True;PURCHASE
+7928309887;Ringostat Static Matched;ENABLED;False;PHONE_CALL_LEAD
+7928309962;Ringostat — уникальный звонок (офлайн, gclid);ENABLED;False;PHONE_CALL_LEAD
+7939786040;Клик по номеру 30с;ENABLED;False;CONTACT

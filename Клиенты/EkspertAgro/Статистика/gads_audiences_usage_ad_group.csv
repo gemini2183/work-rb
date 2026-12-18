@@ -1,4 +1,13 @@
 Level,Campaign,Campaign_status,Channel,Ad_group,Ad_group_status,List_id,Negative,Criterion_status,Bid_modifier
-ad_group,yt_cold_search_segment,PAUSED,DEMAND_GEN,yt_cold_search_segment_g1,ENABLED,9475706784,True,ENABLED,0.0
-ad_group,yt_cold_search_segment,PAUSED,DEMAND_GEN,yt_cold_search_segment_g1,ENABLED,9475732717,True,ENABLED,0.0
-ad_group,yt_cold_search_segment,PAUSED,DEMAND_GEN,yt_cold_search_segment_g1,ENABLED,9269330900,True,ENABLED,0.0
+ad_group,general_demand_gen / themes,PAUSED,DEMAND_GEN,search_themes_g1,ENABLED,9475706784,True,ENABLED,0.0
+ad_group,general_demand_gen / inmarket,PAUSED,DEMAND_GEN,inmarket_g1,ENABLED,9475706784,True,ENABLED,0.0
+ad_group,general_demand_gen / lal25_a,PAUSED,DEMAND_GEN,lal25_a_g1,ENABLED,9475706784,True,ENABLED,0.0
+ad_group,general_demand_gen / lal25_a,PAUSED,DEMAND_GEN,lal25_a_g1,ENABLED,9509955865,False,ENABLED,0.0
+ad_group,general_demand_gen / lal5_a,PAUSED,DEMAND_GEN,lal5_a_g1,ENABLED,9475706784,True,ENABLED,0.0
+ad_group,general_demand_gen / lal5_a,PAUSED,DEMAND_GEN,lal5_a_g1,ENABLED,9509968495,False,ENABLED,0.0
+ad_group,general_demand_gen / lal25_c,PAUSED,DEMAND_GEN,lal25_a_g1,ENABLED,9475706784,True,ENABLED,0.0
+ad_group,general_demand_gen / lal25_c,PAUSED,DEMAND_GEN,lal25_a_g1,ENABLED,9509955865,False,ENABLED,0.0
+ad_group,general_demand_gen / lal25_d,PAUSED,DEMAND_GEN,lal25_a_g1,ENABLED,9475706784,True,ENABLED,0.0
+ad_group,general_demand_gen / lal25_d,PAUSED,DEMAND_GEN,lal25_a_g1,ENABLED,9509955865,False,ENABLED,0.0
+ad_group,shop_demand_gen / lal25,PAUSED,DEMAND_GEN,feed_g1,ENABLED,9475706784,True,ENABLED,0.0
+ad_group,shop_demand_gen / lal25,PAUSED,DEMAND_GEN,feed_g1,ENABLED,9509955865,False,ENABLED,0.0

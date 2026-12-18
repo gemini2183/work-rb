@@ -1,0 +1,79 @@
+day,camp_id,camp,type
+2026-12-01,pmax1_test,pmax1_test,call_dyn
+2026-12-01,pmax1_test,pmax1_test,call_dyn
+2026-12-01,dg_montaz_warm_lal,dg_montaz_warm_lal,call_dyn
+2026-12-01,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_dyn
+2026-12-02,pmax1_test,pmax1_test,call_dyn
+2026-12-02,pmax1_test,pmax1_test,call_dyn
+2026-12-02,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_dyn
+2026-12-03,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_dyn
+2026-12-03,search / montaz,search / montaz,call_dyn
+2026-12-03,pmax1_test,pmax1_test,call_dyn
+2026-12-03,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_dyn
+2026-12-03,pmax1_test,pmax1_test,call_dyn
+2026-12-03,pmax1_test,pmax1_test,call_dyn
+2026-12-03,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_ads
+2026-12-04,Search | Brand | Pl,Search | Brand | Pl,call_dyn
+2026-12-04,(без кампании),(без кампании),call_dyn
+2026-12-04,pmax1_test,pmax1_test,call_dyn
+2026-12-04,pmax1_test,pmax1_test,call_ads
+2026-12-04,pmax1_test,pmax1_test,call_dyn
+2026-12-04,pmax1_test,pmax1_test,call_dyn
+2026-12-04,pmax1_test,pmax1_test,call_dyn
+2026-12-07,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_ads
+2026-12-07,pmax1_test,pmax1_test,call_dyn
+2026-12-07,pmax1_test,pmax1_test,call_ads
+2026-12-07,(без кампании),(без кампании),call_dyn
+2026-12-07,pmax1_test,pmax1_test,call_dyn
+2026-12-08,search / montaz,search / montaz,call_dyn
+2026-12-08,(без кампании),(без кампании),call_dyn
+2026-12-08,pmax1_test,pmax1_test,call_dyn
+2026-12-08,(без кампании),(без кампании),call_dyn
+2026-12-08,Search | Brand | Pl,Search | Brand | Pl,call_ads
+2026-12-08,pmax1_test,pmax1_test,call_dyn
+2026-12-08,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_dyn
+2026-12-08,pmax1_test,pmax1_test,call_dyn
+2026-12-08,(без кампании),(без кампании),call_dyn
+2026-12-08,pmax1_test,pmax1_test,call_dyn
+2026-12-08,(без кампании),(без кампании),call_dyn
+2026-12-09,dg_montaz_warm_lal,dg_montaz_warm_lal,call_dyn
+2026-12-09,Search | Brand | Pl,Search | Brand | Pl,call_ads
+2026-12-09,pmax1_test,pmax1_test,call_dyn
+2026-12-09,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_ads
+2026-12-09,dg_montaz_warm_lal,dg_montaz_warm_lal,call_dyn
+2026-12-09,Search | Brand | Pl,Search | Brand | Pl,call_dyn
+2026-12-10,(без кампании),(без кампании),call_dyn
+2026-12-10,dg_lookalike25,dg_lookalike25,call_dyn
+2026-12-11,pmax1_test,pmax1_test,call_ads
+2026-12-11,(без кампании),(без кампании),call_dyn
+2026-12-12,search / montaz,search / montaz,call_dyn
+2026-12-12,(без кампании),(без кампании),call_dyn
+2026-12-14,pmax1_test,pmax1_test,call_dyn
+2026-12-14,pmax1_test,pmax1_test,call_dyn
+2026-12-14,pmax1_test,pmax1_test,call_ads
+2026-12-14,Search | Brand | Pl,Search | Brand | Pl,call_dyn
+2026-12-14,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_dyn
+2026-12-14,Search | Brand | Pl,Search | Brand | Pl,call_ads
+2026-12-15,pmax1_test,pmax1_test,call_ads
+2026-12-15,pmax1_test,pmax1_test,call_ads
+2026-12-15,pmax1_test,pmax1_test,call_dyn
+2026-12-16,pmax1_test,pmax1_test,call_ads
+2026-12-16,Search | Brand | Pl,Search | Brand | Pl,call_dyn
+2026-12-16,pmax1_test,pmax1_test,call_dyn
+2026-12-16,Search | Poliweglan | Pl,Search | Poliweglan | Pl,call_dyn
+2026-12-16,pmax1_test,pmax1_test,call_dyn
+2026-12-03,,,form
+2026-12-04,pmax1_test,pmax1_test,form
+2026-12-05,,,form
+2026-12-05,,,form
+2026-12-07,pmax1_test,pmax1_test,form
+2026-12-07,pmax1_test,pmax1_test,form
+2026-12-07,Search | Poliweglan | Pl,Search | Poliweglan | Pl,form
+2026-12-08,search / montaz,search / montaz,form
+2026-12-08,Search | Poliweglan | Pl,Search | Poliweglan | Pl,form
+2026-12-09,,,form
+2026-12-10,Search | Poliweglan | Pl,Search | Poliweglan | Pl,form
+2026-12-11,pmax1_test,pmax1_test,form
+2026-12-11,Search | Brand | Pl,Search | Brand | Pl,form
+2026-12-16,Search | Poliweglan | Pl,Search | Poliweglan | Pl,form
+2026-12-16,Search | Brand | Pl,Search | Brand | Pl,form

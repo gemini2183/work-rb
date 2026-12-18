@@ -1,0 +1,107 @@
+=== разрез: аккаунт 7552781705, 2026-12-17 - 2026-12-18; кампаний 1, типы: DEMAND_GEN x1 ===
+
+[day] Кампания по дням и итого (DEMAND_GEN):
+  24628971252 dg_search_intent_test | PAUSED | DEMAND_GEN | ставки: MAXIMIZE_CONVERSIONS | дневной бюджет: 30.00
+  дата         расход   показы  клики    CPC  просм.  конв.  all_кн     CTR view rate
+  2026-12-17    35.91    14896     74   0.49       5    0.0     0.0   0.50%     0.03%   dg_search_intent_test
+  2026-12-18    14.67     4776     24   0.61       2    0.0     0.0   0.50%     0.04%   dg_search_intent_test
+  ИТОГО dg_search_intent_test: расход 50.59, показы 19672, клики 98, CTR 0.50%, CPC 0.52, просмотры 7, view rate 0.04%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_day_2026-12-17_2026-12-18.csv)
+  потеряно по бюджету / рейтингу (dg_search_intent_test): 0.0% (0 дн. с данными) / 0.0% (0 дн.); 0 дн. = API не отдаёт для типа DEMAND_GEN
+
+[network] По сетям (DEMAND_GEN):
+
+  -- dg_search_intent_test (24628971252), network:
+  покрытие: расход 50.59 из 50.59 (100.00%), показы 19672 из 19691 (99.90%), клики 98 из 98, просмотры 7 из 7
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | network
+     50.59 100.00%   19672     98    0.50% [0.41%-0.61%]   0.52   2.57      7      0.04% [0.02%-0.07%]  92%  58%   0.0    0.0  мало показов / мало показов | CONTENT
+  итого: расход 50.59, показы 19672, клики 98, CTR 0.50%, просмотры 7, доля просмотров 0.04%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_network_2026-12-17_2026-12-18.csv)
+
+[ad_group] Группы объявлений / ассетов (DEMAND_GEN):
+  строк: 1, расход 50.59
+    расход   показы  клики    CPC  просм.  конв.  all_кн  кампания | группа | статус
+     50.59    19691     98   0.52       7    0.0     0.0  dg_search_intent_test | intent_queries | ENABLED  (доля просм. 0.04%)
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_ad_group_2026-12-17_2026-12-18.csv)
+
+[asset] Ассеты / ролики (DEMAND_GEN):
+  строк: 32, расход 138.58; показаны топ-30
+    расход   показы  клики    CPC  просм.  конв.  all_кн  asset.id | тип | поле | youtube id | название
+     26.84    10873     64   0.42       0    0.0     0.0  286986548910 | IMAGE | LOGO |  | logo_1x1_Nero_AI_Image_Upscaler_Photo_Face.png  (доля просм. 0.00%)
+     23.70     9746     37   0.64       0    0.0     0.0  442503902455 | IMAGE | MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_MINI_2_landscape_1200x628_20261124_114727  (доля просм. 0.00%)
+     18.36     1483     20   0.92       2    0.0     0.0  442503954679 | TEXT | HEADLINE |  | Szklarnia z montażem  (доля просм. 0.13%)
+     14.92     5616     24   0.62       1    0.0     0.0  442503954688 | TEXT | HEADLINE |  | Szklarnia gotowa pod klucz  (доля просм. 0.02%)
+     12.93     1140     25   0.52       2    0.0     0.0  442503954694 | TEXT | DESCRIPTION |  | Szklarnia, którą skręcimy za Ciebie: od konstrukcji po regulację drzwi i okien.  (доля просм. 0.18%)
+     10.55    10564     27   0.39       0    0.0     0.0  442503954682 | TEXT | HEADLINE |  | Bez skręcania szklarni samemu  (доля просм. 0.00%)
+      7.60     5155     23   0.33       0    0.0     0.0  442580912784 | IMAGE | MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_NORDSTAR_1_landscape_1200x628_20261124_114727  (доля просм. 0.00%)
+      7.02       94      5   1.40       0    0.0     0.0  442580912823 | IMAGE | PORTRAIT_MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_HOBBY_3_portrait_960x1200_20261124_114727  (доля просм. 0.00%)
+      5.88     1541     22   0.27       1    0.0     0.0  442503954685 | TEXT | HEADLINE |  | Mniej pracy, więcej czasu  (доля просм. 0.06%)
+      4.28      932      6   0.71       0    0.0     0.0  442503949633 | TEXT | DESCRIPTION |  | Złożymy konstrukcję, wypoziomujemy ją i zakotwimy w gruncie. Ty zajmij się uprawą.  (доля просм. 0.00%)
+      3.84     2003      8   0.48       4    0.0     0.0  442503949636 | TEXT | DESCRIPTION |  | Zamontujemy poliwęglan i wyregulujemy drzwi oraz okna. Szklarnia pod klucz.  (доля просм. 0.20%)
+      1.10      415      2   0.55       0    0.0     0.0  442580912781 | IMAGE | MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_MAXI_1_landscape_1200x628_20261124_114727  (доля просм. 0.00%)
+      0.87      468      5   0.17       3    0.0     0.0  442503954691 | TEXT | HEADLINE |  | Cena montażu w kalkulatorze  (доля просм. 0.64%)
+      0.66      747      3   0.22       0    0.0     0.0  442586800044 | IMAGE | TALL_PORTRAIT_MARKETING_IMAGE |  |   (доля просм. 0.00%)
+      0.01       12      0      -       7    0.0     0.0  442503954682 | TEXT | LONG_HEADLINE |  | Bez skręcania szklarni samemu  (доля просм. 58.33%)
+      0.00        3      0      -       1    0.0     0.0  449212200203 | YOUTUBE_VIDEO | YOUTUBE_VIDEO | u1-s39GYNyU | Bez skręcania szklarni samemu  (доля просм. 33.33%)
+      0.00        5      0      -       3    0.0     0.0  449382113448 | YOUTUBE_VIDEO | YOUTUBE_VIDEO | uSb81oet_s8 | Szklarnia gotowa pod klucz  (доля просм. 60.00%)
+      0.00        3      0      -       3    0.0     0.0  449382113409 | YOUTUBE_VIDEO | YOUTUBE_VIDEO | wVM6lZMk3pE | Bez skręcania szklarni samemu  (доля просм. 100.00%)
+      0.00       52      0      -       0    0.0     0.0  442503954697 | TEXT | DESCRIPTION |  | Bez skręcania i poziomowania: zmontujemy szklarnię za Ciebie. Zobacz ofertę.  (доля просм. 0.00%)
+      0.00       70      0      -       1    0.0     0.0  442503949639 | TEXT | DESCRIPTION |  | Wybierz model i długość szklarni, a kalkulator pokaże cenę montażu.  (доля просм. 1.43%)
+      0.00        1      0      -       0    0.0     0.0  449382113553 | YOUTUBE_VIDEO | YOUTUBE_VIDEO | bV1BBGlv_IQ | Szklarnia z montażem  (доля просм. 0.00%)
+      0.00       38      0      -       0    0.0     0.0  442404468818 | IMAGE | TALL_PORTRAIT_MARKETING_IMAGE |  |   (доля просм. 0.00%)
+      0.00       29      0      -       0    0.0     0.0  442503905848 | IMAGE | SQUARE_MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_NORDSTAR_1_square_1200x1200_20261124_114727  (доля просм. 0.00%)
+      0.00      692      0      -       0    0.0     0.0  442580877090 | IMAGE | SQUARE_MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_MAXI_1_square_1200x1200_20261124_114727  (доля просм. 0.00%)
+      0.00       50      0      -       0    0.0     0.0  442580912805 | IMAGE | SQUARE_MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_MINI_2_square_1200x1200_20261124_114727  (доля просм. 0.00%)
+      0.00       58      0      -       0    0.0     0.0  442580912811 | IMAGE | SQUARE_MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_HOBBY_3_square_1200x1200_20261124_114727  (доля просм. 0.00%)
+      0.00        2      0      -       0    0.0     0.0  442580912814 | IMAGE | PORTRAIT_MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_MAXI_1_portrait_960x1200_20261124_114727  (доля просм. 0.00%)
+      0.00        4      0      -       0    0.0     0.0  442580912817 | IMAGE | PORTRAIT_MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_NORDSTAR_1_portrait_960x1200_20261124_114727  (доля просм. 0.00%)
+      0.00        5      0      -       0    0.0     0.0  442580912820 | IMAGE | PORTRAIT_MARKETING_IMAGE |  | dg_montaz_warm_lal_dgm_MINI_2_portrait_960x1200_20261124_114727  (доля просм. 0.00%)
+      0.00       35      0      -       0    0.0     0.0  442586798967 | IMAGE | TALL_PORTRAIT_MARKETING_IMAGE |  |   (доля просм. 0.00%)
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_assets_2026-12-17_2026-12-18.csv)
+
+[audience] Аудитории / сегменты таргета (DEMAND_GEN):
+
+  -- dg_search_intent_test (24628971252), ad_group_audience_view:
+  покрытие: расход 50.59 из 50.59 (100.00%), показы 19691 из 19691 (100.00%), клики 98 из 98, просмотры 7 из 7
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | ad_group | type | segment
+     50.59 100.00%   19691     98    0.50% [0.41%-0.61%]   0.52   2.57      7      0.04% [0.02%-0.07%]  92%  58%   0.0    0.0  мало показов / мало показов | intent_queries | CUSTOM_AUDIENCE | Целевые запросы
+  итого: расход 50.59, показы 19691, клики 98, CTR 0.50%, просмотры 7, доля просмотров 0.04%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_ad_group_audience_view_2026-12-17_2026-12-18.csv)
+  campaign_audience_view: строк нет
+
+[conversion_action] Конверсии по действиям (DEMAND_GEN):
+  конверсий нет ни по одному действию (conversions, all_conversions, view-through = 0)
+
+[hour] По часам суток (DEMAND_GEN):
+
+  -- dg_search_intent_test (24628971252), hour:
+  покрытие: расход 50.59 из 50.59 (100.00%), показы 19691 из 19691 (100.00%), клики 98 из 98, просмотры 7 из 7
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | hour
+     35.91 70.99%   14895     74    0.50% [0.40%-0.62%]   0.49   2.41      5      0.03% [0.01%-0.08%]  90%  50%   0.0    0.0  не отличается / не отличается | 13
+     12.73 25.17%    3774     18    0.48% [0.30%-0.75%]   0.71   3.37      1      0.03% [0.00%-0.15%] 100% 100%   0.0    0.0  не отличается / не отличается | 11
+      1.94  3.84%    1022      6    0.59% [0.27%-1.27%]   0.32   1.90      1      0.10% [0.02%-0.55%] 100% 100%   0.0    0.0  не отличается / не отличается | 12
+  итого: расход 50.59, показы 19691, клики 98, CTR 0.50%, просмотры 7, доля просмотров 0.04%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_hour_2026-12-17_2026-12-18.csv)
+
+[device] По устройствам (DEMAND_GEN):
+
+  -- dg_search_intent_test (24628971252), device:
+  покрытие: расход 50.59 из 50.59 (100.00%), показы 19691 из 19691 (100.00%), клики 98 из 98, просмотры 7 из 7
+    расход   доля  показы  клики              CTR [95%]    CPC    CPM просм.        доля просм. [95%]  p25 p100 конв.    all  CTR к ост. / просм. к ост. | device
+     32.20 63.65%    9122     75    0.82% [0.66%-1.03%]   0.43   3.53      6      0.07% [0.03%-0.14%]  90%  60%   0.0    0.0  выше / не отличается | MOBILE
+     18.03 35.64%   10353     22    0.21% [0.14%-0.32%]   0.82   1.74      1      0.01% [0.00%-0.05%] 100%  50%   0.0    0.0  ниже / не отличается | DESKTOP
+      0.36  0.72%     214      1    0.47% [0.08%-2.60%]   0.36   1.69      0      0.00% [0.00%-1.76%]   0%   0%   0.0    0.0  мало показов / мало показов | TABLET
+      0.00  0.00%       2      0   0.00% [0.00%-65.76%]      -   0.00      0     0.00% [0.00%-65.76%]   0%   0%   0.0    0.0  мало показов / мало показов | CONNECTED_TV
+  итого: расход 50.59, показы 19691, клики 98, CTR 0.50%, просмотры 7, доля просмотров 0.04%, конв. 0.0, all_конв. 0.0
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_device_2026-12-17_2026-12-18.csv)
+  (сохранено: ..\Клиенты\ProfiMet\Работы\2026-12-18_буст_тестов\файлы\dg13\breakdown_id24628971252_coverage_2026-12-17_2026-12-18.csv)
+
+=== Итог по разрезам ===
+  day (DEMAND_GEN): ok
+  network (DEMAND_GEN): ok
+  ad_group (DEMAND_GEN): ok
+  asset (DEMAND_GEN): ok
+  audience (DEMAND_GEN): ok
+  conversion_action (DEMAND_GEN): ok
+  hour (DEMAND_GEN): ok
+  device (DEMAND_GEN): ok

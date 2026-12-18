@@ -1,0 +1,258 @@
+﻿term,impr,clicks,cost,conv,match,keywords
+szklarnie z poliwęglanu,427,58,42.83,2.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie poliweglanowe
+producent tuneli z poliwęglanu,9,2,13.93,2.0,"NEAR_PHRASE,PHRASE",tunele ogrodnicze z poliwęglanu; tunele ogrodowe z poliwęglanu; tunele z poliwęglanu
+szklarnia z poliwęglanu,831,48,33.91,1.0,EXACT,szklarnia z poliwęglanu
+szklarnia z poliwęglanu 3x4 producent,34,5,12.32,1.0,"NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x4m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 3x4
+tunele ogrodowe z poliwęglanu,31,6,9.94,1.0,EXACT,tunele ogrodowe z poliwęglanu
+szklarnia ogrodowa,31,3,1.88,1.0,NEAR_EXACT,szklarnie poliweglanowe
+tunel na warzywa z poliwęglanu,14,1,1.06,1.0,"NEAR_EXACT,NEAR_PHRASE",tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele z poliwęglanu
+szklarnie ogrodowe z poliwęglanu,83,15,37.9,0.0,EXACT,szklarnie ogrodowe z poliwęglanu
+tunele z poliwęglanu,110,25,12.59,0.0,EXACT,tunele z poliwęglanu
+tunele z poliwęglanu producent,7,4,9.79,0.0,"NEAR_PHRASE,PHRASE",tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele poliwęglanowe; tunele z poliwęglanu
+szklarnia z poliwęglanu 2.5 x4,15,9,8.88,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel ogrodowy z poliwęglanu,58,9,7.49,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+szklarnia z poliwęglanu 3x6,63,7,5.88,0.0,"NEAR_EXACT,NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 3x6
+szklarnia gt mocna,7,2,5.52,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu 3x4,48,7,4.69,0.0,"NEAR_EXACT,NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x4m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 3x4
+tunel z poliwęglanu 3x4,48,8,4.4,0.0,"NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x4m; szklarnie ogrodowe poliwęglan; szklarnie z poliwęglanu 3x4; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu; tunele z poliwęglanu 3x4
+producent szklarni z poliwęglanu małopolska,8,3,3.82,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu 3x6 promocja,74,5,3.2,0.0,"NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x6m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 3x6
+szklarnie z poliwęglanu 3x4,37,5,2.94,0.0,EXACT,szklarnie z poliwęglanu 3x4
+szklarnie z poliwęglanu 3 x 4,6,3,2.81,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+tunel poliwęglan,30,3,2.65,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+tunel z poliwęglanu 3x6,36,5,2.57,0.0,"NEAR_PHRASE,PHRASE",szklarnie poliweglanowe; szklarnie z poliweglanu; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+tunel z poliwęglanu 3x6m,35,5,2.28,0.0,"NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x6m; szklarnie ogrodowe poliwęglan; szklarnie poliwęglanowe 3x6; szklarnie z poliweglanu; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu; tunele z poliwęglanu 3x6
+szklarnia z poliwęglanu braniewo,4,4,2.28,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+szklarnia ogrodowa 3x4 z poliwęglanu solid mocna,22,3,2.22,0.0,NEAR_PHRASE,szklarnia z poliwęglanu 3x4m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 3x4
+szklarnia z poliwęglanu 4x6,37,5,2.19,0.0,PHRASE,szklarnie z poliwęglanu 4x6
+szklarnia z poliwęglanu 3x4 mocna,20,3,2.01,0.0,"NEAR_EXACT,NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x4m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 3x4
+szklarnia poliwęglanowa,11,3,2.01,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia ogrodowa z poliwęglanu,22,2,2.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu na wymiar,7,2,1.88,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu producent
+szklarnie z poliwęglanu 3 x 6,9,3,1.83,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel poliweglan,7,1,1.82,0.0,NEAR_EXACT,tunele ogrodnicze z poliwęglanu; tunele poliwęglanowe
+szklarnie poliwęglanowe,34,2,1.79,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia poliwęglan 3x6,24,2,1.7,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel poliwęglan 3x6,19,3,1.61,0.0,"NEAR_PHRASE,PHRASE",tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+tunel z poliwęglanu,69,4,1.55,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnia z poliwęglanu; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+szklarnia z poliwęglanu 3x8,29,1,1.48,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia 3x6 poliwęglan 6mm,4,1,1.44,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnia z poliwęglanu 4x8,24,2,1.39,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 4x8
+producent szklarni ogrodowych z poliwęglanu,4,2,1.37,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+tunel z poliweglanu,6,2,1.36,0.0,NEAR_EXACT,tunele ogrodnicze z poliwęglanu; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+oteko szklarnia,3,1,1.3,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie z poliweglanu
+szklarnia poliwęglan 3x8,7,1,1.29,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel z poliwęglanu 3x4 cena,18,4,1.26,0.0,NEAR_PHRASE,szklarnia z poliwęglanu 3x4m; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele poliwęglanowe; tunele z poliwęglanu; tunele z poliwęglanu 3x4
+producent szklarni z poliwęglanu,8,3,1.21,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnie z poliwęglanu warszawa,4,1,1.19,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu
+poliwęglan szklarnie,5,1,1.14,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie poliweglanowe
+mocna szklarnia z poliwęglanu,2,1,1.12,0.0,NEAR_EXACT,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+szklarnie ogrodowe,18,2,1.08,0.0,NEAR_EXACT,szklarnie poliweglanowe
+szklarnia poliwęglan,22,1,1.01,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu 3 x 4,3,1,0.96,0.0,NEAR_PHRASE,szklarnie poliweglanowe
+szklarnia poliweglan,10,1,0.89,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunele z poliwęglanu 3 x 4,6,1,0.87,0.0,"NEAR_PHRASE,PHRASE",tunele poliwęglanowe; tunele z poliwęglanu; tunele z poliwęglanu 3x4
+najtańsze szklarnie z poliwęglanu,10,2,0.83,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnie z poliwęglanu polski producent,11,1,0.81,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+najlepsze tunele z poliwęglanu,2,1,0.79,0.0,NEAR_EXACT,tunele ogrodnicze z poliwęglanu; tunele z poliwęglanu
+cieplarnia z poliwęglanu,15,2,0.78,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu; tunele ogrodnicze z poliwęglanu; tunele z poliwęglanu
+szklarnie przydomowe z poliwęglanu,4,1,0.76,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe
+szklarnie z poliwęglanu 2 5x4,2,1,0.76,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe
+tunel z poliwęglanu 4x6,26,3,0.75,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 4x6; tunele poliwęglanowe
+najlepsze szklarnie z poliwęglanu,10,1,0.75,0.0,"NEAR_EXACT,NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+skladanie szklarni z poliwęglanu,2,2,0.72,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu
+tunel z poliweglanu 3x6,2,1,0.72,0.0,"NEAR_PHRASE,PHRASE",tunele ogrodowe z poliwęglanu; tunele z poliwęglanu
+szklarnia z poliwęglanu 2 5x4,12,1,0.69,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnie z,2,1,0.68,0.0,NEAR_EXACT,szklarnie poliweglanowe
+tunel szklarniowy z poliwęglanu,2,1,0.6,0.0,NEAR_EXACT,tunele ogrodnicze z poliwęglanu; tunele z poliwęglanu
+szklarnia z poliestru,2,1,0.59,0.0,NEAR_EXACT,szklarnia z poliwęglanu
+tunel ogrodowy z poliwęglanu 3x4,12,2,0.52,0.0,NEAR_PHRASE,szklarnie z poliweglanu; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe
+szklarnia poliwęglan 4x10,6,1,0.52,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+z poliwęglanu szklarnia,3,1,0.52,0.0,NEAR_PHRASE,szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel z poliwęglanu 3 x 4,2,2,0.52,0.0,NEAR_PHRASE,szklarnia z poliwęglanu 3x4m; tunele z poliwęglanu 3x4
+polski producent szklarni z poliwęglanu,10,1,0.51,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+kupię szklarnie z poliwęglanu,2,1,0.5,0.0,NEAR_EXACT,szklarnie ogrodowe z poliwęglanu
+tunel ogrodowy z poliwęglanu 4x6,1,2,0.5,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 4x6
+szklarnia z poliwęglanu polski producent,5,1,0.49,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia poliwęglan 2x4,4,1,0.47,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 2x4
+szklarnia ogrodowa z poliwęglanu 3x6,5,1,0.46,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel poliwęglan 3x8,10,1,0.42,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+szklarnia z poliwęglanu najtaniej,2,1,0.42,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie z poliweglanu
+szklarnia 3x8 6mm,3,1,0.4,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnie poliwęglanowe 3x6,2,1,0.37,0.0,EXACT,szklarnie poliwęglanowe 3x6
+szklarnia z poliwęglanu 3x6 producent,26,1,0.34,0.0,"NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x6m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 3x6
+szklarnia z poliwęglanu 3x6 6mm,3,1,0.34,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+szklarnia z poliwęglanu 3x6 producent 6mm,25,1,0.32,0.0,"NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x6m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie poliwęglanowe 3x6; szklarnie z poliweglanu
+tunel ogrodowy z poliwęglanu 3x6,13,1,0.31,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele z poliwęglanu
+szklarnia z poliwęglanu 3x4 6mm,21,1,0.29,0.0,NEAR_PHRASE,szklarnia z poliwęglanu 3x4m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 3x4
+szklarnia tunel z poliwęglanu,4,1,0.28,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnie z poliweglanu,20,1,0.25,0.0,EXACT,szklarnie z poliweglanu
+tunel poliwęglan 4x6,3,1,0.25,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 4x6
+szklarnia z poliwęglanu 3x6 z fundamentem,2,1,0.25,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+tanie szklarnie z poliwęglanu,6,1,0.24,0.0,"NEAR_EXACT,NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie z poliweglanu
+tunel ogrodniczy z poliwęglanu,14,1,0.23,0.0,NEAR_EXACT,szklarnie ogrodowe z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+tunel poliwęglanowy,17,1,0.22,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnie z poliweglanu; tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+małe szklarnie ogrodowe z poliwęglanu,8,1,0.2,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel z poliwęglanu 3x6 6mm,3,1,0.19,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; tunele ogrodowe z poliwęglanu; tunele z poliwęglanu
+tunel ogrodowy 3x6 z poliwęglanu,5,1,0.18,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; tunele ogrodnicze z poliwęglanu; tunele poliwęglanowe
+szklarnia z poliwęglanu 2x4,18,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe; szklarnie z poliwęglanu 2x4
+namiot z poliwęglanu,16,0,0.0,0.0,NEAR_EXACT,tunele ogrodnicze z poliwęglanu; tunele z poliwęglanu
+szklarnia z poliwęglanu z fundamentem,15,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia poliwęglan 3x4,14,0,0.0,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnia z poliwęglanu 3x4m; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliwęglanu 3x4
+szklarnia z poliweglanu,13,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel z poliwęglanu 3x8,13,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+tunele poliwęglanowe,13,0,0.0,0.0,EXACT,tunele poliwęglanowe
+szklarnie z poliwęglanu 3x6,12,0,0.0,0.0,EXACT,szklarnie z poliwęglanu 3x6
+szklarnia 3x6 poliwęglan,11,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+tunel z poliwęglanu 4x8,11,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie poliweglanowe; szklarnie z poliwęglanu 4x8; tunele z poliwęglanu
+szklarnia z poliwęglanu mocna,9,0,0.0,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+poliwęglan tunel,8,0,0.0,0.0,NEAR_EXACT,tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+szklarnia poliwęglan 4x6,7,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie z poliwęglanu 4x6
+szklarnia z poliwęglanu 4 x 8,7,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie z poliwęglanu 4x8
+szklarnia z poliwęglanu 4x10,7,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu 4x6 producent,7,0,0.0,0.0,PHRASE,szklarnie z poliwęglanu 4x6
+namiot z poliwęglanu 3x6,6,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+poligreen szklarnie,6,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu 2 x 4,6,0,0.0,0.0,PHRASE,szklarnie z poliweglanu; szklarnie z poliwęglanu 2x4
+szklarnia z poliwęglanu 3x6 cena,6,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu 3x8 6mm,6,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel 3x6 z poliwęglanu,6,0,0.0,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu; tunele ogrodowe z poliwęglanu; tunele z poliwęglanu
+jakiej firmy szklarnia z poliwęglanu,5,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe; szklarnie z poliweglanu
+nowaszklarnia,5,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu; szklarnie z poliwęglanu producent
+poliwęglan namiot,5,0,0.0,0.0,NEAR_EXACT,tunele z poliwęglanu
+polskie szklarnie z poliwęglanu,5,0,0.0,0.0,"NEAR_EXACT,PHRASE",szklarnia z poliwęglanu; szklarnie z poliweglanu
+producenci szklarni z poliwęglanu,5,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliwęglanu producent
+szklarnia poliwęglan 4x8,5,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie poliweglanowe; szklarnie z poliweglanu; szklarnie z poliwęglanu 4x8
+szklarnia z poliwęglanu 4 x 6,5,0,0.0,0.0,PHRASE,szklarnie z poliwęglanu 4x6
+szklarnie poliwęglan,5,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+szklarnie z poliwęglanu 2x4,5,0,0.0,0.0,EXACT,szklarnie z poliwęglanu 2x4
+szklarnie z poliwęglanu promocje,5,0,0.0,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+tunel ogrodowy poliwęglan,5,0,0.0,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnie poliweglanowe; tunele ogrodnicze z poliwęglanu; tunele ogrodowe z poliwęglanu
+tunel poliwęglan 3x4,5,0,0.0,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu; tunele z poliwęglanu; tunele z poliwęglanu 3x4
+tunel z poliwęglanu 2x4,5,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 2x4; tunele ogrodnicze z poliwęglanu; tunele ogrodowe z poliwęglanu
+tunel z poliwęglanu 3 x 6,5,0,0.0,0.0,NEAR_PHRASE,tunele ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+tunel z poliwęglanu 4x10,5,0,0.0,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu; tunele ogrodowe poliwęglanowe
+tunel z poliwęglanu 4x8 cena,5,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe z poliwęglanu; tunele poliwęglanowe; tunele z poliwęglanu
+namiot ogrodowy z poliwęglanu,4,0,0.0,0.0,NEAR_EXACT,tunele z poliwęglanu
+szklarnia 4x6 poliwęglan,4,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe; szklarnie z poliwęglanu 4x6
+szklarnia poliwęglan 3x6 6mm,4,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu
+szklarnia z poliwęglanu 2.5 x3,4,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnia z poliwęglanu 2.5 x5,4,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnia z poliwęglanu 3 x 6,4,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x6m; szklarnie poliweglanowe; szklarnie z poliwęglanu 3x6
+szklarnia z poliwęglanu 3x4 promocja,4,0,0.0,0.0,"NEAR_EXACT,NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu 3x4m; szklarnie poliweglanowe; szklarnie z poliwęglanu 3x4
+szklarnia z poliwęglanu 4x12,4,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnia z poliwęglanu 8 mm,4,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnie z poliwęglanu 4x6,4,0,0.0,0.0,EXACT,szklarnie z poliwęglanu 4x6
+szklarnie z poliwęglanu 4x8,4,0,0.0,0.0,EXACT,szklarnie z poliwęglanu 4x8
+tunel z poliwęglanu 2 5x4,4,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; tunele ogrodowe z poliwęglanu; tunele poliwęglanowe
+tunele z poliweglanu,4,0,0.0,0.0,NEAR_EXACT,tunele poliwęglanowe; tunele z poliwęglanu
+cieplarnie z poliwęglanu,3,0,0.0,0.0,EXACT,cieplarnie z poliwęglanu
+duża szklarnia z poliwęglanu,3,0,0.0,0.0,"NEAR_EXACT,NEAR_PHRASE,PHRASE",szklarnia z poliwęglanu; szklarnie ogrodowe poliwęglan; szklarnie z poliweglanu
+najlepsza szklarnia z poliwęglanu,3,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu
+najtańsza szklarnia z poliwęglanu,3,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu
+polska szklarnia z poliwęglanu,3,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu
+szklarnia mocna lux,3,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia ogrodowa z poliwęglanu 3x4,3,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+szklarnia poliwęglanowa 3 x 6,3,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliweglanu
+szklarnia z poliweglanu 3x4,3,0,0.0,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnia z poliwęglanu 3x4m; szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe
+szklarnia z poliwęglanu 2x4 6mm,3,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie z poliweglanu; szklarnie z poliwęglanu 2x4
+szklarnia z poliwęglanu 3x4 polski producent,3,0,0.0,0.0,NEAR_PHRASE,szklarnia z poliwęglanu 3x4m; szklarnie z poliweglanu
+tgagroculture,3,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe; szklarnie z poliweglanu
+tunel poliwęglanu 3x6,3,0,0.0,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu; tunele ogrodowe z poliwęglanu
+tunel z poliwęglanu 3x6 cena,3,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe; tunele z poliwęglanu 3x6
+tunel z poliwęglanu 3x6 producent,3,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe; tunele z poliwęglanu
+tunele z poliwęglanu 3x6,3,0,0.0,0.0,EXACT,tunele z poliwęglanu 3x6
+cieplarki z poliwęglanu,2,0,0.0,0.0,NEAR_EXACT,tunele z poliwęglanu
+ile kosztuje szklarnia z poliwęglanu 3 x 6,2,0,0.0,0.0,NEAR_PHRASE,szklarnia z poliwęglanu 3x6m
+jaki tunel z poliwęglanu,2,0,0.0,0.0,NEAR_PHRASE,tunele ogrodowe poliwęglanowe; tunele z poliwęglanu
+jaką szklarnie z poliwęglanu wybrać,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie z poliweglanu
+jupi skowrońska justyna sauny ogrodowe szklarnie z poliwęglanu,2,0,0.0,0.0,PHRASE,szklarnie z poliweglanu
+małe szklarnie z poliwęglanu,2,0,0.0,0.0,"NEAR_EXACT,PHRASE",szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+namiot na warzywa z poliwęglanu,2,0,0.0,0.0,NEAR_PHRASE,tunele ogrodowe poliwęglanowe; tunele ogrodowe z poliwęglanu
+namiot poliweglan 3x6,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe
+namioty ogrodnicze z poliwęglanu,2,0,0.0,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu
+polska szklarnia eu,2,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliwęglanu producent
+polskie tunele z poliwęglanu,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe z poliwęglanu; tunele z poliwęglanu
+szklarn8a z poliweglanu,2,0,0.0,0.0,"NEAR_EXACT,NEAR_PHRASE",szklarnie z poliweglanu; tunele z poliwęglanu
+szklarnia 2x4 poliwęglan,2,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 2x4
+szklarnia 3x6,2,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu 3x6m
+szklarnia 3x6 6mm,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe
+szklarnia 3x8,2,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe
+szklarnia ogrodowa 3x6,2,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu 3x6m
+szklarnia ogrodowa z poliwęglanu 6mm,2,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliweglanu
+szklarnia poliweglanowa,2,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu
+szklarnia poliwęglan 3x4 6mm,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe
+szklarnia poliwęglan z fundamentem,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+szklarnia tunelowa z poliwęglanu,2,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu; szklarnie poliweglanowe
+szklarnia z,2,0,0.0,0.0,NEAR_EXACT,szklarnie poliweglanowe
+szklarnia z poliweglanu 3x8,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+szklarnia z poliweglanu 6mm,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie ogrodowe z poliwęglanu
+szklarnia z poliwęglanu 10mm,2,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu 2 4x4,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnia z poliwęglanu 250 x 190 x 205 cm,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnia z poliwęglanu 3 x 4 m,2,0,0.0,0.0,NEAR_PHRASE,szklarnia z poliwęglanu 3x4m
+szklarnia z poliwęglanu 3x8 cena,2,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe
+szklarnia z poliwęglanu 6mm,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnia z poliwęglanu cena,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+szklarnia z poliwęglanu jaką wybrać,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+szklarnia z poliwęglanu promocja,2,0,0.0,0.0,"NEAR_EXACT,PHRASE",szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnia z poliwęglanu przezroczystego,2,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu
+szklarnie ogrodowe z poliweglanu,2,0,0.0,0.0,NEAR_EXACT,szklarnie ogrodowe poliwęglan; szklarnie z poliweglanu
+szklarnie ogrodowe z poliwęglanu 3x4,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie z poliwęglanu 3x4
+szklarnie przydomowe z poliweglanu,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie poliweglanowe; szklarnie z poliweglanu
+szklarnie z poliwęglanu 3x8,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+szklarnie z poliwęglanu 6mm,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe z poliwęglanu; szklarnie z poliweglanu
+szklarnie z poliwęglanu na wymiar,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",szklarnie ogrodowe poliwęglan; szklarnie z poliweglanu
+szklarnie z poliwęglanu podkarpackie,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan; szklarnie poliweglanowe
+szklarnie z poliwęglanu producent,2,0,0.0,0.0,EXACT,szklarnie z poliwęglanu producent
+tunel ogrodowy poliwęglan 3x4,2,0,0.0,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu; tunele poliwęglanowe
+tunel poliweglan 3x6,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",tunele ogrodnicze z poliwęglanu; tunele z poliwęglanu
+tunel poliweglanowy 3x4,2,0,0.0,0.0,NEAR_PHRASE,tunele poliwęglanowe; tunele z poliwęglanu
+tunel z poliwęglanu 2.5 x4,2,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu; szklarnie poliweglanowe
+tunel z poliwęglanu 3x10,2,0,0.0,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu; tunele poliwęglanowe
+tunel z poliwęglanu 3x4 6mm,2,0,0.0,0.0,"NEAR_PHRASE,PHRASE",tunele ogrodnicze z poliwęglanu; tunele z poliwęglanu
+ile kosztuje szklarnia z poliwęglanu,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+mała szklarnia z poliwęglanu,1,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe
+mocne szklarnie z poliwęglanu,1,0,0.0,0.0,PHRASE,szklarnie z poliweglanu
+namiot na pomidory z poliwęglanu,1,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliweglanu
+poli szklarnia,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+poligreen zhuk,1,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe
+poliweglan szklarnie,1,0,0.0,0.0,NEAR_EXACT,szklarnie z poliweglanu
+poliwęglan szklarnie ogrodowe,1,0,0.0,0.0,NEAR_EXACT,szklarnie z poliweglanu
+skladanie szklarni poliweglan,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+szklarni poliweglan,1,0,0.0,0.0,NEAR_EXACT,szklarnie ogrodowe z poliwęglanu
+szklarnia 3x4 poliweglan,1,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 3x4
+szklarnia do ogrodu,1,0,0.0,0.0,NEAR_EXACT,szklarnie poliweglanowe
+szklarnia ogrodowa 3x4 z poliwęglanu,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+szklarnia ogrodowa z poliwęglanu 2x4,1,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 2x4
+szklarnia ogrodowy,1,0,0.0,0.0,NEAR_EXACT,szklarnie poliweglanowe
+szklarnia plastikowa,1,0,0.0,0.0,NEAR_EXACT,szklarnie ogrodowe poliwęglan
+szklarnia poliweglan 3x4,1,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe
+szklarnia poliweglan 6mm,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu
+szklarnia poliwęglan 10mm,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+szklarnia poliwęglan 2x2,1,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliweglanu
+szklarnia poliwęglan 3 x 4,1,0,0.0,0.0,NEAR_PHRASE,szklarnia z poliwęglanu 3x4m
+szklarnia poliwęglan 6 mm,1,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliweglanu
+szklarnia victoria,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu
+szklarnia z litego poliweglanu,1,0,0.0,0.0,NEAR_EXACT,szklarnie ogrodowe z poliwęglanu
+szklarnia z poliwęglanu 3 x 8,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu
+szklarnia z poliwęglanu 3x4 cena,1,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe
+szklarnia z poliwęglanu 3x4 z fundamentem,1,0,0.0,0.0,PHRASE,szklarnie z poliweglanu
+szklarnia z poliwęglanu 4x2 5,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu
+szklarnia z poliwęglanu 6mm 3x6,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu
+szklarnia z poliwęglanu duża,1,0,0.0,0.0,PHRASE,szklarnie z poliweglanu
+szklarnia z poliwęglanu ile wytrzyma,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe z poliwęglanu
+szklarnia z poliwęglanu mała,1,0,0.0,0.0,PHRASE,szklarnie z poliweglanu
+szklarnia z poliwęglanu rzeszów,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+szklarnie ogrodowe poliwęglanowe,1,0,0.0,0.0,NEAR_EXACT,szklarnia z poliwęglanu
+szklarnie poliweglan,1,0,0.0,0.0,NEAR_EXACT,szklarnie ogrodowe poliwęglan
+szklarnie z poliwęglanu cena,1,0,0.0,0.0,NEAR_EXACT,szklarnie ogrodowe z poliwęglanu
+szklarnie z poliwęglanu ceny,1,0,0.0,0.0,NEAR_PHRASE,szklarnie ogrodowe poliwęglan
+tunel ogrodowy z poliweglanu,1,0,0.0,0.0,NEAR_EXACT,tunele ogrodnicze z poliwęglanu
+tunel poliweglanowy,1,0,0.0,0.0,NEAR_EXACT,tunele z poliwęglanu
+tunel poliwęglan 4x8,1,0,0.0,0.0,NEAR_PHRASE,tunele ogrodnicze z poliwęglanu
+tunel szklarnia poliwęglan,1,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe
+tunel z poliweglanu 4x6,1,0,0.0,0.0,NEAR_PHRASE,szklarnie z poliwęglanu 4x6
+tunel z poliwęglanu 4x12,1,0,0.0,0.0,NEAR_PHRASE,tunele ogrodowe poliwęglanowe
+tunele ogrodnicze z poliwęglanu,1,0,0.0,0.0,EXACT,tunele ogrodnicze z poliwęglanu
+victoria delux,1,0,0.0,0.0,NEAR_PHRASE,szklarnie poliweglanowe

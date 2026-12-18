@@ -1,0 +1,15 @@
+среда claude-test-v17 id 146 на версии 17; живая версия 17; контейнер GTM-KVLHDKJJ; согласие: ['analytics_storage']
+
+=== desktop
+  клик 1 на +6.1 с от загрузки, клик, видимых элементов 1: 
+      dataLayer situation_select на этой загрузке: 1
+  отдана версия контейнера (из gtm.js): ['17'], ждали 17
+  события GA4 перехвачены: {'page_view': 1, '?': 1}
+  запросов в Supabase перехвачено (не отправлены): 0: {}
+  отвечено самими (адрес: раз): {'script.ringostat.com/v4/4c/4c28b51a7504aa7cdf1789ee697a219f17ccbd8b.js': 1, 'www.google.es/ads/ga-audiences': 1, 'stat.tildaapi.one/event/': 1}
+  оборваны (хост: раз): {'neo.tildaapi.one': 1, 'bzrcdn.openai.com': 1, 'www.clarity.ms': 1}
+  ошибки JS на странице: 0
+
+среда 146 удалена
+
+ИТОГ: все ожидания совпали

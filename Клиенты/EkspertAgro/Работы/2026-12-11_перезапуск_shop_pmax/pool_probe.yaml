@@ -1,0 +1,16 @@
+# Проба: какой номер сайт даёт по меткам из каналов Ringostat (скрин пользователя 11.12).
+# В pool стоит номер по умолчанию: OK = номер не подменился, MISMATCH = показан другой номер (он в отчёте).
+url: "https://ekspertagro.pl/"
+channels:
+  - name: "General (метка test)"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: test}
+    pool: ["+48222565341"]
+  - name: "shop_pmax_v2"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: shop_pmax_v2}
+    pool: ["+48222565341"]
+  - name: "general_pmax_in_market"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: general_pmax_in_market}
+    pool: ["+48222565341"]
+  - name: "shop_demand_gen"
+    utm_test: {utm_source: google, utm_medium: cpc, utm_campaign: shop_demand_gen}
+    pool: ["+48222565341"]

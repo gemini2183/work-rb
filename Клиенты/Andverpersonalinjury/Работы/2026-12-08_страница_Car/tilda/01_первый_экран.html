@@ -84,11 +84,11 @@
   .lv-root .lv-result{margin-top:12px;max-width:600px;padding:9px 16px}
   .lv-root .lv-result-main{font-size:16px;gap:14px}
   .lv-root .lv-result-main b{font-size:34px}
-  .lv-root .lv-rating{margin:11px 0;text-align:left;font-size:14.5px}
+  .lv-root .lv-rating{margin:11px 0;text-align:center;font-size:14.5px}
   .lv-root .lv-hero-btns{max-width:600px}
   .lv-root .lv-hero-btns .lv-btn{min-height:54px;font-size:17px}
   .lv-root .lv-hero-btns .lv-btn.lv-only-m{display:none!important}
-  .lv-root .lv-micro{text-align:left;max-width:600px}
+  .lv-root .lv-micro{text-align:center;max-width:600px}
   .lv-root .lv-hero-awards{display:block;margin-top:14px;max-width:600px}
   .lv-root .lv-hero-awards .lv-badges{gap:8px}
   .lv-root .lv-hero-awards .lv-badges li{padding:4px;aspect-ratio:1}
@@ -106,6 +106,9 @@
 .lv-root .lv-formslot .t-input-title{display:block;margin:0 0 5px;padding:0;font:700 12.5px/1.3 var(--lv-font)!important;color:var(--lv-text2)!important}
 .lv-root .lv-formslot .t-input-block{margin:0}
 .lv-root .lv-formslot .t-input{display:block;width:100%;height:48px;padding:0 14px;border:1px solid var(--lv-line2)!important;border-radius:10px!important;background:#fff!important;color:var(--lv-text)!important;font:500 16px/1.2 var(--lv-font)!important;box-shadow:none}
+.lv-root .lv-formslot .t-input-phonemask__wrap{display:flex!important;align-items:center!important;flex-wrap:nowrap!important}
+.lv-root .lv-formslot .t-input-phonemask__wrap .t-input-phonemask__select{width:auto!important;flex:0 0 auto!important;position:static!important}
+.lv-root .lv-formslot .t-input-phonemask__wrap input.t-input-phonemask{flex:1 1 auto;width:auto!important;min-width:0;height:100%!important;padding:0 0 0 6px!important;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}
 .lv-root .lv-formslot .t-input::placeholder{color:var(--lv-muted)!important;opacity:1!important}
 .lv-root .lv-formslot .t-form__submit{margin:14px 0 0}
 .lv-root .lv-formslot .t-submit{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;height:auto;padding:12px 20px;border-radius:10px!important;background:var(--lv-gold)!important;color:#fff!important;font:800 16px/1.25 var(--lv-font)!important;cursor:pointer}
@@ -114,6 +117,32 @@
 .lv-root .lv-formslot .t-form__successbox{padding:18px;border-radius:10px;background:#e3eee5;color:#17242b;font:600 15px/1.55 var(--lv-font)}
 .lv-root .lv-formslot .t-form__errorbox-wrapper{margin:8px 0 0;font:600 13px/1.4 var(--lv-font);color:#c0392b}
 
+/* Всплывающее окно T702 (#accident-case-review): тот же вид, что у формы на первом экране. Переменных .lv-root здесь нет, значения прямые. */
+.t702 .t-popup{background:rgba(48,45,40,.55)!important}
+.t702 .t-popup__container{max-width:440px!important;width:min(440px,calc(100% - 32px))!important;background:#fff!important;border:1px solid #e7dfd2;border-top:4px solid #826510;border-radius:18px!important;box-shadow:0 18px 45px rgba(69,50,22,.25)!important;overflow:hidden}
+.t702 .t702__img{display:none!important}
+.t702 .t702__wrapper{padding:0!important}
+.t702 .t702__text-wrapper{padding:28px 28px 0!important;text-align:left!important}
+.t702 .t702__title{margin:0 0 18px!important;padding:0!important;font:800 24px/1.28 Montserrat,Arial,sans-serif!important;color:#292929!important;text-align:left!important}
+.t702 .t-form{padding:0 28px 28px!important;margin:0!important}
+.t702 .t-input-group{margin:0 0 12px!important}
+.t702 .t-input-title{display:block!important;margin:0 0 5px!important;padding:0!important;font:700 12.5px/1.3 Montserrat,Arial,sans-serif!important;color:#3e3933!important}
+.t702 .t-input{height:48px!important;padding:0 14px!important;border:1px solid #ded5c7!important;border-radius:10px!important;background:#fff!important;color:#292929!important;font:500 16px/1.2 Montserrat,Arial,sans-serif!important;box-shadow:none!important}
+.t702 .t-input::placeholder{color:#66615b!important;opacity:1!important}
+.t702 .t-input-phonemask__wrap{display:flex!important;align-items:center!important;flex-wrap:nowrap!important}
+.t702 .t-input-phonemask__wrap .t-input-phonemask__select{width:auto!important;flex:0 0 auto!important;position:static!important}
+.t702 .t-input-phonemask__wrap input.t-input-phonemask{flex:1 1 auto;width:auto!important;min-width:0;height:100%!important;padding:0 0 0 6px!important;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}
+.t702 .t-form__submit{margin:14px 0 0!important}
+.t702 .t-submit{display:flex!important;align-items:center;justify-content:center;width:100%!important;min-height:52px;height:auto!important;padding:12px 20px!important;border-radius:10px!important;background:#826510!important;color:#fff!important;font:800 16px/1.25 Montserrat,Arial,sans-serif!important;cursor:pointer}
+.t702 .t-submit:hover{background:#6e530d!important}
+.t702 .t-input-error{margin:4px 0 0;color:#c0392b;font:600 12.5px/1.3 Montserrat,Arial,sans-serif}
+.t702 .t-form__successbox{padding:18px;border-radius:10px;background:#e3eee5;color:#17242b;font:600 15px/1.55 Montserrat,Arial,sans-serif}
+.t702 .t-popup__close-icon rect,.t702 .t-popup__close-wrapper rect{fill:#fff!important}
+/* Смартфон: Tilda растягивает окно на весь экран и красит верхнюю полосу в чёрный. Делаем карточку по высоте содержимого, по центру, крестик поверх затемнения. */
+@media (max-width:640px){
+.t702 .t-popup__close{background:transparent!important;width:auto!important;height:auto!important;left:auto!important;right:0!important}
+.t702 .t-popup__container{width:calc(100% - 24px)!important;max-width:440px!important;height:auto!important;min-height:0!important;padding:0!important;margin:64px auto 24px!important}
+}
 </style>
 <div class="lv-root" id="lv-b01">
 <section class="lv-hero" id="lv-first-screen"><div class="lv-hero-wrap">
@@ -130,7 +159,7 @@
 <p class="lv-result-main"><b>$38.5M</b> <span>motor vehicle accident result</span></p>
 
 </div>
-<p class="lv-rating"><i>★</i> 4.8 · 45 Google reviews</p>
+<p class="lv-rating"><i>★</i> 4.9 average rating on Google</p>
 <div class="lv-hero-btns">
 <a class="lv-btn lv-btn-primary" href="tel:+18444529465" data-ldv-cta="hero_call"><span class="lv-only-m">Call now · 24/7</span><span class="lv-only-d">Call (844) 452-9465 · 24/7</span></a>
 <a class="lv-btn lv-btn-secondary lv-only-m" href="#accident-case-review" data-ldv-cta="hero_form">Call me back</a>
@@ -210,6 +239,18 @@
     if (mq) { if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place); }
   }
   }
+  /* Окно T702: подписи как у формы на первом экране */
+  function initPopup(){
+    try {
+      var pop = document.querySelector('.t702'); if (!pop) return;
+      var t = pop.querySelector('.t702__title'); if (t) t.textContent = 'Prefer we call you? Leave your number.';
+      var lb = pop.querySelectorAll('.t-input-title');
+      if (lb[0]) lb[0].textContent = 'Your name';
+      if (lb[1]) lb[1].textContent = 'Phone number';
+      var nm = pop.querySelector('input[name="Name"], input[name="name"]'); if (nm) nm.setAttribute('placeholder','Enter your name');
+    } catch(e) {}
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initPopup); } else { initPopup(); }
   /* the following record does not exist yet while this script runs: wait for the page */
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initForm); } else { initForm(); }
 

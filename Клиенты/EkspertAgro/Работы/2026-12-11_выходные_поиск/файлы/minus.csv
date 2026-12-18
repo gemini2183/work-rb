@@ -1,0 +1,47 @@
+text,match
+rzecznik,BROAD
+rzecznika,BROAD
+rzecznikiem,BROAD
+konsument,BROAD
+konsumenta,BROAD
+konsumentów,BROAD
+konsumentow,BROAD
+konsumencka,BROAD
+konsumenckie,BROAD
+konsumencki,BROAD
+konsumenckiej,BROAD
+konsumenckich,BROAD
+konsumersi,BROAD
+dlakonsumentow,BROAD
+reklamacja,BROAD
+reklamacje,BROAD
+reklamacji,BROAD
+reklamację,BROAD
+odstąpienie,BROAD
+odstąpieniu,BROAD
+odstąpienia,BROAD
+odstąpić,BROAD
+odstapienie,BROAD
+rękojmia,BROAD
+rekojmia,BROAD
+rękojmi,BROAD
+rekojmi,BROAD
+zwrot,BROAD
+zwrotu,BROAD
+zwroty,BROAD
+zwrotów,BROAD
+uokik,BROAD
+eccnet,BROAD
+infolinia,BROAD
+skarga,BROAD
+skargi,BROAD
+zażalenia,BROAD
+oszustwo,BROAD
+anulowanie,BROAD
+prawa kupującego,PHRASE
+prawo klienta,PHRASE
+urząd ochrony klienta,PHRASE
+niezgodność towaru,PHRASE
+towar niezgodny,PHRASE
+wadliwy towar,PHRASE
+nie dostałem towaru,PHRASE

@@ -1,0 +1,70 @@
+== Конверсионные действия (не удалённые)
+  7342456219 addToCart_gtm | ENABLED | WEBPAGE | ADD_TO_CART / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: НЕТ | счёт ONE_PER_CLICK | окно 45 дн. | ценность 0.0 всегда | атрибуция GOOGLE_ADS_LAST_CLICK | send_to AW-303563423/ZJzdCJv7k60bEJ-F4JAB
+  6632904949 mocnaszklarnia.pl - GA4 (web) addToCart | ENABLED | GOOGLE_ANALYTICS_4_CUSTOM | ADD_TO_CART / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 0.0 всегда | атрибуция UNKNOWN | событие GA4 «addToCart»
+  6704818958 mocnaszklarnia.pl - GA4 (web) addToCart_session | ENABLED | GOOGLE_ANALYTICS_4_CUSTOM | ADD_TO_CART / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: НЕТ | счёт ONE_PER_CLICK | окно 90 дн. | ценность 0.0 всегда | атрибуция UNKNOWN | событие GA4 «addToCart_session»
+  7342589016 call_static_server | ENABLED | UPLOAD_CLICKS | CONTACT / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: НЕТ | счёт ONE_PER_CLICK | окно 30 дн. | ценность 0.0 всегда | атрибуция GOOGLE_ADS_LAST_CLICK
+  892164891 Android installs (all other apps) | ENABLED | ANDROID_INSTALLS_ALL_OTHER_APPS | DOWNLOAD / APP | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | окно 30 дн. | ценность 0.0 всегда | атрибуция GOOGLE_ADS_LAST_CLICK
+  6816812371 Клик по номеру | ENABLED | WEBPAGE | OUTBOUND_CLICK / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | окно 30 дн. | ценность 0.0 всегда | атрибуция GOOGLE_ADS_LAST_CLICK | send_to AW-303563423/ByvXCNOawbIZEJ-F4JAB
+  6634145438 mocnaszklarnia.pl - GA4 (web) Ringostat_calls | ENABLED | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | окно 90 дн. | ценность 0.0 всегда | атрибуция UNKNOWN | событие GA4 «Ringostat_calls»
+  6634145207 mocnaszklarnia.pl - GA4 (web) Ringostat_calls_static | ENABLED | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | окно 90 дн. | ценность 0.0 всегда | атрибуция UNKNOWN | событие GA4 «Ringostat_calls_static»
+  933558643 Звонки по объявлениям | ENABLED | AD_CALL | PHONE_CALL_LEAD / CALL_FROM_ADS | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | окно 30 дн. | ценность 0.0 всегда | атрибуция GOOGLE_ADS_LAST_CLICK | порог звонка 0 с
+  7707807805 PROFIMET — Отгружено (офлайн, gclid) | ENABLED | UPLOAD_CLICKS | PURCHASE / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 90 дн. | ценность 1.0 | атрибуция GOOGLE_ADS_LAST_CLICK
+  6793834996 form_submit_gtm | ENABLED | WEBPAGE | SUBMIT_LEAD_FORM / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт ONE_PER_CLICK | окно 30 дн. | ценность 0.0 всегда | атрибуция GOOGLE_ADS_LAST_CLICK | send_to AW-303563423/VnnjCPTjxqcZEJ-F4JAB
+  779002043 Add_to_cart (Все данные по веб-сайту) | ENABLED | UNIVERSAL_ANALYTICS_GOAL | ADD_TO_CART / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт ONE_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  779278702 Заявка из форм (Все данные по веб-сайту) | ENABLED | UNIVERSAL_ANALYTICS_GOAL | DEFAULT / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт ONE_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  7832373577 Ringostat — уникальный звонок (офлайн, gclid) | ENABLED | UPLOAD_CLICKS | PHONE_CALL_LEAD / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт ONE_PER_CLICK | окно 90 дн. | ценность 0.0 всегда | атрибуция GOOGLE_ADS_LAST_CLICK
+  6633110055 mocnaszklarnia.pl - GA4 (web) form_submit | ENABLED | GOOGLE_ANALYTICS_4_CUSTOM | SUBMIT_LEAD_FORM / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 0.0 всегда | атрибуция UNKNOWN | событие GA4 «form_submit»
+  6490963914 Add_to_cart (Данные по веб-сайту в Евро) | HIDDEN | UNIVERSAL_ANALYTICS_GOAL | ADD_TO_CART / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  778581506 Звонки Comagic (Все данные по веб-сайту) | HIDDEN | UNIVERSAL_ANALYTICS_GOAL | CONTACT / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  6490963101 Уникальный звонок (Данные по веб-сайту в Евро) | HIDDEN | UNIVERSAL_ANALYTICS_GOAL | CONTACT / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  6490963917 Уникальный звонок Ройстат (Данные по веб-сайту в Евро) | HIDDEN | UNIVERSAL_ANALYTICS_GOAL | CONTACT / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  779278708 Переход на OLX (Все данные по веб-сайту) | HIDDEN | UNIVERSAL_ANALYTICS_GOAL | DEFAULT / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  6490963098 Переход на OLX (Данные по веб-сайту в Евро) | HIDDEN | UNIVERSAL_ANALYTICS_GOAL | DEFAULT / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  778581503 Заявка (Все данные по веб-сайту) | HIDDEN | UNIVERSAL_ANALYTICS_GOAL | SUBMIT_LEAD_FORM / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  6490963095 Заявка из форм (Данные по веб-сайту в Евро) | HIDDEN | UNIVERSAL_ANALYTICS_GOAL | SUBMIT_LEAD_FORM / WEBSITE | основное (primary_for_goal=True) | в колонке «Конверсии»: да | счёт MANY_PER_CLICK | окно 30 дн. | ценность 1.0 | атрибуция GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN
+  6594308376 mocnaszklarnia.pl - GA4 (web) ua_add_to_cart | HIDDEN | GOOGLE_ANALYTICS_4_CUSTOM | ADD_TO_CART / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 1.0 | атрибуция UNKNOWN | событие GA4 «ua_add_to_cart»
+  6594308367 mocnaszklarnia.pl - GA4 (web) заявка_из_форм | HIDDEN | GOOGLE_ANALYTICS_4_CUSTOM | DEFAULT / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 1.0 | атрибуция UNKNOWN | событие GA4 «заявка_из_форм»
+  6594308370 mocnaszklarnia.pl - GA4 (web) переход_на_olx | HIDDEN | GOOGLE_ANALYTICS_4_CUSTOM | PAGE_VIEW / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 1.0 | атрибуция UNKNOWN | событие GA4 «переход_на_olx»
+  6594308373 mocnaszklarnia.pl - GA4 (web) уникальный_звонок | HIDDEN | GOOGLE_ANALYTICS_4_CUSTOM | PAGE_VIEW / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 1.0 | атрибуция UNKNOWN | событие GA4 «уникальный_звонок»
+  6594308364 mocnaszklarnia.pl - GA4 (web) уникальный_звонок_ройстат | HIDDEN | GOOGLE_ANALYTICS_4_CUSTOM | PAGE_VIEW / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 1.0 | атрибуция UNKNOWN | событие GA4 «уникальный_звонок_ройстат»
+  6783649089 mocnaszklarnia.pl - GA4 (web) Unique_Calls | HIDDEN | GOOGLE_ANALYTICS_4_CUSTOM | PHONE_CALL_LEAD / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 1.0 | атрибуция UNKNOWN | событие GA4 «Unique_Calls»
+  6594308307 mocnaszklarnia.pl - GA4 (web) purchase | HIDDEN | GOOGLE_ANALYTICS_4_PURCHASE | PURCHASE / WEBSITE | второстепенное (primary_for_goal=False) | в колонке «Конверсии»: НЕТ | счёт MANY_PER_CLICK | окно 90 дн. | ценность 1.0 | атрибуция UNKNOWN | событие GA4 «purchase»
+
+== Цели аккаунта (category / origin / используется для ставок)
+  DEFAULT / WEBSITE / True
+  PURCHASE / WEBSITE / True
+  DOWNLOAD / APP / True
+  ADD_TO_CART / WEBSITE / False
+  PHONE_CALL_LEAD / WEBSITE / True
+  PHONE_CALL_LEAD / CALL_FROM_ADS / True
+  SUBMIT_LEAD_FORM / WEBSITE / True
+  OUTBOUND_CLICK / WEBSITE / True
+  CONTACT / WEBSITE / False
+
+== Пользовательские цели аккаунта (custom_conversion_goal)
+  нет ни одной
+
+Кампаний (не удалённых): 102, из них уровень CAMPAIGN: 85, с пользовательской целью: 0
+
+===== Кампания 24628971252 «dg_search_intent_test» | PAUSED | DEMAND_GEN
+== Настройка целей кампании
+  стратегия MAXIMIZE_CONVERSIONS | цель по CPA: не задана | бюджет в день 30.0
+  уровень целей CAMPAIGN | пользовательская цель в настройке: нет
+  PHONE_CALL_LEAD / CALL_FROM_ADS / для ставок: True
+  PHONE_CALL_LEAD / WEBSITE / для ставок: True
+  SUBMIT_LEAD_FORM / WEBSITE / для ставок: True
+  ADD_TO_CART / WEBSITE / для ставок: False
+  CONTACT / WEBSITE / для ставок: False
+  DEFAULT / WEBSITE / для ставок: False
+  DOWNLOAD / APP / для ставок: False
+  OUTBOUND_CLICK / WEBSITE / для ставок: False
+  PURCHASE / WEBSITE / для ставок: False
+  Действия, по которым идут ставки (расчёт по настройкам, не поле API):
+    933558643 Звонки по объявлениям (категория/origin)
+    6634145207 mocnaszklarnia.pl - GA4 (web) Ringostat_calls_static (категория/origin)
+    6634145438 mocnaszklarnia.pl - GA4 (web) Ringostat_calls (категория/origin)
+    6793834996 form_submit_gtm (категория/origin)
+
+== Конверсии кампании по действиям 2026-12-17…2026-12-18 (conversions / all_conversions по дате клика; в скобках all_conversions по дате конверсии)
+  нет конверсий ни по одному действию
+  Расход 50.59, кликов 98, «Конверсии» всего 0

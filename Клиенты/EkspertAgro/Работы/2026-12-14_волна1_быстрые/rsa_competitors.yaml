@@ -1,0 +1,25 @@
+groups:
+  konkurenci:
+    path1: szklarnie
+    path2: producent
+    headlines:
+    - text: Szklarnie od producenta
+      pin: 1
+    - text: Szklarnie z poliwęglanu
+      pin: 1
+    - text: Porównaj przed zakupem
+    - text: Płatność przy odbiorze
+    - text: Darmowa dostawa w 3–7 dni
+    - text: 4 prezenty przy zamówieniu
+    - text: Producent od 2008 roku
+    - text: Poliwęglan 4 lub 6 mm
+    - text: Rabat od 100 zł za 2 szt
+    - text: Zobacz ceny i rozmiary
+    - text: Bez przedpłaty
+    descriptions:
+    - text: Szklarnie z poliwęglanu od producenta. Płacisz przy odbiorze, bez przedpłaty.
+      pin: 1
+    - text: Darmowa dostawa w 3–7 dni. 4 prezenty przy zamówieniu szklarni. Zobacz
+        ceny.
+    - text: Produkujemy szklarnie od 2008 roku. Poliwęglan 4 lub 6 mm, profil stalowy.
+    - text: Porównaj rozmiary i ceny. Doradca oddzwoni i potwierdzi zamówienie.

@@ -1,0 +1,36 @@
+=== Состояние кампании «search / competitors» на 2026-12-18 12:57 (чтение) ===
+[1] id 24650576338; статус PAUSED; стратегия TARGET_SPEND; бюджет/день 30.00
+    сеть: Google Search=True, партнёры=False, контекст=False
+    шаблон отслеживания: —; суффикс: utm_source=google&utm_medium=cpc&utm_campaign=s_{campaignid}_{ifsearch:search}{ifcontent:context}&utm_content=rb_cid_{campaignid}_{ifsearch:search}{ifcontent:context}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|plc_{placement}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}&utm_term={keyword}
+
+[2] Гео и расписание (критерии кампании):
+    LANGUAGE False
+    LANGUAGE False
+    УСТРОЙСТВО DESKTOP модификатор 0.0
+    УСТРОЙСТВО MOBILE модификатор 0.0
+    УСТРОЙСТВО TABLET модификатор 0.0
+    РАСПИСАНИЕ MONDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ TUESDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ WEDNESDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ THURSDAY 7-17 модификатор 0.0
+    РАСПИСАНИЕ FRIDAY 7-17 модификатор 0.0
+
+[3] Группы объявлений (статус, ставка):
+    alistan                            ENABLED  ставка $0.01  (id 199915234261)
+    cultivo                            ENABLED  ставка $0.01  (id 203374126296)
+    ekotunele                          ENABLED  ставка $0.01  (id 200153972782)
+    etl                                ENABLED  ставка $0.01  (id 203374126776)
+    krosagro                           ENABLED  ставка $0.01  (id 203374129616)
+    other                              ENABLED  ставка $0.01  (id 203374131096)
+    poliszklarnia                      ENABLED  ставка $0.01  (id 203667536820)
+    wesoly rolnik                      ENABLED  ставка $0.01  (id 205667267409)
+
+[4] Активы уровня КАМПАНИИ:
+
+[5] Активы уровня ГРУППЫ (по группам):
+
+[6] Активы уровня АККАУНТА (customer_asset):
+    CALL               CALL                   ENABLED  asset 406966393636: PL 579 773 187
+    IMAGE              BUSINESS_LOGO          ENABLED  asset 286986548910: logo_1x1_Nero_AI_Image_Upscaler_Photo_Face.png
+
+[7] Кампанийные минус-слова: число = 7

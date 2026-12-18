@@ -1,0 +1,49 @@
+=== План (аккаунт 8826134558): было - кампании нет -> станет ===
+кампания: shop_demand_gen / small_inmarket | Demand Gen | ПАУЗА | бюджет в день 50 (валюта аккаунта)
+стратегия: MAXIMIZE_CONVERSIONS
+Merchant Center: 5690794627 | feed_label: не задан (все фиды)
+группа: small_g1 (ENABLED) | опт.таргетинг выкл
+каналы вкл: ['youtube_in_feed', 'discover']; выкл: ['youtube_in_stream', 'youtube_shorts', 'gmail', 'display']; Maps через API не задаётся - проверить в интерфейсе
+аудитория: включить {'user_interests': [80896, 80501]}; исключить {'user_lists': [9475706784]}
+гео: [2616] (PRESENCE); исключить []; языки [1030, 1000]
+расписание: MONDAY 9:00-17:00; TUESDAY 9:00-17:00; WEDNESDAY 9:00-17:00; THURSDAY 9:00-17:00; FRIDAY 9:00-17:00
+объявление headline: «Szklarnie – płacisz przy odbiorze» (33/40)
+объявление description: «Darmowa dostawa w 3–7 dni. Bez przedpłat. 4 prezenty przy zamówieniu szklarni.» (78/90)
+объявление business_name: «Ekspert Agro» (12/25)
+объявление path1: «szklarnie» (9/15)
+логотип: ассет 315822292116 | URL: https://ekspertagro.pl/ | кнопка: SHOP_NOW
+шаблон отслеживания: {lpurl}?utm_source=google&utm_medium=cpc&utm_campaign=shop_demand_gen_small_inmarket&utm_content=prod_rb_cid_{campaignid}|gid_{adgroupid}|aid_{creative}|pos_{adposition}|dev_{device}|region_id_{loc_physical_ms}|targetid_{targetid}|gclid_{gclid}
+цели (шаг 2, после создания): вкл ['SUBMIT_LEAD_FORM:WEBSITE', 'PHONE_CALL_LEAD:WEBSITE', 'PHONE_CALL_LEAD:CALL_FROM_ADS']; выкл ['PURCHASE:WEBSITE', 'ADD_TO_CART:WEBSITE', 'CONTACT:WEBSITE']
+
+Было: кампании «shop_demand_gen / small_inmarket» нет (проверено по аккаунту)
+
+отбор по правилу: статусы ['ELIGIBLE'], любое из условий:
+  условие 1: {'title_contains': 'Kompakt Ekspert Tunel 40x20 2,5x2m'} -> товаров 2
+  условие 2: {'title_contains': 'NORDIS 2,5x2m'} -> товаров 2
+  условие 3: {'title_contains': 'NORDIS 2,5x4m'} -> товаров 2
+  условие 4: {'title_contains': ' 3x2m '} -> товаров 4
+  список товаров фильтра: D:\GitHub\work-rb\Клиенты\EkspertAgro\Работы\2026-12-17_М-Б_DG_малые\файлы\товары_фильтра.csv
+
+фильтр: product_item_id, значений 10 ['658051162982', '531187438564', '759704932172', '695750982812', '811261793354', '786345915344', '329611967734', '193258993022', '869556942232', '120227161902']; всё остальное исключено
+  значение «658051162982»: товаров 1, допущенных 1
+  значение «531187438564»: товаров 1, допущенных 1
+  значение «759704932172»: товаров 1, допущенных 1
+  значение «695750982812»: товаров 1, допущенных 1
+  значение «811261793354»: товаров 1, допущенных 1
+  значение «786345915344»: товаров 1, допущенных 1
+  значение «329611967734»: товаров 1, допущенных 1
+  значение «193258993022»: товаров 1, допущенных 1
+  значение «869556942232»: товаров 1, допущенных 1
+  значение «120227161902»: товаров 1, допущенных 1
+товары (shopping_product, merchant кампании): всего строк 166, допущенных 123
+  под фильтром: 10 строк, из них допущенных 10; типы: {'szklarnie': 10}
+  вне фильтра: 156 строк, из них допущенных 113; типы допущенных вне: {'szklarnie': 56, '(без типа)': 57}
+  типы всех вне фильтра: {'szklarnie': 56, '(без типа)': 83, 'fundamenty': 8, 'akcesoria': 9}
+  примеры допущенных ВНЕ фильтра (первые 5): Szklarnia Kompakt Ekspert Tunel 40x20 2,5x12m z poliwęglanem; Szklarnia Szeroka Ekspert Tunel 40x20 3,5x14m z poliwęglanem; Szklarnia Went Ekspert Tunel 40x20 3x14m z poliwęglanem 6mm; Szklarnia Tytan Ekspert Tunel 40x20 4x12m z poliwęglanem 4mm; Szklarnia Domek Ekspert Mały 2,1x10m profil 40x20mm z poliwę
+  первое слово названия у допущенных вне фильтра: {'Szklarnia': 112, 'Fundament': 1}
+логотип 315822292116: 500x500
+существующих ассетов кнопки SHOP_NOW: 1 [(446561591639, 'general_demand_gen / feed_cta_20261207_120233')] - Google может привязать старый вместо нового (П-055)
+
+атомарный запрос: 27 операций {'campaign_budget': 1, 'campaign': 1, 'campaign_criterion': 8, 'ad_group': 1, 'ad_group_criterion': 13, 'audience': 1, 'asset': 1, 'ad_group_ad': 1}
+Проверка пройдена. НИЧЕГО не создано (validate_only).
+Не проверяется в этом режиме: шаг 2 (цели) - кампании ещё нет; модерация; показ.

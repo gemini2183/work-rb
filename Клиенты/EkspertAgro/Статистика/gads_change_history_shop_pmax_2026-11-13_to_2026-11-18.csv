@@ -1,0 +1,2 @@
+Datetime,Campaign_resource,Resource_type,Operation,Client_type,User_email,Changed_fields,Relevant_fields,Is_relevant,Campaign_name
+2026-11-13 15:55:24.973672,customers/8826134558/campaigns/24230255260,CAMPAIGN,UPDATE,GOOGLE_ADS_WEB_CLIENT,infobox.anton@gmail.com,status,status,True,shop_pmax

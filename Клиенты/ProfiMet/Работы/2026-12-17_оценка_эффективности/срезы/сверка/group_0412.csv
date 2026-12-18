@@ -1,0 +1,29 @@
+campaign_id,campaign,date_or_group_id,group,action,action_id,conv,all_conv
+19158580966,,144005753213,wymiary | poliwęglan 3х4,Звонки по объявлениям,933558643,2.0,2.0
+19158580966,,148039626190,tunele z poliwęglanu,Звонки по объявлениям,933558643,1.0,1.0
+19158580966,,144005753213,wymiary | poliwęglan 3х4,mocnaszklarnia.pl - GA4 (web) form_submit,6633110055,0.0,0.333333
+19158580966,,148039625950,szklarnie z poliwęglanu [exact],mocnaszklarnia.pl - GA4 (web) form_submit,6633110055,0.0,1.0
+19158580966,,148039625990,szklarnie z poliwęglanu [phrase],mocnaszklarnia.pl - GA4 (web) form_submit,6633110055,0.0,0.333333
+19158580966,,148039626190,tunele z poliwęglanu,mocnaszklarnia.pl - GA4 (web) form_submit,6633110055,0.0,1.970968
+19158580966,,148039625950,szklarnie z poliwęglanu [exact],mocnaszklarnia.pl - GA4 (web) Ringostat_calls,6634145438,1.0,1.0
+19158580966,,148039626190,tunele z poliwęglanu,mocnaszklarnia.pl - GA4 (web) Ringostat_calls,6634145438,2.0,2.0
+19158580966,,144005753213,wymiary | poliwęglan 3х4,mocnaszklarnia.pl - GA4 (web) addToCart_session,6704818958,0.0,1.333333
+19158580966,,148039625950,szklarnie z poliwęglanu [exact],mocnaszklarnia.pl - GA4 (web) addToCart_session,6704818958,0.0,4.333333
+19158580966,,148039625990,szklarnie z poliwęglanu [phrase],mocnaszklarnia.pl - GA4 (web) addToCart_session,6704818958,0.0,4.333333
+19158580966,,148039626190,tunele z poliwęglanu,mocnaszklarnia.pl - GA4 (web) addToCart_session,6704818958,0.0,1.999128
+19158580966,,157478963675,wymiary | poliwęglan 4х6,mocnaszklarnia.pl - GA4 (web) addToCart_session,6704818958,0.0,1.0
+19158580966,,148039625950,szklarnie z poliwęglanu [exact],form_submit_gtm,6793834996,2.0,2.0
+19158580966,,148039626190,tunele z poliwęglanu,form_submit_gtm,6793834996,2.0,2.0
+19158580966,,157478963675,wymiary | poliwęglan 4х6,form_submit_gtm,6793834996,1.0,1.0
+19158580966,,148039625950,szklarnie z poliwęglanu [exact],Клик по номеру,6816812371,0.0,1.0
+19158580966,,148039625990,szklarnie z poliwęglanu [phrase],Клик по номеру,6816812371,0.0,3.0
+19158580966,,148039626190,tunele z poliwęglanu,Клик по номеру,6816812371,0.0,3.0
+19158580966,,157478963675,wymiary | poliwęglan 4х6,Клик по номеру,6816812371,0.0,2.0
+19158580966,,148039625950,szklarnie z poliwęglanu [exact],addToCart_gtm,7342456219,0.0,10.0
+19158580966,,148039625990,szklarnie z poliwęglanu [phrase],addToCart_gtm,7342456219,0.0,6.0
+19158580966,,148039626190,tunele z poliwęglanu,addToCart_gtm,7342456219,0.0,5.0
+19158580966,,157478963675,wymiary | poliwęglan 4х6,addToCart_gtm,7342456219,0.0,1.0
+19158580966,,144005753213,wymiary | poliwęglan 3х4,"Ringostat — уникальный звонок (офлайн, gclid)",7832373577,0.0,1.0
+19158580966,,148039625950,szklarnie z poliwęglanu [exact],"Ringostat — уникальный звонок (офлайн, gclid)",7832373577,0.0,1.0
+19158580966,,148039625990,szklarnie z poliwęglanu [phrase],"Ringostat — уникальный звонок (офлайн, gclid)",7832373577,0.0,1.0
+19158580966,,148039626190,tunele z poliwęglanu,"Ringostat — уникальный звонок (офлайн, gclid)",7832373577,0.0,2.0

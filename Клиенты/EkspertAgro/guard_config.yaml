@@ -8,6 +8,24 @@ monitoring_config: experagro.yaml    # Ringostat + Supabase (expertagro_leads) +
 form_action: form_submit_web         # конверсия «форма» в Google Ads аккаунта TIG / ЭкспертАгро
 ad_call_actions: ["Calls from ads"]   # звонки по номеру из объявлений: только из Google Ads, по кампании (в Ringostat кампании у них нет)
 
+# Сетевые кампании (11.12): в Ringostat один статический номер на сеть (Коллтрекинг/Пул_номеров.yaml), звонок сайта кампанию не знает.
+# С `since` заявки таких кампаний = формы + Calls from ads + «Клик по номеру 30с»; звонки сайта по сети не в зачёт, идут справочно.
+# Этот же список читают leads_standard.py (проект плана) и поток static офлайн-выгрузки (offline_streams.py). Второй список не заводить.
+network_calls:
+  since: 2026-12-11
+  click_action: 7939786040     # «Клик по номеру 30с» (второстепенная, читается через all_conversions)
+  networks:
+    - name: "Shop Network"
+      label: shop_network                          # utm_campaign номера сети в Ringostat (по замыслу; на звонках ещё не проверено)
+      pool: "Shop Network"                         # часть названия пула Ringostat
+      campaigns: [shop_pmax, shop_demand_gen]      # начало имени кампании в Ads и метки utm_campaign
+      plan_row: "Ekspertagro - Мерчант"
+    - name: "General Network"
+      label: general_network
+      pool: "General Network"
+      campaigns: [general_pmax, general_demand_gen]
+      plan_row: "Ekspertagro - Теплицы Польша"
+
 # Незнакомая ВКЛЮЧЁННАЯ кампания (нет в списке ниже и не в исключениях): сторож пишет в Telegram и сразу берёт её под минимальную
 # защиту — пауза при расходе ≥ меньшего из «1 × бюджет» и «2 × default_target» при нуле заявок за день, дальше обычное правило
 # цены заявки. Решение пользователя 2026-11-04. Осознанный тест: впиши в `campaigns` или добавь id в `unmanaged_ok`.
@@ -53,13 +71,28 @@ campaigns:
 #   «Ekspertagro - Теплицы Польша» (план 59 заявок, бюджет 6500 zł) → general_pmax;
 #   «Ekspertagro - Мерчант» (план 39 заявок, бюджет 4300 zł) → shop_search, shop_pmax.
   - {id: 23593683252, name: general_pmax, target: auto, plan_row: "Ekspertagro - Теплицы Польша"}   # бюджет 293 zł, MAXIMIZE_CONVERSIONS
-  - {id: 24210390946, name: shop_search,  target: auto, plan_row: "Ekspertagro - Мерчант"}   # бюджет 300 zł, SHOPPING, TARGET_SPEND
-  - {id: 24230255260, name: shop_pmax,    target: auto, plan_row: "Ekspertagro - Мерчант"}   # бюджет 50 zł (с 16.10; было 250), MAXIMIZE_CONVERSIONS
+  # 2026-12-17: shop_search / rozmiary вернули на «максимум кликов» (потолок 4,5 zł) вместо ручного CPC с 07.12; общий лимит 390 zł с 17.12 («да» пользователя 17.12)
+  - {id: 24210390946, name: "shop_search / rozmiary", target: auto, total_limit: 390, hard_mult: 2.5, since: 2026-12-17, pace: false, plan_row: "Ekspertagro - Мерчант"}   # бюджет 300 zł, SHOPPING, TARGET_SPEND
+  # 2026-12-17: М-Б shop_demand_gen / small_inmarket (создана на паузе, Э-039): общий лимит 390 zł (3T), без правила «темп»; «да» пользователя 17.12
+  - {id: 24640053728, name: "shop_demand_gen / small_inmarket", target: auto, total_limit: 390, hard_mult: 2.5, since: 2026-12-17, pace: false, plan_row: "Ekspertagro - Мерчант"}   # бюджет 50 zł, DEMAND_GEN, MAXIMIZE_CONVERSIONS
+  # 2026-12-11 (перезапуск shop_pmax, «да» пользователя): общий лимит 150 zł с 11.12 и без правила «темп»; прочие правила действуют.
+  # 2026-12-15 14:3x: общий лимит shop_pmax 150 -> 260 zł (решение пользователя 15.12: сработал лимит 150, потрачено 152.27 с 11.12, 0 независимых заявок; 260 = 2 цены заявки)
+  # 2026-12-16: общий лимит shop_pmax 260 -> 390 zł («да, подними до 390»): 2 «клика по номеру 30с» 14.12 на ~215 zł (107 zł за клик при плане 130); 390 = 3 цены заявки, меньше 3 обращений к 390 - останавливать.
+  - {id: 24230255260, name: shop_pmax,    target: auto, total_limit: 390, since: 2026-12-11, pace: false, plan_row: "Ekspertagro - Мерчант"}   # бюджет 50 zł (с 16.10; было 250), MAXIMIZE_CONVERSIONS
   - {id: 24353873699, name: general_search_rozmiary, target: auto, plan_row: "Ekspertagro - Теплицы Польша"}   # general / search / rozmiary / katalog, бюджет 150 zł (потолок), Maximize clicks; включена 14.10 (Э-003..Э-005); «Теплицы Польша», цель 110 из таблицы
-  - {id: 24360520273, name: general_pmax_rozmiary, target: auto, plan_row: "Ekspertagro - Теплицы Польша"}   # новая PMax, бюджет 50 zł (потолок с 15.10; было 110), создана 14.10, включена 15.10 (Э-007, Э-008); цель 110 из таблицы «Цели2 Адвайта»
+  # 2026-12-14 (волна 1 тестов, «да» пользователя): общий лимит 150 zł с 14.12 и без правила «темп»; прочие правила действуют.
+  - {id: 24360520273, name: general_pmax_rozmiary, target: auto, total_limit: 390, hard_mult: 2.5, since: 2026-12-14, pace: false, plan_row: "Ekspertagro - Теплицы Польша"}   # новая PMax, бюджет 50 zł (потолок с 15.10; было 110), создана 14.10, включена 15.10 (Э-007, Э-008); цель 110 из таблицы «Цели2 Адвайта»
   # 2026-11-25: общий потолок shop_tail 600 -> 900 zł (решение пользователя 25.11: увеличить и запустить).
   # 2026-12-03: общий потолок shop_tail 900 -> 1350 zł (решение пользователя 03.12: поменять лимит и запустить; сумму выбрал агент: потрачено 1053 + ~300).
   # 2026-12-08: общий потолок shop_tail 1350 -> 1650 zł (решение пользователя 08.12: изменить лимиты и запустить; сумму выбрал агент: потрачено 1352 + ~300).
   - {id: 24397252446, name: shop_tail, target: 87, total_limit: 1650,since: 2026-10-27,plan_row: "Ekspertagro - Мерчант"}   # тест Э-015 (Shopping, хвост запросов), создана 27.10 на паузе; бюджет 70 zł; личный hard_mult снят 2026-11-04 (решение пользователя: «везде сняты»), действует общий предел 2× бюджета дня + правило «расход без заявок подряд» 3× цели (261 zł); общий потолок теста 600 zł с даты включения (поправить since при включении); цель 87 zł = 20 €; сторож нужно перезапустить после включения кампании
   # 2026-12-07: товарный Demand Gen (Э-027), создана на паузе; бюджет 50, tCPA 100; «да» пользователя 07.12: план «Мерчант», общий лимит 500 zł.
-  - {id: 24604858955, name: "shop_demand_gen / lal25", target: auto, total_limit: 500, since: 2026-12-07, plan_row: "Ekspertagro - Мерчант"}
+  # 2026-12-14 (волна 1 тестов, «да» пользователя): общий лимит 150 zł с 14.12 и без правила «темп»; прочие правила действуют.
+  - {id: 24604858955, name: "shop_demand_gen / lal25", target: auto, total_limit: 150, since: 2026-12-14, pace: false, plan_row: "Ekspertagro - Мерчант"}
+  - {id: 24628997426, name: "general_demand_gen / competitors", target: auto, total_limit: 150, since: 2026-12-14, pace: false, plan_row: "Ekspertagro - Теплицы Польша"}   # 14.12 волна 1, Т4; «да» пользователя
+  # 2026-12-16: themes total_limit 150 -> 390, hard_mult 2.5 («да, включай»): 15.12 на 100 zł 2 «клика по номеру 30с»; остановлена правилом 2 бюджета; меньше 3 обращений к 390 - останавливать.
+  - {id: 24610529446, name: "general_pmax / themes", target: auto, total_limit: 390, hard_mult: 2.5, since: 2026-12-14, pace: false, plan_row: "Ekspertagro - Теплицы Польша"}   # 14.12 волна 1, Т2; «да» пользователя
+  # 2026-12-17: search/competitors и rozmiary (1А) total_limit 150 -> 390, hard_mult 2.5 («да» пользователя 17.12): по цели 6460440574 3 заявки на 117 zł и 2 на 194 zł.
+  - {id: 24629034209, name: "general_search / competitors", target: auto, total_limit: 390, hard_mult: 2.5, since: 2026-12-14, pace: false, plan_row: "Ekspertagro - Теплицы Польша"}   # 14.12 волна 1, Т3; «да» пользователя
+  - {id: 24624469560, name: "general_pmax_rozmiary_cpa130", target: auto, total_limit: 150, since: 2026-12-14, pace: false, plan_row: "Ekspertagro - Теплицы Польша"}   # 14.12 волна 1, 1Б; «да» пользователя
+  - {id: 24629110931, name: "shop_pmax / 40x20", target: auto, total_limit: 150, since: 2026-12-14, pace: false, plan_row: "Ekspertagro - Мерчант"}   # 14.12 волна 1, М2; «да» пользователя

@@ -36,6 +36,9 @@
   --diagnose        вместе с --upload в режиме window: разбивки (без gclid по пулам, что возвращает каждый источник, контроль источников
                     на звонках с известным gclid, варианты выгрузки, старые клиенты). Телефоны не печатаются.
   --status          только чтение: статус обработки отправленных ранее пачек (requestStatus:retrieve) по requestId из реестра.
+  --reconcile       только чтение (2026-12-10, модуль offline_reconcile.py): отправлено − отклонено − повторы клика = ожидаемо против
+                    all_conversions_by_conversion_date действия, остаток по часам и дням, проверка кликов в click_view.
+                    Потоки --streams, период --date-from/--date-to (по умолчанию весь реестр), --recover, --fresh-hours, --no-click-check.
 
 Потоки (--streams, добавлены 2026-12-03; по умолчанию calls - прежнее поведение; forms и static только с --unique-rule window):
   calls   звонки со своим (или восстановленным --recover) идентификатором клика -> действие --action-name.
@@ -972,7 +975,8 @@ def upload(client, ga, cid, a):
             google_ids = set(df.uniqueid[(df.call_type == "in") & (df.category == m_r.GOOGLE_ADS)])
             try:
                 static_info = streams_mod.static_pairs(raw, cfg["ringostat"]["auth_key"], hist_from.isoformat(), now.date().isoformat(), a.tz,
-                                                       google_ids, ad_ids, d_from, d_to, a.serial_min, a.pair_campaign, a.static_numbers)
+                                                       google_ids, ad_ids, d_from, d_to, a.serial_min, a.pair_campaign, a.static_numbers,
+                                                       networks=L.load_networks(a.client_folder))   # сети клиента из guard_config.yaml
             except SystemExit as ex:   # функции tel_click_call_join.py на сбой отвечают SystemExit
                 raise UploadError(str(ex))
             src["tap"] = static_info["clicks"]
@@ -1124,7 +1128,11 @@ def main():
     ap.add_argument("--create-action", action="store_true")
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--status", action="store_true", help="только чтение: статус обработки отправленных пачек")
-    ap.add_argument("--days", type=int, default=90, help="период: столько дней до конца периода (по умолчанию 90)")
+    ap.add_argument("--reconcile", action="store_true", help="только чтение: сверка отправленного (реестры потоков --streams) с конверсиями "
+                    "в кабинете; период --date-from/--date-to, по умолчанию весь реестр (offline_reconcile.py)")
+    ap.add_argument("--fresh-hours", type=int, default=24, help="--reconcile: отправки моложе стольких часов считать отдельно (по умолчанию 24)")
+    ap.add_argument("--no-click-check", action="store_true", help="--reconcile: не искать клики в click_view (быстрее)")
+    ap.add_argument("--days", type=int, help="период: столько дней до конца периода (по умолчанию 90)")
     ap.add_argument("--date-from", help="начало периода ГГГГ-ММ-ДД (вместо --days)")
     ap.add_argument("--date-to", help="конец периода ГГГГ-ММ-ДД (по умолчанию сегодня)")
     ap.add_argument("--since", help="не отправлять звонки с датой раньше ГГГГ-ММ-ДД (цепочка уникальности не меняется)")
@@ -1160,7 +1168,13 @@ def main():
     ap.add_argument("--execute", action="store_true", help="Реально записать. Без флага — только проверка")
     ap.add_argument("--loop-min", type=int, default=0, help="повторять --upload каждые N минут, пока процесс открыт (0 = один раз)")
     args = ap.parse_args()
-    if args.unique_rule != "window" and (args.recover or args.repeat_fallback or args.diagnose or args.history_from):
+    if args.reconcile and (args.upload or args.create_action or args.execute or args.diagnose or args.status or args.resend_before
+                           or args.days is not None):
+        ap.error("--reconcile - отдельный режим чтения: без --upload, --create-action, --execute, --diagnose, --status, --resend-before "
+                 "и --days (период - --date-from/--date-to)")
+    if args.days is None:
+        args.days = 90
+    if args.unique_rule != "window" and not args.reconcile and (args.recover or args.repeat_fallback or args.diagnose or args.history_from):
         ap.error("--recover, --repeat-fallback, --diagnose и --history-from работают только с --unique-rule window")
     if args.unique_rule != "window" and (args.streams != ("calls",) or args.chain_key != "config" or args.ad_call_view):
         if args.upload:
@@ -1180,10 +1194,14 @@ def main():
     cid = args.customer_id.replace("-", "").strip()
     if args.status:
         show_status(args.client_folder)
-    if not (args.create_action or args.upload):
+    if not (args.create_action or args.upload or args.reconcile):
         return
     client = GoogleAdsClient.load_from_storage(GOOGLE_ADS_YAML)
     ga = client.get_service("GoogleAdsService")
+    if args.reconcile:
+        import offline_reconcile   # только чтение
+        offline_reconcile.run(client, ga, cid, args)
+        return
     if args.create_action:
         refused = []
         for s in args.streams:

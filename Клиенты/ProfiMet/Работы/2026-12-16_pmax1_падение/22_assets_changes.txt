@@ -1,0 +1,37 @@
+2026-11-17 5 3 pmax 1
+2026-11-17 6 3 pmax 2
+2026-11-18 5 3 pmax 2
+2026-11-19 5 3 pmax 1
+2026-11-19 6 3 pmax 1
+2026-11-19 8 2 pmax 5
+2026-11-19 8 4 pmax 5
+2026-11-19 14 2 no-campaign 12
+2026-11-19 16 2 pmax 1
+2026-11-19 16 4 pmax 1
+2026-11-24 5 3 pmax 1
+2026-11-24 6 3 pmax 2
+2026-11-24 14 2 no-campaign 11
+2026-11-28 5 3 pmax 1
+2026-11-30 5 3 pmax 1
+2026-12-01 5 3 pmax 1
+2026-12-02 5 3 pmax 4
+2026-12-02 6 3 pmax 2
+2026-12-03 6 3 pmax 1
+2026-12-04 6 3 pmax 3
+2026-12-07 6 3 pmax 1
+2026-12-08 6 3 pmax 3
+2026-12-10 5 3 pmax 1
+2026-12-11 5 3 pmax 2
+2026-12-11 6 3 pmax 2
+2026-12-15 6 3 pmax 1
+== asset groups
+зп - садовые навксы и уличные постройки 2 2 5
+search themes 2 2 5
+competitors 3 3 5
+no signal 2 2 5
+remarketing 3 3 5
+ци - целевые ключи 3 3 5
+search themes_copy1 3 3 5
+== policy of assets (enabled groups)
+{4: 164} (2=DISAPPROVED 3=APPROVED_LIMITED 4=APPROVED)
+2 [] 100.0 23.21 2

@@ -11,11 +11,13 @@
   6) куда уходят деньги: по типу товара и по размеру из названия («3x6», «2,5x4»), топ товаров по расходу, расход на товары
      без конверсий, топ запросов по расходу без конверсий (если отчёт доступен).
 Конверсии — только Ads (занижают звонки и формы вне Ads): годятся для сравнения товаров и размеров между собой, не для цены заявки.
+  7) история ставок: change_event за 29 дней по AD_GROUP и AD_GROUP_CRITERION этой кампании — дата, пользователь, cpc_bid_micros «было -> стало».
+В разделе [2] дополнительно печатаются ставки групп (ad_group.cpc_bid_micros) и узлов дерева товарных групп (UNIT и SUBDIVISION, без минусов) в валюте аккаунта.
 Пишет CSV по товарам в `Клиенты/<папка>/Статистика/shopping_audit_<кампания>_<дата>.csv`, если указан --client-folder.
 
 Использование (из папки Скрипты, PYTHONUTF8=1):
     python gads_shopping_audit.py --customer-id 882-613-4558 --campaign shop_tail [--days 30] [--client-folder "EkspertAgro/Мерчант"]
-Ограничения: отчёт по запросам Shopping показывает только видимые запросы (у `shop_search` около 31% кликов); размер берётся
+Ограничения: change_event отдаёт максимум 30 дней; old_resource может быть пуст (тогда «было: нет в данных»); отчёт по запросам Shopping показывает только видимые запросы (у `shop_search` около 31% кликов); размер берётся
 из названия товара регулярным выражением; кампания, созданная только что, даст пустую динамику.
 """
 import argparse
@@ -89,13 +91,25 @@ def main():
     print("  критерии:", {f"{t}{' (минус)' if neg else ''}": v for (t, neg), v in crit.items()})
 
     print("\n[2] Структура")
+    group_bids = {}
     groups = {x.ad_group.id: (x.ad_group.name, E.AdGroupStatusEnum.AdGroupStatus.Name(x.ad_group.status))
               for x in q(f"SELECT ad_group.id, ad_group.name, ad_group.status FROM ad_group WHERE campaign.id = {camp_id} AND ad_group.status != 'REMOVED'")}
+    for x in q(f"SELECT ad_group.id, ad_group.cpc_bid_micros FROM ad_group WHERE campaign.id = {camp_id} AND ad_group.status != 'REMOVED'"):
+        group_bids[x.ad_group.id] = x.ad_group.cpc_bid_micros / 1e6
+    bid_rows, node_by_crit = [], {}
     included_items, included_types, excluded, paused_included = {}, set(), [], []
     for x in q(f"""SELECT ad_group.id, ad_group.name, ad_group_criterion.negative, ad_group_criterion.status, ad_group_criterion.listing_group.type,
-        ad_group_criterion.listing_group.case_value.product_item_id.value, ad_group_criterion.listing_group.case_value.product_type.value
+        ad_group_criterion.listing_group.case_value.product_item_id.value, ad_group_criterion.listing_group.case_value.product_type.value,
+        ad_group_criterion.listing_group.case_value.product_brand.value, ad_group_criterion.cpc_bid_micros, ad_group_criterion.criterion_id
         FROM ad_group_criterion WHERE campaign.id = {camp_id} AND ad_group_criterion.type = LISTING_GROUP AND ad_group_criterion.status != 'REMOVED'"""):
         k = x.ad_group_criterion
+        lg_t = E.ListingGroupTypeEnum.ListingGroupType.Name(k.listing_group.type_)
+        cv = k.listing_group.case_value
+        if not k.negative and lg_t in ("UNIT", "SUBDIVISION"):
+            node = cv.product_item_id.value or cv.product_type.value or cv.product_brand.value or "(остальное/корень)"
+            node_by_crit[f"{x.ad_group.id}~{k.criterion_id}"] = f"{x.ad_group.name} | {node}"
+            bid_rows.append((x.ad_group.name, f"{lg_t}: {node}", k.cpc_bid_micros / 1e6 if k.cpc_bid_micros else None,
+                             E.AdGroupCriterionStatusEnum.AdGroupCriterionStatus.Name(k.status)))
         if k.listing_group.type_ != E.ListingGroupTypeEnum.UNIT:
             continue
         item, ptype = k.listing_group.case_value.product_item_id.value, k.listing_group.case_value.product_type.value
@@ -118,6 +132,11 @@ def main():
     print(f"  включено (в работающих группах): товаров по id {len(included_items)}, по типу {sorted(t for _, t in included_types) or '—'}; исключений {len(excluded)}")
     if paused_included:
         print(f"  включено, но группа на паузе (не показывается): {len(paused_included)}", sorted({t for _, t in paused_included})[:8])
+
+    print("  ставки групп (ad_group.cpc_bid_micros):", "; ".join(f"{groups[i][0]} = {b:g}" for i, b in group_bids.items()))
+    print(f"  ставки узлов дерева товарных групп (не минусы), {len(bid_rows)} шт.: группа | узел | ставка | статус")
+    for gn, node, b, st in sorted(bid_rows, key=lambda t: (t[0], t[1])):
+        print(f"    {gn} | {node} | {'—' if b is None else f'{b:g}'} | {st}")
 
     print("\n[3] Минусы")
     kw = collections.Counter()
@@ -200,6 +219,44 @@ def main():
         print(z.round(1).to_string(index=False) if len(z) else "  нет")
     except Exception as e:  # noqa: BLE001
         print("\n  отчёт по запросам недоступен:", str(e)[:120])
+
+    print("\n[7] История изменений ставок (change_event, 29 дн., AD_GROUP / AD_GROUP_CRITERION)")
+    try:
+        since_ce = date.today() - timedelta(days=29)
+        evs = q(f"""SELECT change_event.change_date_time, change_event.user_email, change_event.client_type, change_event.change_resource_type,
+            change_event.change_resource_name, change_event.resource_change_operation, change_event.changed_fields,
+            change_event.old_resource, change_event.new_resource
+            FROM change_event WHERE change_event.change_date_time >= '{since_ce} 00:00:00' AND change_event.change_date_time <= '{date.today()} 23:59:59'
+            AND change_event.change_resource_type IN ('AD_GROUP_CRITERION', 'AD_GROUP') AND change_event.campaign = 'customers/{cid}/campaigns/{camp_id}'
+            ORDER BY change_event.change_date_time DESC LIMIT 10000""")
+        shown, others = 0, []
+        for x in evs:
+            ce = x.change_event
+            paths = list(ce.changed_fields.paths)
+            if not any("cpc_bid_micros" in pth for pth in paths):
+                others.append(f"{ce.change_date_time[:19]} {ce.user_email} {E.ChangeEventResourceTypeEnum.ChangeEventResourceType.Name(ce.change_resource_type)} {paths}")
+                continue
+            rt = E.ChangeEventResourceTypeEnum.ChangeEventResourceType.Name(ce.change_resource_type)
+            old, new = ce.old_resource, ce.new_resource
+            if rt == "AD_GROUP":
+                o, nw = old.ad_group.cpc_bid_micros, new.ad_group.cpc_bid_micros
+                has_old = old.HasField("ad_group")
+                what = ce.change_resource_name.split("/")[-1]
+            else:
+                o, nw = old.ad_group_criterion.cpc_bid_micros, new.ad_group_criterion.cpc_bid_micros
+                has_old = old.HasField("ad_group_criterion")
+                cv = new.ad_group_criterion.listing_group.case_value or old.ad_group_criterion.listing_group.case_value
+                rid = ce.change_resource_name.split("/")[-1]
+                what = node_by_crit.get(rid) or ((cv.product_item_id.value or cv.product_type.value or cv.product_brand.value or "узел (нет в текущем дереве)") + " / " + rid)
+            was = f"{o / 1e6:g}" if has_old else "нет в данных"
+            print(f"  {ce.change_date_time} | {ce.user_email or '?'} | {E.ChangeClientTypeEnum.ChangeClientType.Name(ce.client_type)} | {rt} {what} | "
+                  f"{E.ResourceChangeOperationEnum.ResourceChangeOperation.Name(ce.resource_change_operation)} | было: {was} -> стало: {nw / 1e6:g}")
+            shown += 1
+        print(f"  событий всего {len(evs)}, из них со сменой cpc_bid_micros {shown}")
+        for o_ in others:
+            print("  прочее:", o_[:250])
+    except Exception as e:  # noqa: BLE001
+        print("  change_event недоступен:", str(e)[:200])
 
 
 if __name__ == "__main__":

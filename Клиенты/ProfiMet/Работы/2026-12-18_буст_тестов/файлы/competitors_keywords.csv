@@ -1,0 +1,19 @@
+keyword,group,match_type
+alistan,alistan,phrase
+alistan agro,alistan,phrase
+alistan shop,alistan,phrase
+cultivo,cultivo,phrase
+cultivo tunel,cultivo,phrase
+etl group,etl,phrase
+etl szklarnie,etl,phrase
+wesoly rolnik,wesolyrolnik,phrase
+wesolyrolnik,wesolyrolnik,phrase
+tunelefoliowe,tunelefoliowe,phrase
+szklarnie24,szklarnie24,phrase
+bartex tunele,bartex,phrase
+ekotunele,ekotunele,phrase
+krosagro,krosagro,phrase
+poliszklarnia,poliszklarnia,phrase
+szklarnie online,szklarnie-online,phrase
+nowaszklarnia,nowaszklarnia,phrase
+tgagroculture,nowaszklarnia,phrase
