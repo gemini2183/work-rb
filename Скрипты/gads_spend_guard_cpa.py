@@ -35,6 +35,13 @@
 Источники заявок — логика проекта мониторинга `E:\\PythonProjects\\RedBird\\monitoring scripts` (модули `sources.ringostat`,
 `sources.supabase`, `reports.telegram`; конфиг `config\\profimet.yaml`; ключи не печатаются). Описание — Инфраструктура.md.
 
+НЕОБЯЗАТЕЛЬНЫЕ КЛЮЧИ guard_config.yaml (2026-12-11; без них поведение прежнее)
+  network_calls  кампании, у которых один статический номер на всю сеть (разбор ключа и список сетей — leads_standard.parse_networks).
+                 С даты `since` заявки сетевой кампании = формы + звонки из объявлений + клики по номеру на сайте (`click_action`,
+                 all_conversions из Google Ads); звонки сайта Ringostat по сети в зачёт не идут и показываются справочно строкой сети.
+                 Кампания определяется по имени (префиксы), в том числе незнакомая под временной защитой.
+  pace: false    у записи кампании: правило «темп» для неё выключено, остальные правила действуют.
+
 БЕЗОПАСНОСТЬ: по умолчанию dry-run. Пауза — с --execute; возобновление — --execute + --allow-reenable; правки бюджета —
 --execute + --allow-budget (без --flex бюджет не трогается вообще). Telegram — только с --telegram.
 Состояние — `Статистика/gads_spend_guard_state.json`, лог — `gads_spend_guard_cpa_log.csv`.
@@ -85,6 +92,58 @@ def read_state_retry(ga, cid, campaign_id, since, fast_fail=False):
             if type(ex).__name__ not in TRANSIENT_ADS_ERRORS or i >= len(waits):
                 raise
             time.sleep(waits[i])
+
+
+# --- сообщения Telegram при обрыве сети (18.12, П-023): недоставленное ждёт в очереди и уходит позже ---
+TG_QUEUE_MAX = 50                  # длиннее очередь не копим: самые старые отбрасываются
+TG_QUEUE_MAX_AGE_H = 24            # старше суток не отправляем (уже не актуально)
+TG_LATE_AFTER_SEC = 90             # старше этого — к тексту добавляется «отправлено с задержкой»
+ADS_DOWN_NET_TICKS_ALERT = 2       # при сетевой причине сообщение уходит со 2-го такта подряд (≈1 мин): один такт может быть разовым сбоем
+NET_ERR_MARKERS = ("serviceunavailable", "network is unreachable", "errors resolving", "connection timed out",
+                   "connection aborted", "connection reset", "connectionerror", "name resolution", "failed to connect")
+
+
+def is_network_error(text):
+    """True, если в тексте ошибки видна сетевая причина (нет интернета/DNS/обрыв), а не отказ самого Google Ads."""
+    t = str(text or "").lower()
+    return any(m in t for m in NET_ERR_MARKERS)
+
+
+def tg_flush(queue, send, now=None):
+    """Отправляет очередь по порядку; остановка на первой ошибке. Доставленное и устаревшее убирается из очереди.
+    Не бросает исключений. Возвращает число доставленных."""
+    now = now or datetime.now()
+    sent = 0
+    try:
+        while queue:
+            item = queue[0]
+            try:
+                ts = datetime.fromisoformat(item["ts"])
+                text = str(item["text"])
+            except Exception:
+                queue.pop(0)
+                continue
+            if now - ts > timedelta(hours=TG_QUEUE_MAX_AGE_H):
+                queue.pop(0)
+                continue
+            if (now - ts).total_seconds() > TG_LATE_AFTER_SEC:
+                when = f"{ts:%H:%M}" if ts.date() == now.date() else f"{ts:%d.%m %H:%M}"
+                text += f"\n(отправлено с задержкой, событие в {when})"
+            try:
+                send(text)
+            except Exception as ex:   # noqa: BLE001
+                print(f"  Telegram: ошибка {type(ex).__name__}, в очереди {len(queue)}")
+                break
+            queue.pop(0)
+            sent += 1
+    except Exception as ex:   # noqa: BLE001  очередь не должна ронять такт
+        print(f"  Telegram: сбой очереди {type(ex).__name__}")
+    return sent
+
+
+def tg_enqueue(queue, text, now=None):
+    queue.append({"ts": (now or datetime.now()).isoformat(timespec="seconds"), "text": text})
+    del queue[:-TG_QUEUE_MAX]
 
 # консоль Windows в cp1251 не печатает «×»/«≤» из сообщений — 14.10 из-за этого процесс упал на старте
 for _stream in (sys.stdout, sys.stderr):
@@ -510,6 +569,7 @@ def load_guard_config(path):
     hard_mult_by, total_limit_by, since_by, rows = {}, {}, {}, []
     zero_cap_by = {}
     grace_by = {}   # личный аванс кампании (в долях цели); нет ключа — общий grace клиента
+    pace_off = set()   # кампании с `pace: false`: правило «темп» выключено
     for c in camps:
         cid_ = str(c["id"])
         t = c.get("target")
@@ -535,6 +595,8 @@ def load_guard_config(path):
             hard_mult_by[cid_] = float(c["hard_mult"])
         if c.get("zero_cap") is not None:   # пауза при расходе ≥ N × бюджета, только пока заявок за день 0
             zero_cap_by[cid_] = float(c["zero_cap"])
+        if c.get("pace") is False:
+            pace_off.add(cid_)
         if c.get("grace") is not None:
             grace_by[cid_] = float(c["grace"])
             if grace_by[cid_] < 0:
@@ -542,7 +604,8 @@ def load_guard_config(path):
         if c.get("total_limit") is not None:
             total_limit_by[cid_] = float(c["total_limit"])
             since_by[cid_] = str(c.get("since") or date.today().replace(day=1).isoformat())
-        rows.append((cid_, c.get("name", "") + (f" [аванс {grace_by[cid_]:g}]" if cid_ in grace_by else "") + ((" [авто: tCPA кампании или план]" if cid_ in auto_ids else " [план]" if cid_ in plan_ids else " [вручную]")), t, control, base if control else None,
+        rows.append((cid_, c.get("name", "") + (f" [аванс {grace_by[cid_]:g}]" if cid_ in grace_by else "")
+                     + (" [без темпа]" if cid_ in pace_off else "") + ((" [авто: tCPA кампании или план]" if cid_ in auto_ids else " [план]" if cid_ in plan_ids else " [вручную]")), t, control, base if control else None,
                      float(c.get("max_budget", base)) if control else None,
                      hard_mult_by.get(cid_), total_limit_by.get(cid_), since_by.get(cid_)))
     defaults = {"customer_id": str(cfg.get("customer_id", "")) or None,
@@ -583,6 +646,11 @@ def load_guard_config(path):
              "lead_jump_n": int(cfg.get("lead_jump_n", LEAD_JUMP_N)),
              "lead_jump_min": float(cfg.get("lead_jump_min", LEAD_JUMP_MIN)),
              "underspend": dict(cfg.get("underspend") or {})}   # подсказки «недобор расхода» (guard_hints.py); по умолчанию выключены
+    extra["pace_off"] = pace_off
+    extra["networks"] = None
+    if cfg.get("network_calls"):   # модуль грузится только у клиентов с этим ключом
+        import leads_standard as LS
+        extra["networks"] = LS.parse_networks(cfg)
     return defaults, extra, rows
 
 
@@ -598,7 +666,7 @@ def main():
                                          "currency": None, "default_target": None, "default_is_plan": False, "default_plan_row": None,
                                          "plan_ids": {}, "auto_ids": {}, "plan_by_row": {}, "client_dir": None, "unmanaged_ok": set(), "zero_cap_by": {},
                                          "source_alert_min": SOURCE_ALERT_MIN, "lead_jump_n": LEAD_JUMP_N,
-                                         "lead_jump_min": LEAD_JUMP_MIN, "underspend": {}}, []
+                                         "lead_jump_min": LEAD_JUMP_MIN, "underspend": {}, "pace_off": set(), "networks": None}, []
     if cfg_path:
         cfg_defaults, extra, cfg_rows = load_guard_config(cfg_path)
 
@@ -697,6 +765,7 @@ def main():
     flex_ids = extra["flex_ids"] if extra["flex_ids"] is not None else set(targets)
     hard_mult_by, total_limit_by, since_by = extra["hard_mult_by"], extra["total_limit_by"], extra["since_by"]
     zero_cap_by = extra["zero_cap_by"]
+    pace_off, nets = extra["pace_off"], extra["networks"]
     grace_by = extra["grace_by"]   # личный аванс по кампании (см. campaign_grace); у остальных — args.grace
     default_target, unmanaged_ok = extra["default_target"], extra["unmanaged_ok"]
     plan_default_by_row = dict(extra["plan_by_row"])   # строка плана (None = по умолчанию) -> цена заявки
@@ -716,6 +785,12 @@ def main():
             print(f"{cid_:<12}{nm:<30}{t:>7g}{(f'{base:g}' if ctl else 'без упр.'):>10}"
                   f"{(f'{mx:g}' if ctl else '—'):>9}{(f'{hm:g}' if hm else f'{args.abs_mult:g}'):>11}"
                   f"   {(f'{tl:g} {CUR} с {since}' if tl else '—')}")
+        if nets:
+            print(f"сетевые кампании с {nets['since']}: заявки = формы + из объявлений + клики по номеру (действие {nets['click_action']}); "
+                  f"звонки сайта по сети в зачёт не идут (справочно)")
+            for nt in nets["list"]:
+                print(f"  {nt['name']}: имена кампаний и метки на {', '.join(nt['prefixes'])}; метка звонка {nt['label']}; "
+                      f"пул содержит «{nt['pool']}»; проект плана «{nt['plan_row']}»")
         return
     client = GoogleAdsClient.load_from_storage(GOOGLE_ADS_YAML)
     ga = client.get_service("GoogleAdsService")
@@ -746,11 +821,17 @@ def main():
 
     def notify(text):
         # в режиме «только план» сообщения уходят, только если --telegram указан явно (проверка канала)
+        # недоставленное (нет сети) копится в state["_tg_queue"] и уходит при следующем вызове/такте (П-023)
         if args.telegram and (args.execute or tg_explicit):
-            try:
-                m_telegram.send_text(cfg["telegram"]["bot_token"], cfg["telegram"]["chat_id"], f"[{client_label}] {text}")
-            except Exception as ex:
-                print(f"  Telegram: ошибка {type(ex).__name__}")
+            q = state.setdefault("_tg_queue", [])
+            tg_enqueue(q, f"[{client_label}] {text}")
+            tg_flush_now()
+
+    def tg_flush_now():
+        if args.telegram and (args.execute or tg_explicit):
+            q = state.setdefault("_tg_queue", [])
+            if q:
+                tg_flush(q, lambda t: m_telegram.send_text(cfg["telegram"]["bot_token"], cfg["telegram"]["chat_id"], t))
 
     mode = ("БОЕВОЙ: пауза" + (" + возобновление" if args.allow_reenable else "")) if args.execute else "DRY-RUN"
     if args.flex:
@@ -771,7 +852,9 @@ def main():
               "после конца дня последний такт (бюджеты к базе) и ночной режим: защиты по расходу ночью нет.\n"
               if stop_min is not None else "")
            +
-           f"Под охраной кампаний: {len(targets)}\n{camp_lines}")
+           f"Под охраной кампаний: {len(targets)}\n{camp_lines}"
+           + ((f"\nУ сетевых кампаний ({', '.join(nt['name'] for nt in nets['list'])}) заявки = формы + звонки из объявлений + клики по "
+               "номеру на сайте; звонки с сайта по сети в зачёт не идут, показываю справочно.") if nets else ""))
 
     # кампании, взятые под временную защиту как незнакомые (см. ниже), переживают перезапуск процесса
     adopted = state.setdefault("_adopted", {})
@@ -787,9 +870,11 @@ def main():
     auto_inited = False   # первое чтение tCPA после старта только выставляет цели молча, сообщения — о настоящих сменах
     last_hb = time.time()
     ads_fail_ticks, ads_alerted, ads_down_since = 0, False, datetime.now()
+    ads_alerted_net = False   # сообщение о сбое было про потерю сети (а не про отказ Google Ads)
     final_tries = 0
     while True:
         now0 = datetime.now()
+        tg_flush_now()   # сначала доставить сообщения, не ушедшие при обрыве сети
         today = date.today().isoformat()
         # --- конец рабочего дня (2026-11-12): вне окна один последний такт (люфт бюджета к базе), потом сон до start_at
         final_tick, night_id = False, None
@@ -876,21 +961,29 @@ def main():
         #     формы Supabase (Google, без мусора, телефон за день один раз) + звонки из объявлений: кампания из call_view по времени
         try:
             import leads_standard as LS
-            live = LS.live_maps(cfg, m_ringostat, m_supabase, ga, cid, id_to_name)
+            live = LS.live_maps(cfg, m_ringostat, m_supabase, ga, cid, id_to_name, nets=nets)
         except Exception as ex:
             print(f"  Заявки (стандарт): ошибка {type(ex).__name__}: {str(ex)[:100]} — берём последнее известное")
             live = {"calls": None, "adcalls": None, "forms": None, "unattributed_today": 0,
-                    "ok": {"ringostat": False, "supabase": False, "call_view": False}}
+                    "ok": {"ringostat": False, "supabase": False, "call_view": False, "ads_clicks": False}}
         track_source("ringostat", live["ok"]["ringostat"], "Ringostat (звонки)")
         track_source("supabase", live["ok"]["supabase"], "Supabase (формы)")
         track_source("ads_calls", live["ok"]["call_view"], "Звонки из объявлений (Google Ads, call_view)")
-        for key_ in ("calls", "adcalls", "forms"):
-            if live[key_] is not None:
+        if nets:
+            track_source("ads_clicks", live["ok"].get("ads_clicks", False), "Клики по номеру (конверсия Google Ads)")
+        for key_ in ("calls", "adcalls", "forms", "clicks", "network"):
+            if live.get(key_) is not None:
                 live_cache[key_] = live[key_]
         calls_map = live_cache.get("calls", {})        # {(день, кампания): звонки по метке Ringostat}
         ad_map = live_cache.get("adcalls", {})         # {(день, кампания): звонки из объявлений (call_view)}
         forms_map = live_cache.get("forms", {})        # {(день, кампания): формы Google}
         unattributed = live["unattributed_today"]
+        clicks_map = live_cache.get("clicks", {})      # {(день, кампания): клики по номеру у сетевых кампаний}
+        net_today = ({nt["name"]: live_cache.get("network", {}).get((today, nt["name"]), 0) for nt in nets["list"]} if nets else {})
+        net_note = ", ".join(f"{k_} {v_}" for k_, v_ in net_today.items())   # звонки сайта по сетям сегодня, только справочно
+        hist_calls = dict(calls_map)                   # для истории дней (бюджет, подсказки): звонки + клики по номеру
+        for k_, v_ in clicks_map.items():
+            hist_calls[k_] = hist_calls.get(k_, 0) + v_
         name_to_id_ = {v_: k_ for k_, v_ in id_to_name.items()}
         leads_by = {nm_: n_ for (d_, nm_), n_ in forms_map.items() if d_ == today}
         adcalls_now = {name_to_id_[nm_]: float(n_) for (d_, nm_), n_ in ad_map.items() if d_ == today and nm_ in name_to_id_}
@@ -930,7 +1023,7 @@ def main():
                 print(f"  паспорт кампаний прочитан: {len(passport_cache['data']['campaigns'])} кампаний, "
                       f"согласованных изменений {len(passport_cache['data']['agreed'])}")
         passport = passport_cache.get("data") or {"campaigns": {}, "agreed": []}
-        reads_ok = reads_fail = 0   # прочитано / не прочитано кампаний в этом такте
+        reads_ok = reads_fail = reads_fail_net = 0   # прочитано / не прочитано (из них по сетевой причине) кампаний в этом такте
         for campaign_id, T in targets.items():
             now = datetime.now()
             try:
@@ -938,6 +1031,7 @@ def main():
                 reads_ok += 1
             except Exception as ex:
                 reads_fail += 1
+                reads_fail_net += is_network_error(f"{type(ex).__name__} {ex}")
                 print(f"{now:%H:%M:%S} кампания {campaign_id}: ошибка чтения Ads ({type(ex).__name__}), пропуск")
                 log_row([now.isoformat(timespec="seconds"), campaign_id, "", "", "", "", T, "", "", "", "", "", "",
                          "ошибка чтения: " + type(ex).__name__, ""])
@@ -951,10 +1045,18 @@ def main():
                          ("paused_by_guard", False), ("no_resume", False), ("flex_count", 0), ("samples", [])):
                 st.setdefault(k, v)   # состояние за сегодня могло быть создано прежней версией скрипта
             name = s["name"]
-            st["calls_max"] = max(st["calls_max"], calls_map.get((today, name), 0))
+            net = LS.network_of(nets, name) if nets and date.today() >= nets["since"] else None
+            if net:   # звонки сайта по сети не в зачёт; обнуляется и то, что прежний процесс успел записать сегодня
+                st["calls_max"] = 0
+                st["clicks_max"] = max(st.get("clicks_max", 0), clicks_map.get((today, name), 0))
+            else:
+                st["calls_max"] = max(st["calls_max"], calls_map.get((today, name), 0))
             st["leads_max"] = max(st["leads_max"], leads_by.get(name, 0))
             st["adcalls_max"] = max(st.get("adcalls_max", 0), int(round(adcalls_now.get(campaign_id, 0.0))))
-            n = st["calls_max"] + st["leads_max"] + st["adcalls_max"]
+            clicks_n = st.get("clicks_max", 0) if net else 0
+            n = st["calls_max"] + st["leads_max"] + st["adcalls_max"] + clicks_n
+            net_msg = (f" Заявки: формы {st['leads_max']}, из объявлений {st['adcalls_max']}, клики по номеру {clicks_n}. "
+                       f"Звонки с сайта {net['name']} сегодня {net_today.get(net['name'], 0)} (справочно, не в зачёт)." if net else "")
             cost, budget = s["cost"], s["budget"]
             # предел считаем от САМОГО БОЛЬШОГО бюджета, который стоял сегодня (решение пользователя 2026-11-04): если бюджет
             # снизили посреди дня (15.10: 120 → 50), расход, накопленный при большем бюджете, не должен давать ложного «3× бюджета»
@@ -1054,7 +1156,7 @@ def main():
             # Калибровка по логам ProfiMet+EkspertAgro (23 дня, 287 кампаний-дней): при пороге 40% и «заявок за день 0» —
             # 5 срабатываний, все на днях без заявок; при условии «в окне не прибавилось» — 7, из них 2 ложных (23.10, 26.10).
             # Когда заявка уже есть, дальше работает правило цены заявки.
-            if ref and budget_ref and n == 0:
+            if ref and budget_ref and n == 0 and campaign_id not in pace_off:
                 # приводим рост к окну: после перезапуска/сбоя ближайшая «старая» точка может быть на 40+ минут раньше
                 # (13.10: +20.8 € за 44 мин приняли за «+20.8 € за 30 мин» и поставили кампанию на паузу)
                 age_min = max((now - datetime.fromisoformat(ref[0])).total_seconds() / 60, args.pace_min)
@@ -1106,7 +1208,7 @@ def main():
                 elif cost >= args.warn_share * allowance and not st["warned"]:
                     events.append(f"ПРЕДУПРЕЖДЕНИЕ: расход {cost:.2f} = {share:.0%} допустимого {allowance:.2f} (заявок {n})")
                     st["warned"] = True
-                    notify(f"⚠️ {name}: расход {cost:.2f} {CUR} = {share:.0%} допустимого {allowance:.2f} {CUR} (заявок {n})")
+                    notify(f"⚠️ {name}: расход {cost:.2f} {CUR} = {share:.0%} допустимого {allowance:.2f} {CUR} (заявок {n}).{net_msg}")
                 if reason:
                     if args.execute:
                         if reason == "расход без заявок подряд":
@@ -1127,7 +1229,7 @@ def main():
                         else:
                             pending_resume.pop(campaign_id, None)   # предел / лимит / расход без заявок: утром сам не включаем
                         notify(f"⛔ {name}: ПАУЗА ({reason}). Расход {cost:.2f} {CUR}, заявок {n}, "
-                               f"допустимо {allowance:.2f} {CUR}, цель {T:g} {CUR}")
+                               f"допустимо {allowance:.2f} {CUR}, цель {T:g} {CUR}.{net_msg}")
                     else:
                         events[-1] += " (dry-run, не выполнено)"
             elif st.get("paused_by_guard"):
@@ -1279,7 +1381,7 @@ def main():
                             hist = []
                             for d in days:
                                 c = cost_h.get((campaign_id, d), 0.0)
-                                nn = calls_map.get((d, name), 0) + ad_map.get((d, name), 0) + forms_map.get((d, name), 0)
+                                nn = hist_calls.get((d, name), 0) + ad_map.get((d, name), 0) + forms_map.get((d, name), 0)
                                 hist.append((d, c, nn))
                             changed_on = pb.get("changed_on", "")
                             streak_days = []
@@ -1361,13 +1463,26 @@ def main():
 
             event = "; ".join(events)
             print(f"{now:%H:%M:%S} {name}: статус {'ВКЛ' if status == enums.ENABLED else 'ПАУЗА'}, расход {cost:.2f}/"
-                  f"бюджет {budget:.2f}, заявок {n} (звонки {st['calls_max']} + формы {st['leads_max']} + из объявлений {st['adcalls_max']}), допустимо "
+                  f"бюджет {budget:.2f}, заявок {n} ("
+                  + (f"формы {st['leads_max']} + из объявлений {st['adcalls_max']} + клики по номеру {clicks_n}; сеть {net['name']}"
+                     if net else f"звонки {st['calls_max']} + формы {st['leads_max']} + из объявлений {st['adcalls_max']}")
+                  + "), допустимо "
                   f"{allowance:.2f} ({share:.0%}), цена заявки {cpa_real or '—'} {event} {inertia}")
             log_row([now.isoformat(timespec="seconds"), campaign_id, name, status, budget, round(cost, 2), T,
-                     st["calls_max"] + st["adcalls_max"], st["leads_max"], n, round(allowance, 2), round(share, 3), cpa_real, event, inertia])
+                     st["calls_max"] + st["adcalls_max"] + clicks_n, st["leads_max"], n, round(allowance, 2), round(share, 3), cpa_real,
+                     event, inertia])   # колонка calls: у сетевых кампаний вместо звонков сайта клики по номеру, n = calls + leads
 
         if unattributed:
             print(f"  (форм без кампании/UTM сегодня: {unattributed} — не учтены ни в одной кампании)")
+        if nets:   # строки сетей: в консоль каждый такт, в лог — только когда число за день изменилось
+            seen_net = state.setdefault("_net_seen", {})
+            for nm_, v_ in net_today.items():
+                print(f"  {nm_}: уникальных звонков с сайта сегодня {v_} (справочно, кампаниям не приписаны и в зачёт не идут)")
+                prev_ = seen_net.get(nm_) or {}
+                if v_ != (prev_.get("n", 0) if prev_.get("date") == today else 0):
+                    seen_net[nm_] = {"date": today, "n": v_}
+                    log_row([datetime.now().isoformat(timespec="seconds"), "", nm_, "", "", "", "", v_, "", "", "", "", "",
+                             f"справочно: звонков с сайта по сети сегодня {v_}, в зачёт кампаний не идут", ""])
         # --- кампании, которые есть только в паспорте (не под охраной): показываем причину в отчёте
         for pid_, pinfo_ in passport["campaigns"].items():
             if pid_ not in targets and pinfo_.get("state") in HOLD_STATES:
@@ -1432,7 +1547,7 @@ def main():
                                     "target": float(T_h), "budget": float(cv_["budget"]) if cv_ else 0.0,
                                     "enabled": bool(cv_ and cv_["status"] == enums.ENABLED), "bidding": settings_now.get(str(cid_h)),
                                     "tcpa": tcpa_now.get(str(cid_h)) or 0, "auto": str(cid_h) in extra["auto_ids"], "skip": skip_h})
-                hint_lines = GH.run_daily(ga, client, cid, date.today(), cands_h, calls_map, ad_map, forms_map, hint_cfg, SIGNALS,
+                hint_lines = GH.run_daily(ga, client, cid, date.today(), cands_h, hist_calls, ad_map, forms_map, hint_cfg, SIGNALS,
                                           CUR, notify, label=client_label)
                 state["_signals_day"] = today
             except Exception as ex:
@@ -1452,6 +1567,8 @@ def main():
                 rep_.append("Согласованные изменения:" + chr(10) + chr(10).join(plan_lines))
             if hint_lines:
                 rep_.append("Подсказки по расходу:" + chr(10) + chr(10).join(hint_lines))
+            if net_note:
+                rep_.append(f"Звонки с сайта по сетям сегодня (справочно, не в зачёт): {net_note}")
             text_ = "\n".join(rep_)
             print(text_)
             if args.execute:
@@ -1461,16 +1578,27 @@ def main():
         ads_down = bool(reads_fail and not reads_ok)
         if ads_down:
             ads_fail_ticks += 1
-            if ads_fail_ticks >= ADS_DOWN_TICKS_ALERT and not ads_alerted:
-                ads_alerted = True
+            if ads_fail_ticks == 1:
+                ads_down_since = datetime.now()
+            net_down = reads_fail_net == reads_fail   # все сбои такта — сетевые: нет связи с интернетом
+            if net_down and ads_fail_ticks >= ADS_DOWN_NET_TICKS_ALERT and not ads_alerted:
+                ads_alerted, ads_alerted_net = True, True
+                notify(f"⚠️ Сторож: нет связи с интернетом на компьютере сторожа (с {ads_down_since:%H:%M}). "
+                       "Защита по расходу на это время не работает: паузы не ставятся. Сторож пробует снова каждые 30 секунд.")
+            elif ads_fail_ticks >= ADS_DOWN_TICKS_ALERT and not ads_alerted:
+                ads_alerted, ads_alerted_net = True, False
                 notify(f"⚠️ Сторож: Google Ads не читается {ads_fail_ticks} такта подряд (с {ads_down_since:%H:%M}). "
                        "Защита по расходу на это время не работает. Сторож пробует снова каждые 30 секунд и напишет, когда чтение вернётся.")
-            elif ads_fail_ticks == 1:
-                ads_down_since = datetime.now()
         elif reads_ok:
             if ads_alerted:
-                notify(f"✅ Сторож: чтение Google Ads восстановлено ({datetime.now():%H:%M}), было недоступно с {ads_down_since:%H:%M}.")
-            ads_fail_ticks, ads_alerted = 0, False
+                now_r = datetime.now()
+                if ads_alerted_net:
+                    mins = max(1, round((now_r - ads_down_since).total_seconds() / 60))
+                    notify(f"✅ Сторож: связь вернулась, охраны не было с {ads_down_since:%H:%M} до {now_r:%H:%M} ({mins} мин), "
+                           "паузы по расходу в это время не ставились.")
+                else:
+                    notify(f"✅ Сторож: чтение Google Ads восстановлено ({now_r:%H:%M}), было недоступно с {ads_down_since:%H:%M}.")
+            ads_fail_ticks, ads_alerted, ads_alerted_net = 0, False, False
         if final_tick:
             final_tries += 1
             left = [i for i, p in budget_state.items() if isinstance(p, dict) and p.get("flexed")]
@@ -1492,7 +1620,9 @@ def main():
             notify(f"🟢 Сторож жив ({datetime.now():%H:%M}): кампаний {len(targets)}"
                    + (f" (из них под временной защитой как незнакомые: {len(adopted)})" if adopted else "")
                    + f", на паузе по нашему правилу {len(on_pause)}" + (f" ({', '.join(on_pause)})" if on_pause else "") +
-                   f", форм без кампании {unattributed}. Тишина дольше интервала = процесс остановлен.")
+                   f", форм без кампании {unattributed}."
+                   + (f" Звонки с сайта по сетям (справочно): {net_note}." if net_note else "")
+                   + " Тишина дольше интервала = процесс остановлен.")
         if not args.loop_min:
             break
         # полный сбой чтения Ads: повторить через 30 с, а не через loop_min (пока не пройдёт хотя бы одна кампания)
