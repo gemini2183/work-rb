@@ -157,6 +157,7 @@ a.pmgr-c-name:hover{text-decoration:underline}
     phone: '(844) 452-9465',  // phone shown in the window = the site's number (21.12: 12 tel: links on the page); empty = number from the Google profile
     phoneIntl: '+18444529465', // same in international form for the tel: link
     phoneFromPage: true,     // true = on every open take the number from the page's own first tel: link (header), so the window always matches the page, also after call-tracking swaps it; phone/phoneIntl above are the fallback
+    showCount: false,        // false = do not show the number of reviews (badge and window); the rating stays
     pageSize: 3,             // reviews per step: the window shows this many, then the "Show more" button adds the same number
     minStars: 4,             // show only reviews with this rating or higher
     showMap: false,          // true = photo + map + photo, false = up to 3 photos
@@ -277,11 +278,11 @@ a.pmgr-c-name:hover{text-decoration:underline}
     badge.className = 'pmgr-badge';
     badge.setAttribute('role', 'button');
     badge.setAttribute('tabindex', '0');
-    badge.setAttribute('aria-label', 'Google rating ' + fmtRate(data.rating) + ' out of 5, ' + data.count + ' ' + plOpinii(data.count) + '. Show reviews');
+    badge.setAttribute('aria-label', 'Google rating ' + fmtRate(data.rating) + ' out of 5' + (CFG.showCount ? ', ' + data.count + ' ' + plOpinii(data.count) : '') + '. Show reviews');
     badge.innerHTML =
       '<span class="pmgr-g">' + GLOGO + '</span>' +
-      '<span class="pmgr-b-main"><span class="pmgr-b-top"><span class="pmgr-b-rate">' + fmtRate(data.rating) + '</span>' + stars(data.rating) + '<span class="pmgr-b-cnt">(' + data.count + ')</span></span>' +
-      '<span class="pmgr-b-sub"><b>' + data.count + '</b> ' + plOpinii(data.count) + ' on Google<span class="pmgr-b-arrow">→</span></span></span>' +
+      '<span class="pmgr-b-main"><span class="pmgr-b-top"><span class="pmgr-b-rate">' + fmtRate(data.rating) + '</span>' + stars(data.rating) + (CFG.showCount ? '<span class="pmgr-b-cnt">(' + data.count + ')</span>' : '') + '</span>' +
+      '<span class="pmgr-b-sub">' + (CFG.showCount ? '<b>' + data.count + '</b> ' + plOpinii(data.count) + ' on Google' : 'Reviews on Google') + '<span class="pmgr-b-arrow">→</span></span></span>' +
       '<button type="button" class="pmgr-x" aria-label="Hide">×</button>';
     badge.addEventListener('click', function(e){
       if (e.target.closest('.pmgr-x')) { e.stopPropagation(); hideBadge(); return; }
@@ -326,7 +327,7 @@ a.pmgr-c-name:hover{text-decoration:underline}
     return '<section class="pmgr-place' + (media ? '' : ' pmgr-place--nomedia') + '">' + media +
       '<div class="pmgr-info"><h2 class="pmgr-name" id="pmgr-t">' + esc(data.name || 'Our clients\u2019 reviews') + '</h2>' +
         '<div class="pmgr-rate-row"><span class="pmgr-rate-big">' + fmtRate(data.rating) + '</span>' + stars(data.rating) +
-          '<span class="pmgr-rate-cnt">' + GLOGO + '<span><b>' + data.count + '</b> ' + plOpinii(data.count) + '</span></span></div>' +
+          '<span class="pmgr-rate-cnt">' + GLOGO + '<span>' + (CFG.showCount ? '<b>' + data.count + '</b> ' + plOpinii(data.count) : 'Google reviews') + '</span></span></div>' +
         (data.category ? '<div class="pmgr-cat">' + esc(data.category) + '</div>' : '<div class="pmgr-cat"></div>') +
         (rows ? '<div class="pmgr-rows">' + rows + '</div>' : '') +
       '</div></section>';
