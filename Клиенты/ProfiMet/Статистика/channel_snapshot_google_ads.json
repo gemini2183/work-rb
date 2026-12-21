@@ -1,21 +1,54 @@
 {
  "channel": "google_ads",
- "fetched_at": "2026-11-11T15:49+01:00",
+ "fetched_at": "2026-12-21T10:28+01:00",
  "currency": "EUR",
- "enabled": [],
- "paused": 93,
- "spent_today": 0,
+ "enabled": [
+  {
+   "name": "Search | Brand | Pl",
+   "budget": 200.0
+  },
+  {
+   "name": "Search | Poliweglan | Pl",
+   "budget": 350.0
+  },
+  {
+   "name": "pmax1_test",
+   "budget": 100.0
+  },
+  {
+   "name": "dspl_rtg_basket",
+   "budget": 50.0
+  },
+  {
+   "name": "search / montaz",
+   "budget": 300.0
+  },
+  {
+   "name": "dg_montaz_warm_lal",
+   "budget": 75.0
+  },
+  {
+   "name": "dg_search_intent_test",
+   "budget": 30.0
+  },
+  {
+   "name": "search / competitors",
+   "budget": 30.0
+  }
+ ],
+ "paused": 95,
+ "spent_today": 76.28,
  "paused_with_spend": [],
  "projects": [
   {
    "name": "ProfiMet Теплицы Польша",
-   "tab": "Ноябрь 26",
+   "tab": "Декабрь 26",
    "plan_budget": 6000.0,
-   "spent_done": 730.22,
-   "expected": 2000.0,
-   "pct": 37,
+   "spent_done": 2233.51,
+   "expected": 3870.97,
+   "pct": 58,
    "verdict": "ОТСТАЁМ",
-   "days_done": 10
+   "days_done": 20
   }
  ]
 }
