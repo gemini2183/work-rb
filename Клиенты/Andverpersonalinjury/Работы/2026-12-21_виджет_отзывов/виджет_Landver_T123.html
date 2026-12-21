@@ -126,7 +126,7 @@ a.pmgr-c-name:hover{text-decoration:underline}
 }
 @media (max-width:639px){
   /* phone: compact one-line pill (logo, rating, stars, count), no close cross */
-  .pmgr-badge{left:12px;bottom:12px;left:calc(12px + env(safe-area-inset-left, 0px));bottom:calc(12px + env(safe-area-inset-bottom, 0px));
+  .pmgr-badge{left:12px;bottom:80px;left:calc(12px + env(safe-area-inset-left, 0px));bottom:calc(80px + env(safe-area-inset-bottom, 0px));
     height:40px;padding:0 13px 0 5px;gap:7px;border-radius:999px;box-shadow:0 6px 18px rgba(23,23,36,.14)}
   .pmgr-g{width:30px;height:30px;flex-basis:30px}.pmgr-g svg{width:18px;height:18px}
   .pmgr-b-top{gap:6px}
@@ -152,10 +152,12 @@ a.pmgr-c-name:hover{text-decoration:underline}
   if (window.__pmgrInit) return; window.__pmgrInit = true;
 
   var CFG = {
-    endpoint: '',            // PASTE the Apps Script Web App URL here (https://script.google.com/macros/s/.../exec)
+    endpoint: 'https://script.google.com/macros/s/AKfycbwvC3g-JdjHiHlEeRADih2FIfJtGWoAuH2uvnbylP5gKGgaThO6-CTWoT8TkSDmg41w/exec',  // Apps Script Web App (account adwhitemcc): data from a Google Sheet (demo). Final version: Code.gs / Places API
     demo: false,             // true = test data (preview without Google). Must be false on the live site
-    phone: '',               // phone shown in the window, e.g. '(844) 452-9465'; empty = number from the Google profile
-    phoneIntl: '',           // same in international form for the tel: link, e.g. '+18444529465'
+    phone: '(844) 452-9465',  // phone shown in the window = the site's number (21.12: 12 tel: links on the page); empty = number from the Google profile
+    phoneIntl: '+18444529465', // same in international form for the tel: link
+    phoneFromPage: true,     // true = on every open take the number from the page's own first tel: link (header), so the window always matches the page, also after call-tracking swaps it; phone/phoneIntl above are the fallback
+    showCount: false,        // false = do not show the number of reviews (badge and window); the rating stays
     pageSize: 3,             // reviews per step: the window shows this many, then the "Show more" button adds the same number
     minStars: 4,             // show only reviews with this rating or higher
     showMap: false,          // true = photo + map + photo, false = up to 3 photos
@@ -276,11 +278,11 @@ a.pmgr-c-name:hover{text-decoration:underline}
     badge.className = 'pmgr-badge';
     badge.setAttribute('role', 'button');
     badge.setAttribute('tabindex', '0');
-    badge.setAttribute('aria-label', 'Google rating ' + fmtRate(data.rating) + ' out of 5, ' + data.count + ' ' + plOpinii(data.count) + '. Show reviews');
+    badge.setAttribute('aria-label', 'Google rating ' + fmtRate(data.rating) + ' out of 5' + (CFG.showCount ? ', ' + data.count + ' ' + plOpinii(data.count) : '') + '. Show reviews');
     badge.innerHTML =
       '<span class="pmgr-g">' + GLOGO + '</span>' +
-      '<span class="pmgr-b-main"><span class="pmgr-b-top"><span class="pmgr-b-rate">' + fmtRate(data.rating) + '</span>' + stars(data.rating) + '<span class="pmgr-b-cnt">(' + data.count + ')</span></span>' +
-      '<span class="pmgr-b-sub"><b>' + data.count + '</b> ' + plOpinii(data.count) + ' on Google<span class="pmgr-b-arrow">→</span></span></span>' +
+      '<span class="pmgr-b-main"><span class="pmgr-b-top"><span class="pmgr-b-rate">' + fmtRate(data.rating) + '</span>' + stars(data.rating) + (CFG.showCount ? '<span class="pmgr-b-cnt">(' + data.count + ')</span>' : '') + '</span>' +
+      '<span class="pmgr-b-sub">' + (CFG.showCount ? '<b>' + data.count + '</b> ' + plOpinii(data.count) + ' on Google' : 'Reviews on Google') + '<span class="pmgr-b-arrow">→</span></span></span>' +
       '<button type="button" class="pmgr-x" aria-label="Hide">×</button>';
     badge.addEventListener('click', function(e){
       if (e.target.closest('.pmgr-x')) { e.stopPropagation(); hideBadge(); return; }
@@ -325,7 +327,7 @@ a.pmgr-c-name:hover{text-decoration:underline}
     return '<section class="pmgr-place' + (media ? '' : ' pmgr-place--nomedia') + '">' + media +
       '<div class="pmgr-info"><h2 class="pmgr-name" id="pmgr-t">' + esc(data.name || 'Our clients\u2019 reviews') + '</h2>' +
         '<div class="pmgr-rate-row"><span class="pmgr-rate-big">' + fmtRate(data.rating) + '</span>' + stars(data.rating) +
-          '<span class="pmgr-rate-cnt">' + GLOGO + '<span><b>' + data.count + '</b> ' + plOpinii(data.count) + '</span></span></div>' +
+          '<span class="pmgr-rate-cnt">' + GLOGO + '<span>' + (CFG.showCount ? '<b>' + data.count + '</b> ' + plOpinii(data.count) : 'Google reviews') + '</span></span></div>' +
         (data.category ? '<div class="pmgr-cat">' + esc(data.category) + '</div>' : '<div class="pmgr-cat"></div>') +
         (rows ? '<div class="pmgr-rows">' + rows + '</div>' : '') +
       '</div></section>';
@@ -429,10 +431,12 @@ a.pmgr-c-name:hover{text-decoration:underline}
   }
   function open(){
     if (!data) return;
+    syncPhone();
     if (!ov) build();
     if (ov.parentNode) return;
     lastFocus = document.activeElement;
     if (badge) badge.style.visibility = 'hidden';
+    syncPhone();
     document.body.appendChild(ov);
     lockScroll(true);
     // "Read more" only where the text is cut off
@@ -458,6 +462,19 @@ a.pmgr-c-name:hover{text-decoration:underline}
     if (!a) return; e.preventDefault(); if (data) open();
   });
 
+  // the window shows the same number as the page (call tracking swaps the header number, not this window's link)
+  function syncPhone(){
+    if (!CFG.phoneFromPage || !data) return;
+    var all = document.querySelectorAll('a[href^="tel:"]'), a = null, i;
+    for (i = 0; i < all.length; i++) { if (!all[i].closest('.pmgr-ov') && !all[i].closest('.pmgr-badge')) { a = all[i]; break; } }
+    if (!a) return;
+    var d = (a.getAttribute('href') || '').replace(/\D/g, '');
+    if (d.length !== 11 || d.charAt(0) !== '1') return;
+    data.phone = '(' + d.slice(1, 4) + ') ' + d.slice(4, 7) + '-' + d.slice(7);
+    data.phoneIntl = '+' + d;
+    var row = ov && ov.querySelector('.pmgr-row a[href^="tel:"]');
+    if (row) { row.textContent = data.phone; row.setAttribute('href', 'tel:' + data.phoneIntl); }
+  }
   function start(){
     load(function(d){ data = d;
       if (CFG.phone) { data.phone = CFG.phone; data.phoneIntl = CFG.phoneIntl || CFG.phone; }  // site number, not the Google profile number
