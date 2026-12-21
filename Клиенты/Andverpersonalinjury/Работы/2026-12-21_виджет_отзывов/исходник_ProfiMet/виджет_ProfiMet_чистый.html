@@ -1,0 +1,443 @@
+<!-- ===== WARIANT BEZ MAPY ===== Opinie Google — widżet mocnaszklarnia.pl (wstawić całość do bloku T123) =====
+     Ustawienia w obiekcie CFG poniżej:
+       endpoint     — adres Google Apps Script (Web App), który zwraca dane z Google;
+       demo         — true = dane testowe (prototyp), false = prawdziwe dane z endpoint.
+       showMap      — true = w nagłówku okna mapa (obrazek z Google, bez przejścia na Google), false = 3 zdjęcia.
+     W oknie pokazywane są tylko opinie z oceną 5 (CFG.minStars).
+     Okno można też otworzyć dowolnym linkiem/przyciskiem na stronie z adresem  #opinie-google
+     Widżet nie prowadzi poza stronę: jedynym wyjściem do Google jest imię autora opinii / zdjęcia
+     (wymóg Google — otwiera się w nowej karcie, strona zostaje otwarta).
+--> <style>
+.pmgr-badge{position:fixed;left:20px;bottom:20px;left:calc(20px + env(safe-area-inset-left, 0px));bottom:calc(20px + env(safe-area-inset-bottom, 0px));z-index:9990;display:flex;align-items:center;gap:12px;
+  padding:12px 40px 12px 14px;background:#fff;border:1px solid #dfe7f7;border-radius:14px;
+  box-shadow:0 10px 30px rgba(23,23,36,.12);font-family:var(--t-text-font,'Inter',Arial,sans-serif);color:#171724;
+  cursor:pointer;text-align:left;opacity:0;transform:translateY(16px);transition:opacity .35s,transform .35s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.pmgr-badge.is-in{opacity:1;transform:none}
+.pmgr-badge,.pmgr-ov{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;box-sizing:border-box}
+.pmgr-badge *,.pmgr-ov *{box-sizing:border-box}
+.pmgr-badge:hover{box-shadow:0 14px 36px rgba(23,23,36,.2)}
+.pmgr-badge:focus-visible{outline:3px solid #1eac63;outline-offset:2px}
+.pmgr-g{width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px #edf0f5}
+.pmgr-g svg{width:21px;height:21px}
+.pmgr-b-main{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pmgr-b-top{display:flex;align-items:center;gap:8px}
+.pmgr-b-rate{font-family:var(--t-headline-font,'Montserrat',Arial,sans-serif);font-weight:800;font-size:24px;line-height:1}
+.pmgr-b-sub{font-size:13px;line-height:1.2;color:#555d6d;white-space:nowrap}
+.pmgr-b-cnt{display:none}
+.pmgr-b-sub b{color:#171724;font-weight:600}
+.pmgr-b-arrow{color:#1eac63;font-weight:700;margin-left:4px}
+.pmgr-x{position:absolute;top:6px;right:6px;width:26px;height:26px;border:0;border-radius:50%;background:transparent;color:#9aa1ad;
+  font-size:18px;line-height:26px;cursor:pointer;padding:0}
+.pmgr-x:hover{background:#f1f3f7;color:#171724}
+/* gwiazdki: rozmiar bazowy 22px (×1,5 względem pierwszej wersji) */
+.pmgr-stars{position:relative;display:inline-block;width:max-content;align-self:flex-start;flex:0 0 auto;line-height:0;white-space:nowrap;vertical-align:middle}
+.pmgr-stars svg{width:22px;height:22px;margin-right:1px}
+.pmgr-stars .pmgr-s-on{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap}
+.pmgr-stars .pmgr-s-off path{fill:#e1e4ea}
+.pmgr-stars .pmgr-s-on path{fill:#fbbc04}
+/* okno */
+.pmgr-ov{position:fixed;top:0;right:0;bottom:0;left:0;cursor:pointer;z-index:100000;background:rgba(17,20,28,.55);display:flex;align-items:center;justify-content:center;
+  padding:16px;opacity:0;transition:opacity .25s;font-family:var(--t-text-font,'Inter',Arial,sans-serif);color:#171724}
+.pmgr-ov.is-in{opacity:1}
+.pmgr-m{position:relative;width:min(980px,100%);max-height:min(90vh,900px);max-height:min(90dvh,900px);cursor:auto;background:#fff;border-radius:22px;display:flex;flex-direction:column;
+  box-shadow:0 30px 80px rgba(0,0,0,.3);transform:translateY(18px) scale(.98);transition:transform .3s;overflow:hidden}
+.pmgr-ov.is-in .pmgr-m{transform:none}
+.pmgr-m:focus{outline:none}
+.pmgr-close{position:absolute;top:14px;right:14px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;
+  border:1.5px solid #1eac63;border-radius:50%;background:#fff;color:#1eac63;cursor:pointer;padding:0;margin:0;z-index:3;
+  box-shadow:0 3px 0 #179856,0 6px 16px rgba(23,23,36,.12);
+  transition:background-color .2s ease-in-out,color .2s ease-in-out,border-color .2s ease-in-out,box-shadow .2s ease-in-out,transform .2s ease-in-out}
+.pmgr-close svg{width:16px;height:16px;display:block;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+@media (hover:hover){.pmgr-close:hover{background:#1eac63;border-color:#1eac63;color:#fff}}
+.pmgr-close:active{transform:translateY(2px);box-shadow:0 1px 0 #179856,0 3px 8px rgba(23,23,36,.12)}
+.pmgr-close:focus{outline:none}.pmgr-close:focus-visible{outline:2px solid #1eac63;outline-offset:3px}
+.pmgr-scroll{overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+/* tonki pasek przewijania z odstępem od zaokrąglonych rogów okna */
+.pmgr-scroll::-webkit-scrollbar{width:12px}
+.pmgr-scroll::-webkit-scrollbar-track{background:transparent;margin:22px 0}
+.pmgr-scroll::-webkit-scrollbar-thumb{background:#c9d1dd;border-radius:12px;border:4px solid transparent;background-clip:padding-box;min-height:40px}
+.pmgr-scroll::-webkit-scrollbar-thumb:hover{background-color:#1eac63}
+@supports not selector(::-webkit-scrollbar){.pmgr-scroll{scrollbar-width:thin;scrollbar-color:#c9d1dd transparent}}
+/* karta firmy (jak w Google) */
+.pmgr-place{display:grid;grid-template-columns:400px 1fr;gap:26px;padding:28px 30px 24px;border-bottom:1px solid #eef1f5}
+.pmgr-media{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:4px;height:230px;border-radius:12px;overflow:hidden;background:#eef1f5}
+.pmgr-ph{position:relative;overflow:hidden;background:#e8ecf2}
+.pmgr-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pmgr-ph--main{grid-row:1 / 3}
+.pmgr-ph-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 5px;font-size:11px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.55));
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pmgr-ph-cap a{color:#fff;text-decoration:none}
+.pmgr-media--2 .pmgr-ph{grid-row:1 / 3}
+.pmgr-media--1{grid-template-columns:1fr}
+.pmgr-map{position:relative;overflow:hidden;background:#e5e3df}
+.pmgr-map img{width:100%;height:100%;object-fit:cover;display:block}
+.pmgr-info{min-width:0;padding-right:40px}
+.pmgr-name{margin:0 0 8px;font-family:var(--t-headline-font,'Montserrat',Arial,sans-serif);font-weight:800;font-size:23px;line-height:1.2}
+.pmgr-rate-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pmgr-rate-big{font-family:var(--t-headline-font,'Montserrat',Arial,sans-serif);font-weight:800;font-size:30px;line-height:1}
+.pmgr-rate-row .pmgr-stars svg{width:30px;height:30px}
+.pmgr-rate-cnt{font-size:14px;color:#555d6d;display:inline-flex;align-items:center;gap:6px}
+.pmgr-rate-cnt svg{width:16px;height:16px}
+.pmgr-rate-cnt b{color:#171724}
+.pmgr-cat{margin:6px 0 14px;font-size:14px;color:#6b7280}
+.pmgr-rows{display:flex;flex-direction:column;gap:10px;border-top:1px solid #eef1f5;padding-top:14px}
+.pmgr-row{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;line-height:1.4}
+.pmgr-row > svg{width:20px;height:20px;flex:0 0 20px;margin-top:1px;fill:none;stroke:#1eac63;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pmgr-row a,.pmgr-row a[href^="tel"]{color:#17834a;font-weight:600;text-decoration:none;-webkit-text-fill-color:#17834a}
+.pmgr-row a:hover{text-decoration:underline}
+.pmgr-st{font-weight:600}
+.pmgr-st--open{color:#1a8f4f}.pmgr-st--soon{color:#d97706}.pmgr-st--closed{color:#d93025}
+.pmgr-hours-btn{border:0;background:none;padding:0 0 0 6px;font:inherit;color:#555d6d;cursor:pointer}
+.pmgr-hours-btn:after{content:"";display:inline-block;width:6px;height:6px;margin:0 0 3px 7px;border:solid #555d6d;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);transition:transform .2s}
+.pmgr-hours-btn[aria-expanded="true"]:after{transform:rotate(-135deg);margin-bottom:-1px}
+.pmgr-week{margin:8px 0 0;padding:0;list-style:none;font-size:13.5px;color:#555d6d;display:grid;grid-template-columns:auto 1fr;gap:3px 16px}
+.pmgr-week[hidden]{display:none}
+.pmgr-week .is-today{color:#171724;font-weight:600}
+/* opinie */
+.pmgr-rev{padding:22px 30px 8px;background:#f6f8fb}
+.pmgr-rev-h{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-family:var(--t-headline-font,'Montserrat',Arial,sans-serif);font-weight:800;font-size:19px}
+.pmgr-rev-h svg{width:20px;height:20px}
+.pmgr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.pmgr-card{border:1px solid #dfe7f7;border-radius:12px;padding:16px 16px 14px;background:#fff;box-shadow:0 6px 17px rgba(23,23,36,.04);display:flex;flex-direction:column;gap:10px}
+.pmgr-c-head{display:flex;align-items:center;gap:10px}
+.pmgr-av{width:40px;height:40px;flex:0 0 40px;border-radius:50%;object-fit:cover;background:#1eac63;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px}
+.pmgr-c-name{font-weight:600;font-size:15px;color:#171724;text-decoration:none;line-height:1.2}
+a.pmgr-c-name:hover{text-decoration:underline}
+.pmgr-c-when{font-size:12.5px;color:#8a919e;margin-top:2px}
+.pmgr-c-g{margin-left:auto;width:18px;height:18px;flex:0 0 18px}
+.pmgr-c-text{font-size:14px;line-height:1.55;color:#333a47;margin:0;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.pmgr-card.is-open .pmgr-c-text{-webkit-line-clamp:unset;display:block}
+.pmgr-x,.pmgr-close,.pmgr-more,.pmgr-hours-btn{-webkit-appearance:none;appearance:none;font-family:inherit}
+.pmgr-more{align-self:flex-start;border:0;background:none;padding:0;color:#17834a;font-weight:600;font-size:13.5px;cursor:pointer}
+.pmgr-m-foot{background:#f6f8fb;padding:14px 30px 18px;font-size:12.5px;color:#8a919e;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pmgr-m-foot svg{width:14px;height:14px}
+.pmgr-lock{overflow:hidden!important}
+@media (max-width:860px){
+  .pmgr-place{grid-template-columns:1fr;gap:18px}
+  .pmgr-info{padding-right:0}
+}
+@media (max-width:639px){
+  /* telefon: kompaktowa „pigułka” w jednej linii (logo, ocena, gwiazdki, liczba opinii), bez krzyżyka */
+  .pmgr-badge{left:12px;bottom:12px;left:calc(12px + env(safe-area-inset-left, 0px));bottom:calc(12px + env(safe-area-inset-bottom, 0px));
+    height:40px;padding:0 13px 0 5px;gap:7px;border-radius:999px;box-shadow:0 6px 18px rgba(23,23,36,.14)}
+  .pmgr-g{width:30px;height:30px;flex-basis:30px}.pmgr-g svg{width:18px;height:18px}
+  .pmgr-b-top{gap:6px}
+  .pmgr-b-rate{font-size:16px}.pmgr-badge .pmgr-stars svg{width:14px;height:14px;margin-right:0}
+  .pmgr-b-sub,.pmgr-x{display:none}
+  .pmgr-b-cnt{display:inline;font-size:13px;line-height:1;color:#555d6d;font-variant-numeric:tabular-nums}
+  .pmgr-ov{align-items:flex-end;padding:0}
+  .pmgr-m{width:100%;max-height:92vh;max-height:92dvh;border-radius:22px 22px 0 0;transform:translateY(40px)}
+  .pmgr-close{top:10px;right:10px;width:38px;height:38px}
+  .pmgr-place{padding:0 0 18px;gap:16px}
+  .pmgr-media{height:190px;border-radius:0}
+  .pmgr-info{padding:0 18px}
+  .pmgr-name{font-size:20px}
+  .pmgr-rate-big{font-size:26px}.pmgr-rate-row .pmgr-stars svg{width:26px;height:26px}
+  .pmgr-week{grid-template-columns:auto 1fr}
+  .pmgr-rev{padding:18px 14px 6px}
+  .pmgr-grid{grid-template-columns:1fr;gap:10px}
+  .pmgr-m-foot{padding:10px 18px calc(14px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){.pmgr-badge,.pmgr-ov,.pmgr-m{transition:none}}
+</style> <script>
+(function(){
+  if (window.__pmgrInit) return; window.__pmgrInit = true;
+
+  var CFG = {
+    endpoint: 'https://script.google.com/macros/s/AKfycbwAkqyHyzRHC345ncaZhm-A9aL8JyzMXlQ5-uka-DswFpf3GXwfpdNF9Nj5h1ssTq-9qg/exec', // Google Apps Script (konto ed.profimet)
+    demo: false,             // true = dane testowe (podgląd bez Google)
+    minStars: 5,             // pokazujemy tylko opinie z taką oceną lub wyższą
+    showMap: false,          // WARIANT: true = zdjęcie + mapa + zdjęcie, false = 3 zdjęcia
+    showDelay: 2500,         // ile ms po załadowaniu strony pokazać plakietkę
+    cacheMinutes: 60         // jak długo trzymać dane w przeglądarce odwiedzającego
+  };
+
+  // Dane testowe — tylko do podglądu wyglądu. Ocena, liczba opinii, nazwa, adres i telefon są prawdziwe (30.11.2026),
+  // godziny pracy, zdjęcia (ze strony mocnaszklarnia.pl) i treść opinii — przykładowe.
+  // Opinia nr 4 ma ocenę 4 — celowo, żeby sprawdzić, że widżet jej nie pokazuje.
+  var DEMO = {
+    rating: 4.9, count: 285,
+    name: 'Profimet – Producent szklarni ogrodowych z poliwęglanu',
+    category: 'Producent w Warszawie',
+    address: 'Al. Jana Pawła II 43, 01-008 Warszawa',
+    phone: '794 715 855', phoneIntl: '+48 794 715 855',
+    hours: {
+      periods: [1,2,3,4,5].map(function(d){ return { open:{day:d,hour:9,minute:0}, close:{day:d,hour:18,minute:0} }; }),
+      weekdayDescriptions: ['poniedziałek: 09:00–18:00','wtorek: 09:00–18:00','środa: 09:00–18:00','czwartek: 09:00–18:00','piątek: 09:00–18:00','sobota: Zamknięte','niedziela: Zamknięte']
+    },
+    photos: [
+      { url: 'https://static.tildacdn.net/tild3963-6133-4863-b933-633564396165/Nord-Star--2-2.jpg', author: 'zdjęcie testowe', authorUri: '' },
+      { url: 'https://static.tildacdn.net/tild3733-6133-4533-a538-306161653666/4.jpeg', author: 'zdjęcie testowe', authorUri: '' },
+      { url: 'https://static.tildacdn.net/tild6464-3366-4162-b863-623162613664/Nord-Star-3.jpg', author: 'zdjęcie testowe', authorUri: '' }
+    ],
+    reviews: [
+      {name:'Przykładowy klient 1', rating:5, when:'2 tygodnie temu', photo:'', profile:'',
+       text:'[Opinia testowa] Szklarnia przyszła szybko, dobrze zapakowana. Złożyliśmy ją we dwójkę w jeden dzień, instrukcja jest czytelna. Profil 40×20 mm robi wrażenie — konstrukcja jest sztywna. Polecam!'},
+      {name:'Przykładowy klient 2', rating:5, when:'miesiąc temu', photo:'', profile:'',
+       text:'[Opinia testowa] Bardzo dobry kontakt z firmą, doradzili wybór poliwęglanu 6 mm. Okno boczne poprawia cyrkulację powietrza.'},
+      {name:'Przykładowy klient 3', rating:5, when:'2 miesiące temu', photo:'', profile:'',
+       text:'[Opinia testowa] Solidna szklarnia za rozsądne pieniądze. Montaż zajął trochę dłużej niż planowałem, ale wszystkie elementy były w komplecie. Po pierwszej zimie bez zastrzeżeń, śnieg nie zrobił żadnej szkody. Dłuższy tekst, żeby sprawdzić przycisk „Czytaj więcej” — tutaj opinia ma kilka zdań i nie mieści się w sześciu liniach na telefonie.'},
+      {name:'Przykładowy klient 4', rating:4, when:'3 miesiące temu', photo:'', profile:'',
+       text:'[Opinia testowa] Wszystko zgodnie z opisem, płatność przy odbiorze. Polecam.'},
+      {name:'Przykładowy klient 5', rating:5, when:'5 miesięcy temu', photo:'', profile:'',
+       text:'[Opinia testowa] Druga szklarnia od Profimet, tym razem NORDSTAR. Widać różnicę w grubości ścianki profilu.'}
+    ]
+  };
+
+  var STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 6.07 6.65.77-4.93 4.55 1.34 6.56L12 17.27l-5.91 3.28 1.34-6.56L2.5 9.44l6.65-.77z"/></svg>';
+  var GLOGO = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+  var ICO = {
+    pin:   '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+    phone: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a1.6 1.6 0 0 1-1.7 1.6C10.4 20.1 3.9 13.6 3.4 5.2A1.6 1.6 0 0 1 5 3.5z"/></svg>',
+    clock: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>'
+  };
+  var DAY_SHORT = ['niedz.','pon.','wt.','śr.','czw.','pt.','sob.'];
+
+  var data = null, ov = null, badge = null, lastFocus = null;
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function fmtRate(r){ return (Math.round(r * 10) / 10).toFixed(1).replace('.', ','); }
+  function plOpinii(n){ // 1 opinia, 2-4 opinie, 5+ opinii
+    if (n === 1) return 'opinia';
+    var d = n % 10, h = n % 100;
+    return (d >= 2 && d <= 4 && (h < 12 || h > 14)) ? 'opinie' : 'opinii';
+  }
+  function stars(r){
+    var s = '', i; for (i = 0; i < 5; i++) s += STAR;
+    var pct = Math.max(0, Math.min(100, r / 5 * 100));
+    return '<span class="pmgr-stars" role="img" aria-label="Ocena ' + fmtRate(r) + ' na 5"><span class="pmgr-s-off">' + s +
+           '</span><span class="pmgr-s-on" style="width:' + pct + '%">' + s + '</span></span>';
+  }
+  function store(k, v){ try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function hm(t){ return pad(t.hour) + ':' + pad(t.minute || 0); }
+
+  /* ---------- godziny pracy (czas Warszawy, niezależnie od strefy odwiedzającego) ---------- */
+  function nowWarsaw(){
+    var p = {};
+    try {
+      new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Warsaw', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+        .formatToParts(new Date()).forEach(function(x){ p[x.type] = x.value; });
+    } catch (e) { var d = new Date(); return { day: d.getDay(), min: d.getDay() * 1440 + d.getHours() * 60 + d.getMinutes() }; }
+    var day = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 }[p.weekday];
+    return { day: day, min: day * 1440 + (+p.hour % 24) * 60 + (+p.minute) };
+  }
+  function hoursStatus(h){
+    if (!h || !h.periods || !h.periods.length) return null;
+    var W = 7 * 1440, now = nowWarsaw(), cur = null, next = null;
+    if (h.periods.length === 1 && !h.periods[0].close) return { cls: 'open', txt: 'Otwarte całą dobę' };
+    h.periods.forEach(function(p){
+      if (!p.open || !p.close) return;
+      var o = p.open.day * 1440 + p.open.hour * 60 + (p.open.minute || 0);
+      var c = p.close.day * 1440 + p.close.hour * 60 + (p.close.minute || 0);
+      if (c <= o) c += W;
+      [o - W, o, o + W].forEach(function(oo){
+        var cc = oo + (c - o);
+        if (now.min >= oo && now.min < cc) cur = { left: cc - now.min, p: p };
+        var diff = oo - now.min;
+        if (diff > 0 && (!next || diff < next.diff)) next = { diff: diff, p: p };
+      });
+    });
+    if (cur) return cur.left <= 60
+      ? { cls: 'soon', txt: 'Wkrótce zamknięcie · ' + hm(cur.p.close) }
+      : { cls: 'open', txt: 'Otwarte · do ' + hm(cur.p.close) };
+    if (next) {
+      var o = next.p.open, today = next.diff < 1440 && o.day === now.day;
+      return { cls: 'closed', txt: 'Zamknięte · Otwarcie ' + (today ? 'o ' + hm(o) : DAY_SHORT[o.day] + ' ' + hm(o)) };
+    }
+    return null;
+  }
+
+  function load(cb){
+    if (CFG.demo || !CFG.endpoint) return cb(DEMO);
+    var c = store('pmgr-data');
+    if (c) { try { var o = JSON.parse(c); if (Date.now() - o.t < CFG.cacheMinutes * 60000 && o.d && o.d.count) return cb(o.d); } catch (e) {} }
+    if (!window.fetch) return;
+    fetch(CFG.endpoint).then(function(r){ return r.json(); }).then(function(d){
+      if (!d || !d.count || !d.rating) return;           // brak danych — widżet się nie pokazuje
+      store('pmgr-data', JSON.stringify({ t: Date.now(), d: d }));
+      cb(d);
+    }).catch(function(){});
+  }
+
+  /* ---------- plakietka ---------- */
+  function renderBadge(){
+    if (store('pmgr-hide') === '1') return;
+    badge = document.createElement('div');
+    badge.className = 'pmgr-badge';
+    badge.setAttribute('role', 'button');
+    badge.setAttribute('tabindex', '0');
+    badge.setAttribute('aria-label', 'Ocena w Google ' + fmtRate(data.rating) + ' na 5, ' + data.count + ' ' + plOpinii(data.count) + '. Pokaż opinie');
+    badge.innerHTML =
+      '<span class="pmgr-g">' + GLOGO + '</span>' +
+      '<span class="pmgr-b-main"><span class="pmgr-b-top"><span class="pmgr-b-rate">' + fmtRate(data.rating) + '</span>' + stars(data.rating) + '<span class="pmgr-b-cnt">(' + data.count + ')</span></span>' +
+      '<span class="pmgr-b-sub"><b>' + data.count + '</b> ' + plOpinii(data.count) + ' w Google<span class="pmgr-b-arrow">→</span></span></span>' +
+      '<button type="button" class="pmgr-x" aria-label="Ukryj">×</button>';
+    badge.addEventListener('click', function(e){
+      if (e.target.closest('.pmgr-x')) { e.stopPropagation(); hideBadge(); return; }
+      open();
+    });
+    badge.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    document.body.appendChild(badge);
+    void badge.offsetWidth; setTimeout(function(){ if (badge) badge.classList.add('is-in'); }, 30);
+  }
+  function hideBadge(){
+    store('pmgr-hide', '1');
+    if (!badge) return;
+    badge.classList.remove('is-in');
+    setTimeout(function(){ if (badge && badge.parentNode) badge.parentNode.removeChild(badge); badge = null; }, 350);
+  }
+
+  /* ---------- okno ---------- */
+  function photoHTML(p, main){
+    if (!p) return '';
+    var who = p.author ? (p.authorUri
+      ? '<a href="' + esc(p.authorUri) + '" target="_blank" rel="noopener nofollow">' + esc(p.author) + '</a>'
+      : esc(p.author)) : '';
+    return '<div class="pmgr-ph' + (main ? ' pmgr-ph--main' : '') + '"><img src="' + esc(p.url) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' +
+      (who ? '<div class="pmgr-ph-cap">Zdjęcie: ' + who + '</div>' : '') + '</div>';
+  }
+  function placeHTML(){
+    var ph = data.photos || [], st = hoursStatus(data.hours), wk = (data.hours && data.hours.weekdayDescriptions) || [],
+        todayIdx = (nowWarsaw().day + 6) % 7, rows = '';
+    if (data.address) rows += '<div class="pmgr-row">' + ICO.pin + '<span>' + esc(data.address) + '</span></div>';
+    if (data.phone) rows += '<div class="pmgr-row">' + ICO.phone + '<a href="tel:' + esc((data.phoneIntl || data.phone).replace(/[^\d+]/g, '')) + '">' + esc(data.phone) + '</a></div>';
+    if (st || wk.length) {
+      rows += '<div class="pmgr-row">' + ICO.clock + '<div>' +
+        (st ? '<span class="pmgr-st pmgr-st--' + st.cls + '">' + esc(st.txt) + '</span>' : '<span>Godziny otwarcia</span>') +
+        (wk.length ? '<button type="button" class="pmgr-hours-btn" aria-expanded="false">Godziny</button><ul class="pmgr-week" hidden>' +
+          wk.map(function(s, i){ var k = s.indexOf(':'); return '<li class="' + (i === todayIdx ? 'is-today' : '') + '">' + esc(s.slice(0, k)) +
+            '</li><li class="' + (i === todayIdx ? 'is-today' : '') + '">' + esc(s.slice(k + 1).trim()) + '</li>'; }).join('') + '</ul>' : '') +
+        '</div></div>';
+    }
+    var map = (CFG.showMap && (data.hasMap || data.map)) ? '<div class="pmgr-map" data-alt="Mapa: ' + esc(data.address) + '"></div>' : '';
+    var tiles = map ? [photoHTML(ph[0], true), map, photoHTML(ph[1])].filter(Boolean) : ph.slice(0, 3).map(function(p, i){ return photoHTML(p, i === 0); });
+    var media = tiles.length ? '<div class="pmgr-media pmgr-media--' + tiles.length + '">' + tiles.join('') + '</div>' : '';
+    return '<section class="pmgr-place">' + media +
+      '<div class="pmgr-info"><h2 class="pmgr-name" id="pmgr-t">' + esc(data.name || 'Opinie naszych klientów') + '</h2>' +
+        '<div class="pmgr-rate-row"><span class="pmgr-rate-big">' + fmtRate(data.rating) + '</span>' + stars(data.rating) +
+          '<span class="pmgr-rate-cnt">' + GLOGO + '<span><b>' + data.count + '</b> ' + plOpinii(data.count) + '</span></span></div>' +
+        (data.category ? '<div class="pmgr-cat">' + esc(data.category) + '</div>' : '<div class="pmgr-cat"></div>') +
+        (rows ? '<div class="pmgr-rows">' + rows + '</div>' : '') +
+      '</div></section>';
+  }
+  function goodReviews(){
+    return (data.reviews || []).filter(function(v){ return (v.rating || 0) >= CFG.minStars; });
+  }
+  // mapa pobierana osobno i dopiero po otwarciu okna (ok. 37 KB) — nie obciąża ładowania strony
+  function loadMap(){
+    var box = ov && ov.querySelector('.pmgr-map'); if (!box || box.firstChild) return;
+    function put(src){ if (!src) return; var im = new Image(); im.alt = box.getAttribute('data-alt') || ''; im.src = src; box.appendChild(im); }
+    if (data.map) return put(data.map);
+    var c = store('pmgr-map'); if (c) return put(c);
+    if (!CFG.endpoint || !window.fetch) return;
+    fetch(CFG.endpoint + (CFG.endpoint.indexOf('?') < 0 ? '?' : '&') + 'map=1').then(function(r){ return r.json(); })
+      .then(function(d){ if (d && d.map) { store('pmgr-map', d.map); put(d.map); } }).catch(function(){});
+  }
+  function cardHTML(v){
+    var initial = esc((v.name || '?').trim().charAt(0).toUpperCase());
+    var av = v.photo
+      ? '<img class="pmgr-av" src="' + esc(v.photo) + '" alt="" loading="lazy" referrerpolicy="no-referrer" data-i="' + initial + '">'
+      : '<span class="pmgr-av" aria-hidden="true">' + initial + '</span>';
+    var name = v.profile
+      ? '<a class="pmgr-c-name" href="' + esc(v.profile) + '" target="_blank" rel="noopener nofollow">' + esc(v.name) + '</a>'
+      : '<span class="pmgr-c-name">' + esc(v.name) + '</span>';
+    return '<article class="pmgr-card"><div class="pmgr-c-head">' + av +
+      '<div>' + name + '<div class="pmgr-c-when">' + esc(v.when) + '</div></div><span class="pmgr-c-g" title="Opinia z Google">' + GLOGO + '</span></div>' +
+      stars(v.rating || 5) +
+      (v.text ? '<p class="pmgr-c-text">' + esc(v.text) + '</p><button type="button" class="pmgr-more" hidden>Czytaj więcej</button>' : '') +
+      '</article>';
+  }
+  function build(){
+    ov = document.createElement('div');
+    ov.className = 'pmgr-ov';
+    ov.innerHTML =
+      '<div class="pmgr-m" role="dialog" aria-modal="true" aria-labelledby="pmgr-t" tabindex="-1">' +
+        '<button type="button" class="pmgr-close" aria-label="Zamknij"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>' +
+        '<div class="pmgr-scroll">' + placeHTML() +
+          (goodReviews().length ? '<section class="pmgr-rev"><h3 class="pmgr-rev-h">' + GLOGO + 'Opinie klientów</h3>' +
+            '<div class="pmgr-grid">' + goodReviews().map(cardHTML).join('') + '</div></section>' : '') +
+          '<div class="pmgr-m-foot">' + GLOGO + '<span>Ocena, opinie i informacje o firmie pochodzą z Google.</span></div>' +
+        '</div>' +
+      '</div>';
+    ov.addEventListener('click', function(e){
+      if (e.target === ov || e.target.closest('.pmgr-close')) { close(); return; }
+      var more = e.target.closest('.pmgr-more');
+      if (more) { var c = more.closest('.pmgr-card'); var o = c.classList.toggle('is-open'); more.textContent = o ? 'Zwiń' : 'Czytaj więcej'; return; }
+      var hb = e.target.closest('.pmgr-hours-btn');
+      if (hb) { var on = hb.getAttribute('aria-expanded') !== 'true'; hb.setAttribute('aria-expanded', on); hb.nextElementSibling.hidden = !on; }
+    });
+    ov.addEventListener('error', function(e){
+      var im = e.target; if (im.tagName !== 'IMG') return;
+      if (im.classList.contains('pmgr-av')) { // brak zdjęcia autora → litera
+        var s = document.createElement('span'); s.className = 'pmgr-av'; s.textContent = im.getAttribute('data-i'); im.parentNode.replaceChild(s, im);
+      } else if (im.parentNode.classList.contains('pmgr-ph')) { im.style.visibility = 'hidden'; }
+    }, true);
+    ov.addEventListener('keydown', trap);
+  }
+  // blokada przewijania strony pod oknem — działa też na iPhone (Safari ignoruje samo overflow:hidden)
+  var lockY = 0;
+  function lockScroll(on){
+    var b = document.body, h = document.documentElement;
+    if (on) {
+      lockY = window.pageYOffset || h.scrollTop || 0;
+      h.classList.add('pmgr-lock'); b.classList.add('pmgr-lock');
+      b.style.position = 'fixed'; b.style.top = -lockY + 'px'; b.style.left = '0'; b.style.right = '0'; b.style.width = '100%';
+    } else {
+      h.classList.remove('pmgr-lock'); b.classList.remove('pmgr-lock');
+      b.style.position = b.style.top = b.style.left = b.style.right = b.style.width = '';
+      window.scrollTo(0, lockY);
+    }
+  }
+  function focusEl(el){ if (!el) return; try { el.focus({ preventScroll: true }); } catch (e) { try { el.focus(); } catch (e2) {} } }
+  function trap(e){
+    if (e.key === 'Escape') { close(); return; }
+    if (e.key !== 'Tab') return;
+    var f = [].filter.call(ov.querySelectorAll('a[href],button'), function(x){ return !x.hidden && x.offsetParent !== null; }); if (!f.length) return;
+    var a = f[0], z = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+    else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+  }
+  function open(){
+    if (!data) return;
+    if (!ov) build();
+    if (ov.parentNode) return;
+    lastFocus = document.activeElement;
+    if (badge) badge.style.visibility = 'hidden';
+    document.body.appendChild(ov);
+    lockScroll(true);
+    // „Czytaj więcej” tylko tam, gdzie tekst jest ucięty
+    [].forEach.call(ov.querySelectorAll('.pmgr-card'), function(c){
+      var t = c.querySelector('.pmgr-c-text'), b = c.querySelector('.pmgr-more');
+      if (t && b) b.hidden = !(t.scrollHeight > t.clientHeight + 2);
+    });
+    loadMap();
+    try { history.pushState({ pmgr: 1 }, ''); } catch (e) {}   // przycisk „wstecz” na telefonie zamyka okno, nie stronę
+    void ov.offsetWidth; setTimeout(function(){ ov.classList.add('is-in'); focusEl(ov.querySelector('.pmgr-m')); }, 20);
+  }
+  function close(fromHistory){
+    if (!ov || !ov.parentNode) return;
+    ov.classList.remove('is-in');
+    if (badge) badge.style.visibility = '';
+    lockScroll(false);
+    setTimeout(function(){ if (ov.parentNode) ov.parentNode.removeChild(ov); }, 250);
+    if (!fromHistory && history.state && history.state.pmgr) { try { history.back(); } catch (e) {} }
+    if (lastFocus && lastFocus !== document.body) focusEl(lastFocus);
+  }
+  window.addEventListener('popstate', function(){ close(true); });
+
+  // dowolny link #opinie-google na stronie otwiera okno
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href="#opinie-google"]');
+    if (!a) return; e.preventDefault(); if (data) open();
+  });
+
+  function start(){
+    load(function(d){ data = d; setTimeout(renderBadge, CFG.showDelay); });
+  }
+  // nie obciążamy ładowania strony: start dopiero po „load” i w wolnej chwili przeglądarki
+  function idle(){ (window.requestIdleCallback || function(f){ setTimeout(f, 200); })(start, { timeout: 3000 }); }
+  if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
+})();
+</script>

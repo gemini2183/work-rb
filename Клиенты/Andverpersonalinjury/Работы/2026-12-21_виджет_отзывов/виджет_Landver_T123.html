@@ -1,0 +1,470 @@
+<!-- ===== Google Reviews widget - Landver Law (paste the whole thing into ONE Tilda T123 block, e.g. in the footer / page-wide block) =====
+     Settings are in the CFG object below:
+       endpoint     - URL of the Google Apps Script Web App that returns Google data (see Code.gs and ИНСТРУКЦИЯ_Landver.md);
+       demo         - true = test data (preview only, NEVER publish with true), false = real data from endpoint;
+       phone        - the phone number shown in the window (set it to the site's number, so it matches the page header);
+       minStars     - show reviews with this rating or higher;
+       showMap      - true = photo + map + photo in the window header, false = up to 3 photos.
+     Any link/button on the page with href="#google-reviews" also opens the window.
+     The widget does not lead off the page: the only exits to Google are the reviewer's name / photo credit
+     (Google requirement - opens in a new tab).
+     Accent color: change --pmgr-accent in the first CSS rule below.
+--> <style>
+.pmgr-badge,.pmgr-ov{--pmgr-accent:#1a56db}
+.pmgr-badge{position:fixed;left:20px;bottom:20px;left:calc(20px + env(safe-area-inset-left, 0px));bottom:calc(20px + env(safe-area-inset-bottom, 0px));z-index:9990;display:flex;align-items:center;gap:12px;
+  padding:12px 40px 12px 14px;background:#fff;border:1px solid #dfe7f7;border-radius:14px;
+  box-shadow:0 10px 30px rgba(23,23,36,.12);font-family:var(--t-text-font,'Inter',Arial,sans-serif);color:#171724;
+  cursor:pointer;text-align:left;opacity:0;transform:translateY(16px);transition:opacity .35s,transform .35s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.pmgr-badge.is-in{opacity:1;transform:none}
+.pmgr-badge,.pmgr-ov{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;box-sizing:border-box}
+.pmgr-badge *,.pmgr-ov *{box-sizing:border-box}
+.pmgr-badge:hover{box-shadow:0 14px 36px rgba(23,23,36,.2)}
+.pmgr-badge:focus-visible{outline:3px solid var(--pmgr-accent);outline-offset:2px}
+.pmgr-g{width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px #edf0f5}
+.pmgr-g svg{width:21px;height:21px}
+.pmgr-b-main{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pmgr-b-top{display:flex;align-items:center;gap:8px}
+.pmgr-b-rate{font-family:var(--t-headline-font,'Montserrat',Arial,sans-serif);font-weight:800;font-size:24px;line-height:1}
+.pmgr-b-sub{font-size:13px;line-height:1.2;color:#555d6d;white-space:nowrap}
+.pmgr-b-cnt{display:none}
+.pmgr-b-sub b{color:#171724;font-weight:600}
+.pmgr-b-arrow{color:var(--pmgr-accent);font-weight:700;margin-left:4px}
+.pmgr-x{position:absolute;top:6px;right:6px;width:26px;height:26px;border:0;border-radius:50%;background:transparent;color:#9aa1ad;
+  font-size:18px;line-height:26px;cursor:pointer;padding:0}
+.pmgr-x:hover{background:#f1f3f7;color:#171724}
+/* stars: base size 22px */
+.pmgr-stars{position:relative;display:inline-block;width:max-content;align-self:flex-start;flex:0 0 auto;line-height:0;white-space:nowrap;vertical-align:middle}
+.pmgr-stars svg{width:22px;height:22px;margin-right:1px}
+.pmgr-stars .pmgr-s-on{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap}
+.pmgr-stars .pmgr-s-off path{fill:#e1e4ea}
+.pmgr-stars .pmgr-s-on path{fill:#fbbc04}
+/* window */
+.pmgr-ov{position:fixed;top:0;right:0;bottom:0;left:0;cursor:pointer;z-index:100000;background:rgba(17,20,28,.55);display:flex;align-items:center;justify-content:center;
+  padding:16px;opacity:0;transition:opacity .25s;font-family:var(--t-text-font,'Inter',Arial,sans-serif);color:#171724}
+.pmgr-ov.is-in{opacity:1}
+.pmgr-m{position:relative;width:min(980px,100%);max-height:min(90vh,900px);max-height:min(90dvh,900px);cursor:auto;background:#fff;border-radius:22px;display:flex;flex-direction:column;
+  box-shadow:0 30px 80px rgba(0,0,0,.3);transform:translateY(18px) scale(.98);transition:transform .3s;overflow:hidden}
+.pmgr-ov.is-in .pmgr-m{transform:none}
+.pmgr-m:focus{outline:none}
+.pmgr-close{position:absolute;top:14px;right:14px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;
+  border:1.5px solid var(--pmgr-accent);border-radius:50%;background:#fff;color:var(--pmgr-accent);cursor:pointer;padding:0;margin:0;z-index:3;
+  box-shadow:0 3px 0 #179856,0 6px 16px rgba(23,23,36,.12);
+  transition:background-color .2s ease-in-out,color .2s ease-in-out,border-color .2s ease-in-out,box-shadow .2s ease-in-out,transform .2s ease-in-out}
+.pmgr-close svg{width:16px;height:16px;display:block;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+@media (hover:hover){.pmgr-close:hover{background:var(--pmgr-accent);border-color:var(--pmgr-accent);color:#fff}}
+.pmgr-close:active{transform:translateY(2px);box-shadow:0 1px 0 #179856,0 3px 8px rgba(23,23,36,.12)}
+.pmgr-close:focus{outline:none}.pmgr-close:focus-visible{outline:2px solid var(--pmgr-accent);outline-offset:3px}
+.pmgr-scroll{overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+/* thin scrollbar, kept away from the rounded window corners */
+.pmgr-scroll::-webkit-scrollbar{width:12px}
+.pmgr-scroll::-webkit-scrollbar-track{background:transparent;margin:22px 0}
+.pmgr-scroll::-webkit-scrollbar-thumb{background:#c9d1dd;border-radius:12px;border:4px solid transparent;background-clip:padding-box;min-height:40px}
+.pmgr-scroll::-webkit-scrollbar-thumb:hover{background-color:var(--pmgr-accent)}
+@supports not selector(::-webkit-scrollbar){.pmgr-scroll{scrollbar-width:thin;scrollbar-color:#c9d1dd transparent}}
+/* business card (like in Google) */
+.pmgr-place{display:grid;grid-template-columns:400px 1fr;gap:26px;padding:28px 30px 24px;border-bottom:1px solid #eef1f5}
+.pmgr-place--nomedia{grid-template-columns:1fr}
+.pmgr-showmore-wrap{display:flex;justify-content:center;padding:18px 0 14px}
+.pmgr-showmore{border:1px solid var(--pmgr-accent);background:#fff;color:var(--pmgr-accent);border-radius:999px;padding:10px 22px;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:background .2s,color .2s}
+.pmgr-showmore:hover{background:var(--pmgr-accent);color:#fff}
+.pmgr-media{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:4px;height:230px;border-radius:12px;overflow:hidden;background:#eef1f5}
+.pmgr-ph{position:relative;overflow:hidden;background:#e8ecf2}
+.pmgr-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pmgr-ph--main{grid-row:1 / 3}
+.pmgr-ph-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 5px;font-size:11px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.55));
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pmgr-ph-cap a{color:#fff;text-decoration:none}
+.pmgr-media--2 .pmgr-ph{grid-row:1 / 3}
+.pmgr-media--1{grid-template-columns:1fr}
+.pmgr-map{position:relative;overflow:hidden;background:#e5e3df}
+.pmgr-map img{width:100%;height:100%;object-fit:cover;display:block}
+.pmgr-info{min-width:0;padding-right:40px}
+.pmgr-name{margin:0 0 8px;font-family:var(--t-headline-font,'Montserrat',Arial,sans-serif);font-weight:800;font-size:23px;line-height:1.2}
+.pmgr-rate-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pmgr-rate-big{font-family:var(--t-headline-font,'Montserrat',Arial,sans-serif);font-weight:800;font-size:30px;line-height:1}
+.pmgr-rate-row .pmgr-stars svg{width:30px;height:30px}
+.pmgr-rate-cnt{font-size:14px;color:#555d6d;display:inline-flex;align-items:center;gap:6px}
+.pmgr-rate-cnt svg{width:16px;height:16px}
+.pmgr-rate-cnt b{color:#171724}
+.pmgr-cat{margin:6px 0 14px;font-size:14px;color:#6b7280}
+.pmgr-rows{display:flex;flex-direction:column;gap:10px;border-top:1px solid #eef1f5;padding-top:14px}
+.pmgr-row{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;line-height:1.4}
+.pmgr-row > svg{width:20px;height:20px;flex:0 0 20px;margin-top:1px;fill:none;stroke:var(--pmgr-accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pmgr-row a,.pmgr-row a[href^="tel"]{color:var(--pmgr-accent);font-weight:600;text-decoration:none;-webkit-text-fill-color:var(--pmgr-accent)}
+.pmgr-row a:hover{text-decoration:underline}
+.pmgr-st{font-weight:600}
+.pmgr-st--open{color:#1a8f4f}.pmgr-st--soon{color:#d97706}.pmgr-st--closed{color:#d93025}
+.pmgr-hours-btn{border:0;background:none;padding:0 0 0 6px;font:inherit;color:#555d6d;cursor:pointer}
+.pmgr-hours-btn:after{content:"";display:inline-block;width:6px;height:6px;margin:0 0 3px 7px;border:solid #555d6d;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);transition:transform .2s}
+.pmgr-hours-btn[aria-expanded="true"]:after{transform:rotate(-135deg);margin-bottom:-1px}
+.pmgr-week{margin:8px 0 0;padding:0;list-style:none;font-size:13.5px;color:#555d6d;display:grid;grid-template-columns:auto 1fr;gap:3px 16px}
+.pmgr-week[hidden]{display:none}
+.pmgr-week .is-today{color:#171724;font-weight:600}
+/* reviews */
+.pmgr-rev{padding:22px 30px 8px;background:#f6f8fb}
+.pmgr-rev-h{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-family:var(--t-headline-font,'Montserrat',Arial,sans-serif);font-weight:800;font-size:19px}
+.pmgr-rev-h svg{width:20px;height:20px}
+.pmgr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.pmgr-card{border:1px solid #dfe7f7;border-radius:12px;padding:16px 16px 14px;background:#fff;box-shadow:0 6px 17px rgba(23,23,36,.04);display:flex;flex-direction:column;gap:10px}
+.pmgr-c-head{display:flex;align-items:center;gap:10px}
+.pmgr-av{width:40px;height:40px;flex:0 0 40px;border-radius:50%;object-fit:cover;background:var(--pmgr-accent);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px}
+.pmgr-c-name{font-weight:600;font-size:15px;color:#171724;text-decoration:none;line-height:1.2}
+a.pmgr-c-name:hover{text-decoration:underline}
+.pmgr-c-when{font-size:12.5px;color:#8a919e;margin-top:2px}
+.pmgr-c-g{margin-left:auto;width:18px;height:18px;flex:0 0 18px}
+.pmgr-c-text{font-size:14px;line-height:1.55;color:#333a47;margin:0;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.pmgr-card.is-open .pmgr-c-text{-webkit-line-clamp:unset;display:block}
+.pmgr-x,.pmgr-close,.pmgr-more,.pmgr-hours-btn{-webkit-appearance:none;appearance:none;font-family:inherit}
+.pmgr-more{align-self:flex-start;border:0;background:none;padding:0;color:var(--pmgr-accent);font-weight:600;font-size:13.5px;cursor:pointer}
+.pmgr-m-foot{background:#f6f8fb;padding:14px 30px 18px;font-size:12.5px;color:#8a919e;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pmgr-m-foot svg{width:14px;height:14px}
+.pmgr-lock{overflow:hidden!important}
+@media (max-width:860px){
+  .pmgr-place{grid-template-columns:1fr;gap:18px}
+  .pmgr-info{padding-right:0}
+}
+@media (max-width:639px){
+  /* phone: compact one-line pill (logo, rating, stars, count), no close cross */
+  .pmgr-badge{left:12px;bottom:12px;left:calc(12px + env(safe-area-inset-left, 0px));bottom:calc(12px + env(safe-area-inset-bottom, 0px));
+    height:40px;padding:0 13px 0 5px;gap:7px;border-radius:999px;box-shadow:0 6px 18px rgba(23,23,36,.14)}
+  .pmgr-g{width:30px;height:30px;flex-basis:30px}.pmgr-g svg{width:18px;height:18px}
+  .pmgr-b-top{gap:6px}
+  .pmgr-b-rate{font-size:16px}.pmgr-badge .pmgr-stars svg{width:14px;height:14px;margin-right:0}
+  .pmgr-b-sub,.pmgr-x{display:none}
+  .pmgr-b-cnt{display:inline;font-size:13px;line-height:1;color:#555d6d;font-variant-numeric:tabular-nums}
+  .pmgr-ov{align-items:flex-end;padding:0}
+  .pmgr-m{width:100%;max-height:92vh;max-height:92dvh;border-radius:22px 22px 0 0;transform:translateY(40px)}
+  .pmgr-close{top:10px;right:10px;width:38px;height:38px}
+  .pmgr-place{padding:0 0 18px;gap:16px}
+  .pmgr-media{height:190px;border-radius:0}
+  .pmgr-info{padding:0 18px}
+  .pmgr-name{font-size:20px}
+  .pmgr-rate-big{font-size:26px}.pmgr-rate-row .pmgr-stars svg{width:26px;height:26px}
+  .pmgr-week{grid-template-columns:auto 1fr}
+  .pmgr-rev{padding:18px 14px 6px}
+  .pmgr-grid{grid-template-columns:1fr;gap:10px}
+  .pmgr-m-foot{padding:10px 18px calc(14px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){.pmgr-badge,.pmgr-ov,.pmgr-m{transition:none}}
+</style> <script>
+(function(){
+  if (window.__pmgrInit) return; window.__pmgrInit = true;
+
+  var CFG = {
+    endpoint: '',            // PASTE the Apps Script Web App URL here (https://script.google.com/macros/s/.../exec)
+    demo: false,             // true = test data (preview without Google). Must be false on the live site
+    phone: '',               // phone shown in the window, e.g. '(844) 452-9465'; empty = number from the Google profile
+    phoneIntl: '',           // same in international form for the tel: link, e.g. '+18444529465'
+    pageSize: 3,             // reviews per step: the window shows this many, then the "Show more" button adds the same number
+    minStars: 4,             // show only reviews with this rating or higher
+    showMap: false,          // true = photo + map + photo, false = up to 3 photos
+    showDelay: 2500,         // ms after page load before the badge appears
+    cacheMinutes: 60,        // how long to keep the data in the visitor's browser
+    timeZone: 'America/Los_Angeles'  // time zone used for "Open now / Closed"
+  };
+
+  // Test data - for previewing the look only (demo:true). Every value here is a placeholder.
+  var DEMO = {
+    rating: 4.9, count: 120,
+    name: 'Landver Law - Personal Injury Attorneys',
+    category: 'Personal injury attorney',
+    address: '[Test address], Los Angeles, CA',
+    phone: '(000) 000-0000', phoneIntl: '+10000000000',
+    hours: {
+      periods: [{ open:{day:0,hour:0,minute:0} }],
+      weekdayDescriptions: ['Monday: Open 24 hours','Tuesday: Open 24 hours','Wednesday: Open 24 hours','Thursday: Open 24 hours','Friday: Open 24 hours','Saturday: Open 24 hours','Sunday: Open 24 hours']
+    },
+    photos: [],
+    reviews: [
+      {name:'Test Client One', rating:5, when:'1 weeks ago', photo:'', profile:'',
+       text:"[Test review] They answered right away and explained every step of my case. I never felt rushed or left in the dark."},
+      {name:'Test Client Two', rating:5, when:'2 weeks ago', photo:'', profile:'',
+       text:"[Test review] Professional and kind team. A longer text to check the \"Read more\" button - this review has several sentences so it does not fit into six lines on a phone screen. The widget should cut it and show the button only here. More words to make it long enough to be cut on every screen size we test on."},
+      {name:'Test Client Three', rating:4, when:'3 weeks ago', photo:'', profile:'',
+       text:"[Test review] Good communication and a fair result."},
+      {name:'Test Client Four', rating:3, when:'4 weeks ago', photo:'', profile:'',
+       text:"[Test review] Rating 3 on purpose: with minStars 4 the widget must not show this one."},
+      {name:'Test Client Five', rating:5, when:'5 weeks ago', photo:'', profile:'',
+       text:"[Test review] Kept me informed all the way."},
+      {name:'Test Client Six', rating:5, when:'6 weeks ago', photo:'', profile:'',
+       text:"[Test review] Helpful from the first call."},
+      {name:'Test Client Seven', rating:5, when:'7 weeks ago', photo:'', profile:'',
+       text:"[Test review] Clear answers, no pressure."},
+      {name:'Test Client Eight', rating:4, when:'8 weeks ago', photo:'', profile:'',
+       text:"[Test review] Would recommend to a friend."}
+    ]
+  };
+
+  var STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.85 6.07 6.65.77-4.93 4.55 1.34 6.56L12 17.27l-5.91 3.28 1.34-6.56L2.5 9.44l6.65-.77z"/></svg>';
+  var GLOGO = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+  var ICO = {
+    pin:   '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+    phone: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a1.6 1.6 0 0 1-1.7 1.6C10.4 20.1 3.9 13.6 3.4 5.2A1.6 1.6 0 0 1 5 3.5z"/></svg>',
+    clock: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>'
+  };
+  var DAY_SHORT = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+
+  var data = null, ov = null, badge = null, lastFocus = null;
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function fmtRate(r){ return (Math.round(r * 10) / 10).toFixed(1); }
+  function plOpinii(n){ return n === 1 ? 'review' : 'reviews'; }
+  function stars(r){
+    var s = '', i; for (i = 0; i < 5; i++) s += STAR;
+    var pct = Math.max(0, Math.min(100, r / 5 * 100));
+    return '<span class="pmgr-stars" role="img" aria-label="Rating ' + fmtRate(r) + ' out of 5"><span class="pmgr-s-off">' + s +
+           '</span><span class="pmgr-s-on" style="width:' + pct + '%">' + s + '</span></span>';
+  }
+  function store(k, v){ try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function hm(t){ var h = t.hour % 12 || 12; return h + ':' + pad(t.minute || 0) + ' ' + (t.hour % 24 < 12 ? 'AM' : 'PM'); }
+
+  /* ---------- opening hours (CFG.timeZone, regardless of the visitor's time zone) ---------- */
+  function nowLocal(){
+    var p = {};
+    try {
+      new Intl.DateTimeFormat('en-GB', { timeZone: CFG.timeZone, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+        .formatToParts(new Date()).forEach(function(x){ p[x.type] = x.value; });
+    } catch (e) { var d = new Date(); return { day: d.getDay(), min: d.getDay() * 1440 + d.getHours() * 60 + d.getMinutes() }; }
+    var day = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 }[p.weekday];
+    return { day: day, min: day * 1440 + (+p.hour % 24) * 60 + (+p.minute) };
+  }
+  function hoursStatus(h){
+    if (!h || !h.periods || !h.periods.length) return null;
+    var W = 7 * 1440, now = nowLocal(), cur = null, next = null;
+    if (h.periods.length === 1 && !h.periods[0].close) return { cls: 'open', txt: 'Open 24 hours' };
+    h.periods.forEach(function(p){
+      if (!p.open || !p.close) return;
+      var o = p.open.day * 1440 + p.open.hour * 60 + (p.open.minute || 0);
+      var c = p.close.day * 1440 + p.close.hour * 60 + (p.close.minute || 0);
+      if (c <= o) c += W;
+      [o - W, o, o + W].forEach(function(oo){
+        var cc = oo + (c - o);
+        if (now.min >= oo && now.min < cc) cur = { left: cc - now.min, p: p };
+        var diff = oo - now.min;
+        if (diff > 0 && (!next || diff < next.diff)) next = { diff: diff, p: p };
+      });
+    });
+    if (cur) return cur.left <= 60
+      ? { cls: 'soon', txt: 'Closing soon · ' + hm(cur.p.close) }
+      : { cls: 'open', txt: 'Open · until ' + hm(cur.p.close) };
+    if (next) {
+      var o = next.p.open, today = next.diff < 1440 && o.day === now.day;
+      return { cls: 'closed', txt: 'Closed · Opens ' + (today ? 'at ' + hm(o) : DAY_SHORT[o.day] + ' ' + hm(o)) };
+    }
+    return null;
+  }
+
+  function load(cb){
+    if (CFG.demo) return cb(DEMO);
+    if (!CFG.endpoint) return;                         // no endpoint - widget stays hidden (never show test data by accident)
+    var c = store('pmgr-data');
+    if (c) { try { var o = JSON.parse(c); if (Date.now() - o.t < CFG.cacheMinutes * 60000 && o.d && o.d.count) return cb(o.d); } catch (e) {} }
+    if (!window.fetch) return;
+    fetch(CFG.endpoint).then(function(r){ return r.json(); }).then(function(d){
+      if (!d || !d.count || !d.rating) return;           // no data - the widget stays hidden
+      store('pmgr-data', JSON.stringify({ t: Date.now(), d: d }));
+      cb(d);
+    }).catch(function(){});
+  }
+
+  /* ---------- plakietka ---------- */
+  function renderBadge(){
+    if (store('pmgr-hide') === '1') return;
+    badge = document.createElement('div');
+    badge.className = 'pmgr-badge';
+    badge.setAttribute('role', 'button');
+    badge.setAttribute('tabindex', '0');
+    badge.setAttribute('aria-label', 'Google rating ' + fmtRate(data.rating) + ' out of 5, ' + data.count + ' ' + plOpinii(data.count) + '. Show reviews');
+    badge.innerHTML =
+      '<span class="pmgr-g">' + GLOGO + '</span>' +
+      '<span class="pmgr-b-main"><span class="pmgr-b-top"><span class="pmgr-b-rate">' + fmtRate(data.rating) + '</span>' + stars(data.rating) + '<span class="pmgr-b-cnt">(' + data.count + ')</span></span>' +
+      '<span class="pmgr-b-sub"><b>' + data.count + '</b> ' + plOpinii(data.count) + ' on Google<span class="pmgr-b-arrow">→</span></span></span>' +
+      '<button type="button" class="pmgr-x" aria-label="Hide">×</button>';
+    badge.addEventListener('click', function(e){
+      if (e.target.closest('.pmgr-x')) { e.stopPropagation(); hideBadge(); return; }
+      open();
+    });
+    badge.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    document.body.appendChild(badge);
+    void badge.offsetWidth; setTimeout(function(){ if (badge) badge.classList.add('is-in'); }, 30);
+  }
+  function hideBadge(){
+    store('pmgr-hide', '1');
+    if (!badge) return;
+    badge.classList.remove('is-in');
+    setTimeout(function(){ if (badge && badge.parentNode) badge.parentNode.removeChild(badge); badge = null; }, 350);
+  }
+
+  /* ---------- okno ---------- */
+  function photoHTML(p, main){
+    if (!p) return '';
+    var who = p.author ? (p.authorUri
+      ? '<a href="' + esc(p.authorUri) + '" target="_blank" rel="noopener nofollow">' + esc(p.author) + '</a>'
+      : esc(p.author)) : '';
+    return '<div class="pmgr-ph' + (main ? ' pmgr-ph--main' : '') + '"><img src="' + esc(p.url) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' +
+      (who ? '<div class="pmgr-ph-cap">Photo: ' + who + '</div>' : '') + '</div>';
+  }
+  function placeHTML(){
+    var ph = data.photos || [], st = hoursStatus(data.hours), wk = (data.hours && data.hours.weekdayDescriptions) || [],
+        todayIdx = (nowLocal().day + 6) % 7, rows = '';
+    if (data.address) rows += '<div class="pmgr-row">' + ICO.pin + '<span>' + esc(data.address) + '</span></div>';
+    if (data.phone) rows += '<div class="pmgr-row">' + ICO.phone + '<a href="tel:' + esc((data.phoneIntl || data.phone).replace(/[^\d+]/g, '')) + '">' + esc(data.phone) + '</a></div>';
+    if (st || wk.length) {
+      rows += '<div class="pmgr-row">' + ICO.clock + '<div>' +
+        (st ? '<span class="pmgr-st pmgr-st--' + st.cls + '">' + esc(st.txt) + '</span>' : '<span>Opening hours</span>') +
+        (wk.length ? '<button type="button" class="pmgr-hours-btn" aria-expanded="false">Hours</button><ul class="pmgr-week" hidden>' +
+          wk.map(function(s, i){ var k = s.indexOf(':'); return '<li class="' + (i === todayIdx ? 'is-today' : '') + '">' + esc(s.slice(0, k)) +
+            '</li><li class="' + (i === todayIdx ? 'is-today' : '') + '">' + esc(s.slice(k + 1).trim()) + '</li>'; }).join('') + '</ul>' : '') +
+        '</div></div>';
+    }
+    var map = (CFG.showMap && (data.hasMap || data.map)) ? '<div class="pmgr-map" data-alt="Map: ' + esc(data.address) + '"></div>' : '';
+    var tiles = map ? [photoHTML(ph[0], true), map, photoHTML(ph[1])].filter(Boolean) : ph.slice(0, 3).map(function(p, i){ return photoHTML(p, i === 0); });
+    var media = tiles.length ? '<div class="pmgr-media pmgr-media--' + tiles.length + '">' + tiles.join('') + '</div>' : '';
+    return '<section class="pmgr-place' + (media ? '' : ' pmgr-place--nomedia') + '">' + media +
+      '<div class="pmgr-info"><h2 class="pmgr-name" id="pmgr-t">' + esc(data.name || 'Our clients\u2019 reviews') + '</h2>' +
+        '<div class="pmgr-rate-row"><span class="pmgr-rate-big">' + fmtRate(data.rating) + '</span>' + stars(data.rating) +
+          '<span class="pmgr-rate-cnt">' + GLOGO + '<span><b>' + data.count + '</b> ' + plOpinii(data.count) + '</span></span></div>' +
+        (data.category ? '<div class="pmgr-cat">' + esc(data.category) + '</div>' : '<div class="pmgr-cat"></div>') +
+        (rows ? '<div class="pmgr-rows">' + rows + '</div>' : '') +
+      '</div></section>';
+  }
+  var shown = 0;
+  function goodReviews(){
+    return (data.reviews || []).filter(function(v){ return (v.rating || 0) >= CFG.minStars; });
+  }
+  // the map is fetched separately, only when the window opens (about 37 KB) - does not slow page load
+  function loadMap(){
+    var box = ov && ov.querySelector('.pmgr-map'); if (!box || box.firstChild) return;
+    function put(src){ if (!src) return; var im = new Image(); im.alt = box.getAttribute('data-alt') || ''; im.src = src; box.appendChild(im); }
+    if (data.map) return put(data.map);
+    var c = store('pmgr-map'); if (c) return put(c);
+    if (!CFG.endpoint || !window.fetch) return;
+    fetch(CFG.endpoint + (CFG.endpoint.indexOf('?') < 0 ? '?' : '&') + 'map=1').then(function(r){ return r.json(); })
+      .then(function(d){ if (d && d.map) { store('pmgr-map', d.map); put(d.map); } }).catch(function(){});
+  }
+  function cardHTML(v){
+    var initial = esc((v.name || '?').trim().charAt(0).toUpperCase());
+    var av = v.photo
+      ? '<img class="pmgr-av" src="' + esc(v.photo) + '" alt="" loading="lazy" referrerpolicy="no-referrer" data-i="' + initial + '">'
+      : '<span class="pmgr-av" aria-hidden="true">' + initial + '</span>';
+    var name = v.profile
+      ? '<a class="pmgr-c-name" href="' + esc(v.profile) + '" target="_blank" rel="noopener nofollow">' + esc(v.name) + '</a>'
+      : '<span class="pmgr-c-name">' + esc(v.name) + '</span>';
+    return '<article class="pmgr-card"><div class="pmgr-c-head">' + av +
+      '<div>' + name + '<div class="pmgr-c-when">' + esc(v.when) + '</div></div><span class="pmgr-c-g" title="Review from Google">' + GLOGO + '</span></div>' +
+      stars(v.rating || 5) +
+      (v.text ? '<p class="pmgr-c-text">' + esc(v.text) + '</p><button type="button" class="pmgr-more" hidden>Read more</button>' : '') +
+      '</article>';
+  }
+  function build(){
+    shown = Math.min(CFG.pageSize, goodReviews().length);
+    ov = document.createElement('div');
+    ov.className = 'pmgr-ov';
+    ov.innerHTML =
+      '<div class="pmgr-m" role="dialog" aria-modal="true" aria-labelledby="pmgr-t" tabindex="-1">' +
+        '<button type="button" class="pmgr-close" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>' +
+        '<div class="pmgr-scroll">' + placeHTML() +
+          (goodReviews().length ? '<section class="pmgr-rev"><h3 class="pmgr-rev-h">' + GLOGO + 'Client reviews</h3>' +
+            '<div class="pmgr-grid">' + goodReviews().slice(0, CFG.pageSize).map(cardHTML).join('') + '</div>' +
+            (goodReviews().length > CFG.pageSize ? '<div class="pmgr-showmore-wrap"><button type="button" class="pmgr-showmore">Show more reviews</button></div>' : '') +
+            '</section>' : '') +
+          '<div class="pmgr-m-foot">' + GLOGO + '<span>Rating, reviews and business information are from Google.</span></div>' +
+        '</div>' +
+      '</div>';
+    ov.addEventListener('click', function(e){
+      if (e.target === ov || e.target.closest('.pmgr-close')) { close(); return; }
+      var more = e.target.closest('.pmgr-more');
+      if (more) { var c = more.closest('.pmgr-card'); var o = c.classList.toggle('is-open'); more.textContent = o ? 'Show less' : 'Read more'; return; }
+      var sm = e.target.closest('.pmgr-showmore');
+      if (sm) {
+        var all = goodReviews(), grid = ov.querySelector('.pmgr-grid'), from = shown;
+        shown = Math.min(all.length, shown + CFG.pageSize);
+        var box = document.createElement('div'); box.innerHTML = all.slice(from, shown).map(cardHTML).join('');
+        while (box.firstChild) grid.appendChild(box.firstChild);
+        clampCheck();
+        if (shown >= all.length) { var w = sm.parentNode; w.parentNode.removeChild(w); }
+        return;
+      }
+      var hb = e.target.closest('.pmgr-hours-btn');
+      if (hb) { var on = hb.getAttribute('aria-expanded') !== 'true'; hb.setAttribute('aria-expanded', on); hb.nextElementSibling.hidden = !on; }
+    });
+    ov.addEventListener('error', function(e){
+      var im = e.target; if (im.tagName !== 'IMG') return;
+      if (im.classList.contains('pmgr-av')) { // no author photo -> initial letter
+        var s = document.createElement('span'); s.className = 'pmgr-av'; s.textContent = im.getAttribute('data-i'); im.parentNode.replaceChild(s, im);
+      } else if (im.parentNode.classList.contains('pmgr-ph')) { im.style.visibility = 'hidden'; }
+    }, true);
+    ov.addEventListener('keydown', trap);
+  }
+  // lock page scroll under the window - works on iPhone too (Safari ignores overflow:hidden alone)
+  var lockY = 0;
+  function lockScroll(on){
+    var b = document.body, h = document.documentElement;
+    if (on) {
+      lockY = window.pageYOffset || h.scrollTop || 0;
+      h.classList.add('pmgr-lock'); b.classList.add('pmgr-lock');
+      b.style.position = 'fixed'; b.style.top = -lockY + 'px'; b.style.left = '0'; b.style.right = '0'; b.style.width = '100%';
+    } else {
+      h.classList.remove('pmgr-lock'); b.classList.remove('pmgr-lock');
+      b.style.position = b.style.top = b.style.left = b.style.right = b.style.width = '';
+      window.scrollTo(0, lockY);
+    }
+  }
+  function focusEl(el){ if (!el) return; try { el.focus({ preventScroll: true }); } catch (e) { try { el.focus(); } catch (e2) {} } }
+  function trap(e){
+    if (e.key === 'Escape') { close(); return; }
+    if (e.key !== 'Tab') return;
+    var f = [].filter.call(ov.querySelectorAll('a[href],button'), function(x){ return !x.hidden && x.offsetParent !== null; }); if (!f.length) return;
+    var a = f[0], z = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+    else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+  }
+  function clampCheck(){
+    [].forEach.call(ov.querySelectorAll('.pmgr-card'), function(c){
+      var t = c.querySelector('.pmgr-c-text'), b = c.querySelector('.pmgr-more');
+      if (t && b && !c.classList.contains('is-open')) b.hidden = !(t.scrollHeight > t.clientHeight + 2);
+    });
+  }
+  function open(){
+    if (!data) return;
+    if (!ov) build();
+    if (ov.parentNode) return;
+    lastFocus = document.activeElement;
+    if (badge) badge.style.visibility = 'hidden';
+    document.body.appendChild(ov);
+    lockScroll(true);
+    // "Read more" only where the text is cut off
+    clampCheck();
+    loadMap();
+    try { history.pushState({ pmgr: 1 }, ''); } catch (e) {}   // the phone's Back button closes the window, not the page
+    void ov.offsetWidth; setTimeout(function(){ ov.classList.add('is-in'); focusEl(ov.querySelector('.pmgr-m')); }, 20);
+  }
+  function close(fromHistory){
+    if (!ov || !ov.parentNode) return;
+    ov.classList.remove('is-in');
+    if (badge) badge.style.visibility = '';
+    lockScroll(false);
+    setTimeout(function(){ if (ov.parentNode) ov.parentNode.removeChild(ov); }, 250);
+    if (!fromHistory && history.state && history.state.pmgr) { try { history.back(); } catch (e) {} }
+    if (lastFocus && lastFocus !== document.body) focusEl(lastFocus);
+  }
+  window.addEventListener('popstate', function(){ close(true); });
+
+  // any #google-reviews link on the page opens the window
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href="#google-reviews"]');
+    if (!a) return; e.preventDefault(); if (data) open();
+  });
+
+  function start(){
+    load(function(d){ data = d;
+      if (CFG.phone) { data.phone = CFG.phone; data.phoneIntl = CFG.phoneIntl || CFG.phone; }  // site number, not the Google profile number
+      setTimeout(renderBadge, CFG.showDelay); });
+  }
+  // do not slow page load: start only after "load", in an idle moment of the browser
+  function idle(){ (window.requestIdleCallback || function(f){ setTimeout(f, 200); })(start, { timeout: 3000 }); }
+  if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
+})();
+</script>
