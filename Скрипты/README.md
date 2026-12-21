@@ -2412,3 +2412,11 @@ YAML: `country_code`, `swaps` - список `{new_number: "+…", campaign_ids:
 - **`--mode recreate` (запасной):** одним атомарным `GoogleAdsService.mutate` создать копию (name, final_urls, tracking, headline, business_name, logo, path, кнопка читаются из кабинета) и удалить старое; статус копии = статусу старого. validate_only проверен там же.
 - **`--read-back`:** только чтение товарных объявлений области (тексты, длина, логотип, кнопка, URL, модерация). Если в области несколько объявлений - нужен `--ad-id`.
 - Не меняет логотип, URL, кнопку, включение/паузу, товары группы. `--execute` не запускался.
+
+
+## Транскрибация видео/аудио локально: `transcribe_video.py` (только чтение исходника)
+Whisper (faster-whisper) на своём компьютере, без клиента и кампании. На файл: `<имя>.transcript.txt` (сегменты `[мм:сс-мм:сс] текст`) и `<имя>.words.json` (слова с таймкодами для нарезки: `segments[].words[] = {w,s,e}`), в консоль - язык, длительность, число сегментов, устройство, время. Аргументы: `--input` (файл или папка; mp4/mov/mkv/m4a/wav; `--recursive` для подпапок), `--language auto|en|pl|ru…`, `--model medium`, `--device auto|cuda|cpu` (auto: cuda, при ошибке cublas/cudnn - сообщение и cpu int8), `--out-dir` (по умолчанию рядом с исходником), `--overwrite` (без него готовые выходы пропускаются). Исходники не меняются и не удаляются. Проверено 2026-12-21: ролик 03:33 на cpu int8 - 102 с (cuda на этой машине не грузится: нет `cublas64_12.dll`). Для звонков Ringostat (скачивание, перевод, вики) - отдельный `ringostat_call_transcripts.py`, см. раздел выше.
+```
+PYTHONUTF8=1 python transcribe_video.py --input "D:\путь\ролик.mp4" --language en
+PYTHONUTF8=1 python transcribe_video.py --input D:\путь\папка --out-dir D:\путь\папка\_tr
+```
