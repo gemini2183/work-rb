@@ -1,0 +1,59 @@
+=== Сводка изменений за 120 ч (с 2026-12-16 12:09, Варшава), клиент ProfiMet ===
+
+[1] События сторожа:
+  (лога сторожа нет: C:\Users\infob\orca\workspaces\work-rb\Профимет-кампании\Клиенты\ProfiMet\Статистика\gads_spend_guard_cpa_log.csv)
+
+[2] Изменения в кабинете (история изменений Google Ads):
+  2026-12-21 12:02:16  search / competitors: CAMPAIGN UPDATE статус ENABLED → PAUSED  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com; поля: status]
+  2026-12-18 13:56:35  dg_search_intent_test: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-18 13:56:24  search / competitors: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-18 12:39:11  search / competitors: CAMPAIGN_BUDGET CREATE бюджет 0.00 → 30.00  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: amount_micros, delivery_method, explicitly_shared, id, name, resource_name]
+  2026-12-18 12:39:11  search / competitors: CAMPAIGN CREATE статус UNSPECIFIED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: advertising_channel_type, ai_max_setting.enable_ai_max, asset_automation_settings, campaig]
+  2026-12-18 12:11:21  dg_search_intent_test: CAMPAIGN UPDATE статус ENABLED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-18 09:07:18  dg_search_intent_test: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-17 13:35:50  dg_search_intent_test: CAMPAIGN UPDATE статус ENABLED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-17 10:55:56  dg_search_intent_test: CAMPAIGN UPDATE статус PAUSED → ENABLED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  2026-12-17 10:46:22  dg_lookalike25: CAMPAIGN UPDATE статус ENABLED → PAUSED  [GOOGLE_ADS_API, adwhitemcc@gmail.com; поля: status]
+  Прочие объекты (счётчики):
+    AD UPDATE: 36  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    AD_GROUP_CRITERION CREATE: 32  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    CAMPAIGN_CRITERION CREATE: 16  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    AD_GROUP CREATE: 8  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    AD_GROUP_AD CREATE: 8  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+    AD_GROUP UPDATE: 4  [GOOGLE_ADS_WEB_CLIENT, infobox.anton@gmail.com]
+    AD_GROUP UPDATE: 3  [GOOGLE_ADS_API, adwhitemcc@gmail.com]
+
+[3] Состояние сейчас:
+  ENABLED  Search | Brand | Pl: бюджет 200 €, расход сегодня 30.89 €, показы 53, клики 21
+  ENABLED  Search | Poliweglan | Pl: бюджет 350 €, расход сегодня 14.12 €, показы 119, клики 24
+  ENABLED  dg_montaz_warm_lal: бюджет 75 €, расход сегодня 3.52 €, показы 649, клики 35
+  ENABLED  dg_search_intent_test: бюджет 30 €, расход сегодня 4.27 €, показы 291, клики 13
+  ENABLED  dspl_rtg_basket: бюджет 50 €, расход сегодня 0.69 €, показы 550, клики 4
+  ENABLED  pmax1_test: бюджет 100 €, расход сегодня 8.27 €, показы 1793, клики 117
+  ENABLED  search / montaz: бюджет 300 €, расход сегодня 4.54 €, показы 11, клики 2
+  PAUSED   search / competitors: бюджет 30 €, расход сегодня 50.11 €, показы 644, клики 48
+  ВНИМАНИЕ: на паузе, но с расходом сегодня (остановлены в течение дня): search / competitors
+
+[4] Темп бюджета против плана месяца:
+  --- ProfiMet Теплицы Польша (все кампании аккаунта) ---
+  план месяца (Декабрь 26, строка «ProfiMet Теплицы Польша»): бюджет 6000, заявок 200, цена заявки 30
+  срез: расход по завершённым дням 1–20: 2234; сегодня на сейчас 116; заявок по стандарту (звонки Ringostat + формы Supabase, Google Ads) за месяц 87; для сравнения основные конверсии Ads 68.0
+  расход: 2234 из 3871 по линейному плану на 20 дн. (58%) -> ОТСТАЁМ; недобор 1637
+  среднее в день: последние 3 дня 78, 7 дней 113; нужно в день на остаток (11 дн. с сегодня), чтобы выйти на 6000: 342
+  заявки: 87.0 из 200; нужная цена заявки на остаток = (6000 - 2234) / 113.0 = 33 (план 30)
+  упирается ли в бюджет (7 дн., Search):
+    Search | Brand | Pl: дневной бюджет 200, доля показов 90%, потеряно по бюджету 0%, по рейтингу 10% (средневзвешено по расходу)
+    Search | Poliweglan | Pl: дневной бюджет 350, доля показов 57%, потеряно по бюджету 0%, по рейтингу 43% (средневзвешено по расходу)
+    search / montaz: дневной бюджет 300, доля показов 100%, потеряно по бюджету 0%, по рейтингу 0% (средневзвешено по расходу)
+    сумма дневных бюджетов Search: 850/день -> потолок на месяц ~25840 (Google тратит до 2x в день, но не больше 30,4x дневного бюджета за месяц)
+    Если «потеряно по бюджету» ~0, повышение бюджета расход не поднимет: тормозят ставки, рейтинг, охват.
+  плашки статуса и упор в бюджет (14 дн.; «ограничено бюджетом» = BUDGET_CONSTRAINED из API):
+    Search | Brand | Pl: статус LIMITED, причины: причина не расшифрована API (код 1); бюджет 200, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 12, макс. расход 42 (21%)
+    Search | Poliweglan | Pl: статус LIMITED, причины: причина не расшифрована API (код 1); бюджет 350, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 11, макс. расход 60 (17%)
+    pmax1_test: статус LIMITED, причины: стратегия ограничена; бюджет 100, рекомендация по бюджету нет, дней ≥ 90% бюджета 2 из 10, макс. расход 99 (99%)
+    dspl_rtg_basket: статус LIMITED, причины: ограничено стратегией ставок; бюджет 50, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 3, макс. расход 3 (6%)
+    search / montaz: статус LIMITED, причины: причина не расшифрована API (код 1); бюджет 300, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 10, макс. расход 24 (8%)
+    dg_montaz_warm_lal: статус ELIGIBLE, причины: -; бюджет 75, рекомендация по бюджету нет, дней ≥ 90% бюджета 0 из 9, макс. расход 24 (31%)
+    dg_search_intent_test: статус LEARNING, причины: обучение стратегии; бюджет 30, рекомендация по бюджету нет, дней ≥ 90% бюджета 1 из 2, макс. расход 36 (120%)
+
+Это чтение. Что значимо — внести в Журнал_изменений/Решения и в задачи.
